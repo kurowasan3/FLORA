@@ -186,7 +186,13 @@
    "type": "integer",
    "minimum": 0,
    "maximum": 5,
-   "description": "0=基礎 1=標準 2=入試基礎 3=国公立2次 4=難関 5=最難関"
+   "description": "0=基礎 1=標準 2=入試基礎 3=入試標準 4=入試発展 5=生物探究"
+  },
+  "value": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 3,
+   "description": "頻出度 1=低 2=中 3=高。省略すると自動判定（tools/build_data.py の auto_values）"
   },
   "minutes": {
    "type": "integer",

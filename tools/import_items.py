@@ -6,7 +6,8 @@
   ・<content フォルダ>/<ID>/item.json を読み、content/problems/<分野>/<ID>/problem.json を書く。
     問題ID は item.json の id をそのまま使う（変えない）。同じ ID がすでにあれば上書きする。
   ・単元は item.json の field（単元名）で taxonomy.json から引く（表記ゆれは ALIASES で吸収）。
-  ・難易度 1〜5 → level：1=基礎(0)、2=標準(1)、3=国公立2次(3)、4=難関(4)、5=最難関(5)。
+  ・難易度 1〜5 → level：1=基礎(0)、2=標準(1)、3=入試標準(3)、4=入試発展(4)、5=生物探究(5)（Lemma と同じ6段階の名前）。
+  ・頻出度（任意）：item.json の "frequency"（1〜3、または 低・中・高）→ value。無ければ自動判定（build_data.py）。
   ・問題文の enumerate を小問に、答え "(1) … (2) …" を小問ごとの答えに分ける（入力採点はしない：自己採点）。
   ・参考元（source・src_no）はアプリに出さないので取り込まない。
   ・管理表があれば、作成日・作成方法・検証3項目（二重解答／SymPy等／人間確認）を quality と provenance に写す。
@@ -37,6 +38,7 @@ ALIASES = {'細胞の構造': '生物の共通性と細胞の構造', '細胞小
            '生態系': '生態系と物質循環', '物質循環': '生態系と物質循環', '生物多様性': '生物多様性と生態系の保全', '環境保全': '生物多様性と生態系の保全',
            '生命の起源': '生命の起源と生物の変遷', '生物の変遷': '生命の起源と生物の変遷', '進化': '進化のしくみ', '系統': '系統と分類', '分類': '系統と分類'}
 LEVEL = {1: 0, 2: 1, 3: 3, 4: 4, 5: 5}
+FREQ = {'1': 1, '2': 2, '3': 3, '低': 1, '中': 2, '高': 3}   # 頻出度
 # item.json の format（任意）：qa 一問一答／choice 正誤・選択／order 順序／causal 因果関係／label 図の名称／calc 計算／experiment 実験考察／written 論述。無ければ written
 FORMATS = {'qa', 'choice', 'order', 'causal', 'label', 'calc', 'experiment', 'written'}
 
@@ -261,6 +263,7 @@ def main(argv):
         p = {
             'id': pid, 'schema': 'flora.problem/1', 'field': u['field'], 'unit': u['key'], 'topic': it['theme'], 'course': it.get('course') or ('生物基礎' if u['key'] in BASIC_UNITS else '生物'),
             'level': LEVEL[int(it['difficulty'])], 'minutes': int(it.get('time_min') or 20),
+            **({'value': FREQ[str(it['frequency']).strip()]} if str(it.get('frequency') or '').strip() in FREQ else {}),
             'format': [f for f in re.split(r'[,，、\s]+', str(it.get('format') or '')) if f in FORMATS] or ['written'], 'examStyle': 'national-2nd',
             'statement': {'blocks': blocks}, 'figures': figs,
             'answer': {'parts': parts},

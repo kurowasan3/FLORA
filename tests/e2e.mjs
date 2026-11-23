@@ -313,7 +313,7 @@ try {
     await page.goto(U + '#learn=labels/heart'); await page.waitForTimeout(1500);
     const v = JSON.parse(fs.readFileSync(path.join(root, 'data/index.json'), 'utf8')).dataVersion;
     const keys = await page.evaluate(async () => caches.keys());
-    ok(keys.includes('flora-data-' + v) && keys.includes('flora-v0.1.0'), `コード用とデータ用のキャッシュ ${keys}`);
+    ok(keys.includes('flora-data-' + v) && keys.includes(fs.readFileSync(path.join(root, 'sw.js'), 'utf8').match(/PREFIX \+ '([^']+)'/)[1].replace(/^/, 'flora-')), `コード用とデータ用のキャッシュ ${keys}`);
     ok(keys.includes('lemma-v0.9.0') && keys.includes('celestia-v0.5.0'), '同じドメインの他のアプリのキャッシュを消さない');
     await page.context().setOffline(true);
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
@@ -336,6 +336,8 @@ try {
       await page.goto(U + '#settings'); await page.waitForTimeout(1500);
       await page.fill('#acct-email', 'me@example.com'); await page.click('#acct-send'); await page.waitForTimeout(500);
       await page.fill('#acct-code', '123456'); await page.click('#acct-verify'); await page.waitForTimeout(1500);
+      // 端末とアカウントの両方に記録があるときは、合わせるかを聞く（Lemma v0.11 と同じ）
+      if (await page.locator('.chooser [data-k="merge"]').count()) { await page.click('.chooser [data-k="merge"]'); await page.waitForTimeout(1500); }
     };
     const A = await newPage({ state: { ...fixture, log: fixture.log.slice(0, 25) } });
     await login(A);

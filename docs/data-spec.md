@@ -20,7 +20,8 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 | --- | --- | --- |
 | `id` `schema` `field` `unit` | ○ | 問題ID、`"flora.problem/1"`、分野ID、単元ID |
 | `topic` `course` `minutes` | | テーマ、`生物基礎`／`生物`、想定時間（分） |
-| `level` | ○ | 0=基礎 1=標準 2=入試基礎 3=国公立2次 4=難関 5=最難関 |
+| `level` | ○ | 0=基礎 1=標準 2=入試基礎 3=入試標準 4=入試発展 5=生物探究（Lemma と同じ6段階） |
+| `value` |  | 頻出度 1=低 2=中 3=高。省略すると自動判定（タグ・概念が問題集の中で何問に出てくるか。上位 30% が高、下位 25% が低） |
 | `format` | ○ | 出題形式：`qa` 一問一答・`choice` 正誤・選択・`order` 順序・過程・`causal` 因果関係・`label` 図の名称・`calc` 計算・`experiment` 実験考察・`written` 論述（複数可）。ホームの「形式ごとに演習」はこれで選ぶ |
 | `examStyle` | | `common-test` `national-2nd` `private` `original` |
 | `statement.blocks` | ○ | 本文（下の「ブロック」） |
@@ -109,7 +110,7 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 
 | ファイル | 中身 |
 | --- | --- |
-| `index.json` | `format` `dataVersion` `levels` `subjects`（分野の並び）`fields`（単元）`problems`（一覧：`id f lv t th tg fm c m ln in ok`） |
+| `index.json` | `format` `dataVersion` `levels` `subjects`（分野の並び）`fields`（単元）`problems`（一覧：`id f lv t th tg fm c m ln in ok v ch`。`v` は頻出度（2 は書かない）、`ch` は選択式の選択肢がある印） |
 | `f-<単元ID>.json` | 本文：`q a s k`（HTML）、`figs`（図の情報）、`in`（入力用の答え）、`ln` `choices` `laws` `alt`（別解） |
 | `knowledge.json` | 概念・法則・誤概念 |
 | `learn.json` | 学ぶのデータ（content/bio/ をまとめたもの）。図は `data/diagrams/<名前>-<ハッシュ>.svg`、用語には出てくる図（`dg`）・アニメーション（`an`）、因果の予測には答え（`ans`）を足す |
@@ -125,3 +126,10 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 | コードの版 | 各 JS の `FILE_VERSION`、CSS の `--flora-version`、`sw.js` の `VERSION` | アプリを更新したとき（食い違うと赤い警告） |
 | データ形式の版 | `index.json` の `format` | `data/` の項目の意味を変えたとき |
 | 学習記録の版 | localStorage `flora.v1` の `schema`（今は 1）。用語カードの記憶の状態 `cstat`、学ぶの記録 `lrec` を含む | 学習記録の形を変えたとき |
+
+## 選択式の選択肢（content/choices.json）
+
+`node tools/make_choices.mjs` が「入力用の答え」から決まった手順で作る（Lemma の make_choices.mjs と同じ考え方）。`{ 問題ID: { spec, f: [[正解, 誤答×3] | null, …] } }`。
+語{ } は同じ単元・分野の用語カードとほかの問題の答えから（言い換えのおそれがあるもの・同じ問題のほかの欄の正解は使わない）、約{ }・数は値を何倍かしたもの、比はよく出る別の比。
+どの誤答もアプリの採点で不正解になり、正解は入力しても正解になることを確かめる。入力用の答えを直したら `node tools/make_choices.mjs && python3 tools/build_data.py`（`spec` が合わない問題の選択肢は使わない）。
+本文（`f-<単元>.json`）の `ch` に入り、設定の「解答の形式」で選択式を選んだときに使う。

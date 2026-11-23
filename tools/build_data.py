@@ -10,6 +10,11 @@
   data/learn.json        学ぶ（用語カード・図のラベル・アニメーション・因果関係・系統樹）。図の SVG は data/diagrams/
   data/search.json       検索用の索引
   data/collections.json  問題セット
+  （content/choices.json：選択式の選択肢。tools/make_choices.mjs が作る。入力用の答えが合う問題だけ本文の ch に入れる）
+
+頻出度（index の v。1=低・2=中・3=高。2 は書かない）：problem.json の value があればそれ、なければ自動判定
+  （問題のタグ・確かめる概念が、問題集の中で何問に出てくるか。多いものほど入試で繰り返し問われる考え方とみなす。
+   上位 30% を高、下位 25% を低）。
   data/assets/<問題ID>/  図のファイル（名前に中身のハッシュを付ける＝内容が変わればキャッシュも変わる）
 
 本文の HTML では、図は <figure class="pfig" data-fig="図ID"></figure> の空の枠として置き、
@@ -30,7 +35,7 @@ from latex_html import WARN, render  # noqa: E402
 import tags as TG  # noqa: E402
 
 FORMAT = 'flora.data/1'
-LEVELS = {0: '基礎', 1: '標準', 2: '入試基礎', 3: '国公立2次', 4: '難関', 5: '最難関'}
+LEVELS = {0: '基礎', 1: '標準', 2: '入試基礎', 3: '入試標準', 4: '入試発展', 5: '生物探究'}   # Lemma と同じ6段階（数学探究 → 生物探究）
 
 
 def esc(s):
@@ -86,7 +91,7 @@ def plain(tex):
 
 def data_version(content, problem_dirs):
     h = hashlib.sha256()
-    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json')]
+    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json')]
     files += sorted((content / 'bio').rglob('*.*'))
     files += sorted((content / 'collections').glob('*.json')) if (content / 'collections').exists() else []
     for d in problem_dirs:
@@ -96,6 +101,21 @@ def data_version(content, problem_dirs):
             h.update(str(p.relative_to(content)).encode())
             h.update(p.read_bytes())
     return h.hexdigest()[:12]
+
+
+def auto_values(probs, cmap):
+    """頻出度の自動判定：{問題ID: 1|2|3}"""
+    from collections import Counter
+    pub = [p for _, p in probs if p['quality']['status'] == 'published']
+    keys = {p['id']: {('t', TG.to_canonical(t, cmap)) for t in p.get('tags', [])} | {('c', c) for c in p['concepts']} for p in pub}
+    freq = Counter(k for ks in keys.values() for k in ks)
+    score = {pid: max((freq[k] for k in ks), default=0) for pid, ks in keys.items()}
+    order = sorted(score.values())
+    if not order:
+        return {}
+    hi = order[int(len(order) * 0.70)]
+    lo = order[int(len(order) * 0.25)]
+    return {pid: 3 if sc >= hi and sc > lo else 1 if sc < lo or sc == 0 else 2 for pid, sc in score.items()}
 
 
 def build(content=CONTENT, out=ROOT / 'data'):
@@ -112,6 +132,9 @@ def build(content=CONTENT, out=ROOT / 'data'):
     concept_name = {c['id']: c['name'] for c in K['concepts']}
     law_name = {x['id']: x['name'] for x in K['laws']}
     unknown = set()
+    values = auto_values(probs, cmap)
+    cpath = content / 'choices.json'
+    choices = read(cpath) if cpath.exists() else {}
 
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob('f-*.json'):
@@ -145,6 +168,9 @@ def build(content=CONTENT, out=ROOT / 'data'):
             e['ln'] = p['learn']['page'] + ('/' + p['learn']['key'] if p['learn'].get('key') else '')
         if p['quality'].get('verified'):
             e['ok'] = 1
+        v = p.get('value') or values.get(p['id'], 2)
+        if v != 2:
+            e['v'] = v
         # 図：ファイルを data/assets/<ID>/ に写し、本文からは ID で引く
         figs = {}
         for fg in p['figures']:
@@ -175,6 +201,10 @@ def build(content=CONTENT, out=ROOT / 'data'):
         if spec:
             b['in'] = spec
             e['in'] = 1
+            ch = choices.get(p['id'])
+            if ch and ch['spec'] == spec and any(ch['f']):
+                b['ch'] = ch['f']
+                e['ch'] = 1
         wrong = {pt['id']: pt['wrong'] for pt in p['answer']['parts'] if pt.get('wrong')}
         if wrong:
             b['wrong'] = wrong

@@ -1,7 +1,7 @@
 // 生命現象のアニメーション：段階（stage）ごとの進み u（0〜1）から SVG を描く
 //   各アニメーションは { n: 段階の数, draw(s, u) → SVG の中身（viewBox 0 0 400 300） }
 //   段階の名前と説明文は content/bio/anims.json（data/learn.json）にある。段階の数は検査で照合する
-export const FILE_VERSION = '0.1.0';
+export const FILE_VERSION = '0.2.0';
 
 // ---------------------------------------------------------------- 共通
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
