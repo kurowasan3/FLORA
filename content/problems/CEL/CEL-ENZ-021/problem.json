@@ -1,0 +1,107 @@
+{
+ "id": "CEL-ENZ-021",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-04",
+ "topic": "NADH の 340 nm の吸光度の減少から脱水素酵素の活性を求める",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "リンゴ酸脱水素酵素は，次の反応を触媒する．\n\\[\\text{オキサロ酢酸} + \\mathrm{NADH} + \\mathrm{H^+} \\;\\longrightarrow\\; \\text{リンゴ酸} + \\mathrm{NAD^+}\\]\nNADH と $\\mathrm{NAD^+}$ はどちらも波長 260 nm の光を強く吸収するが，波長 340 nm の光は NADH だけが吸収する．340 nm での吸光度 $A$ は NADH の濃度に比例し，光路 1 cm のとき，NADH $1\\,\\mathrm{mmol/L}$ あたり $A=6.2$ である．\n十分量のオキサロ酢酸と NADH を含む緩衝液 $2.9\\,\\mathrm{mL}$ に酵素液 $0.10\\,\\mathrm{mL}$ を加えて全量 $3.0\\,\\mathrm{mL}$ とし，光路 1 cm のセルで 340 nm の吸光度を測った．\n\\[\\begin{array}{l|ccccc}\n\\text{時間（分）} & 0 & 1 & 2 & 3 & 4\\\\ \\hline\nA_{340} & 0.930 & 0.806 & 0.682 & 0.558 & 0.434\n\\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この測定で 260 nm ではなく 340 nm を用いる理由を述べよ．"
+     },
+     {
+      "id": "2",
+      "tex": "反応開始時のセル内の NADH の濃度は何 $\\mathrm{mmol/L}$ か．有効数字 2 桁で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "セル全体で 1 分間あたりに消費された NADH は何 $\\mu\\mathrm{mol}$ か．また，酵素液 1 mL あたりの活性（1 分間に変化させる NADH の $\\mu\\mathrm{mol}$ 数）を求めよ．有効数字 2 桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "酵素液の量だけを 2 倍（$0.20\\,\\mathrm{mL}$，全量は同じ）にして測定した．(ⅰ) 最初の数分間の吸光度の減り方の速さ，(ⅱ) 十分に時間がたって反応が止まったときの吸光度，はそれぞれもとの測定と比べてどうなるか．「大きくなる・小さくなる・変わらない」で答え，(ⅱ) の理由も述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "260 nm では NADH と $\\mathrm{NAD^+}$ の両方が吸収するので，NADH が $\\mathrm{NAD^+}$ に変わっても吸光度がほとんど変わらないが，340 nm では NADH だけが吸収するので，吸光度の変化から NADH の減少量を求められるから．"
+   },
+   {
+    "id": "2",
+    "tex": "$0.15\\,\\mathrm{mmol/L}$"
+   },
+   {
+    "id": "3",
+    "tex": "$0.060\\,\\mu\\mathrm{mol}$，$0.60\\,\\mu\\mathrm{mol/(min\\cdot mL)}$"
+   },
+   {
+    "id": "4",
+    "tex": "(ⅰ) 大きくなる（約 2 倍），(ⅱ) 変わらない．最終的な吸光度は，NADH がすべて使われるまで反応が進んだときの値で，NADH の量で決まり酵素の量によらないから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 260 nm では反応の前後の NADH と $\\mathrm{NAD^+}$ がどちらも吸収するので，反応が進んでも吸光度の変化が小さい．340 nm は \\textbf{NADH だけが吸収する}ので，吸光度の減少がそのまま NADH の減少を表す．\n\n\\textbf{(2)} $c=\\dfrac{0.930}{6.2}=\\boldsymbol{0.15\\,\\mathrm{mmol/L}}$．\n\n\\textbf{(3)} 吸光度は 1 分ごとに $0.124$ ずつ一定に減っている．濃度の減少は $\\dfrac{0.124}{6.2}=0.020\\,\\mathrm{mmol/(L\\cdot min)}$．$\\mathrm{mmol/L}=\\mu\\mathrm{mol/mL}$ なので，$3.0\\,\\mathrm{mL}$ では $0.020\\times3.0=\\boldsymbol{0.060\\,\\mu\\mathrm{mol/min}}$．これは酵素液 $0.10\\,\\mathrm{mL}$ によるので，1 mL あたり $\\dfrac{0.060}{0.10}=\\boldsymbol{0.60\\,\\mu\\mathrm{mol/(min\\cdot mL)}}$．\n\n\\textbf{(4)} 基質が十分にある初めのうちは，反応速度は酵素の量に比例するので\\textbf{(ⅰ) 大きくなる（約 2 倍）}．一方，反応が止まるのは NADH（またはオキサロ酢酸）が使い尽くされたときで，生成物や残る量は基質の量で決まるため，\\textbf{(ⅱ) 変わらない}（酵素は反応の前後で変化せず，速さを変えるだけ）．このため活性は，基質が十分残っていて吸光度が直線的に減る初めの区間の傾きで求める．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "NADH は 340 nm を吸収し NAD⁺ は吸収しないので，340 nm の吸光度の変化から脱水素酵素の反応で変化した NADH の量を求められる．吸光度の傾きを濃度・体積・酵素液量で換算して活性を出し，酵素量は初めの傾きを変えるが最終的な吸光度は変えない．"
+ },
+ "concepts": [
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "酵素活性",
+  "NADH",
+  "吸光度",
+  "補酵素",
+  "脱水素酵素"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

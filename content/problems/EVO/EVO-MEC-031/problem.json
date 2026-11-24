@@ -1,0 +1,110 @@
+{
+ "id": "EVO-MEC-031",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-02",
+ "topic": "1 塩基ずつの置換でたどるアミノ酸の変化の経路と，アミノ酸の違いの数が置換数の下限であること",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "あるタンパク質の同じ位置のアミノ酸を，近縁な 3 種 P・Q・R で比べたところ，P はトリプトファン（Trp），Q はリシン（Lys），R はアルギニン（Arg）であった．別の解析から，この位置の祖先のアミノ酸は Trp であり，Q と R は P と分かれたのちに共通の祖先から分かれたことがわかっている．この位置の mRNA のコドンは，P では UGG，Q では AAG であった．必要なコドンと，それが指定するもの（アミノ酸または終止）を次に示す．\n\\[ \\begin{array}{llll} \\mathrm{UGG}:\\text{Trp} & \\mathrm{UGU,\\ UGC}:\\text{Cys} & \\mathrm{UGA}:\\text{終止} & \\mathrm{UAG}:\\text{終止} \\\\ \\mathrm{UCG}:\\text{Ser} & \\mathrm{UUG}:\\text{Leu} & \\mathrm{AGG}:\\text{Arg} & \\mathrm{CGG}:\\text{Arg} \\\\ \\mathrm{GGG}:\\text{Gly} & \\mathrm{AAG,\\ AAA}:\\text{Lys} & \\mathrm{AAU,\\ AAC}:\\text{Asn} & \\mathrm{CAG}:\\text{Gln} \\\\ \\mathrm{GAG}:\\text{Glu} & \\mathrm{ACG}:\\text{Thr} & \\mathrm{AUG}:\\text{Met} & \\end{array} \\]\n突然変異は 1 回に 1 塩基ずつ置換するものとする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "コドン UGG と AAG では何個の塩基が異なるか．また，UGG から AAG への変化が 1 塩基ずつ起こったとすると，途中で経由したコドンとして考えられるものを 2 つあげ，それぞれが指定するものを答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "(1) の 2 つの経路のうち，実際に起こったと考えられるのはどちらか．種 R のアミノ酸も根拠にして，理由とともに答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "種 R のこの位置のコドンが (2) で選んだ経路の途中のコドンと同じであるとして，この部分の DNA の鋳型鎖（mRNA と相補的な鎖）の塩基配列を 5' 側から書け．"
+     },
+     {
+      "id": "4",
+      "tex": "P と Q のこのタンパク質全体を比べると，アミノ酸の違いは 12 か所であった．このうち 3 か所は Trp と Lys のように 2 塩基の置換が必要な組合せで，残りの 9 か所は 1 塩基の置換で説明できた．P と Q が分かれてから起こった塩基置換は少なくとも何回か．また，実際の置換の回数はこれより多いと考えられる．その理由を 2 つ述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "2 個（1 番目と 2 番目）．AGG（Arg）と UAG（終止）"
+   },
+   {
+    "id": "2",
+    "tex": "AGG（Arg）を経由する経路．UAG を経由すると途中で終止コドンになり，タンパク質が短くなってはたらきを失うので自然選択で除かれやすい．また，Q と共通の祖先をもつ R が Arg をもつことは，Q と R の共通祖先で Trp→Arg（UGG→AGG）が起こり，その後 Q の系統で Arg→Lys（AGG→AAG）が起こったと考えると 2 回の置換で説明できる．"
+   },
+   {
+    "id": "3",
+    "tex": "5'-CCT-3'"
+   },
+   {
+    "id": "4",
+    "tex": "15 回．理由：コドンの 3 番目などの同義置換はアミノ酸を変えないので数えられない．同じ位置で 2 回以上の置換（もとに戻る置換を含む）が起こっても，違い 1 か所（または違いなし）としか数えられない．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} UGG と AAG は 1 番目（U と A）と 2 番目（G と A）が異なるので \\textbf{2 個}．1 塩基ずつ変えるとき，\n\\[ \\text{1 番目が先：}\\ \\mathrm{UGG}\\ (\\text{Trp}) \\to \\mathrm{AGG}\\ (\\text{Arg}) \\to \\mathrm{AAG}\\ (\\text{Lys}) \\]\n\\[ \\text{2 番目が先：}\\ \\mathrm{UGG}\\ (\\text{Trp}) \\to \\mathrm{UAG}\\ (\\text{終止}) \\to \\mathrm{AAG}\\ (\\text{Lys}) \\]\nの 2 通りで，途中のコドンは \\textbf{AGG（Arg）} と \\textbf{UAG（終止）} である．\\\\\n\\textbf{(2)} UAG を経由すると，その個体ではこの位置で翻訳が止まり，短いタンパク質しかできない．このタンパク質がはたらきを失えば生存に不利で，自然選択で除かれ，集団に広まりにくい．一方 AGG（Arg）を経由する経路では途中でもアミノ酸が 1 つ変わるだけである．さらに R が Arg をもつので，系統樹の上で\n\\[ \\text{祖先 Trp（UGG）} \\xrightarrow{\\text{Q と R の共通祖先へ}} \\text{Arg（AGG）} \\xrightarrow{\\text{Q の系統}} \\text{Lys（AAG）} \\]\nと置けば，R の Arg と Q の Lys を合わせて 2 回の置換で説明できる．よって \\textbf{AGG（Arg）を経由する経路}が起こったと考えられる．\\\\\n\\textbf{(3)} mRNA 5'-AGG-3' と相補的で逆向きの鎖は 3'-TCC-5'，5' 側から書くと \\textbf{5'-CCT-3'}．\\\\\n\\textbf{(4)} 2 塩基が必要な 3 か所で $3 \\times 2 = 6$ 回，1 塩基で説明できる 9 か所で $9$ 回，合わせて少なくとも $\\boldsymbol{15}$ \\textbf{回}．アミノ酸の違いの数から求めた値は置換の回数の下限にすぎない．\\\\\n・遺伝暗号の縮退のため，アミノ酸を変えない置換（同義置換，多くはコドンの 3 番目）はアミノ酸配列の比較には現れない．\\\\\n・同じ位置で 2 回以上置換が起こると（例：Trp→Arg→Lys，あるいはもとに戻る置換），現在の配列を比べても違い 1 か所または違いなしとしか数えられない（多重置換）．\\\\\nこのため，分岐が古い種どうしほど，アミノ酸の違いの数は実際の置換の回数を過小に見積もる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "2 塩基が異なるコドンの間の変化は 1 塩基ずつの置換の 2 通りの順序で起こりうるが，途中が終止コドンになる経路は自然選択で除かれやすく，系統樹上の別の種がもつ中間のアミノ酸からも実際の経路を推定できる．アミノ酸の違いの数は，必要な塩基置換の最少回数を数えても，同義置換や多重置換を数えられないので実際の置換数の下限にすぎない．"
+ },
+ "concepts": [
+  "evolution-mechanism",
+  "protein-structure",
+  "gene-expression"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "コドン",
+  "塩基置換",
+  "終止コドン",
+  "分子進化",
+  "多重置換",
+  "系統樹"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

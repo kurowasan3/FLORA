@@ -1,0 +1,108 @@
+{
+ "id": "HOM-KID-018",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-02",
+ "topic": "淡水と海水の動物の尿の Na 濃度と再吸収率",
+ "course": "生物基礎",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "淡水の池にすむカエル F と，海にすむ硬骨魚 M の腎臓のはたらきを調べ，次の表の値を得た．ろ過量は糸球体でろ過される量，「尿量/ろ過量」は原尿のうち尿として出る割合，「Na 排出率」は糸球体でろ過されたナトリウムイオン（$\\mathrm{Na^+}$）のうち尿中に排出される割合である．$\\mathrm{Na^+}$ は糸球体で血しょうと同じ濃度でろ過されるものとする．\n\\[\\begin{array}{l|c|c}\n & \\text{カエル F（淡水）} & \\text{硬骨魚 M（海水）}\\\\ \\hline\n\\text{1 日あたりのろ過量（体重 1 kg あたり）} & 300\\,\\mathrm{mL} & 15\\,\\mathrm{mL}\\\\\n\\text{尿量/ろ過量} & 0.60 & 0.70\\\\\n\\text{Na 排出率} & 0.03 & 0.40\\\\\n\\text{血しょうの } \\mathrm{Na^+} \\text{ 濃度} & 100\\,\\mathrm{mmol/L} & 160\\,\\mathrm{mmol/L}\n\\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "F と M の尿の $\\mathrm{Na^+}$ 濃度をそれぞれ求めよ．単位は $\\mathrm{mmol/L}$ とし，小数第 1 位まで答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "F の細尿管・集合管では，原尿の水と $\\mathrm{Na^+}$ のそれぞれ何 \\% が再吸収されているか．また，その違いから F の尿が血しょうより薄くなる理由を説明せよ．"
+     },
+     {
+      "id": "3",
+      "tex": "F と M の 1 日あたりの $\\mathrm{Na^+}$ 排出量（体重 1 kg あたり）を求めよ．単位は $\\mathrm{mmol}$ とし，小数第 2 位まで答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "M の尿の $\\mathrm{Na^+}$ 濃度を血しょう，および海水（$\\mathrm{Na^+}$ 約 $470\\,\\mathrm{mmol/L}$）と比べると，M が飲んだ海水とともに体内に入った過剰な $\\mathrm{Na^+}$ を腎臓だけで排出することはできないとわかる．その理由と，M が実際にはどこから $\\mathrm{Na^+}$ を排出しているかを述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "F：$5.0\\,\\mathrm{mmol/L}$，M：$91.4\\,\\mathrm{mmol/L}$"
+   },
+   {
+    "id": "2",
+    "tex": "水 $40\\,\\%$，$\\mathrm{Na^+}$ $97\\,\\%$．水よりも $\\mathrm{Na^+}$ をはるかに高い割合で回収する（水をあまり伴わずに $\\mathrm{Na^+}$ を再吸収する）ので，尿の $\\mathrm{Na^+}$ 濃度が血しょうより低くなる．"
+   },
+   {
+    "id": "3",
+    "tex": "F：$0.90\\,\\mathrm{mmol}$，M：$0.96\\,\\mathrm{mmol}$"
+   },
+   {
+    "id": "4",
+    "tex": "M の尿の $\\mathrm{Na^+}$ 濃度は血しょうより低く，海水の約 $1/5$ にすぎないので，飲んだ海水に含まれる $\\mathrm{Na^+}$ を尿で出そうとすると飲んだ量の約 5 倍の水を失ってしまう（腎臓は血しょうより濃い尿をつくれない）．そのため過剰な $\\mathrm{Na^+}$ はおもにえらの塩類細胞から能動輸送で排出している．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　原尿の $\\mathrm{Na^+}$ 濃度は血しょうと同じである．尿中の $\\mathrm{Na^+}$ の量は「ろ過量 × 血しょう濃度 × Na 排出率」，尿の体積は「ろ過量 × 尿量/ろ過量」なので，\n\\[ \\text{尿の } \\mathrm{Na^+} \\text{ 濃度} = \\text{血しょう濃度} \\times \\dfrac{\\text{Na 排出率}}{\\text{尿量/ろ過量}} \\]\nとなる（ろ過量は約分されて消える）．\n\n\\textbf{(1)} F：$100 \\times \\dfrac{0.03}{0.60} = 5.0\\,\\mathrm{mmol/L}$．M：$160 \\times \\dfrac{0.40}{0.70} = 91.4\\,\\mathrm{mmol/L}$．\\textbf{F は $5.0\\,\\mathrm{mmol/L}$，M は $91.4\\,\\mathrm{mmol/L}$}．\n\n\\textbf{(2)} 水の再吸収率は $1-0.60=0.40$ で \\textbf{40 \\%}，$\\mathrm{Na^+}$ の再吸収率は $1-0.03=0.97$ で \\textbf{97 \\%}．$\\mathrm{Na^+}$ が水と同じ割合で再吸収されれば尿の濃度は血しょうと同じになるが，F の細尿管・集合管は水を通しにくい部分で $\\mathrm{Na^+}$ を能動的に回収するので，水だけが多く残り，\\textbf{血しょうよりずっと薄い尿}になる．淡水では体内に水が浸透で入ってくるので，薄い尿を多量に出して塩類を体内に保っている．\n\n\\textbf{(3)} F：$0.300\\,\\mathrm{L} \\times 100\\,\\mathrm{mmol/L} \\times 0.03 = \\mathbf{0.90\\,mmol}$．M：$0.015\\,\\mathrm{L} \\times 160\\,\\mathrm{mmol/L} \\times 0.40 = \\mathbf{0.96\\,mmol}$．\n（検算：F の尿量は $300 \\times 0.60 = 180\\,\\mathrm{mL}$ で $0.180 \\times 5.0 = 0.90$，M の尿量は $10.5\\,\\mathrm{mL}$ で $0.0105 \\times 91.4 = 0.96$．）ろ過量が 20 分の 1 の M でも，再吸収をおさえる（Na 排出率を高くする）ことで F と同じ程度の $\\mathrm{Na^+}$ を尿に出している．\n\n\\textbf{(4)} M の尿の $\\mathrm{Na^+}$ 濃度 $91.4\\,\\mathrm{mmol/L}$ は血しょう（$160$）より低い．海水 $1\\,\\mathrm{L}$ に含まれる $470\\,\\mathrm{mmol}$ の $\\mathrm{Na^+}$ を尿だけで出すには $470 \\div 91.4 \\approx 5.1\\,\\mathrm{L}$ の尿が必要で，飲んだ水より多くの水を失うことになり，水を得るために海水を飲む意味がなくなる．したがって硬骨魚の腎臓は濃い尿をつくれず，\\textbf{過剰な $\\mathrm{Na^+}$ はえらの塩類細胞から能動輸送で海水中へ排出}している（腎臓はおもに $\\mathrm{Mg^{2+}}$ などの 2 価のイオンの排出と，尿量を少なくして水を節約することにはたらく）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "尿の溶質濃度は「血しょう濃度×排出率÷(尿量/ろ過量)」で決まり，水より溶質を高い割合で再吸収すれば尿は薄くなる．海産硬骨魚の腎臓は血しょうより濃い尿をつくれないので，海水由来の過剰な塩類は腎臓ではなくえらから排出しなければならないことを数値から導く．"
+ },
+ "concepts": [
+  "kidney-liver",
+  "membrane-transport"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "腎臓",
+  "再吸収",
+  "浸透圧調節",
+  "硬骨魚",
+  "塩類細胞"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

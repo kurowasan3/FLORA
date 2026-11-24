@@ -1,0 +1,110 @@
+{
+ "id": "GEN-EXP-058",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "転写後に C が U に置きかわる RNA 編集が，翻訳開始・アミノ酸・ペプチドの長さに及ぼす影響",
+ "course": "生物基礎",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "qa",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある高等植物の葉緑体の遺伝子では，転写されてできた mRNA の特定の位置の C が U に置きかえられる「RNA 編集」とよばれる現象が起こり，編集を受けた mRNA が翻訳に使われる。葉緑体の遺伝子 $e$ から転写された編集前の mRNA の一部は次のとおりで，このうち5′末端から数えて2番目，8番目，13番目の塩基が編集を受ける。\n\\[ 5'\\text{-ACGUGGCCAUCACAAGCCUGA-}3' \\]\n翻訳は mRNA 上の最初の AUG から始まり，終止コドン（UAA，UAG，UGA）で終わる。また，この範囲に現れるコドンが指定するアミノ酸は，AUG がメチオニン，UGG がトリプトファン，CCA がプロリン，CUA がロイシン，UCA がセリン，CAA がグルタミン，GCC がアラニンである。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "編集後の mRNA の塩基配列を $5'\\to3'$ の向きに書け。"
+     },
+     {
+      "id": "2",
+      "tex": "編集前の mRNA からは，この範囲にコードされたペプチドは合成されない。その理由を30字以内で述べよ。"
+     },
+     {
+      "id": "3",
+      "tex": "編集後の mRNA から合成されるペプチドのアミノ酸配列を，N 末端から順にアミノ酸名で書け。"
+     },
+     {
+      "id": "4",
+      "tex": "葉緑体の DNA の塩基配列だけから，つくられるタンパク質のアミノ酸配列を予測すると誤ることがある。その理由を，(1)〜(3) でみた3種類の変化にふれて70字以内で述べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "5′-AUGUGGCUAUCAUAAGCCUGA-3′"
+   },
+   {
+    "id": "2",
+    "tex": "編集前の配列には AUG がなく，翻訳が開始されないから。"
+   },
+   {
+    "id": "3",
+    "tex": "メチオニン−トリプトファン−ロイシン−セリン"
+   },
+   {
+    "id": "4",
+    "tex": "編集によって新たに開始コドンが生じたり，コドンが別のアミノ酸を指定するものに変わったり，終止コドンが生じてペプチドが短くなったりするので，DNA の配列から読んだ配列と実際に翻訳される配列が異なるから。"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 2番目・8番目・13番目の C を U に置きかえる。\n\\[ 5'\\text{-A}\\boldsymbol{U}\\text{GUGGC}\\boldsymbol{U}\\text{AUCA}\\boldsymbol{U}\\text{AAGCCUGA-}3' \\]\nすなわち \\textbf{5′-AUGUGGCUAUCAUAAGCCUGA-3′} である。\n\n\\textbf{(2)} 編集前の配列 ACGUGGCCAUCACAAGCCUGA の中には AUG という並びが存在しない。翻訳は開始コドン AUG から始まるので，\\textbf{翻訳が開始されず，ペプチドは合成されない}。2番目の編集（ACG $\\to$ AUG）は\\textbf{開始コドンを新たにつくり出す}はたらきをしている。\n\n\\textbf{(3)} 編集後の配列を先頭の AUG から3つずつ区切る。\n\\[ \\text{AUG}\\;|\\;\\text{UGG}\\;|\\;\\text{CUA}\\;|\\;\\text{UCA}\\;|\\;\\text{UAA}\\;|\\;\\text{GCC}\\;|\\;\\text{UGA} \\]\n5番目の UAA は終止コドンなので翻訳はここで終わる。よって\\textbf{メチオニン−トリプトファン−ロイシン−セリン}の4個のアミノ酸からなるペプチドができる。なお8番目の編集（CCA $\\to$ CUA）は\\textbf{プロリンをロイシンに変え}，13番目の編集（CAA $\\to$ UAA）は\\textbf{終止コドンを生じさせてペプチドを短くしている}。編集がなければ（仮に翻訳が始まったとしても）この位置で終わらず，さらに先まで翻訳されることになる。\n\n\\textbf{(4)} RNA 編集は，\\textbf{開始コドンの新生・アミノ酸の変更・終止コドンの新生}という3通りの形で翻訳産物を変える。DNA の配列をそのまま読むと，翻訳開始点・アミノ酸・ペプチドの長さのいずれも実際と食い違うおそれがある。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "転写後に特定の C が U に変わると，開始コドンが新たに生じて翻訳が可能になる，コドンが指定するアミノ酸が変わる，終止コドンが生じてペプチドが短くなる，という3通りの変化が起こりうる。したがって DNA の塩基配列だけからは翻訳産物を正しく予測できない。"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure",
+  "photosynthesis"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "RNA編集",
+  "葉緑体",
+  "開始コドン",
+  "終止コドン",
+  "コドン",
+  "翻訳"
+ ],
+ "provenance": {
+  "created": "2026-11-23",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "EVO-MEC-050",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-02",
+ "topic": "集団の遺伝子頻度から両親の表現型に基づく子の血液型の確率を求める",
+ "course": "生物",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある集団の ABO 式血液型の割合は，A 型 39\\%，B 型 24\\%，AB 型 12\\%，O 型 25\\% であった．この集団はハーディ・ワインベルグ平衡にあり，対立遺伝子 $A$，$B$，$O$ の頻度をそれぞれ $p$，$q$，$r$ とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$r$，$q$，$p$ を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "この集団から無作為に選ばれた A 型の人が，子に対立遺伝子 $O$ を渡す確率を求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "この集団から無作為に選ばれた A 型の母親と B 型の父親の間に生まれた子が O 型である確率と，AB 型である確率をそれぞれ求めよ（分数で答えよ）．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$r=0.5$，$q=0.2$，$p=0.3$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\dfrac{5}{13}$"
+   },
+   {
+    "id": "3",
+    "tex": "O 型：$\\dfrac{25}{156}$（約 16\\%），AB 型：$\\dfrac{14}{39}$（約 36\\%）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} O 型 $=r^2=0.25$ より $r=0.5$．B 型＋O 型 $=q^2+2qr+r^2=(q+r)^2=0.49$ より $q+r=0.7$，$q=0.2$．$p=1-0.2-0.5=0.3$．\n\\textbf{(2)} A 型は $AA$（$p^2=0.09$）と $AO$（$2pr=0.30$）．$O$ を渡すのは $AO$ の人が $\\frac12$ の確率で渡すときなので\n\\[ \\frac{2pr\\times\\frac12}{p^2+2pr}=\\frac{0.15}{0.39}=\\boldsymbol{\\frac{5}{13}}. \\]\n\\textbf{(3)} B 型の人が $O$ を渡す確率は $\\dfrac{qr}{q^2+2qr}=\\dfrac{0.10}{0.24}=\\dfrac{5}{12}$，$B$ を渡す確率は $1-\\dfrac{5}{12}=\\dfrac{7}{12}$．A 型の人が $A$ を渡す確率は $1-\\dfrac{5}{13}=\\dfrac{8}{13}$．\nO 型：$\\dfrac{5}{13}\\times\\dfrac{5}{12}=\\boldsymbol{\\dfrac{25}{156}}$（約 16\\%）．AB 型：$\\dfrac{8}{13}\\times\\dfrac{7}{12}=\\boldsymbol{\\dfrac{14}{39}}$（約 36\\%）．\n（両親の遺伝子型が不明なので，集団の頻度から「その表現型の人がどの対立遺伝子を渡すか」の確率を求めて掛け合わせる．）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ハーディ・ワインベルグ平衡の集団から選んだ人の表現型が分かっているとき，その人がある対立遺伝子を子に渡す確率は「その表現型の中の各遺伝子型の割合×渡す確率」の和で求まり，両親の値を掛けて子の表現型の確率が出る．"
+ },
+ "concepts": [
+  "evolution-mechanism",
+  "body-fluid"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ABO式血液型",
+  "ハーディ・ワインベルグ",
+  "複対立遺伝子",
+  "条件付き確率",
+  "遺伝子頻度"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

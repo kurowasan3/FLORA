@@ -1,0 +1,107 @@
+{
+ "id": "GEN-EXP-029",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "G:C→A:T 型の塩基置換で終止コドンになりうるコドン",
+ "course": "生物基礎",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "choice",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "化学物質 M は DNA のグアニン（G）に結合し，M が結合した G は複製のときにシトシン（C）ではなくチミン（T）と対をつくる．M で処理した細胞で，ある遺伝子のタンパク質が途中までしかつくられなくなる突然変異（1塩基の置換）が見つかった．次の表は，遺伝暗号表の一部である（mRNA のコドン）．終止コドンは UAA，UAG，UGA である．\n\\[\\begin{array}{l|l}\n\\text{アミノ酸} & \\text{コドン}\\\\\\hline\n\\text{トリプトファン（Trp）} & \\mathrm{UGG}\\\\\n\\text{チロシン（Tyr）} & \\mathrm{UAU,\\ UAC}\\\\\n\\text{グルタミン（Gln）} & \\mathrm{CAA,\\ CAG}\\\\\n\\text{リシン（Lys）} & \\mathrm{AAA,\\ AAG}\\\\\n\\text{アルギニン（Arg）} & \\mathrm{CGU,\\ CGC,\\ CGA,\\ CGG,\\ AGA,\\ AGG}\\\\\n\\text{セリン（Ser）} & \\mathrm{UCU,\\ UCC,\\ UCA,\\ UCG,\\ AGU,\\ AGC}\\\\\n\\text{システイン（Cys）} & \\mathrm{UGU,\\ UGC}\\\\\n\\text{グルタミン酸（Glu）} & \\mathrm{GAA,\\ GAG}\n\\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "M が結合した G をもつ DNA が2回複製されると，もとの G:C の塩基対は，一部の DNA で何という塩基対に置きかわるか．過程とともに答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "M による1塩基の置換では，mRNA のコドンの塩基はどのように変わりうるか．センス鎖（mRNA と同じ配列の鎖）の G に M が結合した場合と，アンチセンス鎖（鋳型鎖）の G に M が結合した場合に分けて答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "表のアミノ酸のうち，M による1塩基の置換によってそのコドンが終止コドンに変わりうるものをすべて選び，それぞれ変化前と変化後のコドンを示せ．"
+     },
+     {
+      "id": "4",
+      "tex": "見つかった突然変異のように，タンパク質が途中までしかつくられなくなる置換は，1つのアミノ酸が別のアミノ酸に変わる置換と比べて，タンパク質のはたらきへの影響が大きいことが多い．その理由を述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A:T（1回目の複製で M の結合した G の向かいに T が入り，2回目の複製でその T の向かいに A が入るので，G:C が A:T に置きかわる）"
+   },
+   {
+    "id": "2",
+    "tex": "センス鎖の G に結合した場合：コドンの G が A に変わる．アンチセンス鎖の G に結合した場合：その相手であるコドンの C が U に変わる"
+   },
+   {
+    "id": "3",
+    "tex": "Trp（UGG→UAG，UGG→UGA），Gln（CAA→UAA，CAG→UAG），Arg（CGA→UGA）"
+   },
+   {
+    "id": "4",
+    "tex": "終止コドン以降のアミノ酸がすべて失われ，はたらきに必要な部分（活性部位や立体構造の大部分）が欠けることが多いから"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 1回目の複製：M の結合した G の向かいに \\textbf{T} が入る（G*:T）．2回目の複製：その T を鋳型にして向かいに \\textbf{A} が入る．よって一部の DNA で \\textbf{G:C → A:T} の置換（トランジション）が固定される．\n\n\\textbf{(2)} センス鎖の配列は mRNA と同じ（T を U に読みかえる）なので，センス鎖の G → A はコドンの \\textbf{G → A}．アンチセンス鎖の G → A のときは，対になるセンス鎖の C が T になるので，コドンの \\textbf{C → U}．\n\n\\textbf{(3)} 終止コドン UAA・UAG・UGA に，G→A または C→U の1か所の変化でなるものを探す．\n・Trp：UGG → U\\textbf{A}G，UG\\textbf{A}（2通り）\n・Gln：CAA → \\textbf{U}AA，CAG → \\textbf{U}AG\n・Arg：CGA → \\textbf{U}GA（ほかの Arg のコドンはなれない）\nTyr（UAU・UAC）は U・C を A・G に変える必要があり，Lys・Glu は1文字目の A・G を U に，Cys・Ser は C・U を別の塩基に変える必要があるので，いずれも M ではなれない．答えは \\textbf{Trp，Gln，Arg}．\n\n\\textbf{(4)} 終止コドンが生じる（ナンセンス突然変異）と，それより後ろのアミノ酸がすべてなくなる．立体構造や活性部位の多くが失われるので，はたらきを失うことが多い．1アミノ酸の置換（ミスセンス突然変異）は，性質の似たアミノ酸への置換や重要でない位置の置換なら影響が小さいことがある．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "G が T と対をつくるように変化させる変異原は G:C→A:T の置換だけを起こすので，mRNA ではコドンの G→A か C→U だけが起こる。この制約のもとで終止コドンになれるのはトリプトファン（UGG），グルタミン（CAA・CAG），アルギニン（CGA）のコドンに限られる。"
+ },
+ "concepts": [
+  "gene-expression"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "突然変異",
+  "変異原",
+  "ナンセンス突然変異",
+  "終止コドン",
+  "遺伝暗号"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

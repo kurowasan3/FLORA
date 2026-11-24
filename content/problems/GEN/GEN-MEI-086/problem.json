@@ -1,0 +1,110 @@
+{
+ "id": "GEN-MEI-086",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "枝分かれした色素合成経路と3遺伝子の上位性",
+ "course": "生物",
+ "level": 4,
+ "minutes": 30,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある植物の花弁の色素は，次の経路でつくられる。\n・ジヒドロケンフェロール（DK）は，酵素 F3'H によってジヒドロクェルセチン（DQ）に，酵素 F3'5'H によってジヒドロミリセチン（DM）に変えられる。F3'5'H は DQ も DM に変える。\n・DK，DQ，DM は，どれも酵素 DFR などのはたらきで色素になり，それぞれ花をオレンジ色，赤色，青色にする。DFR はどの物質にも同じようにはたらく。\n・F3'5'H があると DK と DQ はほぼすべて DM に変わり，F3'5'H がなく F3'H があると DK はほぼすべて DQ に変わる。\nDFR，F3'H，F3'5'H をつくる遺伝子の，はたらく顕性の対立遺伝子をそれぞれ D，R，B，はたらかない潜性の対立遺伝子を d，r，b とする。3つの遺伝子は別々の染色体にある。\n\n青色の純系（DDBBRR）と白色の純系（ddbbrr）を交配すると $\\mathrm{F_1}$ はすべて青色で，$\\mathrm{F_1}$ どうしの交配で得た $\\mathrm{F_2}$ 640 個体は，青色 362，赤色 88，オレンジ色 31，白色 159 であった。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "経路から，$\\mathrm{F_2}$ の青色：赤色：オレンジ色：白色の比を予想し，実験結果と合うことを確かめよ。"
+     },
+     {
+      "id": "2",
+      "tex": "$\\mathrm{F_2}$ で白色の割合が $\\dfrac{1}{4}$ になること，および色のある個体の中で赤色とオレンジ色が少ないことを，経路のどの性質から説明できるか。それぞれ答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "$\\mathrm{F_1}$ と白色の純系を交配したとき，次代の青色：赤色：オレンジ色：白色の比を答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "$\\mathrm{F_2}$ の赤色の1個体とオレンジ色の1個体を交配したところ，次代は赤色：オレンジ色：白色 $=3:3:2$ になった。この2個体の遺伝子型を答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "青色：赤色：オレンジ色：白色 $=36:9:3:16$ で，640 個体では 360：90：30：160 となり，実験結果とよく合う"
+   },
+   {
+    "id": "2",
+    "tex": "白色：DFR がすべての色素に共通の段階をになうので，dd ならほかの遺伝子にかかわらず色素ができない．赤色・オレンジ色が少ない：F3'5'H が DK と DQ の両方を DM に変えるので，B をもてば R の有無にかかわらず青色になり，赤色は bb で R をもつ場合，オレンジ色は bb で rr の場合に限られるから"
+   },
+   {
+    "id": "3",
+    "tex": "$2:1:1:4$"
+   },
+   {
+    "id": "4",
+    "tex": "赤色 Dd bb Rr，オレンジ色 Dd bb rr"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{表現型の規則}\n\\begin{itemize}\n\\item dd：色素ができず\\textbf{白色}。\n\\item D\\_ B\\_：DK も DQ も DM になり\\textbf{青色}。\n\\item D\\_ bb R\\_：DK が DQ になり\\textbf{赤色}。\n\\item D\\_ bb rr：DK のまま色素になり\\textbf{オレンジ色}。\n\\end{itemize}\n\n\\textbf{(1)} 3遺伝子は独立なので，$\\mathrm{F_2}$ で D\\_ は $\\dfrac{3}{4}$，dd は $\\dfrac{1}{4}$，B\\_ は $\\dfrac{3}{4}$，R\\_ は $\\dfrac{3}{4}$。\n\\[ \\text{青}=\\frac34\\cdot\\frac34=\\frac{36}{64},\\quad \\text{赤}=\\frac34\\cdot\\frac14\\cdot\\frac34=\\frac{9}{64},\\quad \\text{オレンジ}=\\frac34\\cdot\\frac14\\cdot\\frac14=\\frac{3}{64},\\quad \\text{白}=\\frac14=\\frac{16}{64} \\]\n\\textbf{36：9：3：16}。640 個体では 360：90：30：160 で，実験値 362：88：31：159 とよく合う（$\\chi^2\\fallingdotseq0.10$）。\n\n\\textbf{(2)} 白色が $\\dfrac{1}{4}$ になるのは，DFR が3つの枝すべての共通の段階（経路の下流）をになうので，d の潜性ホモがほかの2遺伝子の作用をすべて覆い隠すため（潜性の上位）。色のある個体（$\\dfrac{48}{64}$）の中の比 $36:9:3=12:3:1$ は，F3'5'H が DK と DQ をどちらも DM に変え，F3'H の産物まで横取りするため，B が R を覆い隠す（顕性の上位）ことによる。\n\n\\textbf{(3)} $\\mathrm{F_1}$（DdBbRr）× ddbbrr では，各遺伝子が $\\dfrac12$ ずつ分離する。\n\\[ \\text{青}=\\frac12\\cdot\\frac12=\\frac{2}{8},\\ \\text{赤}=\\frac12\\cdot\\frac12\\cdot\\frac12=\\frac18,\\ \\text{オレンジ}=\\frac18,\\ \\text{白}=\\frac12=\\frac48 \\]\n\\textbf{2：1：1：4}。\n\n\\textbf{(4)} 赤色は D\\_ bb R\\_，オレンジ色は D\\_ bb rr。次代に白色（dd）が $\\dfrac{2}{8}=\\dfrac14$ 現れるので，両方とも \\textbf{Dd}。青色が出ないことは両方とも bb であることと合う。色のある個体の中で赤：オレンジ $=1:1$ なので，赤色の親は \\textbf{Rr}（RR なら全部赤になる）。よって赤色 \\textbf{Dd bb Rr}，オレンジ色 \\textbf{Dd bb rr}。確かめ：白 $\\dfrac14$，赤 $\\dfrac34\\cdot\\dfrac12=\\dfrac38$，オレンジ $\\dfrac38$ で $3:3:2$。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "枝分かれした色素合成経路では，すべての枝に共通の下流の酵素の欠損は潜性の上位（白色）として，ほかの枝の基質まで奪う酵素は顕性の上位として現れる。3遺伝子の F2 の比 36:9:3:16 を経路の構造から導き，交配結果から個体の遺伝子型を逆算する。"
+ },
+ "concepts": [
+  "mendel",
+  "enzyme",
+  "atp"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "アントシアニン",
+  "代謝経路",
+  "上位",
+  "被覆遺伝子",
+  "分離比",
+  "検定交雑"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "CEL-MEM-043",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-02",
+ "topic": "膜を透過する溶質による原形質分離からの復帰の時間経過と透過係数の比の推定",
+ "course": "生物基礎",
+ "level": 4,
+ "minutes": 30,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "植物細胞を，細胞膜をゆっくり透過する溶質 S だけを含む水溶液（濃度 $C$）に浸したときの原形質（細胞膜に包まれた部分）の体積 $V$ の変化を，次のモデルで考える．\n・原形質は膜を透過しない溶質を物質量 $n_0$ だけ含み，細胞に入った S の物質量を $s$ とする（はじめ $s=0$）．\n・水の移動は速く，原形質分離している間（$V$ が細胞壁の内側の体積 $V_{\\mathrm{w}}$ より小さい間）はつねに $\\dfrac{n_0+s}{V}=C$ が成り立つ．\n・S が細胞に入る速さは $\\dfrac{ds}{dt}=PA\\left(C-\\dfrac{s}{V}\\right)$ とする．$P$ は S の透過係数，$A$ は細胞膜の面積で，$A$ は一定とみなす．\n・$C_0=\\dfrac{n_0}{V_{\\mathrm{w}}}$ を細胞のもとの浸透濃度とし，$C>C_0$ とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "原形質分離している間，$\\dfrac{ds}{dt}=\\dfrac{PACn_0}{n_0+s}$ となることを示せ．さらに，$t=0$ で $V=V_{\\min}=\\dfrac{n_0}{C}$ になる（水だけが瞬時に出る）として，$V^2=V_{\\min}^2\\left(1+\\dfrac{t}{\\tau}\\right)$，$\\tau=\\dfrac{V_{\\min}}{2PA}$ となることを示せ．"
+     },
+     {
+      "id": "2",
+      "tex": "同じ細胞を $C=2C_0$ の 2 種類の溶質 X，Y の水溶液に別々に浸すと，原形質がもとの体積 $V_{\\mathrm{w}}$ にもどる（原形質復帰が完了する）までの時間は，X で 30 分，Y で 120 分であった．X と Y の $\\tau$，および透過係数の比 $P_{\\mathrm{X}}/P_{\\mathrm{Y}}$ を求めよ．また，X に浸して 10 分後の $V/V_{\\mathrm{w}}$ を求めよ（有効数字 2 桁）．"
+     },
+     {
+      "id": "3",
+      "tex": "溶質 X の濃度を $C=1.5C_0$ に下げると，復帰が完了するまでの時間は何分になるか（有効数字 2 桁）．濃度を下げると時間が短くなる理由を，$V_{\\min}$ と流入の速さの 2 点から説明せよ．"
+     },
+     {
+      "id": "4",
+      "tex": "エタノールの透過係数は Y の約 2000 倍である．$C=2C_0$ のエタノール水溶液での $\\tau$ と復帰の完了までの時間を，このモデルで求めよ．実際の細胞で水が出入りして体積が平衡に達するには 1 分程度かかることをふまえて，エタノール水溶液で観察される結果を予想し，そのときこのモデルのどの仮定が成り立たなくなるかを述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$V=\\dfrac{n_0+s}{C}$ より $\\dfrac sV=\\dfrac{Cs}{n_0+s}$ なので $\\dfrac{ds}{dt}=PAC\\left(1-\\dfrac{s}{n_0+s}\\right)=\\dfrac{PACn_0}{n_0+s}$．よって $\\dfrac{d}{dt}(n_0+s)^2=2PACn_0$ で，$(n_0+s)^2=n_0^2+2PACn_0t$．両辺を $C^2$ で割ると $V^2=V_{\\min}^2\\left(1+\\dfrac{2PACt}{n_0}\\right)=V_{\\min}^2\\left(1+\\dfrac t\\tau\\right)$，$\\tau=\\dfrac{n_0}{2PAC}=\\dfrac{V_{\\min}}{2PA}$"
+   },
+   {
+    "id": "2",
+    "tex": "$V_{\\min}=0.5V_{\\mathrm w}$ で，復帰の完了は $1+t/\\tau=4$ すなわち $t=3\\tau$．$\\tau_{\\mathrm X}=10$ 分，$\\tau_{\\mathrm Y}=40$ 分，$P_{\\mathrm X}/P_{\\mathrm Y}=4$．10 分後の $V/V_{\\mathrm w}=0.5\\sqrt2\\approx0.71$"
+   },
+   {
+    "id": "3",
+    "tex": "$V_{\\min}=\\dfrac23V_{\\mathrm w}$，$\\tau=\\dfrac{V_{\\min}}{2PA}=\\dfrac43\\times10\\approx13.3$ 分，$t=\\tau\\left(\\left(\\dfrac{3}{2}\\right)^2-1\\right)=1.25\\tau\\approx17$ 分．濃度が低いと最初の縮み（$V_{\\min}$）が小さく，もどる量が少ない．一方，濃度差が小さく流入は遅くなるが，前者の効果が上回るため短くなる"
+   },
+   {
+    "id": "4",
+    "tex": "$\\tau=40/2000=0.02$ 分（約 1.2 秒），復帰の完了まで $3\\tau=0.06$ 分（約 4 秒）．水の移動（約 1 分）よりずっと速くエタノールが入るので，水が出ていく前に内外の濃度差が消え，原形質分離はほとんど観察されない．「水の移動は溶質よりはるかに速く，つねに浸透平衡が成り立つ」という仮定が成り立たない"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 原形質分離中は $V=(n_0+s)/C$．これを流入の式に代入すると\n\\[\\frac{ds}{dt}=PA\\left(C-\\frac{Cs}{n_0+s}\\right)=\\frac{PACn_0}{n_0+s}.\\]\n$(n_0+s)\\dfrac{ds}{dt}=PACn_0$ は $\\dfrac{d}{dt}\\dfrac{(n_0+s)^2}{2}=PACn_0$ と同じなので，$t=0$ で $s=0$ として $(n_0+s)^2=n_0^2+2PACn_0t$．$V=(n_0+s)/C$，$V_{\\min}=n_0/C$ を使うと\n\\[V^2=V_{\\min}^2\\left(1+\\frac{t}{\\tau}\\right),\\quad \\tau=\\frac{n_0}{2PAC}=\\frac{V_{\\min}}{2PA}.\\]\n体積は時間の平方根のように回復する（はじめ速く，しだいに遅くなる）．S が入るほど内外の濃度差 $C-s/V$ が小さくなるからである．\n\n\\textbf{(2)} $C=2C_0$ なら $V_{\\min}=n_0/(2C_0)=0.5V_{\\mathrm w}$．復帰の完了 $V=V_{\\mathrm w}$ は $(V_{\\mathrm w}/V_{\\min})^2=4=1+t/\\tau$ → $t=3\\tau$．\nX：$\\tau=\\boldsymbol{10}$ 分，Y：$\\tau=\\boldsymbol{40}$ 分．$\\tau\\propto1/P$（$V_{\\min}$ と $A$ は共通）なので $P_{\\mathrm X}/P_{\\mathrm Y}=\\boldsymbol{4}$．\n10 分後（X）：$V/V_{\\mathrm w}=0.5\\sqrt{1+1}\\approx\\boldsymbol{0.71}$．\n\n\\textbf{(3)} $C=1.5C_0$ では $V_{\\min}=V_{\\mathrm w}/1.5=\\tfrac23V_{\\mathrm w}$．$\\tau=V_{\\min}/(2PA)$ は $V_{\\min}$ に比例するので $\\tau=10\\times\\dfrac{2/3}{1/2}\\approx13.3$ 分．完了は $(1.5)^2=1+t/\\tau$ → $t=1.25\\tau\\approx\\boldsymbol{17}$ 分（30 分より短い）．\n一般に $t=\\dfrac{V_{\\mathrm w}}{2PA}\\left(\\dfrac{C}{C_0}-\\dfrac{C_0}{C}\\right)$ で，$C$ が大きいほど長い．濃度が高いと流入は速くなるが，それ以上に「最初に失う体積」と「回復に必要な S の量」が大きくなる．\n\n\\textbf{(4)} $\\tau\\propto1/P$ より $\\tau=40/2000=\\boldsymbol{0.02}$ 分，完了は $3\\tau=\\boldsymbol{0.06}$ 分．モデルの仮定（水が瞬時に平衡）では一瞬で縮んですぐもどることになるが，実際には水の移動に約 1 分かかる．エタノールの流入のほうが水の流出よりはるかに速いので，濃度差は水が出る前に消え，\\textbf{原形質分離はほとんど見られない}．つまり「溶質は水よりずっと遅く透過する」という前提が崩れ，モデルが使えるのは $\\tau$ が水の平衡時間より十分長い溶質に限られる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "膜を透過する溶質の溶液では，水の浸透平衡を保ちながら溶質が流入するので，原形質の体積の2乗が時間に比例して回復し，回復時間は透過係数に反比例する．これを使って回復時間から透過係数の比を求め，濃度を変えたときの回復時間を予測でき，溶質の透過が水より速いとモデルの前提が崩れて原形質分離自体が見えなくなる．"
+ },
+ "concepts": [
+  "membrane-transport"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "原形質分離",
+  "原形質復帰",
+  "透過係数",
+  "浸透",
+  "数理モデル"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

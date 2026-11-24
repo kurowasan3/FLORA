@@ -1,0 +1,100 @@
+{
+ "id": "GEN-DNA-011",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-01",
+ "topic": "細胞の種類とDNA量・塩基組成",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 7,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある哺乳類のいろいろな組織から細胞をとり，細胞 1 個あたりの DNA の平均量を調べると，次のようになった（単位は $10^{-12}\\,\\mathrm{g}$）．\n\\begin{tabular}{c|c|c|c|c}\n組織 & 肝臓 & 腎臓 & 脳 & 白血球 \\\\ \\hline\nDNA 量 & 6.4 & 6.3 & 6.5 & 6.4\n\\end{tabular}\nまた，肝臓の細胞の DNA の塩基組成を調べると，A（アデニン）の数の割合が 29％ であった．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この哺乳類の精子 1 個に含まれる DNA の量はおよそいくらか．"
+     },
+     {
+      "id": "2",
+      "tex": "この哺乳類の血液から成熟した赤血球だけを集めて DNA を調べると，細胞 1 個あたりの DNA の量はおよそいくらになるか．理由とともに答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "この哺乳類の DNA について正しいものを，次のア〜エからすべて選べ．\nア　精子の DNA の A の割合は約 14.5％ である．\nイ　精子の DNA の G の割合は約 21％ である．\nウ　脳の細胞の DNA で，C と T の割合の合計は約 50％ である．\nエ　白血球の DNA で，G と C の割合の合計は約 58％ である．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "約 $3.2\\times10^{-12}\\,\\mathrm{g}$"
+   },
+   {
+    "id": "2",
+    "tex": "ほぼ 0．哺乳類の赤血球は成熟の過程で核を失うので，DNA をもたないから．"
+   },
+   {
+    "id": "3",
+    "tex": "イ，ウ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 体細胞の DNA 量は組織によらずほぼ一定（約 $6.4\\times10^{-12}\\,\\mathrm{g}$）．精子は減数分裂でできるので，体細胞（核相 $2n$）の半分．\n\\[ 6.4\\times10^{-12}\\div2\\approx\\boldsymbol{3.2\\times10^{-12}\\,\\mathrm{g}} \\]\n\n\\textbf{(2)} 哺乳類の赤血球は成熟の過程で核を捨てるので，DNA は\\textbf{ほぼ 0}．このため，血液から DNA を調べるときは核をもつ白血球を使う．（鳥類や両生類の赤血球は核をもつので DNA がある．）\n\n\\textbf{(3)} 塩基組成は，同じ個体（種）ならどの組織の細胞でも，精子でも同じ．$A=T=29\\,\\%$，$G=C=(100-58)\\div2=21\\,\\%$．\n\\begin{itemize}\n\\item ア：DNA の量が半分になっても割合は変わらず 29％ → 誤り．\n\\item イ：G は 21％ → 正しい．\n\\item ウ：$C+T=21+29=50\\,\\%$ → 正しい（$A+G=C+T=50\\,\\%$ は常に成り立つ）．\n\\item エ：$G+C=42\\,\\%$ → 誤り（58％は $A+T$）．\n\\end{itemize}\nよって \\textbf{イ，ウ}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "体細胞の DNA 量は組織によらず一定で、精子はその半分、核を失った哺乳類の成熟赤血球は 0。塩基組成（割合）は DNA 量が変わっても組織・配偶子で同じ。"
+ },
+ "concepts": [
+  "dna-structure",
+  "fertilization"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "DNA量",
+  "シャルガフの規則",
+  "精子",
+  "赤血球",
+  "塩基組成"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

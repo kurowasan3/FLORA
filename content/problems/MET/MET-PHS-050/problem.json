@@ -1,0 +1,118 @@
+{
+ "id": "MET-PHS-050",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-03",
+ "topic": "ルビスコの CO₂ の見分けやすさと反応の速さのトレードオフ（C3 の葉と C4 の維管束鞘での損得）",
+ "course": "生物",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ルビスコは RuBP に $\\mathrm{CO_2}$ を結合させる反応（カルボキシ化，速度 $v_\\mathrm{c}$）のほかに，$\\mathrm{O_2}$ を結合させる反応（オキシゲナーゼ反応，速度 $v_\\mathrm{o}$）も触媒する．$\\mathrm{O_2}$ が結合すると，その産物を回収する光呼吸の過程で，オキシゲナーゼ反応 1 回あたり $\\mathrm{CO_2}$ が 0.5 分子放出される．したがって正味の $\\mathrm{CO_2}$ 固定速度は $A=v_\\mathrm{c}-0.5\\,v_\\mathrm{o}$ である．\nRuBP が十分にあるとき，$\\mathrm{CO_2}$ と $\\mathrm{O_2}$ の濃度を $C$，$O$（$\\mu\\mathrm{mol/L}$）として\n\\[ v_\\mathrm{c}=\\frac{V_\\mathrm{c}\\,C}{K_\\mathrm{c}\\left(1+\\dfrac{O}{K_\\mathrm{o}}\\right)+C},\\qquad \\frac{v_\\mathrm{c}}{v_\\mathrm{o}}=S\\times\\frac{C}{O},\\qquad S=\\frac{V_\\mathrm{c}/K_\\mathrm{c}}{V_\\mathrm{o}/K_\\mathrm{o}} \\]\nが成り立つ（$V$ は最大速度，$K$ はミカエリス定数，$S$ は $\\mathrm{CO_2}$ を $\\mathrm{O_2}$ から見分ける能力を表す特異性係数）．ルビスコでは，$S$ が大きいものほど $V_\\mathrm{c}$ が小さいという関係（トレードオフ）が多くの生物で見られる．同じ量の 2 種類のルビスコ P と F について，次の値が得られている（速度は相対値）．\n\\[ \\begin{array}{c|cccc} & V_\\mathrm{c} & K_\\mathrm{c} & V_\\mathrm{o} & K_\\mathrm{o} \\\\ \\hline \\text{P} & 2.0 & 8 & 0.8 & 400 \\\\ \\text{F} & 4.0 & 25 & 0.8 & 400 \\end{array} \\]\nC3 植物の葉肉細胞の葉緑体では $C=8$，$O=250$，C4 植物の維管束鞘細胞の葉緑体では C4 回路による濃縮で $C=80$，$O=250$ とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "P と F の特異性係数 $S$ をそれぞれ求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "C3 植物の葉肉細胞の条件で，P と F それぞれの $v_\\mathrm{c}$，$v_\\mathrm{c}/v_\\mathrm{o}$，正味の固定速度 $A$ を求めよ（$v_\\mathrm{c}$ と $A$ は小数第 2 位まで）．どちらのルビスコが有利か．"
+     },
+     {
+      "id": "3",
+      "tex": "C4 植物の維管束鞘細胞の条件で，P と F それぞれの $A$ を求めよ（小数第 2 位まで）．どちらのルビスコが有利か．"
+     },
+     {
+      "id": "4",
+      "tex": "ルビスコは葉の窒素の大きな部分を占める．C4 植物の維管束鞘細胞で，P と同じ正味の固定速度を F で得るには，ルビスコの量は P の約何倍ですむか（小数第 2 位まで）．"
+     },
+     {
+      "id": "5",
+      "tex": "実際に，C4 植物のルビスコは C3 植物のものより最大速度が大きく特異性が小さい傾向がある．(2)〜(4) をもとに，このような性質が C4 植物の進化の中で選ばれてきた理由を，トレードオフの考えを用いて説明せよ．また，C3 植物が F 型のルビスコをもつと不利な理由も述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "P：$S=125$，F：$S=80$"
+   },
+   {
+    "id": "2",
+    "tex": "P：$v_\\mathrm{c}\\approx0.76$，$v_\\mathrm{c}/v_\\mathrm{o}=4.0$，$A\\approx0.67$．F：$v_\\mathrm{c}\\approx0.66$，$v_\\mathrm{c}/v_\\mathrm{o}\\approx2.56$，$A\\approx0.53$．P が有利．"
+   },
+   {
+    "id": "3",
+    "tex": "P：$A\\approx1.70$，F：$A\\approx2.60$．F が有利．"
+   },
+   {
+    "id": "4",
+    "tex": "約 0.65 倍"
+   },
+   {
+    "id": "5",
+    "tex": "C4 植物の維管束鞘では $\\mathrm{CO_2}$ が濃縮されて $C/O$ が大きく，特異性が低くてもオキシゲナーゼ反応はほとんど起こらないので，特異性の高さの利益が小さく，代わりに最大速度の大きいルビスコのほうが同じ量で多く固定でき，窒素を節約できる．トレードオフのため両方を高めることはできず，$\\mathrm{CO_2}$ の多い環境では速さを優先した型が選ばれた．C3 植物の葉肉細胞は $\\mathrm{CO_2}$ が少なく $\\mathrm{O_2}$ が多いので，特異性の低い F 型では光呼吸の割合が大きく，正味の固定がかえって小さくなるため不利である．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} P：$S=\\dfrac{2.0/8}{0.8/400}=\\dfrac{0.25}{0.002}=\\boldsymbol{125}$．F：$S=\\dfrac{4.0/25}{0.8/400}=\\dfrac{0.16}{0.002}=\\boldsymbol{80}$．P のほうが $\\mathrm{CO_2}$ をよく見分けるが，最大速度は F の半分である．\n\n\\textbf{(2)} $1+O/K_\\mathrm{o}=1+250/400=1.625$．\nP：$v_\\mathrm{c}=\\dfrac{2.0\\times8}{8\\times1.625+8}=\\dfrac{16}{21}\\approx\\boldsymbol{0.76}$，$v_\\mathrm{c}/v_\\mathrm{o}=125\\times\\dfrac{8}{250}=\\boldsymbol{4.0}$，\n$A=v_\\mathrm{c}\\left(1-\\dfrac{0.5}{4.0}\\right)=0.762\\times0.875\\approx\\boldsymbol{0.67}$．\nF：$v_\\mathrm{c}=\\dfrac{4.0\\times8}{25\\times1.625+8}=\\dfrac{32}{48.625}\\approx\\boldsymbol{0.66}$，$v_\\mathrm{c}/v_\\mathrm{o}=80\\times\\dfrac{8}{250}=\\boldsymbol{2.56}$，\n$A=0.658\\times\\left(1-\\dfrac{0.5}{2.56}\\right)=0.658\\times0.805\\approx\\boldsymbol{0.53}$．\n$\\mathrm{CO_2}$ が少ないと，F は $K_\\mathrm{c}$ が大きく（親和性が低く）最大速度を生かせないうえ，オキシゲナーゼ反応の割合が大きい．\\textbf{P が有利}．\n\n\\textbf{(3)} P：$v_\\mathrm{c}=\\dfrac{2.0\\times80}{13+80}=\\dfrac{160}{93}\\approx1.720$，$v_\\mathrm{c}/v_\\mathrm{o}=125\\times\\dfrac{80}{250}=40$，$A=1.720\\times\\left(1-\\dfrac{0.5}{40}\\right)\\approx\\boldsymbol{1.70}$．\nF：$v_\\mathrm{c}=\\dfrac{4.0\\times80}{40.625+80}=\\dfrac{320}{120.625}\\approx2.653$，$v_\\mathrm{c}/v_\\mathrm{o}=25.6$，$A=2.653\\times\\left(1-\\dfrac{0.5}{25.6}\\right)\\approx\\boldsymbol{2.60}$．\n$\\mathrm{CO_2}$ が多いとどちらも光呼吸はわずかで，最大速度の差がそのまま効くので\\textbf{F が有利}．\n\n\\textbf{(4)} 同じ $A$ を得るのに必要な量は $A$ に反比例するので，$1.70\\div2.60\\approx\\boldsymbol{0.65}$ 倍．約 3 分の 2 の量で済み，その分の窒素をほかに使える．（逆に C3 の葉の条件で F を使うと，P と同じ固定に $0.67\\div0.53\\approx1.26$ 倍の量が必要になる．）\n\n\\textbf{(5)} 特異性と速さを同時に高められない（トレードオフ）とき，どちらを優先するのが得かは葉緑体の中の $C/O$ で決まる．\n・C4 植物の維管束鞘では C4 回路で $\\mathrm{CO_2}$ が濃縮され，特異性が低くても $v_\\mathrm{o}$ は $v_\\mathrm{c}$ の数 % にすぎない．特異性を高める利益はほとんどなく，速さを高める利益（同じ窒素でより多く固定できる）が大きいので，\\textbf{速い・特異性の低い型が自然選択で選ばれた}．\n・C3 植物の葉肉細胞では $C/O$ が小さく，特異性の低い F 型ではオキシゲナーゼ反応と光呼吸による $\\mathrm{CO_2}$ の放出が大きくなり，また $K_\\mathrm{c}$ が大きいので低い $\\mathrm{CO_2}$ では速度も出ない．そのため\\textbf{正味の固定がかえって小さくなり不利}である．\nなお，計算すると 2 つの型の $A$ が等しくなるのは $C\\approx17$ 付近であり，これより $\\mathrm{CO_2}$ が多い環境では F 型が有利になる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ルビスコの CO₂ を見分ける能力と最大速度にトレードオフがあるとき，どちらの型が正味の固定に有利かは葉緑体の CO₂/O₂ 比で入れかわる．CO₂ の少ない C3 の葉では特異性の高い型が，CO₂ が濃縮された C4 の維管束鞘では速い型が有利で，同じ固定速度に必要な酵素量（窒素）も減る．"
+ },
+ "concepts": [
+  "photosynthesis",
+  "enzyme",
+  "respiration"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ルビスコ",
+  "光呼吸",
+  "特異性係数",
+  "トレードオフ",
+  "C4植物",
+  "窒素利用効率"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

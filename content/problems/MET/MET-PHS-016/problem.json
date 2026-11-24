@@ -1,0 +1,109 @@
+{
+ "id": "MET-PHS-016",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-03",
+ "topic": "カルビン回路の炭素数と ATP・NADPH の収支",
+ "course": "生物",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "カルビン回路では，$\\ce{CO2}$ が RuBP（炭素数 5）と結合して PGA（炭素数 3）が 2 分子でき，PGA は ATP と NADPH を使って GAP（炭素数 3）に変えられる。GAP の一部はグルコースなどの合成にまわり，残りの GAP は ATP を使って RuBP にもどされる。カルビン回路で $\\ce{CO2}$ が 12 分子固定されたとして，次の問いに答えよ。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "消費される RuBP，生じる PGA，生じる GAP はそれぞれ何分子か。"
+     },
+     {
+      "id": "2",
+      "tex": "RuBP の再生に使われる GAP は何分子か。また，糖の合成にまわる GAP は何分子か。炭素数のつり合いを示して答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "糖の合成にまわる GAP から，グルコースは何分子できるか。"
+     },
+     {
+      "id": "4",
+      "tex": "PGA 1 分子を GAP 1 分子にするのに ATP 1 分子と NADPH 1 分子が，RuBP 1 分子を再生するのに ATP 1 分子が必要であるとする。$\\ce{CO2}$ 12 分子の固定に必要な ATP と NADPH はそれぞれ何分子か。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "RuBP 12 分子，PGA 24 分子，GAP 24 分子"
+   },
+   {
+    "id": "2",
+    "tex": "再生に 20 分子，糖の合成に 4 分子（GAP 20 分子の炭素 60 個 $=$ RuBP 12 分子の炭素 60 個，残り 4 分子の炭素 12 個 $=$ 固定した $\\ce{CO2}$ 12 分子の炭素）"
+   },
+   {
+    "id": "3",
+    "tex": "2 分子"
+   },
+   {
+    "id": "4",
+    "tex": "ATP 36 分子，NADPH 24 分子"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) $\\ce{CO2}$ 1 分子に RuBP 1 分子が結合して PGA 2 分子ができる。RuBP \\textbf{12}，PGA $12\\times2=$\\textbf{24}，GAP も \\textbf{24}。\n\n(2) 回路が続くには RuBP 12 分子（炭素 $12\\times5=60$ 個）を再生しなければならない。GAP は炭素 3 個なので $60/3=$\\textbf{20 分子}が再生に使われ，残る $24-20=$\\textbf{4 分子}（炭素 12 個）が糖の合成にまわる。これは固定した $\\ce{CO2}$ 12 分子の炭素と一致する。\n\n(3) グルコースは炭素 6 個，GAP 2 分子から 1 分子なので \\textbf{2 分子}。\n\n(4) ATP：PGA→GAP で 24，RuBP の再生で 12，合計 \\textbf{36 分子}。NADPH：PGA→GAP で \\textbf{24 分子}。グルコース 1 分子あたりでは ATP 18 分子，NADPH 12 分子になる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "カルビン回路を炭素数の帳簿として追い、固定した CO₂ の数から RuBP・PGA・GAP の分子数、再生にまわる GAP と糖にまわる GAP の配分、必要な ATP・NADPH の数を量的に求める。"
+ },
+ "concepts": [
+  "photosynthesis",
+  "atp",
+  "ecosystem"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "カルビン回路",
+  "RuBP",
+  "PGA",
+  "炭素数",
+  "ATP",
+  "NADPH"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

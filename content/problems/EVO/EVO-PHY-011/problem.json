@@ -1,0 +1,107 @@
+{
+ "id": "EVO-PHY-011",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-03",
+ "topic": "最節約法による分子系統樹",
+ "course": "生物",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "experiment",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "4種の生物 W，X，Y，Z と，これらと最も遠い関係にあることがわかっている生物 O について，ある DNA 領域の 6 か所の塩基を比べた（下表）。図のア〜ウの3つの系統樹のうち，塩基の置換が起こった回数が最も少なくてすむものを最も確からしい系統樹とする（最節約法）。ただし O の塩基を祖先の塩基とみなす。\n\\[ \\begin{array}{c|cccccc} \\text{部位} & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline \\mathrm{O} & \\mathrm{A} & \\mathrm{C} & \\mathrm{G} & \\mathrm{T} & \\mathrm{A} & \\mathrm{C} \\\\ \\mathrm{W} & \\mathrm{G} & \\mathrm{T} & \\mathrm{G} & \\mathrm{T} & \\mathrm{A} & \\mathrm{T} \\\\ \\mathrm{X} & \\mathrm{G} & \\mathrm{T} & \\mathrm{G} & \\mathrm{C} & \\mathrm{A} & \\mathrm{C} \\\\ \\mathrm{Y} & \\mathrm{G} & \\mathrm{C} & \\mathrm{A} & \\mathrm{T} & \\mathrm{A} & \\mathrm{T} \\\\ \\mathrm{Z} & \\mathrm{G} & \\mathrm{C} & \\mathrm{A} & \\mathrm{T} & \\mathrm{G} & \\mathrm{C} \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "系統樹ア〜ウのそれぞれについて，必要な置換の最少回数を求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "最も確からしい系統樹をア〜ウから選べ。"
+     },
+     {
+      "id": "3",
+      "tex": "部位1〜6のうち，どの系統樹を選んでも置換の回数が変わらず，系統樹を選ぶ手がかりにならない部位をすべて答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "(2) で選んだ系統樹で，同じ塩基の置換が2つの系統で別々に起こったと考えなければならない部位はどれか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ア 7 回，イ 8 回，ウ 9 回"
+   },
+   {
+    "id": "2",
+    "tex": "ア"
+   },
+   {
+    "id": "3",
+    "tex": "部位1，部位4，部位5"
+   },
+   {
+    "id": "4",
+    "tex": "部位6"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 部位ごとに最少の置換回数を数える。\n・部位1：W〜Z がすべて G。どの系統樹でも W〜Z の共通祖先で A→G の1回。\n・部位4：X だけ C，部位5：Z だけ G。どの系統樹でもその種の枝で1回ずつ。\n・部位2：W と X が T。W と X がまとまるアでは1回，まとまらないイ・ウでは2回。\n・部位3：Y と Z が A。Y と Z がまとまるアでは1回，イ・ウでは2回。\n・部位6：W と Y が T。W と Y がまとまるイでは1回，ア・ウでは2回。\n合計　ア：$1+1+1+1+1+2 = \\boldsymbol{7}$，イ：$1+2+2+1+1+1 = \\boldsymbol{8}$，ウ：$1+2+2+1+1+2 = \\boldsymbol{9}$。\n\n\\textbf{(2)} 置換の回数が最も少ない\\textbf{ア}（W と X，Y と Z がそれぞれ近縁）。\n\n\\textbf{(3)} 全種に共通の変化（部位1）や，1種だけの変化（部位4・5）は，どの系統樹でも同じ回数になるので，どの種どうしが近縁かを判断する手がかりにならない。よって\\textbf{部位1，4，5}。2種以上が共有する派生的な塩基（部位2・3・6）だけが手がかりになる。\n\n\\textbf{(4)} アでは W と Y が離れているので，部位6の C→T は W の枝と Y の枝で別々に起こったと考える必要がある。よって\\textbf{部位6}。最節約法では，このような食い違いをもつ部位があっても，全体の置換回数が最少になる系統樹を選ぶ。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "最節約法では部位ごとに必要な置換の最少回数を数えて合計が最小の系統樹を選ぶ。全種共通や1種だけの変化は系統の判別に役立たず，複数種が共有する派生的な変化が手がかりになる。"
+ },
+ "concepts": [
+  "phylogeny"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "分子系統樹",
+  "最節約法",
+  "外群",
+  "塩基配列",
+  "系統樹"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

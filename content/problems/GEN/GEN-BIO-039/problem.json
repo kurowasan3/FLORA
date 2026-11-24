@@ -1,0 +1,100 @@
+{
+ "id": "GEN-BIO-039",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-05",
+ "topic": "SDS 電気泳動の標準曲線による分子量の推定",
+ "course": "生物",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "タンパク質を SDS（界面活性剤）で処理して電気泳動すると，分子量の小さいものほど遠くまで移動する。分子量のわかっているタンパク質（マーカー）と試料を同じゲルで泳動し，次の結果を得た。\n\\[\\begin{array}{c|cccccc} \\text{マーカーの分子量 (kDa)} & 150 & 95 & 60 & 38 & 24 & 15 \\\\ \\hline \\text{移動距離 (mm)} & 5 & 15 & 25 & 35 & 45 & 55 \\end{array}\\]\n試料のタンパク質 X のバンドは 30 mm，X をタンパク質分解酵素で1か所だけ切断してできた大きいほうの断片 Y のバンドは 40 mm の位置にあった。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "マーカーの結果が直線になるようにグラフをかくには，縦軸と横軸に何をとればよいか。"
+     },
+     {
+      "id": "2",
+      "tex": "X と Y の分子量を，それぞれ整数で概算せよ。"
+     },
+     {
+      "id": "3",
+      "tex": "X を切断してできた小さいほうの断片の分子量を求めよ。また，その断片のバンドはおよそ何 mm の位置に現れると予想されるか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "縦軸に分子量（対数目盛り），横軸に移動距離をとる（片対数グラフ）"
+   },
+   {
+    "id": "2",
+    "tex": "X 約 48 kDa，Y 約 30 kDa"
+   },
+   {
+    "id": "3",
+    "tex": "約 18 kDa，約 51 mm"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} マーカーは移動距離が 10 mm 増えるごとに分子量がほぼ $\\dfrac{1}{1.58}$ 倍（$10^{-0.2}$ 倍）になっている。分子量の対数が移動距離に対して直線的に減るので，\\textbf{縦軸に分子量を対数目盛り，横軸に移動距離}をとった片対数グラフで直線になる。\n\n\\textbf{(2)} 30 mm は 25 mm（60 kDa）と 35 mm（38 kDa）のちょうど中間なので，対数で中間の値をとる。\n\\[ \\sqrt{60\\times38}\\fallingdotseq 47.7 \\]\nX は\\textbf{約 48 kDa}。40 mm は 35 mm（38 kDa）と 45 mm（24 kDa）の中間で，$\\sqrt{38\\times24}\\fallingdotseq30.2$，Y は\\textbf{約 30 kDa}。\n\n\\textbf{(3)} 1か所の切断で X は2つの断片に分かれるので，小さい断片は $48-30=\\textbf{18}$ kDa。18 kDa は 45 mm（24 kDa）と 55 mm（15 kDa）の間にあり，対数で内分すると\n\\[ 45 + 10\\times\\frac{\\log_{10}24-\\log_{10}18}{\\log_{10}24-\\log_{10}15}\\fallingdotseq 45+10\\times0.61\\fallingdotseq 51 \\]\n\\textbf{約 51 mm} の位置に現れる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "SDS 電気泳動では分子量の対数が移動距離にほぼ比例して減るので，マーカーで片対数の標準曲線をつくり，試料の分子量を内挿で求める。切断前後の分子量の差から断片の大きさと泳動位置を予想する。"
+ },
+ "concepts": [
+  "biotech",
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "SDS電気泳動",
+  "分子量",
+  "標準曲線",
+  "片対数グラフ",
+  "タンパク質分解酵素"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "GEN-LNK-015",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-07",
+ "topic": "X 染色体上の 2 つの疾患遺伝子と母親の遺伝子の並び（相）",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ヒトの疾患 P と疾患 Q は，どちらも X 染色体上の潜性遺伝子 $p$，$q$ によって起こる（正常の遺伝子をそれぞれ $P$，$Q$ とする）。$P$–$Q$ 間の組換え価は $10\\,\\%$ である。女性 W の父は疾患 P だけを発症しており，W の母は疾患 Q だけを発症していた。W 自身はどちらも発症していない。W は，どちらの疾患も発症していない男性と結婚した。男子と女子が生まれる確率は等しいとする。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "W の遺伝子型を，$\\mathrm{X}^{pQ}$ のように X 染色体ごとに表して答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "W の子が男子であるとき，その男子が疾患 P と疾患 Q の両方を発症する確率は何％か。"
+     },
+     {
+      "id": "3",
+      "tex": "W の子（男女は問わない）が疾患 P と疾患 Q の両方を発症する確率は何％か。"
+     },
+     {
+      "id": "4",
+      "tex": "もし W の父が両方の疾患を発症しており，W の母がどちらの遺伝子ももたない（$\\mathrm{X}^{PQ}\\mathrm{X}^{PQ}$）場合，W の子が男子であるとき両方の疾患を発症する確率は何％か。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\mathrm{X}^{pQ}\\mathrm{X}^{Pq}$"
+   },
+   {
+    "id": "2",
+    "tex": "$5\\,\\%$"
+   },
+   {
+    "id": "3",
+    "tex": "$2.5\\,\\%$"
+   },
+   {
+    "id": "4",
+    "tex": "$45\\,\\%$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} W は父から $\\mathrm{X}^{pQ}$（父は P だけを発症）を，母から $\\mathrm{X}^{Pq}$ を受け取る（母は Q だけを発症しているので $\\mathrm{X}^{Pq}\\mathrm{X}^{Pq}$）。よって \\textbf{$\\mathrm{X}^{pQ}\\mathrm{X}^{Pq}$}（相反）。\n\n\\textbf{(2)} 男子の X は母 W からだけ受け継ぐ。両方を発症するのは $\\mathrm{X}^{pq}$ を受け取ったときで，$\\mathrm{X}^{pq}$ は組換えでしか生じない。組換え型の配偶子は $\\mathrm{X}^{PQ}$ と $\\mathrm{X}^{pq}$ で合計 $10\\,\\%$ なので，$\\mathrm{X}^{pq}$ は \\textbf{$5\\,\\%$}。\n\n\\textbf{(3)} 女子は父（正常）から $\\mathrm{X}^{PQ}$ を受け取るので発症しない。よって $\\dfrac{1}{2}\\times5\\,\\%=$\\textbf{$2.5\\,\\%$}。\n\n\\textbf{(4)} このとき W は $\\mathrm{X}^{pq}\\mathrm{X}^{PQ}$（相引）で，$\\mathrm{X}^{pq}$ は非組換え型なので $\\dfrac{100-10}{2}=$\\textbf{$45\\,\\%$}。同じ組換え価でも，母親の 2 つの遺伝子の並び方（相）によって確率が大きく変わる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "X 染色体上の 2 遺伝子では，母親の祖父母からの受け継ぎ方で相引・相反（相）を決める。男子の X は母由来だけなので，男子の発症確率は母の配偶子の割合（組換え型か非組換え型か）に等しい。"
+ },
+ "concepts": [
+  "linkage",
+  "mendel",
+  "fertilization"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "伴性遺伝",
+  "連鎖",
+  "組換え価",
+  "相反",
+  "家系"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "id": "MET-RSP-047",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-02",
+ "topic": "回転分子モーターとしての ATP 合成酵素の反応速度とエネルギー変換効率",
+ "course": "生物",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ミトコンドリアの ATP 合成酵素の頭部（$\\mathrm{F_1}$ 部分）は，ATP を加水分解すると中心の軸が一方向に回転する「分子モーター」としてはたらく．1 分子の頭部をガラス面に固定し，軸に目印をつけて，さまざまな ATP 濃度での回転の速さを測定した．軸は ATP 1 分子の加水分解ごとに $120^\\circ$ ずつ回転する．\n\\[\\begin{array}{c|ccccc}\n\\text{ATP 濃度}\\ (\\mu\\mathrm{mol/L}) & 3 & 5 & 15 & 45 & 105\\\\ \\hline\n\\text{回転の速さ（回転/秒）} & 20 & 30 & 60 & 90 & 105\n\\end{array}\\]\n回転の速さ $v$ と ATP 濃度 $[\\mathrm{S}]$ の関係は，酵素反応と同じく $v=\\dfrac{V_{\\max}[\\mathrm{S}]}{K_m+[\\mathrm{S}]}$ で表されるものとする．アボガドロ定数は $6.0\\times10^{23}\\,/\\mathrm{mol}$ とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$\\dfrac{1}{v}$ と $\\dfrac{1}{[\\mathrm{S}]}$ の関係を利用して，$V_{\\max}$（回転/秒）と $K_m$（$\\mu\\mathrm{mol/L}$）を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "ATP 濃度が $K_m$ より十分低いとき，回転の速さは ATP が頭部に結合する速さで決まる．このとき，頭部 1 分子に ATP が結合する頻度（回/秒）は ATP 濃度に比例し，その比例定数（結合速度定数）は $\\dfrac{3V_{\\max}}{K_m}$ で表される．この理由を説明し，結合速度定数を $\\mathrm{L/(mol\\cdot s)}$ の単位で有効数字 2 桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "回転に逆らう力のもとで測ると，軸は $40\\,\\mathrm{pN\\cdot nm}$（$1\\,\\mathrm{pN\\cdot nm}=1\\times10^{-21}\\,\\mathrm{J}$）のトルク（回転させる力の大きさ）を出していた．$120^\\circ$ 回転するあいだに軸がする仕事は（トルク）×（回転角［ラジアン］）である．細胞内の条件で ATP 1 mol の加水分解で得られる自由エネルギーを $52\\,\\mathrm{kJ}$ とすると，ATP 1 分子のエネルギーのうち何 \\% が回転の仕事になっているか．有効数字 2 桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "ミトコンドリアの中では，この酵素は膜を通る $\\ce{H+}$ の流れで軸が逆向きに回り，ATP を合成する．膜に埋まった回転部分は 10 個のサブユニットの環からなり，$\\ce{H+}$ が 1 個通るごとに 1 サブユニット分（$36^\\circ$）回転するとする．ATP 1 分子を合成するのに必要な $\\ce{H+}$ の数を求めよ．また，$\\ce{H+}$ 1 個が膜を通るときに放出するエネルギーを $2.88\\times10^{-20}\\,\\mathrm{J}$ とすると，この合成はエネルギーの点で可能か．(3) の値を用いて，理由とともに答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$V_{\\max}=120$ 回転/秒，$K_m=15\\,\\mu\\mathrm{mol/L}$"
+   },
+   {
+    "id": "2",
+    "tex": "低濃度では $v\\approx\\dfrac{V_{\\max}}{K_m}[\\mathrm{S}]$ で，1 回転に ATP が 3 分子結合するので結合の頻度は $3v=\\dfrac{3V_{\\max}}{K_m}[\\mathrm{S}]$ となるから．結合速度定数 $2.4\\times10^{7}\\,\\mathrm{L/(mol\\cdot s)}$"
+   },
+   {
+    "id": "3",
+    "tex": "$97\\,\\%$"
+   },
+   {
+    "id": "4",
+    "tex": "$\\dfrac{10}{3}\\approx3.3$ 個．$\\ce{H+}$ $\\dfrac{10}{3}$ 個が放出するエネルギーは $9.6\\times10^{-20}\\,\\mathrm{J}$ で，ATP 1 分子の合成に必要な $8.7\\times10^{-20}\\,\\mathrm{J}$ を上回るので可能．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 式の逆数をとると\n\\[ \\frac{1}{v}=\\frac{K_m}{V_{\\max}}\\cdot\\frac{1}{[\\mathrm{S}]}+\\frac{1}{V_{\\max}} \\]\nで，$\\frac{1}{v}$ は $\\frac{1}{[\\mathrm{S}]}$ の 1 次関数になる．$[\\mathrm{S}]=3$ と $5$ の点 $\\left(\\frac13,\\frac1{20}\\right)$，$\\left(\\frac15,\\frac1{30}\\right)$ から傾きは $\\dfrac{\\frac1{20}-\\frac1{30}}{\\frac13-\\frac15}=\\dfrac{1}{8}$，切片は $\\frac1{20}-\\frac18\\cdot\\frac13=\\frac{1}{120}$．ほかの 3 点もこの直線上にある．よって $V_{\\max}=\\boldsymbol{120}$ 回転/秒，$K_m=\\frac18\\times120=\\boldsymbol{15\\,\\mu\\mathrm{mol/L}}$．\n（確認：$[\\mathrm{S}]=K_m=15$ で $v=60=\\frac{V_{\\max}}{2}$．）\n\\textbf{(2)} $[\\mathrm{S}]\\ll K_m$ では $v\\approx\\dfrac{V_{\\max}}{K_m}[\\mathrm{S}]$．1 回転（$360^\\circ$）には $120^\\circ$ ずつ 3 分子の ATP が使われ，低濃度では結合した ATP がすぐ加水分解されるので，結合の頻度は $3v=\\dfrac{3V_{\\max}}{K_m}[\\mathrm{S}]$．比例定数は\n\\[ \\frac{3\\times120}{15\\times10^{-6}\\,\\mathrm{mol/L}}=\\boldsymbol{2.4\\times10^{7}\\,\\mathrm{L/(mol\\cdot s)}} \\]\n\\textbf{(3)} $120^\\circ=\\frac{2\\pi}{3}$ ラジアンなので，仕事は $40\\times\\frac{2\\pi}{3}=83.8\\,\\mathrm{pN\\cdot nm}=8.38\\times10^{-20}\\,\\mathrm{J}$．ATP 1 分子のエネルギーは $\\dfrac{52\\times10^{3}}{6.0\\times10^{23}}=8.67\\times10^{-20}\\,\\mathrm{J}$．よって $\\dfrac{8.38}{8.67}=0.97$，\\textbf{約 97 \\%} と，ほぼすべてのエネルギーが回転の仕事に変わっている．\n\\textbf{(4)} 1 回転（$360^\\circ$）で $\\ce{H+}$ が 10 個通り，ATP が 3 分子できるので，ATP 1 分子あたり $\\boldsymbol{\\frac{10}{3}\\approx3.3}$ 個．放出されるエネルギーは $\\frac{10}{3}\\times2.88\\times10^{-20}=9.6\\times10^{-20}\\,\\mathrm{J}$ で，ATP 1 分子の合成に必要な $8.67\\times10^{-20}\\,\\mathrm{J}$（(3) の加水分解の逆）より大きいので，\\textbf{合成は可能}である（利用効率は約 90 \\%）．$\\ce{H+}$ の数が整数でなくてよいのは，環と頭部の回転が連続した 1 本の軸でつながっているからである．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "1 分子の回転速度の ATP 濃度依存性をミカエリス・メンテンの式で解析して最大速度と結合速度定数を求め，トルクと回転角からの仕事を ATP の自由エネルギーと比べて変換効率を出す．逆向きの合成では回転部分のサブユニット数から ATP あたりの H⁺ 数とエネルギー収支が決まる．"
+ },
+ "concepts": [
+  "respiration",
+  "enzyme",
+  "atp"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ATP合成酵素",
+  "分子モーター",
+  "ミカエリス定数",
+  "エネルギー変換効率",
+  "酸化的リン酸化"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

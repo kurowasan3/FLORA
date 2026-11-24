@@ -1,0 +1,108 @@
+{
+ "id": "GEN-MEI-011",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "性決定様式の推定と子の性を決める配偶子",
+ "course": "生物",
+ "level": 1,
+ "minutes": 6,
+ "format": [
+  "qa",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "性染色体の構成によって性が決まる様式には，XY 型・XO 型・ZW 型・ZO 型がある。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "ある昆虫 P では，雄の体細胞の染色体数が 23，雌の体細胞の染色体数が 24 であった。P の性決定様式は何型か。"
+     },
+     {
+      "id": "2",
+      "tex": "P の雄がつくる精子と，雌がつくる卵の染色体数を，それぞれ考えられるものすべて答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "別の昆虫 Q では，雌の体細胞の染色体数が雄より 1 本少なかった。Q の性決定様式は何型か。"
+     },
+     {
+      "id": "4",
+      "tex": "XY 型・XO 型・ZW 型・ZO 型のそれぞれについて，受精によって生じる子の性を決めるのは精子と卵のどちらか答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "XO 型"
+   },
+   {
+    "id": "2",
+    "tex": "精子：12 本のものと 11 本のもの（ほぼ 1:1），卵：12 本のもののみ"
+   },
+   {
+    "id": "3",
+    "tex": "ZO 型"
+   },
+   {
+    "id": "4",
+    "tex": "XY 型：精子，XO 型：精子，ZW 型：卵，ZO 型：卵"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} XY 型・ZW 型では雌雄の染色体数は等しい。雄のほうが 1 本少ないので，雄の性染色体が 1 本だけ（X のみ）の\\textbf{XO 型}である。雌は $22+\\mathrm{XX}=24$，雄は $22+\\mathrm{X}=23$。\n\n\\textbf{(2)} 雄は X をもつ精子（$11+\\mathrm{X}=12$ 本）と X をもたない精子（11 本）を 1:1 でつくる。雌がつくる卵はすべて $11+\\mathrm{X}=12$ 本。\n\n\\textbf{(3)} 雌のほうが 1 本少ないので，雌の性染色体が 1 本（Z のみ）の\\textbf{ZO 型}である（雄は ZZ）。\n\n\\textbf{(4)} 性染色体の構成が 2 種類の配偶子をつくるのは，性染色体がヘテロ（または 1 本）の側である。XY 型・XO 型では雄がヘテロなので\\textbf{精子}が，ZW 型・ZO 型では雌がヘテロなので\\textbf{卵}が子の性を決める。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "雌雄の染色体数の差から，どちらの性の性染色体が1本だけかを推定して性決定様式を決める。性染色体がヘテロ（または1本）の側の配偶子が子の性を決める。"
+ },
+ "concepts": [
+  "mendel",
+  "fertilization"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "性染色体",
+  "XO型",
+  "ZO型",
+  "ZW型",
+  "性決定"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "CEL-MEM-035",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-02",
+ "topic": "細胞内のイオン濃度の計算と能動輸送の必要性",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "池にすむ大形の藻類（シャジクモのなかま）の細胞を調べた．細胞 1.0 g（生重量）には $0.80\\ \\mathrm{mL}$ の細胞内の液（ほとんどが液胞の液）が含まれ，カリウムイオン $\\mathrm{K^+}$ が $3.12\\ \\mathrm{mg}$ 含まれていた．すべての $\\mathrm{K^+}$ は細胞内の液に溶けているものとし，K の原子量を 39 とする．池の水の $\\mathrm{K^+}$ 濃度は $0.10\\ \\mathrm{mmol/L}$ であった．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "細胞内の液の $\\mathrm{K^+}$ 濃度は何 $\\mathrm{mmol/L}$ か．"
+     },
+     {
+      "id": "2",
+      "tex": "細胞内の $\\mathrm{K^+}$ 濃度は池の水の何倍か．"
+     },
+     {
+      "id": "3",
+      "tex": "この細胞が $\\mathrm{K^+}$ を細胞内に取り込むしくみについて，濃度差に注目して，必要なものを説明せよ．"
+     },
+     {
+      "id": "4",
+      "tex": "この細胞を，呼吸と光合成をともに止める薬剤を含む池の水に移して暗所におくと，細胞内の $\\mathrm{K^+}$ の量は時間とともにどうなると予想されるか．理由とともに答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$100\\ \\mathrm{mmol/L}$"
+   },
+   {
+    "id": "2",
+    "tex": "1000 倍"
+   },
+   {
+    "id": "3",
+    "tex": "濃度の低い池の水から濃度の高い細胞内へ，濃度勾配に逆らって運ぶ必要があるので，ATP などのエネルギーを使う能動輸送（ポンプなどの輸送タンパク質）が必要である．"
+   },
+   {
+    "id": "4",
+    "tex": "しだいに減る．ATP がつくられなくなって能動輸送が止まり，取り込みが止まる一方，濃度勾配に従って $\\mathrm{K^+}$ が細胞外へ漏れ出るから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 物質量は $3.12\\times10^{-3}\\ \\mathrm{g} / 39\\ \\mathrm{g/mol} = 8.0\\times10^{-5}\\ \\mathrm{mol}$．体積 $0.80\\times10^{-3}\\ \\mathrm{L}$ で割って $0.10\\ \\mathrm{mol/L} = \\boldsymbol{100\\ mmol/L}$．\\\\\n\\textbf{(2)} $100/0.10 = \\boldsymbol{1000}$ 倍．\\\\\n\\textbf{(3)} 拡散（受動輸送）では濃度の高い方から低い方へしか物質は移動しないので，1000 倍の濃度差をつくって保つには，エネルギー（ATP）を使って濃度勾配に逆らって運ぶ\\textbf{能動輸送}が必要である．\\\\\n\\textbf{(4)} 呼吸と光合成が止まると ATP が供給されず，ポンプによる取り込みが止まる．膜には $\\mathrm{K^+}$ がわずかに通る経路があるので，濃度勾配に従って外へ出ていき，細胞内の量は\\textbf{しだいに減る}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "細胞あたりの含量と細胞内の液の体積から細胞内の濃度を求め，外液との濃度比から，濃度勾配に逆らう能動輸送（エネルギー）が必要であることを判断する．エネルギー供給を止めると濃度差は保てなくなる．"
+ },
+ "concepts": [
+  "membrane-transport",
+  "atp"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "能動輸送",
+  "濃度計算",
+  "カリウムイオン",
+  "物質量",
+  "ATP"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

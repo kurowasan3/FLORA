@@ -1,0 +1,109 @@
+{
+ "id": "CEL-CST-020",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-01",
+ "topic": "細胞質流動の速さの測定",
+ "course": "生物基礎",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ムラサキツユクサのおしべの毛の細胞を，接眼レンズ 10 倍・対物レンズ 40 倍で観察した．この倍率では，接眼ミクロメーターの 20 目盛りが対物ミクロメーター（$1\\,\\mathrm{mm}$ を 100 等分した目盛り）の 5 目盛りと重なっていた．細胞質の中の 1 つの顆粒は，細胞質流動によって 6 秒間に接眼ミクロメーター 12 目盛り分移動した．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "接眼ミクロメーター 1 目盛りは何 $\\mu\\mathrm{m}$ か．"
+     },
+     {
+      "id": "2",
+      "tex": "この顆粒の移動の速さは何 $\\mu\\mathrm{m}$/秒か．また，それは何 $\\mathrm{mm}$/時か．"
+     },
+     {
+      "id": "3",
+      "tex": "対物レンズだけを 10 倍にかえて同じ速さの流れを観察すると，顆粒は 15 秒間に接眼ミクロメーター何目盛り分移動して見えるか．"
+     },
+     {
+      "id": "4",
+      "tex": "温度を変えたり薬剤を与えたりして流動の速さを調べると，次の表のようになった．この結果から考えられることとして適当なものを，あとのア〜エからすべて選べ．\n\\begin{tabular}{c|c|c|c|c}\n条件 & $10^\\circ\\mathrm{C}$ & $20^\\circ\\mathrm{C}$ & $30^\\circ\\mathrm{C}$ & $30^\\circ\\mathrm{C}$＋呼吸阻害剤 \\\\ \\hline\n相対速度 & 40 & 75 & 100 & 0\n\\end{tabular}\nア　細胞質流動には，呼吸でつくられる ATP のエネルギーが必要である．\nイ　細胞質流動は，細胞の内外の濃度差による浸透で起こる．\nウ　細胞質流動には，タンパク質（モータータンパク質）による反応がかかわり，温度の影響を受ける．\nエ　細胞質流動は，光合成でつくられた有機物が流れることで起こる．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$2.5\\,\\mu\\mathrm{m}$"
+   },
+   {
+    "id": "2",
+    "tex": "$5\\,\\mu\\mathrm{m}$/秒，$18\\,\\mathrm{mm}$/時"
+   },
+   {
+    "id": "3",
+    "tex": "7.5 目盛り"
+   },
+   {
+    "id": "4",
+    "tex": "ア，ウ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 対物ミクロメーター 1 目盛りは $10\\,\\mu\\mathrm{m}$．\n\\[ \\frac{10\\,\\mu\\mathrm{m}\\times5}{20}=\\boldsymbol{2.5\\,\\mu\\mathrm{m}} \\]\n\n\\textbf{(2)} 移動距離は $2.5\\times12=30\\,\\mu\\mathrm{m}$ なので，\n\\[ \\frac{30\\,\\mu\\mathrm{m}}{6\\,\\text{秒}}=\\boldsymbol{5\\,\\mu\\mathrm{m}/\\text{秒}} \\]\n$1\\,\\text{時間}=3600\\,\\text{秒}$，$1\\,\\mathrm{mm}=1000\\,\\mu\\mathrm{m}$ より\n\\[ 5\\times3600=18000\\,\\mu\\mathrm{m}/\\text{時}=\\boldsymbol{18\\,\\mathrm{mm}/\\text{時}} \\]\n\n\\textbf{(3)} 対物 10 倍では接眼 1 目盛りは $2.5\\times\\dfrac{40}{10}=10\\,\\mu\\mathrm{m}$．15 秒間に $5\\times15=75\\,\\mu\\mathrm{m}$ 動くので，$75\\div10=\\boldsymbol{7.5}$ \\textbf{目盛り}．（実際の速さは同じでも，低倍率では動きが小さく見える．）\n\n\\textbf{(4)} 呼吸阻害剤で流動が止まる → 呼吸でつくられる ATP が必要（ア）．温度が下がると遅くなる → 酵素反応のようにタンパク質がかかわる反応である（ウ）．細胞質流動はモータータンパク質（ミオシン）が ATP を使ってアクチンフィラメントの上を動くことで起こる．イ（浸透）やエ（光合成産物の流れ）は，この結果からは支持されない（おしべの毛の細胞はほとんど葉緑体をもたない）．よって \\textbf{ア，ウ}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "接眼ミクロメーターの目盛りを実長に換算し、時間で割って細胞質流動の速さを求め単位を換算する。倍率を変えると見かけの移動目盛り数が変わる。流動は ATP とモータータンパク質に依存する。"
+ },
+ "concepts": [
+  "cell-structure",
+  "atp",
+  "receptor"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "細胞質流動",
+  "ミクロメーター",
+  "速さ",
+  "ATP",
+  "モータータンパク質"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

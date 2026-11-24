@@ -1,0 +1,118 @@
+{
+ "id": "MET-RSP-046",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-02",
+ "topic": "無細胞抽出液の発酵でのリン酸の取りこみと ATP の収支（ヘキソースビスリン酸の蓄積）",
+ "course": "生物",
+ "level": 4,
+ "minutes": 30,
+ "format": [
+  "experiment",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "酵母をすりつぶしてろ過した無細胞抽出液（細胞の構造は壊れ，酵素と補酵素は残っている）にグルコースを加えると，アルコール発酵が進む．この抽出液での発酵を，次のように簡略化して考える（$\\mathrm{NAD^+}$ と NADH は反応の中で再生されるものとする）．\n\\[\\begin{array}{ll}\n\\text{反応 1} & \\text{グルコース} + 2\\,\\mathrm{ATP} \\to \\text{ヘキソースビスリン酸（HBP）} + 2\\,\\mathrm{ADP} \\\\\n\\text{反応 2} & \\mathrm{HBP} \\rightleftarrows 2\\ \\text{三炭糖リン酸（平衡は HBP 側に大きくかたよる）} \\\\\n\\text{反応 3} & \\text{三炭糖リン酸} + \\mathrm{P_i} + 2\\,\\mathrm{ADP} \\to \\text{ピルビン酸} + 2\\,\\mathrm{ATP} \\\\\n\\text{反応 4} & \\text{ピルビン酸} \\to \\text{エタノール} + \\mathrm{CO_2}\n\\end{array}\\]\n（$\\mathrm{P_i}$ は無機リン酸．反応 3 は解糖系の後半をまとめたもので，$\\mathrm{P_i}$ を取りこむ脱水素反応を含む．）抽出液には ATP と ADP が合わせて $0.05\\ \\mathrm{mmol}$ しか含まれず，抽出液自身には ATP を分解する活性がほとんどない．\n\\textbf{実験 1} 抽出液に十分量のグルコースを加えると，$\\mathrm{CO_2}$ の発生はすぐにほぼ止まった．\n\\textbf{実験 2} 実験 1 の液に $\\mathrm{P_i}$ を $4.0\\ \\mathrm{mmol}$ 加えると，$\\mathrm{CO_2}$ が急に発生しはじめ，やがて再びほぼ止まった．この間に発生した $\\mathrm{CO_2}$ は $4.0\\ \\mathrm{mmol}$ で，液中の $\\mathrm{P_i}$ はほぼ 0 になり，HBP が $2.0\\ \\mathrm{mmol}$ 蓄積していた．\n\\textbf{実験 3} 実験 2 で発生が止まった液に，さらに $\\mathrm{P_i}$ を $4.0\\ \\mathrm{mmol}$ 加えると，再び $\\mathrm{CO_2}$ が $4.0\\ \\mathrm{mmol}$ 発生して止まり，HBP は合計 $4.0\\ \\mathrm{mmol}$ になった．\n\\textbf{実験 4} 実験 1 と同じ液に，ATP を ADP と $\\mathrm{P_i}$ に分解する酵素 E を十分量と，$\\mathrm{P_i}$ $0.5\\ \\mathrm{mmol}$ を加えると，$\\mathrm{CO_2}$ の発生はグルコースがなくなるまでほぼ一定の速さで続き，HBP はほとんど蓄積しなかった．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "生きた酵母の細胞では $\\mathrm{P_i}$ を加えなくても発酵が続くのに，実験 1 の抽出液では発酵がすぐに止まる．反応 1〜4 をもとに，その理由を説明せよ．"
+     },
+     {
+      "id": "2",
+      "tex": "グルコース 1 分子が反応 1〜4 を通って完全にエタノールと $\\mathrm{CO_2}$ になると，ATP は差し引きいくつ増えるか．この ATP がどの反応で使われるかを考え，実験 2 で「発生した $\\mathrm{CO_2}$」「消費された $\\mathrm{P_i}$」「蓄積した HBP」の物質量の比が $2:2:1$ になることを示せ．ただし，抽出液にもとからあった ATP・ADP はごく少量なので無視してよい．"
+     },
+     {
+      "id": "3",
+      "tex": "実験 2 で加える $\\mathrm{P_i}$ を $2.5\\ \\mathrm{mmol}$ にした場合，発生する $\\mathrm{CO_2}$，蓄積する HBP，消費されるグルコースの物質量をそれぞれ求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "実験 2 で $\\mathrm{CO_2}$ の発生が止まった原因について，仮説 X「蓄積した HBP が発酵の酵素を阻害したため」と仮説 Y「$\\mathrm{P_i}$ が HBP に取りこまれて使い尽くされたため」が考えられる．実験 3 の結果はどちらの仮説を支持するか，理由とともに答えよ．"
+     },
+     {
+      "id": "5",
+      "tex": "実験 4 で，酵素 E が ATP をすべて分解し HBP が蓄積しないとき，発生する $\\mathrm{CO_2}$ $1\\ \\mathrm{mmol}$ あたり消費されるグルコースは何 mmol か．また，実験 4 で発酵が続いた理由を，生きた細胞の中で ATP がどのように使われているかと関連づけて説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "反応 3 には $\\mathrm{P_i}$ と ADP が必要である．生きた細胞では，つくられた ATP が細胞のさまざまな活動で分解されて ADP と $\\mathrm{P_i}$ にもどるので反応 3 が続くが，ATP を分解する活性がほとんどない抽出液では，少量の $\\mathrm{P_i}$ と ADP が使い尽くされると反応 3 が止まり，発酵が止まる．"
+   },
+   {
+    "id": "2",
+    "tex": "差し引き 2 ATP 増える．抽出液中で ATP を使う反応は反応 1 だけなので，この 2 ATP は別のグルコース 1 分子を HBP にするのに使われる．グルコース 2 分子あたり，1 分子が発酵して $\\mathrm{CO_2}$ 2 分子を生じ（反応 3 で $\\mathrm{P_i}$ を 2 分子取りこむ），もう 1 分子が HBP 1 分子として蓄積する．$\\mathrm{P_i}$ のリン酸は ATP を経て HBP に移るので，$\\mathrm{CO_2}:\\mathrm{P_i}:\\mathrm{HBP} = 2:2:1$．"
+   },
+   {
+    "id": "3",
+    "tex": "$\\mathrm{CO_2}$ $2.5\\ \\mathrm{mmol}$，HBP $1.25\\ \\mathrm{mmol}$，グルコース $2.5\\ \\mathrm{mmol}$"
+   },
+   {
+    "id": "4",
+    "tex": "仮説 Y．HBP が $2.0\\ \\mathrm{mmol}$ 蓄積した状態でも $\\mathrm{P_i}$ を加えると最初と同じ量の $\\mathrm{CO_2}$ が発生したので，HBP は発酵を阻害しておらず，発生量は加えた $\\mathrm{P_i}$ の量だけで決まっている．"
+   },
+   {
+    "id": "5",
+    "tex": "$0.5\\ \\mathrm{mmol}$．酵素 E が，生きた細胞で ATP を消費する活動（生合成・輸送・運動など）の代わりに ATP を ADP と $\\mathrm{P_i}$ にもどすので，反応 3 に必要な ADP と $\\mathrm{P_i}$ がくり返し再生され，発酵が続く．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 発酵が続くには反応 3 で $\\mathrm{P_i}$ と ADP が供給され続ける必要がある．生きた細胞では ATP が絶えず消費されて ADP と $\\mathrm{P_i}$ が再生するが，抽出液では ATP の消費先がないので，$\\mathrm{P_i}$・ADP が尽きた時点で反応 3 が止まる．反応 2 の平衡は HBP 側にかたよるので，三炭糖リン酸が先へ進めないと HBP がたまる．\n\n\\textbf{(2) ATP の収支} グルコース 1 分子が最後まで進むと，反応 1 で $-2$，反応 3 は三炭糖リン酸 2 分子分で $+4$，差し引き $\\boldsymbol{+2\\ \\mathrm{ATP}}$．抽出液には ATP を使う反応が反応 1 しかないので（ADP が尽きると反応 3 も止まるので），増えた 2 ATP は必ず反応 1 で別のグルコースに使われ，そのグルコースは HBP になる．HBP が反応 3 に進めるのは $\\mathrm{P_i}$ があるときだけである．\nまとめると，グルコース 2 分子あたり\n\\[ 2\\ \\text{グルコース} + 2\\,\\mathrm{P_i} \\to 2\\ \\text{エタノール} + 2\\,\\mathrm{CO_2} + \\mathrm{HBP} + 2\\,\\mathrm{H_2O} \\]\nとなる（$\\mathrm{P_i}$ を $\\mathrm{H_3PO_4}$，HBP を $\\mathrm{C_6H_{14}O_{12}P_2}$ とすると，両辺とも C 12，H 30，O 20，P 2 で一致する）．よって $\\mathrm{CO_2}:\\mathrm{P_i}:\\mathrm{HBP}=2:2:1$ で，実験 2 の 4.0 : 4.0 : 2.0 と一致する．$\\mathrm{P_i}$ のリン酸は「反応 3 で取りこまれる → ATP → 反応 1 で HBP へ」と移って HBP に閉じこめられる．\n\n\\textbf{(3)} 比 $2:2:1$ から，$\\mathrm{P_i}$ $2.5\\ \\mathrm{mmol}$ で $\\mathrm{CO_2}$ \\textbf{2.5 mmol}，HBP \\textbf{1.25 mmol}．グルコースは発酵した分（$\\mathrm{CO_2}$ の半分の 1.25）と HBP になった分（1.25）の合計で \\textbf{2.5 mmol}．\n\n\\textbf{(4)} 仮説 X が正しければ，HBP が $2.0\\ \\mathrm{mmol}$ たまった液では，$\\mathrm{P_i}$ を加えても発生量は小さくなるはずである．実験 3 では最初と同じ $4.0\\ \\mathrm{mmol}$ の $\\mathrm{CO_2}$ が発生し，比 $2:2:1$ も保たれたので，\\textbf{仮説 Y} が支持される（なお，精製した HBP を新しい抽出液に加えて $\\mathrm{P_i}$ 添加後の発生量が変わらないことを確かめれば，仮説 X をより直接に否定できる）．\n\n\\textbf{(5)} 酵素 E が増えた ATP をすべて ADP と $\\mathrm{P_i}$ にもどすと，余った ATP が別のグルコースを HBP にすることがなくなり，グルコースはすべて発酵に回る．グルコース 1 分子から $\\mathrm{CO_2}$ 2 分子なので，$\\mathrm{CO_2}$ 1 mmol あたりグルコース \\textbf{0.5 mmol}（実験 2 の 1 mmol の半分）．$\\mathrm{P_i}$ は反応 3 で取りこまれても酵素 E で ATP からもどるので，少量の $\\mathrm{P_i}$ でも発酵が続く．これは生きた細胞で ATP が消費されて ADP・$\\mathrm{P_i}$ が再生されることの代わりであり，発酵（ATP の生産）の速さは ATP の消費によって支えられていることを示す．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ATP を消費する活動のない無細胞抽出液では，発酵で増えた ATP が別のグルコースのリン酸化に使われるしかなく，無機リン酸が糖のビスリン酸に閉じこめられて発酵が止まる．ATP とリン酸の収支から CO₂・消費リン酸・蓄積する糖リン酸の比 2:2:1 を導き，リン酸の再添加と ATP 分解酵素の添加の結果から「リン酸の枯渇」と「生成物による阻害」の仮説を区別する．"
+ },
+ "concepts": [
+  "respiration",
+  "enzyme",
+  "atp"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "アルコール発酵",
+  "解糖系",
+  "ATP の収支",
+  "無機リン酸",
+  "無細胞抽出液",
+  "仮説の検証"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

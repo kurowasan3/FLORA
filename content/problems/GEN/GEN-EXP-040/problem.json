@@ -1,0 +1,108 @@
+{
+ "id": "GEN-EXP-040",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "遺伝暗号の縮退と同じペプチドを指定する mRNA の数",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc",
+  "qa"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある短いペプチドをコードする DNA の一部について，鋳型鎖の塩基の一部と，翻訳のときにはたらく tRNA のアンチコドンの一部がわかっている（? は不明の塩基）．鋳型鎖は左から $3' \\to 5'$ の向きに書き，mRNA は左から $5' \\to 3'$ の向きに 3 塩基ずつ（コドン 1〜5）読むものとする．アンチコドンは対応するコドンと向かい合う順（左から $3' \\to 5'$）に書いてある．\n\\[\n\\begin{array}{c|ccccc}\n & \\text{コドン 1} & \\text{コドン 2} & \\text{コドン 3} & \\text{コドン 4} & \\text{コドン 5} \\\\ \\hline\n\\text{鋳型鎖}\\ (3'\\to5') & \\mathrm{TAC} & \\mathrm{GG?} & \\mathrm{ACC} & \\mathrm{??C} & \\mathrm{GAA} \\\\\n\\text{アンチコドン}\\ (3'\\to5') & & \\mathrm{GGU} & & \\mathrm{UUC} &\n\\end{array}\n\\]\n必要なコドンとアミノ酸の対応は次のとおりである．\n\\[\n\\begin{array}{ll}\n\\text{メチオニン（Met）} & \\mathrm{AUG} \\\\\n\\text{プロリン（Pro）} & \\mathrm{CCU,\\ CCC,\\ CCA,\\ CCG} \\\\\n\\text{トリプトファン（Trp）} & \\mathrm{UGG} \\\\\n\\text{リシン（Lys）} & \\mathrm{AAA,\\ AAG} \\\\\n\\text{アスパラギン（Asn）} & \\mathrm{AAU,\\ AAC} \\\\\n\\text{ロイシン（Leu）} & \\mathrm{UUA,\\ UUG,\\ CUU,\\ CUC,\\ CUA,\\ CUG}\n\\end{array}\n\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この部分の mRNA の塩基配列を $5' \\to 3'$ の向きに書け．"
+     },
+     {
+      "id": "2",
+      "tex": "この部分から翻訳されるアミノ酸配列を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "(2) と同じアミノ酸配列を指定する mRNA の塩基配列は，(1) の配列を含めて全部で何通りあるか．"
+     },
+     {
+      "id": "4",
+      "tex": "このペプチドのアミノ酸配列だけがわかっていて，遺伝子を探すために，対応する mRNA のどれかと必ず相補的に結合する短い DNA（プローブ）を，考えられるすべての配列の混合物として用意したい．連続した 3 アミノ酸分（9 塩基）のプローブをつくるとき，混合物の種類が最も少なくなるのはどの 3 アミノ酸の部分か．また，そのときの種類数を答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "5'-AUG CCA UGG AAG CUU-3'"
+   },
+   {
+    "id": "2",
+    "tex": "Met－Pro－Trp－Lys－Leu"
+   },
+   {
+    "id": "3",
+    "tex": "48 通り"
+   },
+   {
+    "id": "4",
+    "tex": "Met－Pro－Trp（コドン 1〜3）の部分で，4 通り"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} mRNA は鋳型鎖と相補的（T の相手は A，A の相手は U）なので，コドン 1 は TAC → \\textbf{AUG}，コドン 3 は ACC → \\textbf{UGG}，コドン 5 は GAA → \\textbf{CUU}．\nコドン 2 と 4 は鋳型鎖に不明な塩基があるので，アンチコドンから決める．アンチコドンはコドンと相補的なので，GGU → \\textbf{CCA}，UUC → \\textbf{AAG}（鋳型鎖の GG? と ??C とも矛盾しない：GGT，TTC）．\nよって 5'-AUG CCA UGG AAG CUU-3'．\\\\\n\\textbf{(2)} AUG = Met，CCA = Pro，UGG = Trp，AAG = Lys，CUU = Leu で，\\textbf{Met－Pro－Trp－Lys－Leu}．\\\\\n\\textbf{(3)} 各アミノ酸を指定するコドンの数は Met 1，Pro 4，Trp 1，Lys 2，Leu 6．どの位置のコドンも独立に選べるので $1\\times4\\times1\\times2\\times6 = \\boldsymbol{48}$ 通り．\\\\\n\\textbf{(4)} 連続 3 アミノ酸の組ごとのコドンの組合せ数は，Met－Pro－Trp：$1\\times4\\times1 = 4$，Pro－Trp－Lys：$4\\times1\\times2 = 8$，Trp－Lys－Leu：$1\\times2\\times6 = 12$．最も少ないのは \\textbf{Met－Pro－Trp の 4 通り}．コドンが 1 種類しかないアミノ酸（Met・Trp）を多く含む部分を選ぶとよい．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "鋳型鎖・アンチコドンとの相補性から mRNA を決め，アミノ酸ごとのコドンの数の積で同じアミノ酸配列を指定する mRNA の数を求める．コドンが 1 種類のアミノ酸が多い部分ほど，アミノ酸配列から推定する塩基配列の候補が少ない．"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "遺伝暗号",
+  "コドン",
+  "アンチコドン",
+  "縮退",
+  "プローブ"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

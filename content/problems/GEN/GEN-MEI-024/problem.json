@@ -1,0 +1,98 @@
+{
+ "id": "GEN-MEI-024",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "同義遺伝子（15:1）と自家受粉で分離しない個体",
+ "course": "生物",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "あるコムギの品種群では，種子の色は 2 組の対立遺伝子 $R_1(r_1)$ と $R_2(r_2)$ で決まり，$R_1$ と $R_2$ の少なくとも一方があれば赤色，$r_1r_1r_2r_2$ のときだけ白色になる．2 組の遺伝子は別々の染色体上にある．赤色の純系（$R_1R_1R_2R_2$）と白色の純系を交配して得た $\\mathrm{F_1}$ を自家受粉させ，$\\mathrm{F_2}$ を得た．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$\\mathrm{F_2}$ の赤色：白色の比を答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "$\\mathrm{F_1}$ を白色の個体と交配したとき，子の赤色：白色の比を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "$\\mathrm{F_2}$ の赤色の個体をそれぞれ自家受粉させたとき，子がすべて赤色になる個体は，赤色の個体のうち何分の何か．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$15:1$"
+   },
+   {
+    "id": "2",
+    "tex": "$3:1$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\dfrac{7}{15}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) 白色は $r_1r_1r_2r_2$ だけで $\\dfrac14\\times\\dfrac14=\\dfrac{1}{16}$．よって赤：白 $=\\boldsymbol{15:1}$．\n\n(2) $R_1r_1R_2r_2\\times r_1r_1r_2r_2$ の子は $\\dfrac14$ が $r_1r_1r_2r_2$（白）．赤：白 $=\\boldsymbol{3:1}$．\n\n(3) 自家受粉で白が出ないのは，少なくとも一方の遺伝子座が顕性ホモ（$R_1R_1$ または $R_2R_2$）のとき．$\\mathrm{F_2}$ 16 のうち $R_1R_1$ が 4，$R_2R_2$ が 4，両方が 1 なので $4+4-1=7$．赤色 15 のうち \\textbf{7} で，$\\boldsymbol{\\dfrac{7}{15}}$．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同じはたらきの顕性遺伝子が 2 組ある（同義遺伝子）と F₂ は 15:1 になり，検定交雑では 3:1 になる．自家受粉で分離しない個体は，少なくとも一方の遺伝子座が顕性ホモのものである．"
+ },
+ "concepts": [
+  "mendel"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "同義遺伝子",
+  "遺伝子の相互作用",
+  "15:1",
+  "自家受粉",
+  "検定交雑"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

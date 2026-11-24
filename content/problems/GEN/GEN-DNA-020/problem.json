@@ -1,0 +1,107 @@
+{
+ "id": "GEN-DNA-020",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-01",
+ "topic": "ゲノムの DNA の長さと細胞内への収納",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "qa"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "DNA の二重らせんでは，となり合う塩基対の間隔は $0.34\\,\\mathrm{nm}$ である。$1\\,\\mathrm{nm}=10^{-9}\\,\\mathrm{m}$ とする。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "大腸菌のゲノムは約 $4.6\\times10^{6}$ 塩基対からなる 1 本の環状 DNA である。この DNA を 1 本に伸ばしたときの長さは何 mm か。有効数字 2 桁で答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "大腸菌の細胞の長さを $2\\,\\mu\\mathrm{m}$ とすると，(1) の DNA の長さは細胞の長さの約何倍か。有効数字 2 桁で答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "ヒトの体細胞の核には，合計約 $6.0\\times10^{9}$ 塩基対の DNA が 46 本の染色体に分かれて含まれている。46 本の DNA をすべてつなげた長さは何 m か。また，染色体 1 本あたりの DNA の平均の長さは何 cm か。それぞれ有効数字 2 桁で答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "真核細胞で，長い DNA が直径数 $\\mu\\mathrm{m}$ の核に収まっているのは，DNA がどのような構造をとっているからか。タンパク質の名前を含めて答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$1.6\\,\\mathrm{mm}$"
+   },
+   {
+    "id": "2",
+    "tex": "約 $7.8\\times10^{2}$ 倍"
+   },
+   {
+    "id": "3",
+    "tex": "$2.0\\,\\mathrm{m}$，$4.4\\,\\mathrm{cm}$"
+   },
+   {
+    "id": "4",
+    "tex": "DNA がヒストンに巻きついてヌクレオソームをつくり，それがさらに折りたたまれてクロマチン（繊維）となり，凝縮しているから。"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $4.6\\times10^{6}\\times0.34\\,\\mathrm{nm}=1.564\\times10^{6}\\,\\mathrm{nm}=1.564\\times10^{-3}\\,\\mathrm{m}$ より \\textbf{約 $1.6\\,\\mathrm{mm}$}。\n\n\\textbf{(2)} $\\dfrac{1.564\\times10^{-3}\\,\\mathrm{m}}{2\\times10^{-6}\\,\\mathrm{m}}=782$ より \\textbf{約 $7.8\\times10^{2}$ 倍}。細菌の DNA も折りたたまれて細胞内に収まっている。\n\n\\textbf{(3)} $6.0\\times10^{9}\\times0.34\\times10^{-9}\\,\\mathrm{m}=2.04\\,\\mathrm{m}$ より \\textbf{約 $2.0\\,\\mathrm{m}$}。1 本あたり $2.04\\div46=0.0443\\,\\mathrm{m}$ より \\textbf{約 $4.4\\,\\mathrm{cm}$}。\n\n\\textbf{(4)} DNA は\\textbf{ヒストン}に巻きついて\\textbf{ヌクレオソーム}をつくり，それが規則的に折りたたまれた\\textbf{クロマチン繊維}となって核に収まっている。分裂期にはさらに凝縮して太い染色体になる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "塩基対数×0.34 nm で DNA の長さを求め，細胞・核の大きさと比べて，DNA が折りたたまれて収納されていることを量的に理解する。"
+ },
+ "concepts": [
+  "dna-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ゲノム",
+  "DNAの長さ",
+  "ヌクレオソーム",
+  "ヒストン",
+  "塩基対"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

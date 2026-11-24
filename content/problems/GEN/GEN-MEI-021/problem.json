@@ -1,0 +1,106 @@
+{
+ "id": "GEN-MEI-021",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "補足遺伝子（9:7）と白花の遺伝子型",
+ "course": "生物",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある植物の花の色は，2 組の対立遺伝子 $C(c)$ と $P(p)$ で決まり，$C$ と $P$ がともにあるときだけ紫色になり，それ以外は白色になる．$C(c)$ と $P(p)$ は別々の染色体上にある．白花の純系 X（$CCpp$）と白花の純系 Y（$ccPP$）を交配すると，$\\mathrm{F_1}$ はすべて紫花になった．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$\\mathrm{F_1}$ を自家受粉して得た $\\mathrm{F_2}$ の紫花：白花の比を答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "$\\mathrm{F_1}$ を純系 X と交配したとき，生じる子の紫花：白花の比を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "$\\mathrm{F_2}$ の白花の個体をそれぞれ自家受粉させたとき，子に紫花が現れる個体は白花の個体のうち何分の何か．"
+     },
+     {
+      "id": "4",
+      "tex": "$\\mathrm{F_2}$ のある紫花の個体を自家受粉させると，子の紫花：白花が $3:1$ になった．この個体の遺伝子型として考えられるものをすべて答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$9:7$"
+   },
+   {
+    "id": "2",
+    "tex": "$1:1$"
+   },
+   {
+    "id": "3",
+    "tex": "0（白花の個体を自家受粉させても紫花は現れない）"
+   },
+   {
+    "id": "4",
+    "tex": "$CCPp$，$CcPP$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "$\\mathrm{F_1}$ は $CcPp$．紫は $C\\_P\\_$，白は $C\\_pp$・$ccP\\_$・$ccpp$．\n\n(1) $\\mathrm{F_2}$ で $C\\_P\\_$ は $\\dfrac34\\times\\dfrac34=\\dfrac{9}{16}$．よって紫：白 $=\\boldsymbol{9:7}$．\n\n(2) $CcPp\\times CCpp$：$C$ は必ず受け取り，$P$ を受け取る確率は $\\dfrac12$．紫：白 $=\\boldsymbol{1:1}$．\n\n(3) 白花は $cc$ か $pp$ の少なくとも一方をもつ．自家受粉ではその潜性ホモがそのまま子に伝わるので，子はすべて白花．よって \\textbf{0}．\n\n(4) 子の紫が $\\dfrac34$ になるには，一方の遺伝子座がヘテロ（$\\dfrac34$）で，もう一方が顕性ホモ（1）であればよい．$\\boldsymbol{CCPp}$ または $\\boldsymbol{CcPP}$．（$CcPp$ なら $9:7$，$CCPP$ ならすべて紫．）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "2 つの顕性遺伝子がそろったときだけ形質が現れる補足遺伝子では F₂ が 9:7 になり，潜性ホモを 1 つでももつ白花は自家受粉しても紫を生じない．子の分離比から親の遺伝子型を逆に推定できる．"
+ },
+ "concepts": [
+  "mendel"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "補足遺伝子",
+  "遺伝子の相互作用",
+  "9:7",
+  "自家受粉",
+  "遺伝子型の推定"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

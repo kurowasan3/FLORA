@@ -1,0 +1,107 @@
+{
+ "id": "EVO-MEC-013",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-02",
+ "topic": "優劣のある 3 つの対立遺伝子の頻度（ABO 式血液型）",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ABO 式血液型は，3 つの対立遺伝子 $A$，$B$，$O$ によって決まる．$A$ と $B$ は $O$ に対して優性で，$A$ と $B$ の間には優劣がない．ある集団の 1000 人の血液型を調べたところ，A 型 450 人，B 型 130 人，AB 型 60 人，O 型 360 人であった．この集団ではハーディ・ワインベルグの法則が成り立っているものとし，$A$，$B$，$O$ の遺伝子頻度をそれぞれ $p$，$q$，$r$（$p+q+r=1$）とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$r$ の値を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "B 型と O 型の人の割合の和が $(q+r)^2$ と表せることを用いて，$q$ の値を求めよ．また，$p$ の値を求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "A 型の人 450 人のうち，遺伝子型が $AO$ の人は何人と推定されるか．"
+     },
+     {
+      "id": "4",
+      "tex": "A 型の人の遺伝子型の割合を調べずに，表現型の人数だけから $AA$ と $AO$ の人数を推定できるのは，ハーディ・ワインベルグの法則のどのような性質を使っているからか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$r=0.6$"
+   },
+   {
+    "id": "2",
+    "tex": "$q=0.1$，$p=0.3$"
+   },
+   {
+    "id": "3",
+    "tex": "360 人"
+   },
+   {
+    "id": "4",
+    "tex": "遺伝子型の頻度が遺伝子頻度の積（$AA$ は $p^2$，$AO$ は $2pr$）で表されるという性質．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{遺伝子型と表現型}　ハーディ・ワインベルグの法則が成り立つとき，$(pA+qB+rO)^2$ を展開して\n\\[ \\text{A 型}=p^2+2pr,\\quad \\text{B 型}=q^2+2qr,\\quad \\text{AB 型}=2pq,\\quad \\text{O 型}=r^2 \\]\n\n\\textbf{(1)}　O 型の割合は $r^2 = \\dfrac{360}{1000} = 0.36$ なので，$\\boldsymbol{r=0.6}$．\n\n\\textbf{(2)}　B 型＋O 型 $= q^2+2qr+r^2 = (q+r)^2 = \\dfrac{130+360}{1000} = 0.49$ より $q+r=0.7$．よって $\\boldsymbol{q=0.1}$，$\\boldsymbol{p=1-0.7=0.3}$．\n\n\\textbf{確かめ}　A 型 $=0.09+0.36=0.45$（450 人），AB 型 $=2\\times0.3\\times0.1=0.06$（60 人）で，データと一致する．\n\n\\textbf{(3)}　$AO$ の割合は $2pr = 2\\times0.3\\times0.6 = 0.36$ なので，$1000\\times0.36 = $ \\textbf{360 人}（$AA$ は $p^2 \\times 1000 = 90$ 人）．A 型の 8 割が $AO$ である．\n\n\\textbf{(4)}　$AA$ と $AO$ は表現型では区別できないが，ハーディ・ワインベルグの法則が成り立てば，遺伝子型の頻度は\\textbf{遺伝子頻度の積}（$p^2$，$2pr$）で決まる．O 型の割合という「見える情報」から $r$ を求めれば，見えない遺伝子型の割合も計算できる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "優劣のある 3 対立遺伝子では，潜性ホモ（O 型）の割合から r を，B 型＋O 型 = (q+r)² から q を求め，ハーディ・ワインベルグの関係を使って表現型では区別できない遺伝子型の人数を推定する．"
+ },
+ "concepts": [
+  "evolution-mechanism",
+  "body-fluid"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ハーディ・ワインベルグの法則",
+  "遺伝子頻度",
+  "複対立遺伝子",
+  "ABO式血液型",
+  "計算"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

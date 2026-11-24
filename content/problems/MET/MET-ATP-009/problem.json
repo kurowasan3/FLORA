@@ -1,0 +1,99 @@
+{
+ "id": "MET-ATP-009",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-01",
+ "topic": "ATPの構造とヌクレオチド",
+ "course": "生物基礎",
+ "level": 0,
+ "minutes": 5,
+ "format": [
+  "label",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は ATP の構造を模式的に示したものである．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図のア〜ウの物質名を答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "ATP 1 分子の中にある高エネルギーリン酸結合の数と，ADP 1 分子の中にある高エネルギーリン酸結合の数をそれぞれ答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "ATP から末端の 2 個のリン酸がはずれた物質は，ある核酸を構成するヌクレオチドの 1 つと同じものである．その核酸は DNA と RNA のどちらか．理由とともに答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ア アデニン　イ リボース　ウ リン酸"
+   },
+   {
+    "id": "2",
+    "tex": "ATP 2 個，ADP 1 個"
+   },
+   {
+    "id": "3",
+    "tex": "RNA．糖がリボースで，塩基・糖・リン酸 1 個からなるので，RNA のヌクレオチドと同じだから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} ATP（アデノシン三リン酸）は，塩基の\\textbf{アデニン}，糖の\\textbf{リボース}，3 個の\\textbf{リン酸}からなる．アデニンとリボースが結合したものをアデノシンという．\n\n\\textbf{(2)} リン酸どうしの結合が高エネルギーリン酸結合で，ATP には \\textbf{2 個}，ADP（リン酸 2 個）には \\textbf{1 個}ある．生体では主に末端のリン酸がはずれる ATP → ADP の反応でエネルギーが取り出される．\n\n\\textbf{(3)} 末端の 2 個のリン酸がはずれると，アデニン＋リボース＋リン酸 1 個（AMP，アデノシン一リン酸）になる．これは塩基・糖・リン酸が 1 個ずつのヌクレオチドで，糖がリボースなので \\textbf{RNA} のヌクレオチドである．DNA のヌクレオチドの糖はデオキシリボースである．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ATP はアデニン・リボース・リン酸3個からなり、リン酸2個を失ったもの（AMP）は RNA のヌクレオチドと同じ。高エネルギーリン酸結合の数（ATP 2・ADP 1）。"
+ },
+ "concepts": [
+  "atp"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ATP",
+  "ADP",
+  "高エネルギーリン酸結合",
+  "ヌクレオチド",
+  "RNA"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

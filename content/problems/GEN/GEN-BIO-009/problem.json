@@ -1,0 +1,100 @@
+{
+ "id": "GEN-BIO-009",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-05",
+ "topic": "制限酵素の認識配列の出現頻度と塩基組成",
+ "course": "生物",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "制限酵素 EcoRI は 6 塩基の配列 GAATTC を，制限酵素 HaeIII は 4 塩基の配列 GGCC を認識して DNA を切断する。これらの認識配列は，相補鎖を 5′ 側から読んでも同じ配列になるので，片方の鎖について数えればよい。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "4 種類の塩基が偏りなく同じ割合で並んでいる DNA では，GAATTC という配列は平均して何塩基対に 1 回現れるか。"
+     },
+     {
+      "id": "2",
+      "tex": "全長 $1.2\\times 10^{7}$ 塩基対で，4 種類の塩基が偏りなく同じ割合で並んでいるゲノムがある。このゲノムに含まれる EcoRI の認識配列と HaeIII の認識配列の数の期待値を，それぞれ有効数字 2 桁で答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "ある細菌のゲノム（全長 $1.0\\times 10^{6}$ 塩基対）は A と T に富み，塩基の割合が A：35\\,\\%，T：35\\,\\%，G：15\\,\\%，C：15\\,\\% で，配列に偏りはない（各位置の塩基はこの割合で独立に決まる）とする。このゲノムに含まれる GGCC の数と，AATT の数の期待値を，それぞれ有効数字 2 桁で答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "4096 塩基対に 1 回"
+   },
+   {
+    "id": "2",
+    "tex": "EcoRI：$2.9\\times 10^{3}$ 個，HaeIII：$4.7\\times 10^{4}$ 個"
+   },
+   {
+    "id": "3",
+    "tex": "GGCC：$5.1\\times 10^{2}$ 個，AATT：$1.5\\times 10^{4}$ 個"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　ある位置から 6 塩基が GAATTC になる確率は $\\left(\\dfrac{1}{4}\\right)^{6}=\\dfrac{1}{4096}$。よって平均 \\textbf{4096 塩基対に 1 回}。\n\\textbf{(2)}　EcoRI：$1.2\\times10^{7}\\times\\dfrac{1}{4096}\\fallingdotseq 2930$ → $\\boldsymbol{2.9\\times10^{3}}$ 個。\nHaeIII：確率は $\\left(\\dfrac14\\right)^4=\\dfrac{1}{256}$ なので $1.2\\times10^{7}\\div256\\fallingdotseq 46900$ → $\\boldsymbol{4.7\\times10^{4}}$ 個。認識配列が 2 塩基短いと出現頻度は $4^2=16$ 倍になり，断片はずっと短くなる。\n\\textbf{(3)}　GGCC になる確率は $0.15\\times0.15\\times0.15\\times0.15=5.06\\times10^{-4}$ なので，$1.0\\times10^{6}\\times5.06\\times10^{-4}\\fallingdotseq 506$ → $\\boldsymbol{5.1\\times10^{2}}$ 個。\nAATT は $0.35^{4}=1.50\\times10^{-2}$ なので，$1.0\\times10^{6}\\times1.50\\times10^{-2}\\fallingdotseq 15000$ → $\\boldsymbol{1.5\\times10^{4}}$ 個。\n塩基が均等なら同じ 4 塩基配列はどちらも $1.0\\times10^6\\div256\\fallingdotseq3.9\\times10^{3}$ 個のはずだが，AT に富むゲノムでは GC からなる認識配列はまれになり，AT からなる認識配列は多くなる。制限酵素を選ぶときには，ゲノムの塩基組成も考える必要がある。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "長さnの認識配列が偏りのないDNAに現れる確率は(1/4)^nなので，認識配列が短いほど切断部位が多くなる。塩基組成が偏ったゲノムでは各塩基の割合の積で確率が変わり，同じ長さの認識配列でも出現数が大きく異なる。"
+ },
+ "concepts": [
+  "biotech",
+  "enzyme",
+  "dna-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "制限酵素",
+  "認識配列",
+  "確率",
+  "塩基組成",
+  "ゲノム"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

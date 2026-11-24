@@ -1,0 +1,106 @@
+{
+ "id": "GEN-MEI-022",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "条件遺伝子（9:3:4）とイヌの毛色",
+ "course": "生物",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ラブラドール・レトリバーの毛色は 2 組の対立遺伝子で決まる．$B$（黒）は $b$（茶）に対して顕性である．また，$E$ があると $B(b)$ による色素が毛に沈着するが，$ee$ では $B(b)$ の遺伝子型にかかわらず黄色になる．$B(b)$ と $E(e)$ は別々の染色体上にある．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "黒の純系（$BBEE$）と黄色の個体（$bbee$）を交配して得た $\\mathrm{F_1}$ どうしを交配した．$\\mathrm{F_2}$ の黒：茶：黄の比を答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "ある黄色の個体を茶色の純系（$bbEE$）と交配すると，子は黒：茶 $=1:1$ になり，黄色は生まれなかった．この黄色の個体の遺伝子型を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "黄色どうしを交配すると，子の毛色はどうなるか．理由とともに答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "$\\mathrm{F_2}$ の黄色の個体のうち，$\\mathrm{F_1}$ と同じ茶色の遺伝子 $b$ をホモ接合でもつもの（$bbee$）の割合を答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "黒：茶：黄 $=9:3:4$"
+   },
+   {
+    "id": "2",
+    "tex": "$Bbee$"
+   },
+   {
+    "id": "3",
+    "tex": "すべて黄色になる．黄色の個体はどれも $ee$ なので，子もすべて $ee$ となり，$B(b)$ にかかわらず黄色になるから．"
+   },
+   {
+    "id": "4",
+    "tex": "$\\dfrac14$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "黒は $B\\_E\\_$，茶は $bbE\\_$，黄は $\\_\\_ee$．\n\n(1) $\\mathrm{F_1}$ は $BbEe$．$\\mathrm{F_2}$ で黒 $=\\dfrac34\\times\\dfrac34=\\dfrac{9}{16}$，茶 $=\\dfrac14\\times\\dfrac34=\\dfrac{3}{16}$，黄 $=\\dfrac14$（$ee$）$=\\dfrac{4}{16}$．よって $\\boldsymbol{9:3:4}$．\n\n(2) 相手は $bbEE$ なので子はすべて $Ee$ をもち，黄色は生まれない．黒：茶 $=1:1$ なので，黄色の個体は $B(b)$ について $Bb$．黄色なので $ee$．よって $\\boldsymbol{Bbee}$．黄色の個体の中にも，表には現れない $B$ が隠れている．\n\n(3) 黄色はすべて $ee$．子も $ee$ になるので\\textbf{すべて黄色}．\n\n(4) $\\mathrm{F_2}$ の黄色（$ee$）の $B(b)$ は $BB:Bb:bb=1:2:1$ なので，$bbee$ は $\\boldsymbol{\\dfrac14}$．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "一方の遺伝子の潜性ホモが他方の遺伝子の発現を隠す（条件遺伝子）と F₂ は 9:3:4 になる．隠された遺伝子型は，隠す遺伝子が顕性ホモの相手との交配で明らかにできる．"
+ },
+ "concepts": [
+  "mendel"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "条件遺伝子",
+  "遺伝子の相互作用",
+  "9:3:4",
+  "毛色",
+  "検定交雑"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

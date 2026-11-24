@@ -1,0 +1,108 @@
+{
+ "id": "GEN-EXP-016",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "塩基の挿入・欠失と読み枠のずれ",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある遺伝子の mRNA の一部は，開始コドンから次のような塩基配列になっている．\n\\[ \\mathrm{5'\\text{-}AUGCCUGAAAAGUUCGGACAUUAA\\text{-}3'} \\]\nこの部分は Met-Pro-Glu-Lys-Phe-Gly-His を指定している．必要なコドンとアミノ酸の対応は次のとおりである．\nAUG：Met，CCU：Pro，GAA：Glu，AAG：Lys，AAA：Lys，UUC：Phe，GGA：Gly，CAU：His，GUU：Val，CGG：Arg，CGA：Arg，ACA：Thr，UUA：Leu，UAA：終止\nこの遺伝子の DNA に次の突然変異 X〜Z が生じた（mRNA の塩基で示し，塩基の位置は開始コドンの A を 1 番目として数える）．\nX：6 番目と 7 番目の塩基の間に G が 1 つ入った（挿入）．\nY：10〜12 番目の 3 つの塩基（AAG）が失われた（欠失）．\nZ：X の挿入に加えて，もとの配列の 16 番目の塩基（G）が失われた．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "突然変異 X の mRNA から合成されるペプチドの，はじめの 7 個のアミノ酸を答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "突然変異 Y と Z の mRNA から合成されるペプチドを，それぞれ終止コドンの前まで答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "Z では，X と比べてもとのペプチドとのちがいが小さくなる．その理由を述べよ．"
+     },
+     {
+      "id": "4",
+      "tex": "1 塩基の挿入や欠失は，1 塩基の置換に比べてタンパク質のはたらきに大きな影響を与えることが多い．その理由を述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "Met-Pro-Gly-Lys-Val-Arg-Thr"
+   },
+   {
+    "id": "2",
+    "tex": "Y：Met-Pro-Glu-Phe-Gly-His　Z：Met-Pro-Gly-Lys-Val-Arg-His"
+   },
+   {
+    "id": "3",
+    "tex": "挿入で 1 塩基ずれた読み枠が，後ろの 1 塩基の欠失でもとにもどるので，挿入から欠失までの間のアミノ酸だけが変わり，それより後ろはもとと同じアミノ酸が指定されるから．"
+   },
+   {
+    "id": "4",
+    "tex": "読み枠がずれて，それより後ろのコドンがすべて変わり，多くのアミノ酸が変化したり，途中に終止コドンが生じたりするから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{もとの配列を 3 つずつ区切る}　AUG｜CCU｜GAA｜AAG｜UUC｜GGA｜CAU｜UAA\n\n\\textbf{(1)}　X：AUG｜CCU｜\\textbf{G}GA｜AAA｜GUU｜CGG｜ACA｜UUA｜… と読み枠が 1 つずれる．\n\\textbf{Met-Pro-Gly-Lys-Val-Arg-Thr}（以下も変わり，もとの終止コドン UAA は読まれない）．\n\n\\textbf{(2)}　Y：AUG｜CCU｜GAA｜UUC｜GGA｜CAU｜UAA → \\textbf{Met-Pro-Glu-Phe-Gly-His}．3 塩基（1 コドン）の欠失なので Lys が 1 つ抜けるだけで，読み枠はずれない．\n\nZ：AUG｜CCU｜GGA｜AAA｜GUU｜CGA｜CAU｜UAA → \\textbf{Met-Pro-Gly-Lys-Val-Arg-His}．\n\n\\textbf{(3)}　挿入（+1）と欠失（$-1$）が近くで起こると，ずれた読み枠が欠失の位置でもとにもどる．変わるのは間の 4 個のアミノ酸だけで，His 以降はもとのとおりになる．\n\n\\textbf{(4)}　置換は 1 つのコドンだけを変える（同義置換ならアミノ酸も変わらない）が，3 の倍数でない挿入・欠失は\\textbf{読み枠をずらし}，その後ろのすべてのコドンを変える（フレームシフト）．そのためアミノ酸配列が大きく変わったり，途中に終止コドンが現れて短いタンパク質になったりしやすい．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "3 の倍数でない塩基の挿入・欠失は読み枠をずらして後ろのすべてのアミノ酸を変えるが，3 塩基の欠失は 1 アミノ酸を除くだけで，近くの挿入と欠失の組合せは間だけを変えて読み枠をもとにもどす．"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "突然変異",
+  "フレームシフト",
+  "読み枠",
+  "コドン",
+  "翻訳"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

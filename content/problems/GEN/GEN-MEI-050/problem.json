@@ -1,0 +1,107 @@
+{
+ "id": "GEN-MEI-050",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "きょうだいが発症した人の保因確率と子の発症確率（ハーディ・ワインベルグ）",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ヒトのある形質 T は常染色体上の潜性（劣性）遺伝子 $a$ によって現れ，ある集団では形質 T を示す人の割合が $1/400$ である．この集団ではハーディ・ワインベルグの法則が成り立っているものとする．K さんの両親はともに形質 T を示さないが，K さんの妹は形質 T を示す．K さん自身は形質 T を示さない．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この集団での遺伝子 $a$ の頻度を分数で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "K さんがヘテロ接合体（$Aa$）である確率を分数で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "この集団に属し，形質 T を示さない人 M さんがヘテロ接合体である確率を分数で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "K さんと M さんの間に生まれる子が形質 T を示す確率を分数で答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\dfrac{1}{20}$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\dfrac{2}{3}$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\dfrac{2}{21}$"
+   },
+   {
+    "id": "4",
+    "tex": "$\\dfrac{1}{63}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $aa$ の頻度 $q^2=1/400$ より $q=\\boldsymbol{1/20}$（$A$ の頻度 $p=19/20$）．\n\n\\textbf{(2)} 妹が $aa$ なので，形質を示さない両親はともに $Aa$ と決まる．$Aa\\times Aa$ の子は $AA:Aa:aa=1:2:1$ であるが，K さんは形質 T を示さないことがわかっているので $aa$ を除き，\n\\[ P(Aa)=\\frac{2}{1+2}=\\boldsymbol{\\frac{2}{3}}. \\]\n\n\\textbf{(3)} 集団での頻度は $AA:Aa:aa=p^2:2pq:q^2$．M さんは形質を示さないので $aa$ を除いて\n\\[ P(Aa)=\\frac{2pq}{p^2+2pq}=\\frac{2q}{p+2q}=\\frac{2q}{1+q}=\\frac{2/20}{21/20}=\\boldsymbol{\\frac{2}{21}}. \\]\n（形質を示すかどうかを考えずに $2pq=19/200$ とすると誤り．）\n\n\\textbf{(4)} 子が $aa$ になるには，2 人ともヘテロ接合体で，それぞれが $a$ を渡す必要がある．\n\\[ \\frac{2}{3}\\times\\frac{2}{21}\\times\\frac{1}{4}=\\frac{4}{252}=\\boldsymbol{\\frac{1}{63}}. \\]\n集団全体での頻度 $1/400$ よりかなり高い．きょうだいに発症者がいると保因者である確率が上がるためである．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "きょうだいが潜性形質を示すと両親はともにヘテロ接合と決まり、形質を示さない本人がヘテロ接合である確率は条件付きで 2/3 になる。配偶者の保因確率も「形質を示さない」という条件で 2q/(1+q) と補正して子の発症確率を求める。"
+ },
+ "concepts": [
+  "mendel",
+  "evolution-mechanism"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ハーディ・ワインベルグの法則",
+  "条件付き確率",
+  "保因者",
+  "常染色体潜性遺伝",
+  "遺伝相談"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

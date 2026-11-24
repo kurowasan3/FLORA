@@ -1,0 +1,108 @@
+{
+ "id": "GEN-EXP-009",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "鋳型鎖からの翻訳と点突然変異の影響",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 12,
+ "format": [
+  "qa",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある遺伝子の一部で，DNA の鋳型鎖（転写のときに鋳型となる鎖）の塩基配列は，次のようになっている（左端から 1 番目，2 番目，… と数える）。\n\n鋳型鎖　3'-TACCGAACCTTTGGGATC-5'\n\n翻訳はこの部分から転写された mRNA の 5' 側の AUG から始まるものとする。必要なコドンの対応は次のとおりである。\nAUG：メチオニン，GCU・GCC：アラニン，UGG：トリプトファン，AAA：リシン，AGA：アルギニン，CCC：プロリン，UAC：チロシン，UAA・UAG・UGA：終止コドン"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この鋳型鎖から転写される mRNA の塩基配列を，5' 側から書け。"
+     },
+     {
+      "id": "2",
+      "tex": "(1) の mRNA から翻訳されるアミノ酸の配列を答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "トリプトファンを運ぶ tRNA のアンチコドンの塩基配列を，5' 側から書け。"
+     },
+     {
+      "id": "4",
+      "tex": "鋳型鎖に次の P〜S の置換が 1 つずつ起こった場合，翻訳されるポリペプチドはそれぞれどうなるか。下のア〜エから選べ。P 6 番目の A が G に，Q 9 番目の C が T に，R 11 番目の T が C に，S 18 番目の C が G に置換した。ア 変化しない　イ アミノ酸が 1 つ別のものに変わる　ウ 途中で終わり短くなる　エ 本来の終止位置で終わらず長くなる"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "5'-AUGGCUUGGAAACCCUAG-3'"
+   },
+   {
+    "id": "2",
+    "tex": "メチオニン－アラニン－トリプトファン－リシン－プロリン"
+   },
+   {
+    "id": "3",
+    "tex": "5'-CCA-3'"
+   },
+   {
+    "id": "4",
+    "tex": "P ア，Q ウ，R イ，S エ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) 鋳型鎖と相補的で逆向きの RNA ができる。3'-TAC CGA ACC TTT GGG ATC-5' → \\textbf{5'-AUG GCU UGG AAA CCC UAG-3'}。\n\n(2) AUG（Met）GCU（Ala）UGG（Trp）AAA（Lys）CCC（Pro）UAG（終止）→ \\textbf{Met－Ala－Trp－Lys－Pro}。\n\n(3) アンチコドンはコドン 5'-UGG-3' と逆向きに対合するので，3'-ACC-5'，すなわち \\textbf{5'-CCA-3'}。\n\n(4) 鋳型鎖の 3 塩基ずつの区切りと mRNA のコドンは同じ順に対応する。\nP：4〜6 番目 CGA → CGG，コドン GCU → GCC（Ala のまま）→ \\textbf{ア}（同義置換）。\nQ：7〜9 番目 ACC → ACT，コドン UGG → UGA（終止）→ Met－Ala で終わる → \\textbf{ウ}。\nR：10〜12 番目 TTT → TCT，コドン AAA → AGA（Lys → Arg）→ \\textbf{イ}。\nS：16〜18 番目 ATC → ATG，コドン UAG → UAC（Tyr）→ 終止コドンが失われ，下流の次の終止コドンまで翻訳が続く → \\textbf{エ}。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "鋳型鎖（3'→5'）から mRNA・アミノ酸配列・アンチコドンを向きに注意して導き、鋳型鎖の 1 塩基置換がコドンを変えて同義置換・ミスセンス・ナンセンス・終止コドンの消失のどれになるかを判定する。"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "転写",
+  "翻訳",
+  "アンチコドン",
+  "点突然変異",
+  "終止コドン"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "RES-NEU-049",
+ "schema": "flora.problem/1",
+ "field": "RES",
+ "unit": "RES-02",
+ "topic": "静止電位の K⁺ 平衡電位からのずれと Na⁺ の透過性",
+ "course": "生物",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある無脊椎動物の巨大神経繊維を用い，細胞内のイオン濃度（$\\mathrm{K^+}$ $140\\,\\mathrm{mmol/L}$，$\\mathrm{Na^+}$ $14\\,\\mathrm{mmol/L}$）は変えずに，細胞外液の $\\mathrm{K^+}$ 濃度 $[\\mathrm{K^+}]_o$ だけを変えて静止電位 $V$ を測った（細胞外の $\\mathrm{Na^+}$ は $140\\,\\mathrm{mmol/L}$ で一定とし，浸透圧はスクロースで合わせた）．\n\\[\\begin{array}{c|ccccccc} [\\mathrm{K^+}]_o\\ (\\mathrm{mmol/L}) & 2.5 & 5 & 10 & 20 & 50 & 100 & 140 \\\\ \\hline V\\ (\\mathrm{mV}) & -82 & -73 & -60 & -46 & -25 & -8 & 0 \\end{array}\\]\nこの温度では，膜が $\\mathrm{K^+}$ だけを通すときの静止電位（$\\mathrm{K^+}$ の平衡電位）は\n\\[ E_{\\mathrm{K}} = 58\\log_{10}\\dfrac{[\\mathrm{K^+}]_o}{[\\mathrm{K^+}]_i}\\ (\\mathrm{mV}) \\]\nで表される．膜が $\\mathrm{K^+}$ と $\\mathrm{Na^+}$ の両方をわずかずつ通す場合には，$\\mathrm{Na^+}$ の透過のしやすさが $\\mathrm{K^+}$ の $\\alpha$ 倍（$\\alpha=P_{\\mathrm{Na}}/P_{\\mathrm{K}}$）であるとして，静止電位は\n\\[ V = 58\\log_{10}\\dfrac{[\\mathrm{K^+}]_o+\\alpha[\\mathrm{Na^+}]_o}{[\\mathrm{K^+}]_i+\\alpha[\\mathrm{Na^+}]_i}\\ (\\mathrm{mV}) \\]\nで近似できるものとする（$\\mathrm{Cl^-}$ などの寄与は無視する）．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$[\\mathrm{K^+}]_o$ が $5\\,\\mathrm{mmol/L}$ と $100\\,\\mathrm{mmol/L}$ のときの $E_{\\mathrm{K}}$ を整数で求め，測定値 $V$ と比べよ．$[\\mathrm{K^+}]_o$ が高いところでは $V$ が $E_{\\mathrm{K}}$ にほぼ一致するのに，低いところでは $V$ が $E_{\\mathrm{K}}$ より正にずれる．その理由を，上の近似式の分子の 2 つの項の大きさに着目して説明せよ．"
+     },
+     {
+      "id": "2",
+      "tex": "$[\\mathrm{K^+}]_o=5\\,\\mathrm{mmol/L}$ のときの測定値 $V=-73\\,\\mathrm{mV}$ から $\\alpha$ を求め，有効数字 2 けたで答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "$[\\mathrm{K^+}]_o=5\\,\\mathrm{mmol/L}$ のまま，細胞外の $\\mathrm{Na^+}$ をすべて膜を通らない陽イオン（コリンなど）に置きかえると，静止電位はおよそ何 mV になるか．(2) の $\\alpha$ を用い，整数で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "静止状態で $V$ が $E_{\\mathrm{K}}$ より正であるということは，静止している細胞で $\\mathrm{K^+}$ と $\\mathrm{Na^+}$ がそれぞれどちら向きに流れ続けていることを意味するか．また，それでも細胞内外の濃度が長時間一定に保たれるために必要なしくみを答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$E_{\\mathrm{K}}$ は $-84\\,\\mathrm{mV}$（$5\\,\\mathrm{mmol/L}$），$-8\\,\\mathrm{mV}$（$100\\,\\mathrm{mmol/L}$）．$100\\,\\mathrm{mmol/L}$ では測定値とほぼ一致するが，$5\\,\\mathrm{mmol/L}$ では測定値が約 $11\\,\\mathrm{mV}$ 正である．分子の $\\alpha[\\mathrm{Na^+}]_o$（約 $2.8$）は $[\\mathrm{K^+}]_o$ が大きいと無視できるが，$[\\mathrm{K^+}]_o$ が小さいと同じ程度の大きさになり，わずかな $\\mathrm{Na^+}$ の流入が電位を正に引き上げるため．"
+   },
+   {
+    "id": "2",
+    "tex": "$\\alpha\\approx 0.020$"
+   },
+   {
+    "id": "3",
+    "tex": "約 $-84\\,\\mathrm{mV}$"
+   },
+   {
+    "id": "4",
+    "tex": "$\\mathrm{K^+}$ は細胞外へ流出し，$\\mathrm{Na^+}$ は細胞内へ流入し続けている．ナトリウムポンプ（$\\mathrm{Na^+}$-$\\mathrm{K^+}$-ATPase）が ATP を使って $\\mathrm{Na^+}$ をくみ出し $\\mathrm{K^+}$ をくみ入れ，漏れを打ち消している．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $E_{\\mathrm{K}}=58\\log_{10}(5/140)=58\\times(-1.447)\\approx-84\\,\\mathrm{mV}$，$E_{\\mathrm{K}}=58\\log_{10}(100/140)=58\\times(-0.146)\\approx-8\\,\\mathrm{mV}$．\n$100\\,\\mathrm{mmol/L}$ では測定値 $-8\\,\\mathrm{mV}$ と一致するが，$5\\,\\mathrm{mmol/L}$ では測定値 $-73\\,\\mathrm{mV}$ は $E_{\\mathrm{K}}$ より約 $11\\,\\mathrm{mV}$ 正である．\n近似式の分子は $[\\mathrm{K^+}]_o+\\alpha[\\mathrm{Na^+}]_o$ である．$\\alpha$ が小さくても $[\\mathrm{Na^+}]_o$ が大きいので $\\alpha[\\mathrm{Na^+}]_o$ は数 $\\mathrm{mmol/L}$ 相当になる．$[\\mathrm{K^+}]_o$ が $100\\,\\mathrm{mmol/L}$ ならこの項は無視でき，膜は実質的に $\\mathrm{K^+}$ だけの電極としてふるまう（傾きはほぼ 1 けたあたり $58\\,\\mathrm{mV}$）．しかし $[\\mathrm{K^+}]_o$ が数 $\\mathrm{mmol/L}$ になると両項が同じ程度になり，\\textbf{わずかに漏れ込む }$\\boldsymbol{\\mathrm{Na^+}}$\\textbf{ の影響が無視できなくなって} $V$ は $E_{\\mathrm{K}}$ より正（$\\mathrm{Na^+}$ の平衡電位の側）にずれ，グラフの傾きもゆるやかになる．\n\n\\textbf{(2)} $x=10^{V/58}=10^{-73/58}\\approx0.0553$ とおくと，\n\\[ x=\\dfrac{5+140\\alpha}{140+14\\alpha}\\ \\Longrightarrow\\ \\alpha=\\dfrac{140x-5}{140-14x}=\\dfrac{7.74-5}{139.2}\\approx\\boldsymbol{0.020} \\]\nすなわち静止状態の膜は $\\mathrm{Na^+}$ を $\\mathrm{K^+}$ の約 $1/50$ の割合で通している．（検算：$\\alpha=0.020$ で $[\\mathrm{K^+}]_o=20\\,\\mathrm{mmol/L}$ を計算すると $58\\log_{10}(22.8/140.3)\\approx-46\\,\\mathrm{mV}$ で，表の値と合う．）\n\n\\textbf{(3)} 分子の $\\alpha[\\mathrm{Na^+}]_o$ が 0 になるので，$V=58\\log_{10}\\dfrac{5}{140+0.020\\times14}=58\\log_{10}\\dfrac{5}{140.3}\\approx\\boldsymbol{-84\\,\\mathrm{mV}}$．分母の $\\alpha[\\mathrm{Na^+}]_i$ はごく小さいので，$V$ はほぼ $E_{\\mathrm{K}}$ まで下がる（過分極する）．これは「ずれの原因が細胞外からの $\\mathrm{Na^+}$ の漏れ込みである」ことを確かめる実験にもなる．\n\n\\textbf{(4)} $V>E_{\\mathrm{K}}$ なので，$\\mathrm{K^+}$ には電位差より濃度差の力が勝り，$\\boldsymbol{\\mathrm{K^+}}$\\textbf{ は細胞外へ流出}し続ける．$\\mathrm{Na^+}$ は濃度差・電位差ともに内向きなので\\textbf{細胞内へ流入}し続ける（静止電位はこの 2 つの電流がつり合う電位である）．このままでは濃度差がしだいに失われるので，\\textbf{ナトリウムポンプ}が ATP のエネルギーで $\\mathrm{Na^+}$ を細胞外へ，$\\mathrm{K^+}$ を細胞内へ能動輸送して漏れを補い，濃度を一定に保っている．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "静止電位は K⁺ だけでなくわずかな Na⁺ の透過も反映するので，外液の K⁺ が低いほど K⁺ の平衡電位より正にずれる．2 種のイオンの透過性の比を含む式に測定値を代入して透過性の比を求め，外液の Na⁺ を除いたときの電位を予測する．"
+ },
+ "concepts": [
+  "neuron",
+  "membrane-transport"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "静止電位",
+  "平衡電位",
+  "透過性",
+  "ナトリウムポンプ",
+  "膜電位"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "GEN-MEI-020",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "家系図からの ABO 式血液型の推定",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，ある家系の ABO 式血液型を調べた結果である．□は男性，○は女性を表し，番号で個人を区別している．図形の中には血液型を示したが，2 と 3 は不明である．11 はまだ調べていない．ABO 式血液型は，対立遺伝子 $A$・$B$・$O$ によって決まり，$A$ と $B$ は $O$ に対して顕性で，$A$ と $B$ の間には優劣がない．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "2 と 3 の血液型と遺伝子型をそれぞれ答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "6 と 7 の遺伝子型をそれぞれ答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "6 と 7 の子である 11 が B 型である確率を答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "10 が将来 AB 型の男性と結婚したとき，生まれる子が A 型である確率を答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "2：B 型，遺伝子型 $BO$．3：A 型，遺伝子型 $AO$"
+   },
+   {
+    "id": "2",
+    "tex": "6：$BO$，7：$AO$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\dfrac14$"
+   },
+   {
+    "id": "4",
+    "tex": "$\\dfrac12$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) \\textbf{2 について}：1（A 型）と 2 の子 5 が O 型なので，1 も 2 も $O$ をもつ．1 は $AO$ で $B$ をもたないので，B 型の子 6 の $B$ は 2 から来ている．よって 2 は $\\boldsymbol{BO}$（\\textbf{B 型}）．\n\\textbf{3 について}：4（B 型）と 3 の子 8 が O 型なので，4 は $BO$，3 も $O$ をもつ．4 は $A$ をもたないので，A 型の子 7 の $A$ は 3 から来ている．よって 3 は $\\boldsymbol{AO}$（\\textbf{A 型}）．\n\n(2) 6 は 1（$AO$）から $A$ か $O$，2（$BO$）から $B$ か $O$ を受け取って B 型なので $\\boldsymbol{BO}$．7 は 3（$AO$）と 4（$BO$）の子で A 型なので $\\boldsymbol{AO}$．子 9（AB 型）・10（O 型）とも矛盾しない．\n\n(3) $BO\\times AO$ の子は $AB:AO:BO:OO=1:1:1:1$．B 型（$BO$）は $\\boldsymbol{\\dfrac14}$．\n\n(4) 10 は O 型で $OO$．$OO\\times AB$ の子は $AO$（A 型）か $BO$（B 型）が半分ずつなので $\\boldsymbol{\\dfrac12}$．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "家系図では，O 型の子の存在から両親がともに O をもつこと，片方の親がもたない遺伝子をもつ子からもう一方の親の遺伝子を推定でき，不明な人の遺伝子型が一通りに決まる．"
+ },
+ "concepts": [
+  "mendel",
+  "body-fluid"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ABO式血液型",
+  "家系図",
+  "複対立遺伝子",
+  "遺伝子型の推定",
+  "確率"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

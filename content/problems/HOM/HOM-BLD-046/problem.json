@@ -1,0 +1,116 @@
+{
+ "id": "HOM-BLD-046",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-01",
+ "topic": "圧－容積の 2 直線モデルで見る 1 回拍出量の決まり方と，拍出量低下の原因の判定",
+ "course": "生物基礎",
+ "level": 5,
+ "minutes": 30,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "左心室の 1 回の拍動を圧－容積の平面で表すと，図のような 1 周の曲線になる．拍出直前の容積を $\\mathrm{EDV}$，拍出後（収縮末期）の容積を $\\mathrm{ESV}$，そのときの内圧を $P_{\\mathrm{es}}$，1 回拍出量を $\\mathrm{SV}=\\mathrm{EDV}-\\mathrm{ESV}$ とする．収縮末期の点は，次の 2 本の直線の交点として決まるというモデルを考える．\n・心筋側：収縮しきった心室の圧と容積は，心筋の収縮力で決まる直線 $P_{\\mathrm{es}}=E_{\\mathrm{es}}\\,(\\mathrm{ESV}-V_0)$ の上にある．$E_{\\mathrm{es}}$ は収縮力が強いほど大きい．\n・動脈側：送り出した血液を動脈が受け止めると圧が上がり，$P_{\\mathrm{es}}=E_{\\mathrm{a}}\\times\\mathrm{SV}$ が成り立つ．$E_{\\mathrm{a}}$ は末梢の血管が細く（抵抗が大きく）なるほど大きい．\n正常な心臓では $E_{\\mathrm{es}}=3.0\\,\\mathrm{mmHg/mL}$，$V_0=10\\,\\mathrm{mL}$，$E_{\\mathrm{a}}=1.5\\,\\mathrm{mmHg/mL}$，$\\mathrm{EDV}=130\\,\\mathrm{mL}$ である．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$\\mathrm{SV}$ を $\\mathrm{EDV}$，$V_0$，$E_{\\mathrm{es}}$，$E_{\\mathrm{a}}$ で表せ．また正常な心臓の $\\mathrm{SV}$，$\\mathrm{ESV}$，$P_{\\mathrm{es}}$，駆出率（$\\mathrm{SV}\\div\\mathrm{EDV}$，$\\%$ で整数まで）を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "静脈から心臓にもどる血液が増えて $\\mathrm{EDV}$ が $145\\,\\mathrm{mL}$ になった（$E_{\\mathrm{es}}$，$E_{\\mathrm{a}}$ は不変）．$\\mathrm{SV}$ を求め，収縮力が変わらなくても $\\mathrm{SV}$ が増える理由を，収縮末期の点の動きで説明せよ．"
+     },
+     {
+      "id": "3",
+      "tex": "血管の収縮で $E_{\\mathrm{a}}$ が $3.0\\,\\mathrm{mmHg/mL}$ になった．$\\mathrm{EDV}=130\\,\\mathrm{mL}$ のときの $\\mathrm{SV}$ と $P_{\\mathrm{es}}$ を求めよ．また，$\\mathrm{SV}$ を $80\\,\\mathrm{mL}$ にもどすには，$\\mathrm{EDV}$ を変えない場合 $E_{\\mathrm{es}}$ をいくらにすればよいか．$E_{\\mathrm{es}}$ を変えない場合 $\\mathrm{EDV}$ をいくらにすればよいか．"
+     },
+     {
+      "id": "4",
+      "tex": "1 回拍出量が減った 2 つの心臓 X，Y で，静脈からもどる血液の量を変えて $\\mathrm{EDV}$ を変え，$\\mathrm{SV}$ を測った．また $\\mathrm{EDV}=130\\,\\mathrm{mL}$ のときの $P_{\\mathrm{es}}$ も測った．X，Y のそれぞれで，$E_{\\mathrm{es}}$，$V_0$，$E_{\\mathrm{a}}$ のうち正常から変化したものとその値を求めよ．\n\\[\\begin{array}{c|ccc|c} & \\mathrm{EDV}=100 & \\mathrm{EDV}=130 & \\mathrm{EDV}=160 & P_{\\mathrm{es}}\\ (\\mathrm{EDV}=130) \\\\ \\hline \\text{正常} & 60 & 80 & 100 & 120 \\\\ \\text{X} & 45 & 60 & 75 & 90 \\\\ \\text{Y} & 40 & 60 & 80 & 90 \\\\ \\end{array}\\]\n（$\\mathrm{EDV}$ と $\\mathrm{SV}$ の単位は $\\mathrm{mL}$，$P_{\\mathrm{es}}$ の単位は $\\mathrm{mmHg}$）"
+     },
+     {
+      "id": "5",
+      "tex": "ある研究者は「心臓 X，Y の違いは，$\\mathrm{EDV}=130\\,\\mathrm{mL}$ のときの $\\mathrm{SV}$ と $P_{\\mathrm{es}}$ を測れば判定できる」と考えた．この考えが誤りであることを示せ．また，X の結果は「$E_{\\mathrm{a}}$ だけが上がった」という仮説でも $\\mathrm{SV}$ の値は説明できてしまう．この仮説を否定する根拠を答え，3 つの変化（$E_{\\mathrm{es}}$ の低下・$V_0$ の増加・$E_{\\mathrm{a}}$ の上昇）を区別するのに必要な測定を述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\mathrm{SV}=\\dfrac{E_{\\mathrm{es}}}{E_{\\mathrm{es}}+E_{\\mathrm{a}}}(\\mathrm{EDV}-V_0)$．$\\mathrm{SV}=80\\,\\mathrm{mL}$，$\\mathrm{ESV}=50\\,\\mathrm{mL}$，$P_{\\mathrm{es}}=120\\,\\mathrm{mmHg}$，駆出率 $62\\,\\%$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\mathrm{SV}=90\\,\\mathrm{mL}$．動脈側の直線が右へ平行移動し，心筋側の直線との交点（収縮末期の点）は直線に沿って右上へ動くが，その横の動き（$\\mathrm{ESV}$ の増加 $5\\,\\mathrm{mL}$）は $\\mathrm{EDV}$ の増加 $15\\,\\mathrm{mL}$ より小さいので，$\\mathrm{SV}$ は増える．"
+   },
+   {
+    "id": "3",
+    "tex": "$\\mathrm{SV}=60\\,\\mathrm{mL}$，$P_{\\mathrm{es}}=180\\,\\mathrm{mmHg}$．$E_{\\mathrm{es}}=6.0\\,\\mathrm{mmHg/mL}$（2 倍）．$\\mathrm{EDV}=170\\,\\mathrm{mL}$"
+   },
+   {
+    "id": "4",
+    "tex": "X：$E_{\\mathrm{es}}$ が $1.5\\,\\mathrm{mmHg/mL}$ に低下（$V_0$，$E_{\\mathrm{a}}$ は正常）．Y：$V_0$ が $40\\,\\mathrm{mL}$ に増加（$E_{\\mathrm{es}}$，$E_{\\mathrm{a}}$ は正常）．"
+   },
+   {
+    "id": "5",
+    "tex": "X と Y は $\\mathrm{EDV}=130\\,\\mathrm{mL}$ でどちらも $\\mathrm{SV}=60\\,\\mathrm{mL}$，$P_{\\mathrm{es}}=90\\,\\mathrm{mmHg}$ で同じ値になるので区別できない．「$E_{\\mathrm{a}}$ だけが上がった」なら $E_{\\mathrm{a}}=3.0$ で $P_{\\mathrm{es}}=180\\,\\mathrm{mmHg}$ になるはずだが，実測は $90\\,\\mathrm{mmHg}$（$E_{\\mathrm{a}}=P_{\\mathrm{es}}/\\mathrm{SV}=1.5$ で正常）なので否定される．$\\mathrm{EDV}$ を変えて $\\mathrm{SV}$ を複数点測る（傾きと切片を分ける）ことと，$P_{\\mathrm{es}}$ を測る（$E_{\\mathrm{a}}$ を求める）ことの両方が必要．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 2 式から $P_{\\mathrm{es}}$ を消すと $E_{\\mathrm{es}}(\\mathrm{ESV}-V_0)=E_{\\mathrm{a}}(\\mathrm{EDV}-\\mathrm{ESV})$．$\\mathrm{ESV}=\\mathrm{EDV}-\\mathrm{SV}$ を入れて\n\\[ E_{\\mathrm{es}}(\\mathrm{EDV}-V_0-\\mathrm{SV})=E_{\\mathrm{a}}\\,\\mathrm{SV}\\quad\\Longrightarrow\\quad \\boldsymbol{\\mathrm{SV}=\\frac{E_{\\mathrm{es}}}{E_{\\mathrm{es}}+E_{\\mathrm{a}}}(\\mathrm{EDV}-V_0)} \\]\n正常：$\\mathrm{SV}=\\dfrac{3.0}{4.5}\\times120=\\boldsymbol{80\\,\\mathrm{mL}}$，$\\mathrm{ESV}=\\boldsymbol{50\\,\\mathrm{mL}}$，$P_{\\mathrm{es}}=1.5\\times80=\\boldsymbol{120\\,\\mathrm{mmHg}}$（心筋側でも $3.0\\times(50-10)=120$ で一致），駆出率 $=80/130\\approx\\boldsymbol{62\\,\\%}$．\n\n\\textbf{(2)} $\\mathrm{SV}=\\dfrac23\\times(145-10)=\\boldsymbol{90\\,\\mathrm{mL}}$（$\\mathrm{ESV}=55\\,\\mathrm{mL}$，$P_{\\mathrm{es}}=135\\,\\mathrm{mmHg}$）．\n動脈側の直線は $\\mathrm{EDV}$ を通り傾き $-E_{\\mathrm{a}}$ なので，$\\mathrm{EDV}$ が増えると右へ平行移動する．交点は心筋側の直線上を右上へ移るが，2 本の直線の傾きの関係から $\\mathrm{ESV}$ の増加は $\\mathrm{EDV}$ の増加の $\\dfrac{E_{\\mathrm{a}}}{E_{\\mathrm{es}}+E_{\\mathrm{a}}}=\\dfrac13$（$5\\,\\mathrm{mL}$）にとどまる．残りの $\\dfrac23$ が $\\mathrm{SV}$ の増加になる．すなわち，心筋の性質（直線）は同じでも，多く満たされた心室は収縮末期に同じ直線上のより高い圧の点まで縮み，送り出す量が増える（多く流れこめば多く送り出す）．\n\n\\textbf{(3)} $\\mathrm{SV}=\\dfrac{3.0}{6.0}\\times120=\\boldsymbol{60\\,\\mathrm{mL}}$，$P_{\\mathrm{es}}=3.0\\times60=\\boldsymbol{180\\,\\mathrm{mmHg}}$（$\\mathrm{ESV}=70$，心筋側 $3.0\\times60=180$ で一致）．血管が細くなると，圧は上がるが送り出せる量は減る．\n$\\mathrm{EDV}=130$ のまま $\\mathrm{SV}=80$ にするには $\\dfrac{E}{E+3.0}\\times120=80$ より $120E=80E+240$，$\\boldsymbol{E_{\\mathrm{es}}=6.0\\,\\mathrm{mmHg/mL}}$（収縮力を 2 倍に）．\n$E_{\\mathrm{es}}=3.0$ のままなら $\\dfrac12(\\mathrm{EDV}-10)=80$ より $\\boldsymbol{\\mathrm{EDV}=170\\,\\mathrm{mL}}$．\n\n\\textbf{(4)} モデルでは $\\mathrm{SV}$ は $\\mathrm{EDV}$ の 1 次式で，傾きが $\\dfrac{E_{\\mathrm{es}}}{E_{\\mathrm{es}}+E_{\\mathrm{a}}}$，$\\mathrm{SV}=0$ となる $\\mathrm{EDV}$ が $V_0$ である．また $E_{\\mathrm{a}}=P_{\\mathrm{es}}/\\mathrm{SV}$ で求まる．\n正常：傾き $\\dfrac{20}{30}=\\dfrac23$，$V_0=100-60\\times\\dfrac32=10$，$E_{\\mathrm{a}}=120/80=1.5$．\nX：傾き $\\dfrac{15}{30}=\\dfrac12$，$\\mathrm{SV}=0$ となる $\\mathrm{EDV}=100-45\\times2=10$ なので $V_0=10$（正常）．$E_{\\mathrm{a}}=90/60=1.5$（正常）．$\\dfrac{E_{\\mathrm{es}}}{E_{\\mathrm{es}}+1.5}=\\dfrac12$ より $\\boldsymbol{E_{\\mathrm{es}}=1.5\\,\\mathrm{mmHg/mL}}$．収縮力が半分に低下している．\nY：傾き $\\dfrac{20}{30}=\\dfrac23$（正常と同じ），$\\mathrm{SV}=0$ となる $\\mathrm{EDV}=100-40\\times\\dfrac32=40$ なので $\\boldsymbol{V_0=40\\,\\mathrm{mL}}$．$E_{\\mathrm{a}}=90/60=1.5$（正常）で，傾き $\\dfrac23$ から $E_{\\mathrm{es}}=3.0$（正常）．心筋側の直線が傾きを保ったまま右へ $30\\,\\mathrm{mL}$ ずれている（同じ圧を出すのに大きな容積が必要な，拡張した心室）．\n（確認：X で $P_{\\mathrm{es}}=1.5\\times(70-10)=90$，Y で $3.0\\times(70-40)=90$．いずれも $\\mathrm{ESV}=70$．）\n\n\\textbf{(5)} $\\mathrm{EDV}=130$ では X も Y も $\\mathrm{SV}=60\\,\\mathrm{mL}$，$P_{\\mathrm{es}}=90\\,\\mathrm{mmHg}$，$\\mathrm{ESV}=70\\,\\mathrm{mL}$ で，1 点の測定値はまったく同じになる．1 点からは「心筋側の直線がその点を通る」ことしかわからず，その直線の傾き（$E_{\\mathrm{es}}$）と位置（$V_0$）を分けられないので，判定できない．\nX の $\\mathrm{SV}$ は $E_{\\mathrm{es}}=3.0$，$E_{\\mathrm{a}}=3.0$ でも傾き $\\dfrac12$・$V_0=10$ となり同じ値になる（$\\mathrm{SV}$ は比 $E_{\\mathrm{es}}/(E_{\\mathrm{es}}+E_{\\mathrm{a}})$ にしかよらない）．しかしその場合 $P_{\\mathrm{es}}=3.0\\times60=180\\,\\mathrm{mmHg}$ になるはずで，実測の $90\\,\\mathrm{mmHg}$ と合わないので否定される．\nしたがって，①$\\mathrm{EDV}$ を変えて $\\mathrm{SV}$ を 2 点以上測り，傾き（$E_{\\mathrm{es}}$ と $E_{\\mathrm{a}}$ の比）と切片（$V_0$）を分けること，②$P_{\\mathrm{es}}$ を測って $E_{\\mathrm{a}}=P_{\\mathrm{es}}/\\mathrm{SV}$ を決め，比から $E_{\\mathrm{es}}$ を取り出すこと，の両方が必要である．どちらか一方だけでは，3 つの変化のうち 2 つが区別できずに残る．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "収縮末期の点を「心筋の収縮力の直線」と「動脈側の直線」の交点として与えると，1 回拍出量は $\\mathrm{SV}=\\frac{E_{\\mathrm{es}}}{E_{\\mathrm{es}}+E_{\\mathrm{a}}}(\\mathrm{EDV}-V_0)$ となり，流入量・末梢抵抗・収縮力の変化の効果を計算できる．SV だけでは収縮力の低下と末梢抵抗の上昇を区別できず，1 点の測定では傾きと位置を区別できないので，EDV を変えた複数点の SV と収縮末期の圧の両方が原因の判定に必要になる．"
+ },
+ "concepts": [
+  "body-fluid"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "心臓",
+  "1回拍出量",
+  "圧-容積曲線",
+  "数理モデル",
+  "仮説の検証",
+  "心拍出量"
+ ],
+ "provenance": {
+  "created": "2026-11-23",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

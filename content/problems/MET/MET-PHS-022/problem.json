@@ -1,0 +1,107 @@
+{
+ "id": "MET-PHS-022",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-03",
+ "topic": "¹⁴C を用いたカルビン回路の解析",
+ "course": "生物",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "experiment",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "光を当てて光合成をさせている緑藻に，放射性の炭素 $\\mathrm{^{14}C}$ を含む $\\mathrm{^{14}CO_2}$ を与え，一定時間後に熱したアルコールに入れて反応を止めた．細胞内の物質を分離して，放射能をもつ物質を調べた．\n結果：$\\mathrm{^{14}CO_2}$ を与えて 2 秒後に止めると，放射能の大部分はホスホグリセリン酸（PGA，炭素数 3）に見られた．30 秒後に止めると，PGA に加えて糖のリン酸化合物など多くの物質に放射能が見られた．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "反応を止めるまでの時間をごく短くしたのはなぜか．また，2 秒後の結果から何がいえるか．"
+     },
+     {
+      "id": "2",
+      "tex": "次に，十分な光の下で $\\mathrm{CO_2}$ 濃度を 1 % にして光合成させていた緑藻で，光を当てたまま急に $\\mathrm{CO_2}$ 濃度を 0.003 % に下げた．直後に，PGA とリブロースビスリン酸（RuBP，炭素数 5）の量はそれぞれどうなるか．増える・減る・変わらないで答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "(2) の結果から，$\\mathrm{CO_2}$ を受け取る物質（$\\mathrm{CO_2}$ と結合する物質）はどちらであると判断できるか．理由とともに答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "(2) と違い，$\\mathrm{CO_2}$ 濃度を保ったまま急に光を消すと，PGA と RuBP の量の変化は (2) と比べてどうなるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "取り込まれた炭素がしだいに次の物質へ移っていくので，時間を短くすれば最初にできる物質だけに放射能が見られるから．$\\mathrm{CO_2}$ が固定されて最初にできる物質は PGA（$\\mathrm{C_3}$ 化合物）である．"
+   },
+   {
+    "id": "2",
+    "tex": "PGA：減る，RuBP：増える"
+   },
+   {
+    "id": "3",
+    "tex": "RuBP．$\\mathrm{CO_2}$ が少ないと RuBP は $\\mathrm{CO_2}$ と結合して消費されにくくなるのでたまり，PGA は RuBP と $\\mathrm{CO_2}$ からつくられなくなるので減るから．"
+   },
+   {
+    "id": "4",
+    "tex": "逆になる（PGA は増え，RuBP は減る）．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{カルビン回路}　RuBP（$\\mathrm{C_5}$）が $\\mathrm{CO_2}$ と結合して PGA（$\\mathrm{C_3}$）2 分子になり（ルビスコ），PGA は ATP と NADPH を使って還元されて糖になり，一部は RuBP にもどる．\n\n(1) 時間がたつと $\\mathrm{^{14}C}$ は回路の物質に次々に広がるので，ごく短時間で止めれば\\textbf{最初の産物}がわかる．2 秒後には大部分が PGA にあるので，\\textbf{PGA が最初の産物}である．\n\n(2)(3) $\\mathrm{CO_2}$ が減ると「RuBP $+\\ \\mathrm{CO_2}\\to$ PGA」が進まない．一方，光は十分なので PGA→糖→RuBP の反応は続く．よって RuBP は\\textbf{増え}，PGA は\\textbf{減る}．$\\mathrm{CO_2}$ が減ったときに増えたのが RuBP なので，$\\mathrm{CO_2}$ を受け取るのは \\textbf{RuBP}．\n\n(4) 光を消すと ATP・NADPH が不足して PGA の還元（PGA→糖→RuBP）が止まるが，RuBP $+\\ \\mathrm{CO_2}\\to$ PGA はしばらく続くので，PGA は\\textbf{増え}，RuBP は\\textbf{減る}．(2) とは\\textbf{逆}の変化になる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "¹⁴CO₂ を短時間だけ与えると最初の固定産物（PGA）がわかる．CO₂ を急に減らすと RuBP が増え PGA が減ることから CO₂ の受容体が RuBP だとわかり，光を消したときとは逆の変化になる．"
+ },
+ "concepts": [
+  "photosynthesis"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "カルビン回路",
+  "14C",
+  "PGA",
+  "RuBP",
+  "CO2固定"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

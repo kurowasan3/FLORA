@@ -1,0 +1,108 @@
+{
+ "id": "DEV-IND-024",
+ "schema": "flora.problem/1",
+ "field": "DEV",
+ "unit": "DEV-03",
+ "topic": "BMP とコーディンの結合平衡で決まる神経と表皮の境界",
+ "course": "生物",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "両生類の原腸胚の外胚葉では，BMP が受容体に結合すると表皮に，結合しないと神経に分化する．背側の形成体から分泌されるコーディンは BMP と結合し，結合した BMP は受容体に結合できない．次のモデルで，神経と表皮の境界の位置を考える．\n\n・背側の正中線からの距離を $x$（$\\mu\\mathrm{m}$）とする．BMP の総濃度は外胚葉のどこでも $B_0 = 1.0\\,\\mathrm{nM}$ である．\n\n・コーディンの濃度は $C(x) = C_0\\,e^{-x/\\lambda}$ で，$C_0 = 64\\,\\mathrm{nM}$，$\\lambda = 100\\,\\mu\\mathrm{m}$ とする．\n\n・BMP（B）とコーディン（C）は $\\ce{B + C <=> BC}$ の平衡にあり，$\\dfrac{[\\mathrm{B}][\\mathrm{C}]}{[\\mathrm{BC}]} = K = 2.0\\,\\mathrm{nM}$ である．境界付近ではコーディンは BMP より十分多いので，BMP と結合してもコーディンの濃度は $C(x)$ のまま変わらないとする．\n\n・結合していない BMP の濃度 $[\\mathrm{B}]$ が $T = 0.20\\,\\mathrm{nM}$ 以上の細胞は表皮に，$T$ 未満の細胞は神経になる．\n\n必要なら $\\ln 2 = 0.693$，$\\ln 3 = 1.099$ を用いよ．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "結合していない BMP の濃度 $[\\mathrm{B}]$ を，$B_0$，$K$，$C$ を用いて表せ．"
+     },
+     {
+      "id": "2",
+      "tex": "神経と表皮の境界の位置 $x^{*}$ を有効数字 3 桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "コーディン遺伝子の片方が欠けて，$C_0$ が半分になった胚では，境界の位置はどうなるか．$x^{*}$ を有効数字 3 桁で求め，神経になる領域が広がるか狭まるかを答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "BMP の総濃度が $2B_0$ に増えた胚で，境界をもとの位置（(2) の $x^{*}$）にもどすには，コーディンの分泌量（$C_0$）を何倍にすればよいか．有効数字 3 桁で答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$[\\mathrm{B}] = \\dfrac{K B_0}{K + C}$"
+   },
+   {
+    "id": "2",
+    "tex": "$x^{*} = 208\\,\\mu\\mathrm{m}$"
+   },
+   {
+    "id": "3",
+    "tex": "$x^{*} = 139\\,\\mu\\mathrm{m}$，神経になる領域は狭まる"
+   },
+   {
+    "id": "4",
+    "tex": "$2.25$ 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　BMP の総量は $B_0 = [\\mathrm{B}] + [\\mathrm{BC}]$．平衡の式から $[\\mathrm{BC}] = \\dfrac{[\\mathrm{B}]\\,C}{K}$ なので\n\\[ B_0 = [\\mathrm{B}]\\left(1 + \\frac{C}{K}\\right) \\quad\\Rightarrow\\quad \\boldsymbol{[\\mathrm{B}] = \\frac{K B_0}{K + C}} \\]\nコーディンが多いほど結合していない BMP は減る．\n\n\\textbf{(2)}　境界では $[\\mathrm{B}] = T$．$\\dfrac{K B_0}{K + C^{*}} = T$ より，境界でのコーディン濃度は\n\\[ C^{*} = K\\left(\\frac{B_0}{T} - 1\\right) = 2.0 \\times (5.0 - 1) = 8.0\\,\\mathrm{nM} \\]\n背側ほど $C$ が大きいので，$x < x^{*}$（$C > C^{*}$）が神経，$x > x^{*}$ が表皮である．$C_0 e^{-x^{*}/\\lambda} = C^{*}$ より\n\\[ x^{*} = \\lambda \\ln\\frac{C_0}{C^{*}} = 100 \\ln 8 = 300 \\ln 2 = 207.9 \\fallingdotseq \\boldsymbol{208\\,\\mu\\mathrm{m}} \\]\n（境界で $C^{*} = 8.0\\,\\mathrm{nM}$ は $B_0 = 1.0\\,\\mathrm{nM}$ より十分大きく，近似は妥当．）\n\n\\textbf{(3)}　$C^{*}$ は $C_0$ によらず $8.0\\,\\mathrm{nM}$ のまま．$C_0 = 32\\,\\mathrm{nM}$ で\n\\[ x^{*} = 100 \\ln\\frac{32}{8} = 200 \\ln 2 = 138.6 \\fallingdotseq \\boldsymbol{139\\,\\mu\\mathrm{m}} \\]\n境界は $\\lambda \\ln 2 \\fallingdotseq 69\\,\\mu\\mathrm{m}$ 背側へ移り，\\textbf{神経になる領域は狭まる}（コーディンが減ると，より背側でも BMP がはたらく）．\n\n\\textbf{(4)}　$B_0$ が 2 倍のとき，境界のコーディン濃度は\n\\[ C^{*\\prime} = K\\left(\\frac{2B_0}{T} - 1\\right) = 2.0 \\times (10 - 1) = 18\\,\\mathrm{nM} \\]\nもとの位置 $x^{*} = \\lambda \\ln 8$ でこの濃度になるには $C_0' e^{-\\ln 8} = 18$，つまり $C_0' = 18 \\times 8 = 144\\,\\mathrm{nM}$．\n\\[ \\frac{C_0'}{C_0} = \\frac{144}{64} = \\boldsymbol{2.25} \\text{ 倍} \\]\nBMP を 2 倍にしたのにコーディンは 2 倍では足りない．$C^{*} = K(B_0/T - 1)$ は $B_0$ に比例せず，「$-1$」の分だけ $B_0$ の増加の影響が大きく出るからである（$C^{*}$ は $8 \\to 18$ と 2.25 倍になる）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "形成体から分泌されるアンタゴニスト（コーディン）の濃度勾配と BMP との結合平衡から，結合していない BMP の濃度がしきい値になる位置として神経と表皮の境界が決まる．アンタゴニストや BMP の量の変化が境界をどれだけ動かすかを，平衡の式と指数関数の勾配から定量的に求める．"
+ },
+ "concepts": [
+  "induction"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "BMP",
+  "コーディン",
+  "結合平衡",
+  "濃度勾配",
+  "しきい値",
+  "神経誘導"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

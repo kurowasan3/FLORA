@@ -1,0 +1,101 @@
+{
+ "id": "RES-SEN-011",
+ "schema": "flora.problem/1",
+ "field": "RES",
+ "unit": "RES-01",
+ "topic": "音が聞こえるまでの経路",
+ "course": "生物",
+ "level": 0,
+ "minutes": 4,
+ "format": [
+  "order",
+  "qa"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ヒトの耳で音が受容され，聴覚が生じるまでの過程について答えよ．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "空気の振動（音波）が伝わり，聴覚が生じるまでに，振動や興奮が伝わる順に次のア〜キを並べよ．ア　聴神経　イ　耳小骨　ウ　鼓膜　エ　うずまき管の中のリンパ液　オ　基底膜　カ　聴細胞　キ　大脳"
+     },
+     {
+      "id": "2",
+      "tex": "聴細胞の感覚毛は，何に触れて曲がることで聴細胞が興奮するか．"
+     },
+     {
+      "id": "3",
+      "tex": "耳小骨は，鼓膜の振動をどのようにしてうずまき管に伝えるか．簡潔に答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ウ → イ → エ → オ → カ → ア → キ"
+   },
+   {
+    "id": "2",
+    "tex": "おおい膜"
+   },
+   {
+    "id": "3",
+    "tex": "振動を増幅して（卵円窓から）うずまき管に伝える．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 外耳道を通った音波は\\textbf{鼓膜}を振動させる．その振動は中耳の\\textbf{耳小骨}で増幅されて卵円窓に伝わり，内耳の\\textbf{うずまき管の中のリンパ液}を振動させる．リンパ液の振動によって\\textbf{基底膜}が振動し，基底膜の上のコルチ器にある\\textbf{聴細胞}が興奮する．その興奮が\\textbf{聴神経}によって\\textbf{大脳}（聴覚の中枢）に伝えられ，聴覚が生じる．\n\\[ \\text{ウ} \\to \\text{イ} \\to \\text{エ} \\to \\text{オ} \\to \\text{カ} \\to \\text{ア} \\to \\text{キ} \\]\n\n\\textbf{(2)} 基底膜が振動すると，聴細胞の感覚毛が上にある\\textbf{おおい膜}に触れて曲がり，聴細胞が興奮する．\n\n\\textbf{(3)} 耳小骨（つち骨・きぬた骨・あぶみ骨）は，鼓膜の振動を\\textbf{増幅して}卵円窓からうずまき管に伝える．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "音波→鼓膜→耳小骨（増幅）→リンパ液→基底膜→聴細胞（感覚毛がおおい膜に触れる）→聴神経→大脳という伝達の順序．"
+ },
+ "concepts": [
+  "receptor",
+  "membrane-transport"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "聴覚",
+  "鼓膜",
+  "耳小骨",
+  "基底膜",
+  "コルチ器",
+  "おおい膜"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

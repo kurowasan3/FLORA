@@ -1,0 +1,107 @@
+{
+ "id": "MET-RSP-040",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-02",
+ "topic": "摂取した糖の酸化に必要な酸素と呼吸の回数",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "安静にしているある成人について，次の値が得られた．\n\\[\\begin{array}{l|l}\n\\text{1 日に摂取するグルコース} & 270\\,\\mathrm{g} \\\\\n\\text{肺動脈の血液 1 L に含まれる酸素} & 140\\,\\mathrm{mL} \\\\\n\\text{肺静脈の血液 1 L に含まれる酸素} & 190\\,\\mathrm{mL} \\\\\n\\text{肺を流れる血液の量} & 5.6\\,\\mathrm{L/分} \\\\\n\\text{呼吸の回数} & 14\\,\\text{回/分}\n\\end{array}\\]\n摂取したグルコースはすべて酸素を使う呼吸で二酸化炭素と水に分解されるものとし，グルコースの分子量は 180，気体 1 mol の体積は 22.4 L とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "1 日に摂取したグルコースを分解するのに必要な酸素は何 mol か．また，それは何 L か．"
+     },
+     {
+      "id": "2",
+      "tex": "肺で 1 分間に血液に取り込まれる酸素は何 mL か．また，1 回の呼吸あたり何 mL か．"
+     },
+     {
+      "id": "3",
+      "tex": "(1) の酸素を取り込むのに必要な呼吸は何回分か．有効数字 2 けたで答えよ．また，それは 1 日の呼吸の回数の何％にあたるか．"
+     },
+     {
+      "id": "4",
+      "tex": "1 日に取り込む酸素のうち，(1) で使われなかった残りの酸素は，主にどのような物質の分解に使われていると考えられるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "9.0 mol，$2.0\\times10^{2}\\,\\mathrm{L}$（201.6 L）"
+   },
+   {
+    "id": "2",
+    "tex": "1 分間に 280 mL，1 回あたり 20 mL"
+   },
+   {
+    "id": "3",
+    "tex": "$1.0\\times10^{4}$ 回分，約 50％"
+   },
+   {
+    "id": "4",
+    "tex": "脂肪やタンパク質（アミノ酸）など，グルコース以外の呼吸基質"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　グルコースの呼吸の反応式は\n\\[\\ce{C6H12O6 + 6O2 + 6H2O -> 6CO2 + 12H2O}\\]\nグルコース 1 mol あたり $\\ce{O2}$ が 6 mol 必要である．グルコースは $\\dfrac{270}{180}=1.5\\,\\mathrm{mol}$ なので，$\\ce{O2}$ は $1.5\\times6=\\boldsymbol{9.0\\,\\mathrm{mol}}$，体積は $9.0\\times22.4=201.6\\fallingdotseq\\boldsymbol{2.0\\times10^{2}\\,\\mathrm{L}}$．\n\n\\textbf{(2)}　肺を通る間に血液 1 L あたり $190-140=50\\,\\mathrm{mL}$ の酸素が取り込まれる（肺動脈は全身から戻った血液，肺静脈は肺から出た血液）．1 分間では $50\\times5.6=\\boldsymbol{280\\,\\mathrm{mL}}$，1 回の呼吸あたり $\\dfrac{280}{14}=\\boldsymbol{20\\,\\mathrm{mL}}$．\n\n\\textbf{(3)}　$\\dfrac{201600}{20}=10080\\fallingdotseq\\boldsymbol{1.0\\times10^{4}}$ 回分．1 日の呼吸は $14\\times60\\times24=20160$ 回なので，その $\\dfrac{10080}{20160}=\\boldsymbol{50\\,\\%}$ にあたる．\n\n\\textbf{(4)}　1 日に取り込む酸素 $280\\times1440\\,\\mathrm{mL}=403.2\\,\\mathrm{L}$ のうち約半分は，グルコース以外の呼吸基質，すなわち\\textbf{脂肪（脂肪酸）やタンパク質（アミノ酸）}の分解に使われていると考えられる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "呼吸の反応式からグルコース 1 mol の分解に O₂ 6 mol が必要であることを使い，肺での O₂ の取り込み量（動静脈の酸素含量の差×血流量）と比べて，糖の分解に必要な呼吸の回数とその割合を見積もる．"
+ },
+ "concepts": [
+  "respiration",
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "呼吸",
+  "酸素消費量",
+  "反応式",
+  "肺循環",
+  "呼吸基質"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "GEN-LNK-008",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-07",
+ "topic": "検定交雑の結果から自家受精の F₂ の分離比を予測する（相反）",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある植物で，遺伝子 $A$（顕性）と $a$，遺伝子 $B$（顕性）と $b$ は同じ染色体上にある。遺伝子型 $AAbb$ と $aaBB$ の純系どうしを交配して $\\mathrm{F_1}$ を得た。$\\mathrm{F_1}$ を $aabb$ と検定交雑すると，子の表現型の比は $[AB]:[Ab]:[aB]:[ab]=1:7:7:1$ であった。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$A$–$B$ 間の組換え価は何％か。"
+     },
+     {
+      "id": "2",
+      "tex": "$\\mathrm{F_1}$ がつくる配偶子の遺伝子型とその比を答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "$\\mathrm{F_1}$ を自家受精させたとき，$\\mathrm{F_2}$ の表現型 $[AB]:[Ab]:[aB]:[ab]$ の比を求めよ。ただし，雌雄の配偶子の組換え価は等しいとする。"
+     },
+     {
+      "id": "4",
+      "tex": "もし $A$ と $B$ が別々の染色体にあれば，$\\mathrm{F_2}$ の $[ab]$ の割合は $\\frac{1}{16}$ になる。(3) の $[ab]$ の割合はその何分の 1 か。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$12.5\\,\\%$"
+   },
+   {
+    "id": "2",
+    "tex": "$AB:Ab:aB:ab=1:7:7:1$"
+   },
+   {
+    "id": "3",
+    "tex": "$[AB]:[Ab]:[aB]:[ab]=129:63:63:1$"
+   },
+   {
+    "id": "4",
+    "tex": "$\\frac{1}{16}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 検定交雑の子の比は $\\mathrm{F_1}$ の配偶子の比に等しい。$\\mathrm{F_1}$ は $Ab/aB$（相反）なので，組換えでできた配偶子は $AB$ と $ab$。\n\\[ \\frac{1+1}{1+7+7+1}\\times100=\\mathbf{12.5\\,\\%} \\]\n\n\\textbf{(2)} $AB:Ab:aB:ab=\\mathbf{1:7:7:1}$。\n\n\\textbf{(3)} 配偶子 16 通り × 16 通り ＝ 256 通りで数える。$[ab]$ は $ab\\times ab$ で $1\\times1=1$。$b$ を含まない配偶子（$Ab$ と $ab$）どうしの組合せ $8\\times8=64$ のうち $[ab]$ の 1 を除いた 63 が $[Ab]$，同様に $[aB]=63$。残りが $[AB]=256-1-63-63=129$。\n\\[ [AB]:[Ab]:[aB]:[ab]=\\mathbf{129:63:63:1} \\]\n\n\\textbf{(4)} 連鎖しているときの $[ab]$ は $\\frac{1}{256}$ で，独立のときの $\\frac{1}{16}$ の $\\mathbf{\\frac{1}{16}}$。相反の連鎖では，両方の潜性遺伝子を同時にもつ配偶子（$ab$）が組換えでしかできないので，$[ab]$ が非常に少なくなる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "検定交雑の比から F₁ の配偶子の比（相反・組換え価）を読み取り，それを掛け合わせて自家受精の F₂ の分離比を予測する。相反では二重潜性の配偶子が組換えでしか生じないので，F₂ の [ab] が独立の場合より極端に少なくなる。"
+ },
+ "concepts": [
+  "linkage",
+  "mendel",
+  "fertilization"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "連鎖",
+  "組換え価",
+  "相反",
+  "検定交雑",
+  "F2の分離比"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

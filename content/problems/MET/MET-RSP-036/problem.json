@@ -1,0 +1,108 @@
+{
+ "id": "MET-RSP-036",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-02",
+ "topic": "還元型補酵素の数から求める基質ごとの酸素消費量と呼吸商",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "order"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "呼吸では，基質から外された水素（電子）が補酵素 $\\mathrm{NAD^+}$ や FAD に渡されて NADH や $\\mathrm{FADH_2}$ となり，これらが電子伝達系に電子を渡す．電子は最終的に $\\mathrm{O_2}$ に渡されて水ができる．NADH 1 分子と $\\mathrm{FADH_2}$ 1 分子は，どちらも電子を 2 個運び，$\\mathrm{O_2}$ 1 分子を水にするには電子が 4 個必要である．\n各段階で生じる還元型の補酵素の数は次のとおりである．\n\\[\\begin{array}{l|l}\n\\text{反応} & \\text{生じる還元型補酵素} \\\\ \\hline\n\\text{解糖系（グルコース 1 分子 → ピルビン酸 2 分子）} & \\text{NADH 2} \\\\\n\\text{ピルビン酸 1 分子 → アセチル CoA 1 分子} + \\mathrm{CO_2} & \\text{NADH 1} \\\\\n\\text{クエン酸回路（アセチル CoA 1 分子あたり）} & \\text{NADH 3，}\\mathrm{FADH_2}\\ 1\n\\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "グルコース 1 分子が完全に分解されるときに生じる NADH と $\\mathrm{FADH_2}$ の数をそれぞれ求めよ．また，そこから電子伝達系で消費される $\\mathrm{O_2}$ の分子数を求め，呼吸の反応式の $\\mathrm{O_2}$ の係数と一致することを確かめよ．"
+     },
+     {
+      "id": "2",
+      "tex": "心筋は血液中の乳酸（$\\mathrm{C_3H_6O_3}$）を取りこみ，乳酸 1 分子をピルビン酸 1 分子に酸化して（このとき NADH 1 分子が生じる）呼吸に使う．乳酸 1 分子の完全な分解で消費される $\\mathrm{O_2}$ の分子数と，呼吸商を求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "酢酸（$\\mathrm{C_2H_4O_2}$）は，ATP を使ってそのままアセチル CoA に変えられ（このとき還元型の補酵素は生じない），クエン酸回路に入る．酢酸 1 分子の完全な分解で消費される $\\mathrm{O_2}$ の分子数を求め，酢酸の完全酸化の反応式を書け．"
+     },
+     {
+      "id": "4",
+      "tex": "脂肪の分解で生じるグリセロール（$\\mathrm{C_3H_8O_3}$）は，リン酸化されたのち，還元型の補酵素 1 分子を生じる反応で解糖系の中間体（ジヒドロキシアセトンリン酸）となり，そこから解糖系の後半（ここで NADH 1 分子が生じる）を経てピルビン酸 1 分子になる．グリセロール 1 分子の完全な分解で消費される $\\mathrm{O_2}$ の分子数と呼吸商（小数第 2 位まで）を求めよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "NADH 10 分子，$\\mathrm{FADH_2}$ 2 分子．運ばれる電子は 24 個なので $\\mathrm{O_2}$ は 6 分子で，反応式 $\\ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}$ の係数 6 と一致する．"
+   },
+   {
+    "id": "2",
+    "tex": "$\\mathrm{O_2}$ 3 分子，呼吸商 1.0"
+   },
+   {
+    "id": "3",
+    "tex": "$\\mathrm{O_2}$ 2 分子，$\\ce{C2H4O2 + 2O2 -> 2CO2 + 2H2O}$"
+   },
+   {
+    "id": "4",
+    "tex": "$\\mathrm{O_2}$ 3.5 分子（グリセロール 2 分子あたり 7 分子），呼吸商 0.86"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方} 還元型の補酵素 1 分子は電子 2 個を運び，$\\mathrm{O_2}$ 1 分子は電子 4 個を受け取るので，\n\\[ \\mathrm{O_2}\\ \\text{の分子数} = \\dfrac{\\text{NADH の数} + \\mathrm{FADH_2}\\ \\text{の数}}{2} \\]\nとなる．基質から外れる水素の数を数えれば，反応式を覚えていなくても酸素の消費量が求まる．\n\n\\textbf{(1)} 解糖系で NADH 2，ピルビン酸 2 分子の脱炭酸で NADH $1\\times2=2$，クエン酸回路 2 回転で NADH $3\\times2=6$・$\\mathrm{FADH_2}$ $1\\times2=2$．合計 \\textbf{NADH 10，}$\\boldsymbol{\\mathrm{FADH_2}}$\\textbf{ 2}．還元型補酵素は 12 個（電子 24 個）なので $\\mathrm{O_2}$ は $12\\div2=6$ 分子で，反応式の係数と一致する．\n\n\\textbf{(2)} 乳酸→ピルビン酸で NADH 1，ピルビン酸→アセチル CoA で NADH 1，クエン酸回路で NADH 3・$\\mathrm{FADH_2}$ 1．合計 6 個なので $\\mathrm{O_2}$ は \\textbf{3 分子}．炭素 3 個はすべて $\\mathrm{CO_2}$ になるので $\\mathrm{CO_2}$ は 3 分子で，呼吸商 $=3/3=$ \\textbf{1.0}．反応式 $\\ce{C3H6O3 + 3O2 -> 3CO2 + 3H2O}$ とも一致する．\n\n\\textbf{(3)} アセチル CoA になるまでに還元型補酵素は生じないので，クエン酸回路の NADH 3・$\\mathrm{FADH_2}$ 1 の計 4 個だけ．$\\mathrm{O_2}$ は \\textbf{2 分子}で，$\\ce{C2H4O2 + 2O2 -> 2CO2 + 2H2O}$（原子数：C 2，H 4，O 6 で両辺一致）．\n\n\\textbf{(4)} ジヒドロキシアセトンリン酸になる段階で 1，解糖系の後半で NADH 1，ピルビン酸→アセチル CoA で NADH 1，クエン酸回路で 4．合計 7 個なので $\\mathrm{O_2}$ は $7\\div2=$ \\textbf{3.5 分子}．$\\mathrm{CO_2}$ は 3 分子なので呼吸商 $=3/3.5=$ \\textbf{0.86}．反応式 $\\ce{2C3H8O3 + 7O2 -> 6CO2 + 8H2O}$ と一致する．グリセロールは同じ炭素数の乳酸より水素が多い（より還元された）ので，より多くの $\\mathrm{O_2}$ を必要とし，呼吸商が 1 より小さくなる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "基質から外れた水素は NADH・FADH₂ として電子伝達系に運ばれ，還元型補酵素 2 分子あたり O₂ 1 分子が消費される．経路のどこで還元型補酵素が生じるかを数えると，グルコース以外の基質（乳酸・酢酸・グリセロール）の酸素消費量と呼吸商が反応式と一致する形で求まる．"
+ },
+ "concepts": [
+  "respiration",
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "電子伝達系",
+  "NADH",
+  "FADH2",
+  "呼吸商",
+  "クエン酸回路"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

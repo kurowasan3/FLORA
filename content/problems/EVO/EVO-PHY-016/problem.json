@@ -1,0 +1,101 @@
+{
+ "id": "EVO-PHY-016",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-03",
+ "topic": "古細菌の生育条件",
+ "course": "生物",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "experiment",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "温泉（約 $90\\,{}^\\circ\\mathrm{C}$），塩湖，水田の泥から，それぞれ原核生物 P，Q，R を分離し，条件を変えて培養して増殖するかどうかを調べた（＋：増殖した，−：増殖しなかった）。R は増殖するとき二酸化炭素と水素からメタンをつくった。\n\\[ \\begin{array}{l|ccc} \\text{培養条件} & \\mathrm{P} & \\mathrm{Q} & \\mathrm{R} \\\\ \\hline 37\\,{}^\\circ\\mathrm{C}\\text{，食塩 }0.5\\%\\text{，酸素あり} & \\text{−} & \\text{−} & \\text{−} \\\\ 37\\,{}^\\circ\\mathrm{C}\\text{，食塩 }0.5\\%\\text{，酸素なし} & \\text{−} & \\text{−} & \\text{＋} \\\\ 37\\,{}^\\circ\\mathrm{C}\\text{，食塩 }20\\%\\text{，酸素あり} & \\text{−} & \\text{＋} & \\text{−} \\\\ 85\\,{}^\\circ\\mathrm{C}\\text{，食塩 }0.5\\%\\text{，酸素なし} & \\text{＋} & \\text{−} & \\text{−} \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "P，Q，R はそれぞれ何とよばれる生物か。次から選べ。\n〔 超好熱菌，高度好塩菌，メタン生成菌，乳酸菌，シアノバクテリア 〕"
+     },
+     {
+      "id": "2",
+      "tex": "R がメタンをつくる反応の化学反応式を書け。また，R がウシの胃（第一胃）の中でも生育できる理由を，表の結果から答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "P から取り出した酵素と大腸菌から取り出した同じはたらきの酵素を，それぞれ $85\\,{}^\\circ\\mathrm{C}$ に 10 分間置いたあと $37\\,{}^\\circ\\mathrm{C}$ にもどして活性を調べた。それぞれの活性は，加熱前と比べてどうなると考えられるか。「ほぼ変わらない」「大きく低下する」から選べ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "P 超好熱菌，Q 高度好塩菌，R メタン生成菌"
+   },
+   {
+    "id": "2",
+    "tex": "$\\ce{CO2 + 4H2 -> CH4 + 2H2O}$，R は酸素のない条件でだけ増殖する（酸素があると増殖しない）生物で，ウシの第一胃の中には酸素がほとんどないから。"
+   },
+   {
+    "id": "3",
+    "tex": "P の酵素：ほぼ変わらない　大腸菌の酵素：大きく低下する"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} P は $85\\,{}^\\circ\\mathrm{C}$ でだけ増殖するので\\textbf{超好熱菌}，Q は食塩 20\\% でだけ増殖するので\\textbf{高度好塩菌}，R は酸素のない条件で二酸化炭素と水素からメタンをつくるので\\textbf{メタン生成菌}。いずれも古細菌（アーキア）に属し，高温・高塩分・無酸素など，他の多くの生物が生きられない環境にすむものが多い。\n\n\\textbf{(2)} 反応式は $\\boldsymbol{\\ce{CO2 + 4H2 -> CH4 + 2H2O}}$。R は酸素があると増殖せず，酸素がない条件でだけ増殖する。水田の泥の中やウシの第一胃の中は\\textbf{酸素がほとんどない}環境なので，R が生育できる。\n\n\\textbf{(3)} 酵素はタンパク質で，高温で立体構造が変わる（変性する）と活性を失う。大腸菌の酵素は $85\\,{}^\\circ\\mathrm{C}$ で変性し，$37\\,{}^\\circ\\mathrm{C}$ にもどしても活性は\\textbf{大きく低下}したままである。超好熱菌 P の酵素は高温でも立体構造が壊れにくいので，活性は\\textbf{ほぼ変わらない}。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "古細菌には高温・高塩分・無酸素など極限環境に適応したもの（超好熱菌・高度好塩菌・メタン生成菌）が多く，培養条件と増殖の関係から種類を判定できる。超好熱菌の酵素は高温でも変性しにくい。"
+ },
+ "concepts": [
+  "phylogeny",
+  "protein-structure",
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "古細菌",
+  "超好熱菌",
+  "高度好塩菌",
+  "メタン生成菌",
+  "酵素の変性"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

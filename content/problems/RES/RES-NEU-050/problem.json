@@ -1,0 +1,109 @@
+{
+ "id": "RES-NEU-050",
+ "schema": "flora.problem/1",
+ "field": "RES",
+ "unit": "RES-02",
+ "topic": "電位固定法でのイオン電流の向きと平衡電位・阻害剤",
+ "course": "生物",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "causal",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある動物の神経細胞では，$\\mathrm{Na^+}$ の平衡電位 $E_{\\mathrm{Na}}$ が $+50\\,\\mathrm{mV}$，$\\mathrm{K^+}$ の平衡電位 $E_{\\mathrm{K}}$ が $-80\\,\\mathrm{mV}$，静止電位が $-65\\,\\mathrm{mV}$ である．電極で膜電位を一定の値に保ち（電位固定），そのとき膜を流れるイオンの電流を測った．図は，膜電位を $-65\\,\\mathrm{mV}$ から $0\\,\\mathrm{mV}$ に変えて固定したときの電流である（陽イオンが細胞内へ流れる向きを内向き電流とする）．\n各イオンの電流は $I=g\\,(V-E)$（$g$：そのイオンの通りやすさ，$V$：固定した膜電位，$E$：そのイオンの平衡電位）で表され，$I$ が正なら外向き，負なら内向きとする．電位依存性の $\\mathrm{Na^+}$ チャネルは脱分極の直後に開いてすぐ閉じ，電位依存性の $\\mathrm{K^+}$ チャネルは遅れて開いて開いたままになる．各チャネルの $g$ の時間変化は固定した膜電位だけで決まり，細胞外のイオン濃度にはよらないものとする．また，$E_{\\mathrm{Na}}=58\\log_{10}\\dfrac{[\\mathrm{Na^+}]_o}{[\\mathrm{Na^+}]_i}\\ (\\mathrm{mV})$ である．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図の初期の内向き電流と，遅れて現れる外向き電流は，それぞれどのイオンがどちら向きに流れたものか．$V-E$ の符号を用いて説明せよ．"
+     },
+     {
+      "id": "2",
+      "tex": "次の (a)〜(d) の条件で観察される電流を，下のア〜オから 1 つずつ選べ．\n(a) $\\mathrm{Na^+}$ チャネルをふさぐフグ毒（TTX）を加え，$0\\,\\mathrm{mV}$ に固定，\n(b) $\\mathrm{K^+}$ チャネルをふさぐ TEA を加え，$0\\,\\mathrm{mV}$ に固定，\n(c) 薬物なしで $+50\\,\\mathrm{mV}$ に固定，\n(d) 細胞外の $\\mathrm{Na^+}$ 濃度を $1/4$ にし（不足分は膜を通らない陽イオンで補う），$+40\\,\\mathrm{mV}$ に固定．\nア　初期の内向き電流だけ，イ　遅れて現れる外向き電流だけ，ウ　電流は流れない，エ　初期の外向き電流と，遅れて現れる外向き電流，オ　初期の内向き電流と，遅れて現れる内向き電流"
+     },
+     {
+      "id": "3",
+      "tex": "(d) の条件での $E_{\\mathrm{Na}}$ を整数で求めよ．また，細胞外の $\\mathrm{Na^+}$ 濃度を $1/4$ にして $0\\,\\mathrm{mV}$ に固定したとき，初期の $\\mathrm{Na^+}$ 電流の大きさのピークは，通常の濃度で $0\\,\\mathrm{mV}$ に固定したときの何倍になるか．小数第 1 位まで求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "図の電流から $\\mathrm{Na^+}$ だけによる電流の時間変化を取り出すには，どのような測定を組み合わせればよいか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "初期の内向き電流は $\\mathrm{Na^+}$ の流入である．$V-E_{\\mathrm{Na}}=0-50<0$ なので $\\mathrm{Na^+}$ 電流は負（内向き）になる．遅れて現れる外向き電流は $\\mathrm{K^+}$ の流出である．$V-E_{\\mathrm{K}}=0-(-80)>0$ なので $\\mathrm{K^+}$ 電流は正（外向き）になる．"
+   },
+   {
+    "id": "2",
+    "tex": "(a) イ　(b) ア　(c) イ　(d) エ"
+   },
+   {
+    "id": "3",
+    "tex": "$E_{\\mathrm{Na}}\\approx+15\\,\\mathrm{mV}$，約 $0.3$ 倍"
+   },
+   {
+    "id": "4",
+    "tex": "薬物なしで測った電流から，同じ電位で TTX を加えて測った電流（$\\mathrm{K^+}$ 電流だけ）を差し引く．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $0\\,\\mathrm{mV}$ に固定すると，まず $\\mathrm{Na^+}$ チャネルが開いて $g_{\\mathrm{Na}}$ が一時的に大きくなる．$I_{\\mathrm{Na}}=g_{\\mathrm{Na}}(0-50)<0$ なので，$\\boldsymbol{\\mathrm{Na^+}}$\\textbf{ が細胞内へ流れる内向き電流}になる．続いて $\\mathrm{K^+}$ チャネルが遅れて開き，$I_{\\mathrm{K}}=g_{\\mathrm{K}}(0+80)>0$ なので，$\\boldsymbol{\\mathrm{K^+}}$\\textbf{ が細胞外へ流れる外向き電流}になる．$\\mathrm{Na^+}$ チャネルはすぐ閉じ，$\\mathrm{K^+}$ チャネルは開いたままなので，図のように内向き → 外向きと移る．\n\n\\textbf{(2)}\n(a) TTX で $\\mathrm{Na^+}$ 電流がなくなり，遅れた外向きの $\\mathrm{K^+}$ 電流だけが残る → \\textbf{イ}．\n\n(b) TEA で $\\mathrm{K^+}$ 電流がなくなり，初期の内向きの $\\mathrm{Na^+}$ 電流だけが残る → \\textbf{ア}．\n\n(c) $V=E_{\\mathrm{Na}}=+50\\,\\mathrm{mV}$ なので，$\\mathrm{Na^+}$ チャネルが開いても $V-E_{\\mathrm{Na}}=0$ で $\\mathrm{Na^+}$ 電流は流れない．$\\mathrm{K^+}$ は $V-E_{\\mathrm{K}}=130\\,\\mathrm{mV}>0$ で外向きに流れる → \\textbf{イ}．（$\\mathrm{Na^+}$ 電流が消える電位から $E_{\\mathrm{Na}}$ を実験的に求められる．）\n\n(d) $E_{\\mathrm{Na}}$ は約 $+15\\,\\mathrm{mV}$ に下がる（(3)）．固定した $+40\\,\\mathrm{mV}$ は $E_{\\mathrm{Na}}$ より高いので $V-E_{\\mathrm{Na}}>0$ となり，$\\mathrm{Na^+}$ チャネルが開くと$\\boldsymbol{\\mathrm{Na^+}}$\\textbf{ は細胞外へ流れる}（初期の外向き電流）．$\\mathrm{K^+}$ 電流は外向きのまま → \\textbf{エ}．\n\n\\textbf{(3)} 濃度比が $1/4$ になるので $E_{\\mathrm{Na}}=50+58\\log_{10}\\dfrac14=50-34.9\\approx\\boldsymbol{+15\\,\\mathrm{mV}}$．$0\\,\\mathrm{mV}$ に固定したときの $g_{\\mathrm{Na}}$ の変化は同じなので，電流は $V-E_{\\mathrm{Na}}$ に比例する：\n\\[ \\dfrac{0-15.1}{0-50}\\approx0.30 \\]\nよって約 $\\boldsymbol{0.3}$ 倍に小さくなる（向きは内向きのまま）．\n\n\\textbf{(4)} 薬物なしの電流は $\\mathrm{Na^+}$ 電流と $\\mathrm{K^+}$ 電流の和である．同じ電位に固定して \\textbf{TTX を加えた電流（}$\\boldsymbol{\\mathrm{K^+}}$\\textbf{ 電流だけ）を測り，薬物なしの電流から差し引けば}，$\\mathrm{Na^+}$ 電流だけの時間変化が得られる（同様に TEA を加えた電流を差し引けば $\\mathrm{K^+}$ 電流が得られる）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "電位固定したときの各イオンの電流は「通りやすさ×（膜電位−平衡電位）」で決まるので，固定電位が平衡電位と等しければ流れず，平衡電位を超えれば向きが逆になる．阻害剤で一方の電流を除いて成分を分け，外液の Na⁺ 濃度の変化を平衡電位の移動として電流の大きさ・向きの変化に結びつける．"
+ },
+ "concepts": [
+  "neuron",
+  "membrane-transport",
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "電位固定法",
+  "平衡電位",
+  "活動電位",
+  "テトロドトキシン",
+  "イオンチャネル"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

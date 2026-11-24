@@ -1,0 +1,99 @@
+{
+ "id": "GEN-BIO-012",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-05",
+ "topic": "サンガー法の電気泳動像から塩基配列を読む",
+ "course": "生物",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "experiment",
+  "label"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある DNA 鎖 X の塩基配列をサンガー法で調べた。X を鋳型とし，プライマー，DNA ポリメラーゼ，4 種類の通常のヌクレオチドを含む反応液を 4 本用意し，それぞれに A，T，G，C のいずれか 1 種類の塩基をもつ特殊なヌクレオチド（取り込まれるとそこで合成が止まる）を少量加えた。合成された鎖を電気泳動した結果を図に示す（A* は A の特殊なヌクレオチドを加えた反応液のレーン。他も同様）。図の範囲には，プライマーのすぐ後に合成された 1〜10 塩基目の部分が示されている。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図から読み取れる，新しく合成された鎖の塩基配列（10 塩基）を 5′ 側から書け。"
+     },
+     {
+      "id": "2",
+      "tex": "鋳型 X の，この部分の塩基配列を 5′ 側から書け。"
+     },
+     {
+      "id": "3",
+      "tex": "制限酵素 BamHI は GGATCC という配列を認識する。鋳型 X のこの部分は BamHI で切断されるか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "5′-TACGGATCCA-3′"
+   },
+   {
+    "id": "2",
+    "tex": "5′-TGGATCCGTA-3′"
+   },
+   {
+    "id": "3",
+    "tex": "切断される（GGATCC を含む）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　DNA は負に帯電しているので＋極へ移動し，短い鎖ほど遠く（図の下）まで進む。最も短い鎖（1 塩基目で止まった鎖）がいちばん下にある。新しい鎖は 5′→3′ に合成されるので，下のバンドから順に，そのバンドがあるレーンの塩基を読むと 5′ 側からの配列になる。\n下から T，A，C，G，G，A，T，C，C，A → \\textbf{5′-TACGGATCCA-3′}。\n\\textbf{(2)}　鋳型 X は新しい鎖と相補的で逆平行なので，相補的な塩基を並べ，向きを逆にする。\n新しい鎖　5′-TACGGATCCA-3′\n鋳型 X　　3′-ATGCCTAGGT-5′\n5′ 側から書くと \\textbf{5′-TGGATCCGTA-3′}。\n\\textbf{(3)}　X の配列に GGATCC が含まれるので\\textbf{切断される}。GGATCC は相補鎖を 5′ 側から読んでも GGATCC になる回文配列なので，新しい鎖にも同じ配列が現れる。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "サンガー法では合成が止まった位置ごとに長さの違う鎖ができ，短いものほど遠くへ泳動されるので，下のバンドから読むと新生鎖の5′→3′の配列になる。鋳型鎖はその相補的・逆平行な配列として求める。"
+ },
+ "concepts": [
+  "biotech"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "サンガー法",
+  "塩基配列の決定",
+  "電気泳動",
+  "相補性",
+  "逆平行"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

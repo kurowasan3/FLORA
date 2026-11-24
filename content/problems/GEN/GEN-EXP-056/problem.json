@@ -1,0 +1,109 @@
+{
+ "id": "GEN-EXP-056",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "遺伝子の塩基配列とアミノ酸配列の照合によるイントロンの位置の決定と，変異の位置による影響の違い",
+ "course": "生物基礎",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "experiment",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある真核生物の短い遺伝子の DNA の塩基配列（mRNA と同じ配列をもつ鎖，左が 5$'$ 側）を，開始コドン ATG の A を 1 番として 10 塩基ごとに区切って示す．\n\\[\\begin{array}{llllll}\n1 & 11 & 21 & 31 & 41 & 51 \\\\\n\\texttt{ATGAAAACCT} & \\texttt{GGTAAGTTAA} & \\texttt{CCTATTTGCA} & \\texttt{GGCTGTTCAA} & \\texttt{CGAATATGGT} & \\texttt{TCCCATTAA} \\\\\n\\end{array}\\]\n（各区切りの上の数字は，その区切りの最初の塩基の番号）\nこの遺伝子にはイントロンが 1 つあり，イントロンは GT で始まり AG で終わる．この遺伝子からつくられるタンパク質のアミノ酸配列は次のとおりである．\n\\[\\text{Met-Lys-Thr-Trp-Leu-Phe-Asn-Glu-Tyr-Gly-Ser-His}\\]\n必要なコドン（mRNA）は次のとおり．AUG：Met，AAA：Lys，ACC：Thr，UGG：Trp，CUG：Leu，UUC：Phe，AAC：Asn，GAA：Glu，UAU：Tyr，GGU・GGA：Gly，UCC：Ser，CAU：His，UAA・UAG・UGA：終止．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "イントロンは何番目から何番目の塩基か．また，イントロンによって 2 つに分けられているのは何番目のアミノ酸のコドンか．"
+     },
+     {
+      "id": "2",
+      "tex": "成熟した mRNA のうち，開始コドンから終止コドンまでの部分は何塩基か．"
+     },
+     {
+      "id": "3",
+      "tex": "もしイントロンが除かれずにそのまま翻訳されたとすると，何個のアミノ酸からなるポリペプチドができるか．"
+     },
+     {
+      "id": "4",
+      "tex": "次の a〜d の 1 塩基の置換が起こったとき，できるタンパク質はどうなるか．アミノ酸の数と，正常なタンパク質との違いを答えよ．ただし，b ではスプライシングが起こらなくなり，イントロンを含んだまま翻訳されるものとする．\na　23 番目の T が A に置換　b　12 番目の G が A に置換　c　47 番目の T が A に置換　d　50 番目の T が A に置換"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "12 番目から 31 番目，4 番目のアミノ酸（Trp）のコドン"
+   },
+   {
+    "id": "2",
+    "tex": "39 塩基"
+   },
+   {
+    "id": "3",
+    "tex": "4 個"
+   },
+   {
+    "id": "4",
+    "tex": "a：12 個，変化なし（イントロンの内部なので除かれる）　b：3 個（Met-Lys-Thr で終わる）　c：8 個（Tyr のコドンが終止コドンになり Met〜Glu で終わる）　d：12 個，変化なし（GGT→GGA でどちらも Gly）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} ATG から 3 塩基ずつ読むと ATG（Met）AAA（Lys）ACC（Thr）TGG（Trp）TAA（終止）となり，5 番目で止まってしまう．実際のタンパク質は Trp の後に Leu（CTG）が続くので，イントロンがこの付近にある．Trp の TGG と，その後の CTG TTC AAC … を探すと，33〜35 番の CTG から先がアミノ酸配列（Leu-Phe-Asn-Glu-Tyr-Gly-Ser-His-終止）と一致する．すると Trp の TGG は，10・11 番の TG と 32 番の G からなる．間の 12〜31 番は GTAAG…TTGCAG で，GT で始まり AG で終わる．よってイントロンは \\textbf{12〜31 番目}で，\\textbf{4 番目のアミノ酸（Trp）のコドン}がイントロンで分けられている．\\\\\n\\textbf{(2)} 遺伝子 59 塩基からイントロン 20 塩基を除いて \\textbf{39 塩基}（12 アミノ酸のコドン 36＋終止コドン 3）．\\\\\n\\textbf{(3)} (1) のとおり 10〜12 番の TGG（Trp）の次の 13〜15 番の TAA で終止するので \\textbf{4 個}（Met-Lys-Thr-Trp）．\\\\\n\\textbf{(4)} a：イントロンの内部の置換で，スプライシングで除かれるので\\textbf{変化なし（12 個）}．\\\\\nb：イントロンの最初の G が A になり GT の目印が失われてスプライシングが起こらない．イントロンを含んだまま読むと 10〜12 番が TGA（終止）になり，\\textbf{3 個}（Met-Lys-Thr）．\\\\\nc：45〜47 番の TAT（Tyr）が TAA（終止）になるので，Met から Glu までの \\textbf{8 個}．\\\\\nd：48〜50 番の GGT が GGA になるがどちらも Gly なので\\textbf{変化なし（12 個）}．\\\\\n同じ 1 塩基の置換でも，エキソンのどこにあるか（同義か終止か），イントロンの内部か，スプライシングの目印の部分かで，タンパク質への影響が大きく異なる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ゲノムの塩基配列を開始コドンから読んで終止コドンにぶつかる位置と，アミノ酸配列が再び一致し始める位置をさがし，GT で始まり AG で終わる区間としてイントロンの境界を決める（コドンの途中で分かれることもある）．同じ 1 塩基の置換でも，イントロンの内部・スプライシングの目印・エキソンの同義置換・終止コドンを生じる置換で影響が異なる．"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "転写",
+  "スプライシング",
+  "イントロン",
+  "エキソン",
+  "遺伝暗号",
+  "点突然変異"
+ ],
+ "provenance": {
+  "created": "2026-11-23",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

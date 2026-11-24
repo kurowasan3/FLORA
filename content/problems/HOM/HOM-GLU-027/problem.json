@@ -1,0 +1,108 @@
+{
+ "id": "HOM-GLU-027",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-04",
+ "topic": "腕の対向流熱交換による熱の節約と，血管の収縮・表在静脈への切りかえとの比較",
+ "course": "生物基礎",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ヒトの腕では，深部の動脈に沿って静脈（伴行静脈）が走り，手から戻る冷えた血液が，手へ向かう温かい動脈血から熱を受け取る（対向流熱交換）．一方，皮膚のすぐ下を走る表在静脈を通って戻る血液は，動脈と熱を交換しない．図のモデルで，冷たい水（水温 $5\\,^\\circ\\mathrm{C}$）に手を入れたときの熱の出入りを考える．\n・体幹から腕に入る動脈血は $37\\,^\\circ\\mathrm{C}$．血液が運ぶ熱の量は「$W$×温度」で表され，$W$（血流量×比熱）は動脈と静脈で等しく，ふつう $W=2\\,\\mathrm{W/^\\circ C}$ とする．\n・手は熱をつくらないものとし，手から出る静脈血の温度は手の温度 $T_{\\mathrm{h}}$ に等しい．手から水へ失われる熱は $h\\,(T_{\\mathrm{h}}-T_{\\mathrm{w}})$ で，$h=2\\,\\mathrm{W/^\\circ C}$，$T_{\\mathrm{w}}$ は水温である．\n・熱交換の効率を $\\varepsilon$ とする．手へ向かう動脈血は熱交換部で $\\varepsilon\\,(37-T_{\\mathrm{h}})$ だけ冷え，同じだけ戻る静脈血が温まる．表在静脈を通るときは $\\varepsilon=0$ である．腕の途中での皮膚からの放熱は無視する．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$\\varepsilon=0$ のとき，手の温度 $T_{\\mathrm{h}}$ と，手から水へ失われる熱（W）を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "$\\varepsilon=0.75$ のとき，$T_{\\mathrm{h}}$，手に届く動脈血の温度，体幹に戻る静脈血の温度，手から失われる熱を，小数第 1 位まで求めよ．また，体の中心部が失う熱が手から失われる熱と等しいことを確かめよ．"
+     },
+     {
+      "id": "3",
+      "tex": "熱交換は，熱の損失の計算の上では血流量を何倍にしたのと同じはたらきをするか．また，熱交換をせずに（$\\varepsilon=0$）血管の収縮で血流量を半分（$W=1$）にした場合の熱の損失を求め，$\\varepsilon=0.75$ の熱交換と比べよ．熱交換が血管の収縮より有利な点と，手にとっての不利な点をそれぞれ述べよ．"
+     },
+     {
+      "id": "4",
+      "tex": "暑いときや運動中は，静脈血の多くが表在静脈を通って戻るようになり，皮膚の血管も拡張する．水温 $25\\,^\\circ\\mathrm{C}$ で $W=6$ に増えたとき，$\\varepsilon=0$ と，熱交換が $\\varepsilon=0.75$ のまま続いた場合の熱の損失をそれぞれ求め，静脈の経路が切りかわることの意味を説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$T_{\\mathrm{h}}=21\\,^\\circ\\mathrm{C}$，熱の損失 $32\\,\\mathrm{W}$"
+   },
+   {
+    "id": "2",
+    "tex": "$T_{\\mathrm{h}}=11.4\\,^\\circ\\mathrm{C}$，手に届く動脈血 $17.8\\,^\\circ\\mathrm{C}$，体幹に戻る静脈血 $30.6\\,^\\circ\\mathrm{C}$，熱の損失 $12.8\\,\\mathrm{W}$．体の中心部が失う熱は $W\\times(37-30.6)=2\\times6.4=12.8\\,\\mathrm{W}$ で等しい．"
+   },
+   {
+    "id": "3",
+    "tex": "血流量を $(1-\\varepsilon)$ 倍（0.25 倍）にしたのと同じ．血流量を半分にした場合は $T_{\\mathrm{h}}=15.7\\,^\\circ\\mathrm{C}$，熱の損失 $21.3\\,\\mathrm{W}$ で，熱交換（12.8 W）のほうが熱の損失が小さい．有利な点：血流量を保ったまま熱を節約できるので，手の組織への酸素や栄養の供給を減らさずにすむ．不利な点：手に届く血液が冷えているので手の温度が低くなり（11.4 ℃），感覚や運動が鈍り，凍傷などの危険が増す．"
+   },
+   {
+    "id": "4",
+    "tex": "$\\varepsilon=0$：$18\\,\\mathrm{W}$，$\\varepsilon=0.75$：$10.3\\,\\mathrm{W}$．熱交換が続くと動脈血の熱が体幹へ戻されてしまい，血管を拡張しても放熱は半分近くにとどまる．表在静脈に切りかえて熱交換を止めることで，温かい血液を皮膚と手まで届けて放熱を最大にできる．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{手の熱のつり合い}　手に届く動脈血は $T_{\\mathrm{a}}=37-\\varepsilon\\,(37-T_{\\mathrm{h}})$．手に運ばれた熱と手から失われる熱が等しいので\n\\[ W\\,(T_{\\mathrm{a}}-T_{\\mathrm{h}})=W(1-\\varepsilon)(37-T_{\\mathrm{h}})=h\\,(T_{\\mathrm{h}}-T_{\\mathrm{w}}) \\]\n\\[ T_{\\mathrm{h}}=\\frac{h\\,T_{\\mathrm{w}}+W(1-\\varepsilon)\\times37}{h+W(1-\\varepsilon)} \\]\n\n\\textbf{(1)}　$W(1-\\varepsilon)=2$：$T_{\\mathrm{h}}=\\frac{2\\times5+2\\times37}{4}=\\boldsymbol{21}\\,^\\circ\\mathrm{C}$，損失 $2\\times(21-5)=\\boldsymbol{32}\\,\\mathrm{W}$．\n\n\\textbf{(2)}　$W(1-\\varepsilon)=0.5$：$T_{\\mathrm{h}}=\\frac{10+18.5}{2.5}=\\boldsymbol{11.4}\\,^\\circ\\mathrm{C}$．\n交換で移る温度は $0.75\\times(37-11.4)=19.2$ なので，手に届く動脈血は $37-19.2=\\boldsymbol{17.8}\\,^\\circ\\mathrm{C}$，体幹に戻る静脈血は $11.4+19.2=\\boldsymbol{30.6}\\,^\\circ\\mathrm{C}$．\n損失 $2\\times(11.4-5)=\\boldsymbol{12.8}\\,\\mathrm{W}$．体幹から見ると，37 ℃ で出した血液が 30.6 ℃ で戻るので $2\\times6.4=12.8\\,\\mathrm{W}$ を失い，手からの損失と一致する（熱は腕の中で動脈から静脈へ「近道」して体幹に戻る）．\n\n\\textbf{(3) 血流量との比較}　つり合いの式では $W$ と $\\varepsilon$ は $W(1-\\varepsilon)$ の形でしか現れないので，熱交換は\\textbf{血流量を}$\\boldsymbol{(1-\\varepsilon)}$\\textbf{倍にしたのと同じ}効果をもつ（$\\varepsilon=0.75$ で 0.25 倍）．\n$W=1$，$\\varepsilon=0$：$T_{\\mathrm{h}}=\\frac{10+37}{3}=15.7\\,^\\circ\\mathrm{C}$，損失 $2\\times10.67=\\boldsymbol{21.3}\\,\\mathrm{W}$．\n\\[\\begin{array}{c|ccc} & T_{\\mathrm{h}}\\ (^\\circ\\mathrm{C}) & \\text{損失 (W)} & \\text{手への血流} \\\\ \\hline \\varepsilon=0,\\ W=2 & 21 & 32 & 2 \\\\ \\varepsilon=0,\\ W=1 & 15.7 & 21.3 & 1 \\\\ \\varepsilon=0.75,\\ W=2 & 11.4 & 12.8 & 2 \\end{array}\\]\n熱交換は血流を減らさずに損失を最も小さくするが，その代わり手は最も冷たくなる．氷の上に立つ鳥の脚やクジラのひれなども同じしくみで熱を保っている．\n\n\\textbf{(4) 暑いとき}　$T_{\\mathrm{w}}=25$，$W=6$．\n\\[ \\varepsilon=0:\\ \\frac{2\\times6\\times(37-25)}{2+6}=\\boldsymbol{18}\\,\\mathrm{W},\\qquad \\varepsilon=0.75\\ (W(1-\\varepsilon)=1.5):\\ \\frac{2\\times1.5\\times12}{3.5}=\\boldsymbol{10.3}\\,\\mathrm{W} \\]\n（損失は $\\frac{h\\,W(1-\\varepsilon)(37-T_{\\mathrm{w}})}{h+W(1-\\varepsilon)}$ で表される．）血管の拡張で血流を 3 倍にしても，熱交換が続いていれば熱の多くは腕の中で体幹へ戻されてしまう．静脈の経路を表在静脈に切りかえて $\\varepsilon$ を 0 に近づけることが，放熱を増やすために血管の拡張と同じくらい重要である．寒いときは逆に，深部の伴行静脈を通して熱を回収する．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "動脈に沿って走る静脈が戻る血液を温める対向流熱交換は，手の熱の収支の上で血流量を (1−ε) 倍にしたのと同じはたらきをするので，血流（酸素の供給）を保ったまま熱の損失を血管の収縮より大きく減らせるが，その代わり末端の温度は下がる．暑いときに静脈血を表在静脈へ切りかえて交換を止めることは，血管の拡張による放熱の増加を生かすために必要である．"
+ },
+ "concepts": [
+  "homeostasis",
+  "body-fluid"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "体温調節",
+  "対向流熱交換",
+  "血管の収縮",
+  "放熱",
+  "恒温動物"
+ ],
+ "provenance": {
+  "created": "2026-11-23",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

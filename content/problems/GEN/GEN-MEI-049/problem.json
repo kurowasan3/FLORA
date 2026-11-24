@@ -1,0 +1,99 @@
+{
+ "id": "GEN-MEI-049",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "性染色体の数の異常から性決定のしくみを推定する",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "experiment",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "XY 型の性決定をする 2 種の動物 P，Q で，性染色体や常染色体の組（A で表す．2A は常染色体が 2 組）の数が異常な個体が見つかり，その性は次の表のとおりであった（「致死」は発生の途中で死ぬことを表す）．\n\\[\\begin{array}{c|c|c}\n\\text{染色体構成} & \\text{種 P} & \\text{種 Q} \\\\ \\hline\n2A+XX & \\text{雌} & \\text{雌} \\\\\n2A+XY & \\text{雄} & \\text{雄} \\\\\n2A+X & \\text{雌} & \\text{雄} \\\\\n2A+XXY & \\text{雄} & \\text{雌} \\\\\n2A+XXX & \\text{雌} & \\text{雌} \\\\\n2A+Y & \\text{致死} & \\text{致死} \\\\\n3A+XXX & \\text{（なし）} & \\text{雌} \\\\\n3A+XX & \\text{（なし）} & \\text{雌雄の中間（間性）}\n\\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "種 P と種 Q のそれぞれについて，性を決めているのは何か．"
+     },
+     {
+      "id": "2",
+      "tex": "種 P で 2A+XYY の個体，種 Q で 4A+XX の個体と 4A+XXX の個体が見つかったとすると，それぞれの性はどうなると予想されるか．"
+     },
+     {
+      "id": "3",
+      "tex": "次の記述のうち，表から 2 種に共通していえるものをすべて選べ．\\\\\nア　X 染色体には生存に欠かせない遺伝子がある．\\\\\nイ　Y 染色体には生存に欠かせない遺伝子がある．\\\\\nウ　Y 染色体の有無は性の決定に関係しない．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "種 P：Y 染色体の有無（Y があれば雄，なければ雌）．種 Q：X 染色体の数と常染色体の組の数の比（X/A が 1 以上なら雌，0.5 なら雄，その間なら間性）で，Y 染色体は性の決定に関係しない．"
+   },
+   {
+    "id": "2",
+    "tex": "種 P の 2A+XYY：雄　種 Q の 4A+XX：雄（X/A=0.5）　4A+XXX：間性（X/A=0.75）"
+   },
+   {
+    "id": "3",
+    "tex": "ア"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{種 P}　Y をもつ個体（XY, XXY）は X の数によらず雄，Y をもたない個体（XX, X, XXX）は雌．性は \\textbf{Y の有無}で決まる（哺乳類型）．\n\n\\textbf{種 Q}　2A+X は Y がなくても雄，2A+XXY は Y があっても雌なので，Y は性に関係しない．X の数と A の組数の比（X/A）を求めると，XX・XXX・XXY（2A）は $1$ 以上で雌，X（2A）は $0.5$ で雄，3A+XXX は $1$ で雌，3A+XX は $2/3$ で間性．性は \\textbf{X/A の比}で決まる（ショウジョウバエ型）．\n\n\\textbf{(2)}　P：Y があるので\\textbf{雄}．Q：4A+XX は $2/4=0.5$ で\\textbf{雄}，4A+XXX は $3/4=0.75$ で $0.5$ と $1$ の間なので\\textbf{間性}．\n\n\\textbf{(3)}　どちらの種でも X をもたない 2A+Y は致死なので，X には生存に欠かせない遺伝子がある（\\textbf{ア}）．XX の雌は Y がなくても生存するので，Y は生存に必須でなく，イは誤り．ウは種 Q には当てはまるが種 P には当てはまらない．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "性染色体の数の異常な個体の性を比べると，Y の有無で性が決まる種（哺乳類型）と X と常染色体の組の比で決まる種（ショウジョウバエ型）を区別でき，X をもたない個体が致死であることから X に生存必須の遺伝子があるとわかる．"
+ },
+ "concepts": [
+  "mendel"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "性決定",
+  "性染色体",
+  "X/A比",
+  "染色体異常",
+  "間性"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "GEN-MEI-048",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "同質 4 倍体の配偶子の分離比と自家受精での表現型の比",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "2 倍体の植物をコルヒチンで処理すると，染色体数が倍になった同質 4 倍体が得られる．4 倍体の減数分裂では，相同染色体 4 本が 2 本ずつランダムな組合せで分かれて配偶子に入るものとする（乗換えの影響は考えない）．ある遺伝子座の対立遺伝子 A は a に対して完全顕性で，a の表現型は a を 4 本もつ個体（aaaa）にだけ現れる．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "遺伝子型 AAAa の 4 倍体がつくる配偶子の遺伝子型の比 AA : Aa : aa を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "遺伝子型 AAaa の 4 倍体がつくる配偶子の遺伝子型の比 AA : Aa : aa を求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "AAaa を自家受精させたとき，次の代の表現型の比（A の表現型 : a の表現型）を求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "AAaa を aaaa と交配したとき，次の代の表現型の比（A の表現型 : a の表現型）を求めよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$1:1:0$"
+   },
+   {
+    "id": "2",
+    "tex": "$1:4:1$"
+   },
+   {
+    "id": "3",
+    "tex": "$35:1$"
+   },
+   {
+    "id": "4",
+    "tex": "$5:1$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{配偶子は 4 本から 2 本を選ぶ組合せ}　4 本から 2 本を選ぶ方法は ${}_4\\mathrm{C}_2=6$ 通りで，どれも同じ確率である．\n\n\\textbf{(1)}　AAAa の 4 本を $A_1,A_2,A_3,a$ とする．AA になるのは $A$ 3 本から 2 本：${}_3\\mathrm{C}_2=3$ 通り，Aa は $A$ 1 本と $a$：3 通り，aa は 0 通り．よって $\\boldsymbol{1:1:0}$．\n\n\\textbf{(2)}　AAaa の 4 本を $A_1,A_2,a_1,a_2$ とする．AA：1 通り，aa：1 通り，Aa：$2\\times2=4$ 通り．よって $\\boldsymbol{1:4:1}$．\n\n\\textbf{(3)}　a の表現型（aaaa）は aa の配偶子どうしの受精だけで生じ，その確率は $\\left(\\dfrac{1}{6}\\right)^2=\\dfrac{1}{36}$．よって $\\boldsymbol{35:1}$．\n\n\\textbf{(4)}　aaaa の配偶子はすべて aa なので，子が aaaa になるのは AAaa から aa の配偶子を受け取るとき（確率 $\\dfrac{1}{6}$）だけ．よって $\\boldsymbol{5:1}$．\n\n2 倍体の Aa の自家受精（$3:1$）や検定交雑（$1:1$）と比べると，4 倍体では潜性の表現型がずっと現れにくい．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同質 4 倍体の配偶子は相同染色体 4 本から 2 本を選ぶ ${}_4\\mathrm{C}_2=6$ 通りで決まるので，AAaa の配偶子は 1:4:1 となり，潜性の表現型は自家受精で 1/36，検定交雑で 1/6 しか現れない．"
+ },
+ "concepts": [
+  "mendel",
+  "fertilization"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "倍数体",
+  "4倍体",
+  "配偶子",
+  "分離比",
+  "コルヒチン"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

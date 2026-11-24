@@ -1,0 +1,99 @@
+{
+ "id": "DEV-EMB-012",
+ "schema": "flora.problem/1",
+ "field": "DEV",
+ "unit": "DEV-02",
+ "topic": "神経胚の横断面の構造と器官の由来",
+ "course": "生物",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "label",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図は，カエルの神経胚後期の胚の横断面を模式的に示したものである。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "図のア〜キの名称を，次の語群から選べ。\\\\\n語群：表皮，神経管，脊索，体節，腎節，側板，内胚葉，胞胚腔，神経堤"
+     },
+     {
+      "id": "2",
+      "tex": "次の器官や組織は，図のア〜キのどの部分からできるか。記号で答えよ。　a　骨格筋，b　腎臓，c　心臓，d　肝臓，e　脊髄，f　眼の水晶体"
+     },
+     {
+      "id": "3",
+      "tex": "ア〜キのうち，中胚葉に属するものをすべて選べ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ア：神経管，イ：脊索，ウ：体節，エ：腎節，オ：側板，カ：内胚葉，キ：表皮"
+   },
+   {
+    "id": "2",
+    "tex": "a：ウ，b：エ，c：オ，d：カ，e：ア，f：キ"
+   },
+   {
+    "id": "3",
+    "tex": "イ，ウ，エ，オ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 背側の中央の管が\\textbf{神経管（ア）}，そのすぐ下の棒状の構造が\\textbf{脊索（イ）}。脊索の両側の大きなかたまりが\\textbf{体節（ウ）}，その外側下方の小さな部分が\\textbf{腎節（エ）}，腹側に広がる層が\\textbf{側板（オ）}。中央の空所（原腸）を囲む層が\\textbf{内胚葉（カ）}，いちばん外側が\\textbf{表皮（キ）}。\n\n\\textbf{(2)} 体節 → 骨格・\\textbf{骨格筋}・真皮，腎節 → \\textbf{腎臓}，側板 → \\textbf{心臓}・血管・内臓の筋肉，内胚葉 → 消化管の上皮・\\textbf{肝臓}・すい臓・肺，神経管 → 脳・\\textbf{脊髄}，表皮 → 皮膚の表皮・\\textbf{水晶体}・角膜。\n\n\\textbf{(3)} 中胚葉は\\textbf{脊索・体節・腎節・側板（イ・ウ・エ・オ）}。神経管と表皮は外胚葉，カは内胚葉である。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "神経胚の横断面で，外胚葉（表皮・神経管），中胚葉（脊索・体節・腎節・側板），内胚葉の位置関係を読み取り，中胚葉の各部分からできる器官を区別する。"
+ },
+ "concepts": [
+  "animal-development"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "神経胚",
+  "中胚葉",
+  "体節",
+  "側板",
+  "器官形成"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

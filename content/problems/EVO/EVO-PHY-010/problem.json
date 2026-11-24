@@ -1,0 +1,99 @@
+{
+ "id": "EVO-PHY-010",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-03",
+ "topic": "分子時計（系統あたりの置換速度）",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "4種の魚 P，Q，R，S について，ある遺伝子の同じ領域（$1000$ 塩基対）の塩基配列を比べ，塩基が異なる部位の数を下の表に示した。化石の証拠から，P と Q は $800$ 万年前に共通祖先から分岐したことがわかっている。塩基の置換はどの系統でも一定の速さで起こり，同じ部位で2回以上置換が起こることはないものとする。\n\\[ \\begin{array}{c|ccc} & \\mathrm{P} & \\mathrm{Q} & \\mathrm{R} \\\\ \\hline \\mathrm{Q} & 24 & & \\\\ \\mathrm{R} & 60 & 60 & \\\\ \\mathrm{S} & 150 & 146 & 154 \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この領域の1つの系統における置換速度は，1塩基あたり1年あたりいくらか。有効数字2桁で求めよ。"
+     },
+     {
+      "id": "2",
+      "tex": "R が P・Q の共通祖先と分岐したのは何万年前と推定されるか。"
+     },
+     {
+      "id": "3",
+      "tex": "S が P・Q・R の共通祖先と分岐したのは何万年前と推定されるか。S と他の3種との違いの数は平均して用いよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$1.5\\times10^{-9}$"
+   },
+   {
+    "id": "2",
+    "tex": "$2000$ 万年前"
+   },
+   {
+    "id": "3",
+    "tex": "$5000$ 万年前"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} P と Q の違い 24 個は，分岐後に P の系統と Q の系統の\\textbf{両方}で起こった置換の合計である。速度が等しいので，1つの系統あたり $24\\div2 = 12$ 個の置換が $800$ 万年で起こった。\n\\[ \\frac{12}{1000\\times8.0\\times10^{6}} = \\boldsymbol{1.5\\times10^{-9}}\\ \\text{（/塩基/年）} \\]\n\n\\textbf{(2)} R と P，R と Q の違いはどちらも 60 個なので，1系統あたり $30$ 個。1系統あたり 12 個が $800$ 万年に相当するので\n\\[ 800\\times\\frac{30}{12} = \\boldsymbol{2000}\\ \\text{万年前} \\]\n\n\\textbf{(3)} S と他の3種の違いの平均は $(150+146+154)\\div3 = 150$ 個，1系統あたり $75$ 個。\n\\[ 800\\times\\frac{75}{12} = \\boldsymbol{5000}\\ \\text{万年前} \\]\n違いの数を2で割らずに $24 : 800 = 150 : x$ と比で求めても同じ値になるが，「1系統あたりの速度」を求めるときは2で割ることを忘れないこと。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "2種間の配列の違いは分岐後に両方の系統で生じた置換の合計なので，1系統あたりの置換速度は違いの数の半分を時間で割って求める。違いの数の比から分岐年代を推定する。"
+ },
+ "concepts": [
+  "phylogeny",
+  "population"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "分子時計",
+  "分子進化",
+  "置換速度",
+  "分岐年代",
+  "系統樹"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

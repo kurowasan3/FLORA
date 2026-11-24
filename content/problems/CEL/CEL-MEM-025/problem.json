@@ -1,0 +1,109 @@
+{
+ "id": "CEL-MEM-025",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-02",
+ "topic": "ポンプと漏れのつり合いで決まる赤血球の K⁺ 濃度",
+ "course": "生物基礎",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ヒトの赤血球内の $\\mathrm{K^+}$ 濃度 $[\\mathrm{K}]$（$\\mathrm{mM}$）は，ナトリウムポンプによる取り込みと，濃度勾配にしたがう漏れ出しのつり合いで決まる．次のモデルを考える．\n\\[ \\frac{d[\\mathrm{K}]}{dt} = J - k\\,([\\mathrm{K}] - 5) \\]\nここで $5\\,\\mathrm{mM}$ は血しょうの $\\mathrm{K^+}$ 濃度（一定），$J$ はポンプによる取り込み速度（$\\mathrm{mM/h}$，$[\\mathrm{K}]$ によらず一定），$k$ は漏れの速さを表す定数（$/\\mathrm{h}$）である．$37\\,^\\circ\\mathrm{C}$ でグルコースが十分にあるとき，$[\\mathrm{K}]$ は $140\\,\\mathrm{mM}$ で一定に保たれ，$k = 0.020/\\mathrm{h}$ である．このモデルの解は，$t = 0$ での値を $[\\mathrm{K}]_0$，一定になる値を $[\\mathrm{K}]_\\infty$ とすると $[\\mathrm{K}] = [\\mathrm{K}]_\\infty + ([\\mathrm{K}]_0 - [\\mathrm{K}]_\\infty)\\,e^{-kt}$ となる．必要なら $e^{-1.2} = 0.301$，$e^{-0.48} = 0.619$ を用いよ．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "$37\\,^\\circ\\mathrm{C}$ でのポンプの取り込み速度 $J$ を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "この赤血球を $4\\,^\\circ\\mathrm{C}$ で 10 日間保存した．$4\\,^\\circ\\mathrm{C}$ ではポンプは完全に止まり，$k$ は $0.0050/\\mathrm{h}$ になる．保存後の $[\\mathrm{K}]$ を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "保存後の赤血球をグルコースを含む液に入れて $37\\,^\\circ\\mathrm{C}$ に戻すと，ポンプはただちに $37\\,^\\circ\\mathrm{C}$ の速度 $J$ ではたらき始めた．24 時間後の $[\\mathrm{K}]$ を有効数字2桁で求めよ．また，グルコースを含まない液に戻した場合，$[\\mathrm{K}]$ はどうなるか．"
+     },
+     {
+      "id": "4",
+      "tex": "$37\\,^\\circ\\mathrm{C}$，グルコースありの条件で，膜の $\\mathrm{K^+}$ の漏れを 1.5 倍にする薬剤を加えた（$J$ は変わらない）．十分時間がたったときの $[\\mathrm{K}]$ を求めよ．また，このとき漏れ出す $\\mathrm{K^+}$ の速度は薬剤を加える前と比べてどうなっているか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$J = 2.7\\,\\mathrm{mM/h}$"
+   },
+   {
+    "id": "2",
+    "tex": "約 $46\\,\\mathrm{mM}$"
+   },
+   {
+    "id": "3",
+    "tex": "約 $82\\,\\mathrm{mM}$．グルコースがないと解糖系で ATP がつくられずポンプがはたらかないので，$[\\mathrm{K}]$ は回復せず，$37\\,^\\circ\\mathrm{C}$ の速さ（$k = 0.020/\\mathrm{h}$）で $5\\,\\mathrm{mM}$ に向かってさらに低下する．"
+   },
+   {
+    "id": "4",
+    "tex": "$95\\,\\mathrm{mM}$．一定になったときの漏れ出しの速度は $J = 2.7\\,\\mathrm{mM/h}$ に等しく，薬剤を加える前と同じ（濃度差が小さくなった分，漏れやすさの増加が打ち消される）．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 一定のとき $d[\\mathrm{K}]/dt = 0$ なので $J = k([\\mathrm{K}]_\\infty - 5) = 0.020 \\times (140 - 5) = \\boldsymbol{2.7\\,\\mathrm{mM/h}}$．\n\n\\textbf{(2)} ポンプが止まると $J = 0$，$[\\mathrm{K}]_\\infty = 5$．$kt = 0.0050 \\times 240 = 1.2$ なので\n\\[ [\\mathrm{K}] = 5 + (140 - 5)\\,e^{-1.2} = 5 + 135 \\times 0.301 = 45.6 \\fallingdotseq \\boldsymbol{46\\,\\mathrm{mM}} \\]\n\n\\textbf{(3)} 再びポンプがはたらくと $[\\mathrm{K}]_\\infty = 140$ に向かう．$kt = 0.020 \\times 24 = 0.48$ より\n\\[ [\\mathrm{K}] = 140 - (140 - 45.6)\\,e^{-0.48} = 140 - 94.4 \\times 0.619 = 81.6 \\fallingdotseq \\boldsymbol{82\\,\\mathrm{mM}} \\]\n赤血球はミトコンドリアをもたず，ATP は解糖系だけでつくられる．グルコースがなければ ATP が補給されず $J = 0$ のままなので，$[\\mathrm{K}]$ は $5\\,\\mathrm{mM}$ に向かって低下し続ける．\n\n\\textbf{(4)} $k' = 0.030/\\mathrm{h}$ として $[\\mathrm{K}]_\\infty = 5 + J/k' = 5 + 2.7/0.030 = \\boldsymbol{95\\,\\mathrm{mM}}$．新しいつり合いでは漏れ出しの速度 $k'([\\mathrm{K}] - 5) = 0.030 \\times 90 = 2.7\\,\\mathrm{mM/h}$ で，取り込み速度 $J$ に等しい．漏れやすさが増えても，濃度差が縮むことで漏れの速度はもとに戻る．つまり，濃度を決めるのは「ポンプの速度と漏れやすさの比」である．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "細胞内のイオン濃度は，ATP を使うポンプの取り込みと濃度差に比例する漏れのつり合い（定常状態）で決まる．ポンプが止まると濃度は指数関数的に血しょうの値に近づき，ポンプが再開すれば同じ時定数で回復する．漏れやすさが変わると定常濃度は変わるが，定常での漏れの速度はポンプの速度に等しい．"
+ },
+ "concepts": [
+  "membrane-transport",
+  "atp",
+  "respiration"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ナトリウムポンプ",
+  "能動輸送",
+  "赤血球",
+  "定常状態",
+  "解糖系"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

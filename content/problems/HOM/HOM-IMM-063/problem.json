@@ -1,0 +1,125 @@
+{
+ "id": "HOM-IMM-063",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-05",
+ "topic": "重なった読み枠から生じるウイルスのペプチドと HLA に結合するペプチドの規則（IC50）",
+ "course": "生物基礎",
+ "level": 4,
+ "minutes": 30,
+ "format": [
+  "experiment",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ウイルスに感染した細胞では，ウイルスのタンパク質の分解でできた 9 個のアミノ酸からなるペプチドが HLA クラス I 分子に結合して細胞表面に提示され，キラー T 細胞に認識される．あるウイルスのタンパク質 S の遺伝子の一部の mRNA の配列（60 塩基）を示す．1 番目の塩基から始まる読み枠が S の読み枠（読み枠 0）であり，2 番目・3 番目の塩基から始まる読み枠をそれぞれ読み枠 $+1$，$+2$ とする．\n\\[ \\text{5}'\\text{-}\\ \\mathrm{ACAUCCAAGC\\ UGGGUAAUGU\\ UCUUGAAGUC\\ UUACCUCGGU\\ CGGAUUUGUU\\ UCAGGGUACU}\\ \\text{-3}' \\]\nこの領域より上流の配列では，読み枠 $+1$，$+2$ にも終止コドンが十分に存在し，翻訳は読み枠 0 で行われる．アミノ酸は 1 文字表記で示す（コドン表を参照）．\n\\[\\begin{array}{llll}\\text{UUU F} & \\text{UCU S} & \\text{UAU Y} & \\text{UGU C}\\\\\n\\text{UUC F} & \\text{UCC S} & \\text{UAC Y} & \\text{UGC C}\\\\\n\\text{UUA L} & \\text{UCA S} & \\text{UAA 終止} & \\text{UGA 終止}\\\\\n\\text{UUG L} & \\text{UCG S} & \\text{UAG 終止} & \\text{UGG W}\\\\\n\\text{CUU L} & \\text{CCU P} & \\text{CAU H} & \\text{CGU R}\\\\\n\\text{CUC L} & \\text{CCC P} & \\text{CAC H} & \\text{CGC R}\\\\\n\\text{CUA L} & \\text{CCA P} & \\text{CAA Q} & \\text{CGA R}\\\\\n\\text{CUG L} & \\text{CCG P} & \\text{CAG Q} & \\text{CGG R}\\\\\n\\text{AUU I} & \\text{ACU T} & \\text{AAU N} & \\text{AGU S}\\\\\n\\text{AUC I} & \\text{ACC T} & \\text{AAC N} & \\text{AGC S}\\\\\n\\text{AUA I} & \\text{ACA T} & \\text{AAA K} & \\text{AGA R}\\\\\n\\text{AUG M} & \\text{ACG T} & \\text{AAG K} & \\text{AGG R}\\\\\n\\text{GUU V} & \\text{GCU A} & \\text{GAU D} & \\text{GGU G}\\\\\n\\text{GUC V} & \\text{GCC A} & \\text{GAC D} & \\text{GGC G}\\\\\n\\text{GUA V} & \\text{GCA A} & \\text{GAA E} & \\text{GGA G}\\\\\n\\text{GUG V} & \\text{GCG A} & \\text{GAG E} & \\text{GGG G}\\end{array}\\]\nHLA の一つの型 Z について，ペプチドを合成し，HLA-Z への結合の強さを，標識した対照ペプチドの結合を $50\\,\\%$ 阻害する濃度（IC$_{50}$，単位 $\\mathrm{nmol/L}$）で測った．\n\\[\\begin{array}{c|c|c||c|c|c}\n\\text{記号} & \\text{配列} & \\text{IC}_{50} & \\text{記号} & \\text{配列} & \\text{IC}_{50}\\\\ \\hline\n\\text{a} & \\text{KLGNVLEVL} & 4 & \\text{f} & \\text{GLDQPKTFV} & 6\\\\\n\\text{b} & \\text{YLGRICFRV} & 9 & \\text{g} & \\text{KMGNVLEVV} & 5\\\\\n\\text{c} & \\text{SKLGNVLEV} & 2500 & \\text{h} & \\text{KLGNVLEVD} & 4000\\\\\n\\text{d} & \\text{FLKSYLGRI} & 800 & \\text{i} & \\text{KAGNVLEVL} & 3000\\\\\n\\text{e} & \\text{SLTSVGFVS} & 1500 & & &\n\\end{array}\\]\n（おもな 1 文字表記：L ロイシン，M メチオニン，V バリン，I イソロイシン，K リシン，A アラニン，D アスパラギン酸，S セリン）"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "ペプチド a〜e の配列は，示した mRNA のどの読み枠（0，$+1$，$+2$）にコードされているか．それぞれ答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "a〜e のうち，感染細胞の中で実際に合成されうるのはどれか．すべて選び，選ばなかったものの理由を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "IC$_{50}$ の値が小さいほど HLA-Z との親和性は高いか低いか．理由とともに答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "a〜i の結果から，HLA-Z に強く結合する（IC$_{50}$ が $50\\,\\mathrm{nmol/L}$ 以下）ペプチドに共通する規則を，ペプチドの何番目がどのアミノ酸であるかの形で答えよ．"
+     },
+     {
+      "id": "5",
+      "tex": "感染細胞の HLA-Z の上に提示されていると考えられるペプチドを a〜i からすべて選べ．"
+     },
+     {
+      "id": "6",
+      "tex": "タンパク質 S の開始コドンより下流にある別の読み枠のペプチドが合成されるしくみとして，どのようなことが考えられるか．示した配列の特徴にふれて説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "a：0，b：$+1$，c：0，d：$+1$，e：$+2$"
+   },
+   {
+    "id": "2",
+    "tex": "a，b，c，d．e は読み枠 $+2$ にあるが，その上流の同じ読み枠に終止コドン（UAA，UGA）があり，その後に開始コドン AUG がないので翻訳されない．"
+   },
+   {
+    "id": "3",
+    "tex": "高い．少ない量で対照ペプチドの結合を半分阻害できるほど，HLA-Z に強く結合して対照ペプチドと競合できるから．"
+   },
+   {
+    "id": "4",
+    "tex": "2 番目が L（ロイシン）または M（メチオニン）で，9 番目（C 末端）が V（バリン）または L（ロイシン）である．"
+   },
+   {
+    "id": "5",
+    "tex": "a，b"
+   },
+   {
+    "id": "6",
+    "tex": "17〜19 番目の塩基に読み枠 $+1$ の AUG があり，リボソームの一部が S の開始コドンで翻訳を始めずに通りすぎ，この AUG から読み枠 $+1$ で翻訳を始める（そこから終止コドンなしに MFLKSYLGRICFRV と続く）と考えられる．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 3 つの読み枠を翻訳する．\\\\\n読み枠 0：ACA UCC AAG CUG GGU AAU GUU CUU GAA GUC UUA CCU … → \\textbf{TSKLGNVLEVLPRSDLFQGT}\\\\\n読み枠 $+1$：(A) CAU CCA AGC UGG GUA AUG UUC UUG AAG UCU UAC CUC GGU CGG AUU UGU UUC AGG GUA → HPSWV\\textbf{MFLKSYLGRICFRV}\\\\\n読み枠 $+2$：(AC) AUC CAA GCU GGG UAA UGU UCU UGA AGU CUU ACC UCG GUC GGA UUU GUU UCA GGG UAC → IQAG（終止）CS（終止）\\textbf{SLTSVGFVSGY}\\\\\nよって a（KLGNVLEVL）と c（SKLGNVLEV）は読み枠 0，b（YLGRICFRV）と d（FLKSYLGRI）は読み枠 $+1$，e（SLTSVGFVS）は読み枠 $+2$．\n\n\\textbf{(2)} 読み枠 0 は S そのもの．読み枠 $+1$ には 17〜19 番目に AUG があり，そこから終止コドンなしに続くので翻訳されうる（(6)）．読み枠 $+2$ の e の部分は直前に終止コドン UAA（15〜17 番目），UGA（24〜26 番目）があり，その後に AUG がないので，この読み枠で翻訳が始まることはない．よって \\textbf{a，b，c，d}．\n\n\\textbf{(3)} IC$_{50}$ は対照ペプチドの結合を半分にするのに必要な濃度である．HLA-Z への親和性が\\textbf{高い}ペプチドほど，低い濃度で HLA-Z を占めて対照ペプチドを追い出すので IC$_{50}$ は小さい．\n\n\\textbf{(4)} 強く結合するのは a，b，f，g（4〜9）．弱いのは c，d，e，h，i（800 以上）．\\\\\n・a と i：2 番目だけが L → A で 4 → 3000．2 番目が重要．\\\\\n・a と h：9 番目だけが L → D で 4 → 4000．9 番目が重要．\\\\\n・g：2 番目 M，9 番目 V でも強い．b，f：2 番目 L，9 番目 V．\\\\\n・c：2 番目 K，d：9 番目 I，e：9 番目 S で弱い．\\\\\nしたがって \\textbf{2 番目が L または M，9 番目が V または L}．ほかの位置はさまざまなアミノ酸でよい（HLA の溝のポケットに入るアンカー残基）．\n\n\\textbf{(5)} 提示されるには「感染細胞で合成されうる」と「HLA-Z に強く結合する」の両方が必要．合成されうる a〜d のうち強く結合するのは \\textbf{a と b}．f・g は強く結合するが，このウイルスの配列にコードされていない（合成ペプチドによる比較用）．\n\n\\textbf{(6)} S の開始コドンで翻訳を始めずに通りすぎたリボソームの一部が，下流の \\textbf{読み枠 $+1$ の AUG（17〜19 番目）}から翻訳を始めると考えられる．1 つの mRNA の重なった読み枠から 2 種類のタンパク質がつくられ，その両方が HLA に提示されうる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "mRNA の 3 つの読み枠を翻訳すると，同じ塩基配列から別のペプチドがコードされうるが，翻訳されるのは開始コドンから終止コドンなしに続く読み枠だけである．HLA に結合する強さは競合結合の IC50（小さいほど親和性が高い）で比べ，1 か所ずつ異なるペプチドの比較から結合に必要なアンカー残基が決まる．提示されるのは合成されうるペプチドのうちアンカー規則を満たすものである．"
+ },
+ "concepts": [
+  "immunity",
+  "gene-expression"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "読み枠",
+  "コドン",
+  "HLA",
+  "抗原提示",
+  "IC50",
+  "ペプチド"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

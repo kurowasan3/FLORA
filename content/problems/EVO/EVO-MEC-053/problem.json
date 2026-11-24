@@ -1,0 +1,99 @@
+{
+ "id": "EVO-MEC-053",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-02",
+ "topic": "外群を使って塩基置換が起きた枝と同義・非同義を決める",
+ "course": "生物",
+ "level": 3,
+ "minutes": 15,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "近縁な 3 種 P，Q，R について，ある酵素の遺伝子（300 コドン）の塩基配列を比べると，6 つのコドンで違いが見つかった（下の表．mRNA と同じ向きの DNA の鎖で，T は mRNA の U にあたる）．P と Q は互いに最も近縁な姉妹種で，R はそれより先に分かれた外群である．P と Q の共通祖先を祖先①とする．同じ塩基の位置で 2 回以上の置換は起こらなかったものとし，置換の回数が最小になる道すじを考える．\n\\[\\begin{array}{c|cccccc}\n\\text{コドンの番号} & 8 & 23 & 41 & 77 & 102 & 150 \\\\ \\hline\n\\text{P} & \\text{GCT} & \\text{AAA} & \\text{CTG} & \\text{GAT} & \\text{TCA} & \\text{AGA} \\\\\n\\text{Q} & \\text{GCC} & \\text{AAG} & \\text{TTG} & \\text{GAA} & \\text{TCA} & \\text{CGA} \\\\\n\\text{R} & \\text{GCT} & \\text{AAG} & \\text{CTG} & \\text{GAT} & \\text{ACA} & \\text{AGG}\n\\end{array}\\]\n必要なコドンの対応：GCU・GCC＝Ala，AAA・AAG＝Lys，CUG・UUG＝Leu，GAU＝Asp，GAA＝Glu，UCA＝Ser，ACA＝Thr，AGA・AGG・CGA＝Arg．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "祖先①の 6 つのコドンの配列を推定せよ．"
+     },
+     {
+      "id": "2",
+      "tex": "祖先①から P に至る枝，祖先①から Q に至る枝で起きた同義置換（アミノ酸が変わらない置換）と非同義置換の数をそれぞれ答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "コドン 102 の違いを生じた置換は，祖先①から P または Q に至る枝では起きていない．その理由を答えよ．また，この置換が起きたのが祖先①に至る枝か R に至る枝かを決めるには，どのような情報が必要か．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "GCT，AAG，CTG，GAT，TCA，AGA"
+   },
+   {
+    "id": "2",
+    "tex": "P の枝：同義置換 1，非同義置換 0．Q の枝：同義置換 3，非同義置換 1"
+   },
+   {
+    "id": "3",
+    "tex": "P と Q が同じ TCA をもつので，祖先①も TCA であり，違いは祖先①と R の間で生じたから．P・Q・R より先に分かれた別の種（もう 1 つの外群）のコドン 102 の配列が必要"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　P と Q で塩基が違う位置では，外群 R と同じ塩基が祖先①の塩基で，違う塩基をもつ側の枝で置換が起きたと考える（置換 1 回で済む）．P と Q が同じ塩基なら祖先①もその塩基である．\n\n\\textbf{(1)}　・コドン 8：P と R が GCT → 祖先① \\textbf{GCT}，Q の枝で T→C．\\\\\n・コドン 23：Q と R が AAG → 祖先① \\textbf{AAG}，P の枝で G→A．\\\\\n・コドン 41：P と R が CTG → 祖先① \\textbf{CTG}，Q の枝で 1 番目の C→T．\\\\\n・コドン 77：P と R が GAT → 祖先① \\textbf{GAT}，Q の枝で T→A．\\\\\n・コドン 102：P＝Q＝TCA → 祖先① \\textbf{TCA}．\\\\\n・コドン 150：1 番目は P と R が A なので祖先①は A（Q の枝で A→C）．3 番目は P＝Q＝A なので祖先①は A（R との違いは祖先①より前か R の枝で生じた）．よって祖先① \\textbf{AGA}．\n\n\\textbf{(2)}　P の枝：コドン 23 の AAG→AAA（Lys→Lys）で\\textbf{同義置換 1，非同義置換 0}．\nQ の枝：コドン 8 の GCT→GCC（Ala→Ala，同義），コドン 41 の CTG→TTG（Leu→Leu，1 番目の塩基の置換だが同義），コドン 150 の AGA→CGA（Arg→Arg，1 番目でも同義），コドン 77 の GAT→GAA（Asp→Glu，非同義）．よって\\textbf{同義置換 3，非同義置換 1}．\n3 番目の塩基の置換が同義になることが多いが，Leu や Arg のように 1 番目の置換でも同義になる場合があるので，必ず遺伝暗号で確かめる．\n\n\\textbf{(3)}　P と Q がどちらも TCA なので，祖先①も TCA で，祖先①から P・Q への枝では変化していない．TCA と ACA の違いは，根（P・Q・R の共通祖先）から祖先①に至る枝か，根から R に至る枝のどちらかで起きた．どちらであるかは 3 種だけでは決まらず，\\textbf{3 種より先に分かれた別の種（もう 1 つの外群）の配列}が必要である．その種が TCA なら R の枝で，ACA なら祖先①に至る枝で置換が起きたと推定できる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "姉妹種の間で異なる塩基は，外群と同じ塩基を祖先の状態とみなすと置換の起きた枝が決まる．その置換が同義か非同義かは遺伝暗号で判定し，1 番目の塩基の置換でも同義になる場合に注意する．姉妹種で共通の違いは外群をもう 1 つ加えないと置換の起きた枝を決められない．"
+ },
+ "concepts": [
+  "evolution-mechanism"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "同義置換",
+  "非同義置換",
+  "外群",
+  "最節約法",
+  "遺伝暗号"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

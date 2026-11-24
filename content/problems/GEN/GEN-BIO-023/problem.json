@@ -1,0 +1,102 @@
+{
+ "id": "GEN-BIO-023",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-05",
+ "topic": "発現ベクターへの組み込みでの読み枠の一致とイントロンの影響",
+ "course": "生物",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "真核生物のタンパク質 P を，目印となるヒスチジン 6 個（His）を N 末端につないだ形で大腸菌につくらせたい。発現ベクター V0，V1，V2 は，大腸菌で転写されるプロモーターの下流に次の配列（上側の鎖，5′→3′）をもち，翻訳は先頭の ATG から始まる。太字は制限酵素 EcoRI の認識配列 GAATTC で，EcoRI は G と A の間を切断する。\nV0：ATGCATCATCATCATCATCAT\\textbf{GAATTC}\nV1：ATGCATCATCATCATCATCATA\\textbf{GAATTC}\nV2：ATGCATCATCATCATCATCATAC\\textbf{GAATTC}\nP の mRNA から逆転写でつくった cDNA の，開始コドンを含む部分を PCR で増やし，両端に EcoRI の認識配列をつけた。その上側の鎖の 5′ 側は次のとおりで，太字が P の開始コドンである（以下，P の配列は ATG GCC AAA GAG CTG … と続く）。\n5′-GAATTCTG\\textbf{ATG}GCCAAAGAGCTG…-3′\nこの断片とベクターをそれぞれ EcoRI で切断し，DNA リガーゼで連結した。以下では，断片が正しい向きに 1 つだけ組み込まれた場合を考える。\n必要なコドン（DNA の上側の鎖の配列で示す）：ATG メチオニン，CAT ヒスチジン，GAA グルタミン酸，TTC フェニルアラニン，AGA アルギニン，ATT イソロイシン，CTG ロイシン，GCC アラニン，AAA リシン，GAG グルタミン酸，ACG トレオニン，AAT アスパラギン，TCT セリン，GAT アスパラギン酸，GGC グリシン，GTA バリン，AGT セリン，TGA・TAG・TAA 終止"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "V0，V1，V2 のそれぞれについて，連結部分を含む配列を書き，先頭の ATG から翻訳したときにどのようなポリペプチドができるかを説明せよ。His のあとに P の配列がつながった目的のタンパク質ができるのはどのベクターか。"
+     },
+     {
+      "id": "2",
+      "tex": "目的のタンパク質ができるベクターでは，P 本来のアミノ酸配列の前に何個のアミノ酸が付け加わるか（先頭のメチオニンを含める）。"
+     },
+     {
+      "id": "3",
+      "tex": "cDNA の代わりにゲノム DNA から同じ位置を切り出した断片を (2) のベクターに組み込んだ。P の遺伝子では，CTG（5 番目のコドン）のすぐあとからイントロンが GTAAGTTAG… と始まる。大腸菌でつくられるポリペプチドは何個のアミノ酸からなるか。また，そのようになる理由を説明せよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "V0：ATG CAT×6 GAA TTC TGA → メチオニン・His 6 個・グルタミン酸・フェニルアラニンの 9 個で終止コドン TGA に達し，P はつくられない。V1：ATG CAT×6 AGA ATT CTG ATG GCC AAA … → His のあとにアルギニン・イソロイシン・ロイシンをはさんで P の配列が正しい読み枠で続く。V2：ATG CAT×6 ACG AAT TCT GAT GGC CAA … → His のあとは P とは 1 塩基ずれた読み枠で読まれ，P とは異なるアミノ酸配列になる。目的のタンパク質ができるのは V1"
+   },
+   {
+    "id": "2",
+    "tex": "10 個"
+   },
+   {
+    "id": "3",
+    "tex": "17 個。大腸菌（原核生物）にはスプライシングのしくみがないので，イントロンもそのまま転写・翻訳され，イントロンの GTA AGT のあとの TAG（終止コドン）で翻訳が止まるから"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　EcoRI で切断すると，ベクター側は「…CAT＋（V1 は A，V2 は AC）＋G」で終わり，断片側は「AATTC TG ATG GCC …」で始まる。連結すると認識配列 GAATTC が再生し，次のように読まれる（3 塩基ずつ区切る）。\n・V0：ATG CAT CAT CAT CAT CAT CAT GAA TTC \\textbf{TGA} → Met－His×6－Glu－Phe で終止。P の部分は翻訳されない。\n・V1：ATG CAT×6 AGA ATT CTG \\textbf{ATG GCC AAA GAG CTG} … → Met－His×6－Arg－Ile－Leu－Met－Ala－Lys－Glu－Leu－… と，P の開始コドンからの読み枠が先頭の ATG の読み枠と一致する。\n・V2：ATG CAT×6 ACG AAT TCT GAT GGC CAA AGA GCT G… → Met－His×6－Thr－Asn－Ser－Asp－Gly－… と，P の配列が 1 塩基ずれて（P の ATG の 2 番目の塩基から）読まれ，P とは別の配列になる。\nベクター側の ATG から P の ATG までの塩基数が 3 の倍数のときだけ読み枠が合う。（先頭の ATG の A から P の ATG の直前まで）V0 では 29 塩基，V1 では 30 塩基，V2 では 31 塩基なので，合うのは \\textbf{V1} だけである。V0 では読み枠は 1 つずれるだけでなく，つなぎ目の TGA で翻訳が止まってしまう。\n\\textbf{(2)}　Met（1）＋His（6）＋Arg－Ile－Leu（3）で \\textbf{10 個}。\n\\textbf{(3)}　V1 にゲノム DNA の断片を組み込むと，ATG CAT×6 AGA ATT CTG ATG GCC AAA GAG CTG \\textbf{GTA AGT TAG} … と読まれる。真核生物ではイントロンはスプライシングで除かれるが，大腸菌にはそのしくみがないので，イントロンの配列も mRNA に残って翻訳される。\nアミノ酸は，付加部分 10 個＋P の 5 個（Met－Ala－Lys－Glu－Leu）＋Val－Ser の 2 個で \\textbf{17 個}となり，TAG で止まる。真核生物の遺伝子を原核生物で発現させるには，イントロンを含まない cDNA を用いる必要がある。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "発現ベクターに遺伝子を組み込んで融合タンパク質をつくるには，ベクターの開始コドンから挿入した遺伝子の開始コドンまでの塩基数が 3 の倍数でなければならず，読み枠がずれるとつなぎ目に終止コドンが現れたり別の配列になったりする。原核生物はスプライシングできないので，ゲノム DNA ではイントロン内の終止コドンで翻訳が止まる。"
+ },
+ "concepts": [
+  "biotech",
+  "cell-structure",
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "発現ベクター",
+  "読み枠",
+  "制限酵素",
+  "融合タンパク質",
+  "cDNA",
+  "イントロン"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

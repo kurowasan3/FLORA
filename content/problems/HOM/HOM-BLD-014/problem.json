@@ -1,0 +1,107 @@
+{
+ "id": "HOM-BLD-014",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-01",
+ "topic": "赤血球の数・寿命と1日につくられる数",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "体重 $50\\,\\mathrm{kg}$ のヒトについて考える．血液の質量は体重の 8.0 ％で，血液 $1\\,\\mathrm{g}$ の体積は $1.0\\,\\mathrm{cm^3}=1.0\\times10^{3}\\,\\mathrm{mm^3}$ とする．赤血球は血液 $1\\,\\mathrm{mm^3}$ あたり $4.5\\times10^{6}$ 個含まれ，寿命は 120 日である．赤血球の数は一定に保たれている（1日につくられる数と壊される数が等しい）ものとする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "このヒトの全血液に含まれる赤血球は何個か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "1日あたり何個の赤血球がつくられているか．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "1秒あたりでは何個か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "ある病気で赤血球の寿命が 60 日に短くなった．骨髄で1日につくられる赤血球の数が変わらないとすると，十分に時間がたったあとの全赤血球数はもとの何倍になるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$1.8\\times10^{13}$ 個"
+   },
+   {
+    "id": "2",
+    "tex": "$1.5\\times10^{11}$ 個"
+   },
+   {
+    "id": "3",
+    "tex": "$1.7\\times10^{6}$ 個"
+   },
+   {
+    "id": "4",
+    "tex": "0.5 倍"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　血液は $50\\times10^{3}\\,\\mathrm{g}\\times0.080=4.0\\times10^{3}\\,\\mathrm{g}$，体積は $4.0\\times10^{3}\\times1.0\\times10^{3}=4.0\\times10^{6}\\,\\mathrm{mm^3}$．\n\\[ 4.0\\times10^{6}\\times4.5\\times10^{6}=\\textbf{1.8}\\boldsymbol{\\times10^{13}}\\ \\textbf{個} \\]\n\n\\textbf{(2)}　数が一定なので，1日につくられる数＝1日に壊される数＝全数÷寿命．\n\\[ \\frac{1.8\\times10^{13}}{120}=\\textbf{1.5}\\boldsymbol{\\times10^{11}}\\ \\textbf{個} \\]\n\n\\textbf{(3)}　$1.5\\times10^{11}\\div(24\\times60\\times60)=1.74\\times10^{6}\\fallingdotseq\\textbf{1.7}\\boldsymbol{\\times10^{6}}$ \\textbf{個}．骨髄では毎秒 170 万個ほどの赤血球がつくられている．\n\n\\textbf{(4) 量的関係}　数が一定のとき（全数）＝（1日につくられる数）×（寿命）．つくられる数が同じで寿命が半分になると，全数も半分の\\textbf{0.5 倍}になる（貧血になる）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "赤血球の数が一定なら「全数＝1日につくられる数×寿命」が成り立つので，血液量と赤血球の濃度から1日の産生数を求められ，寿命が短くなると全数がその分だけ減る．"
+ },
+ "concepts": [
+  "body-fluid"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "赤血球",
+  "寿命",
+  "骨髄",
+  "血液量",
+  "貧血"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

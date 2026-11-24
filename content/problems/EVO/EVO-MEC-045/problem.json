@@ -1,0 +1,110 @@
+{
+ "id": "EVO-MEC-045",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-02",
+ "topic": "形質を示さない人が保因者である確率を集団の遺伝子頻度から求める",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ヒトのある形質は常染色体上の 1 対の対立遺伝子 $E$，$e$ で決まり，$E$ が顕性で，$ee$ の人だけが形質 e を示す．ある集団はハーディ・ワインベルグ平衡にあり，形質 e を示す人の割合は $4\\%$ である．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この集団の $e$ の遺伝子頻度と，集団全体でのヘテロ接合体 $Ee$ の割合を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "この集団から選んだ，形質 e を示さない人が $Ee$ である確率を求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "形質 e を示す女性と，この集団の形質 e を示さない男性（家族の情報はない）の間に子が生まれる．子が形質 e を示す確率を求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "両親がともに $Ee$ と分かっている女性（自身は形質 e を示さない）と，(3) と同じ条件の男性の間に生まれる子が形質 e を示す確率を求めよ．"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "tex": "答えはすべて分数で答えよ．"
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$e$ の遺伝子頻度 $\\frac{1}{5}$，$Ee$ の割合 $\\frac{8}{25}$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\frac{1}{3}$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\frac{1}{6}$"
+   },
+   {
+    "id": "4",
+    "tex": "$\\frac{1}{18}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $ee$ の割合 $q^{2}=0.04$ より $q=\\boldsymbol{\\frac{1}{5}}$，$p=\\frac{4}{5}$．$Ee$ の割合は $2pq=2\\times\\frac{4}{5}\\times\\frac{1}{5}=\\boldsymbol{\\frac{8}{25}}$．\n\\textbf{(2)} 形質 e を示さない人は $EE$ か $Ee$ で，その割合は $p^{2}+2pq=\\frac{16}{25}+\\frac{8}{25}=\\frac{24}{25}$．このうち $Ee$ の割合は\n\\[ \\frac{2pq}{p^{2}+2pq}=\\frac{8/25}{24/25}=\\boldsymbol{\\frac{1}{3}} \\]\n集団全体での割合 $\\frac{8}{25}$ ではなく，「形質を示さない」という情報で $ee$ を除いた中での割合を使う．\n\\textbf{(3)} 女性は $ee$ なので必ず $e$ を渡す．子が $ee$ になるのは男性が $Ee$ で $e$ を渡す場合だけで，$\\frac{1}{3}\\times\\frac{1}{2}=\\boldsymbol{\\frac{1}{6}}$．\n\\textbf{(4)} 女性は $Ee$ の両親の子で形質を示さないので，$Ee$ である確率は $\\frac{2}{3}$．子が $ee$ になる確率は\n\\[ \\frac{2}{3}\\times\\frac{1}{3}\\times\\frac{1}{4}=\\boldsymbol{\\frac{1}{18}} \\]\n\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "家族の情報がない人が保因者である確率は，集団の遺伝子頻度からハーディ・ワインベルグの式で求め，さらに形質を示さないという条件で ee を除いた 2pq/(p²+2pq) を使う．集団全体のヘテロ接合体の割合 2pq とは異なる．"
+ },
+ "concepts": [
+  "evolution-mechanism"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ハーディ・ワインベルグの法則",
+  "保因者",
+  "条件つき確率",
+  "遺伝子頻度",
+  "潜性遺伝"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "id": "GEN-MEI-044",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "1 つの対立遺伝子で AB 型になる cisAB の遺伝",
+ "course": "生物",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ヒトの ABO 式血液型の遺伝子座には，ふつう A，B，O の 3 つの対立遺伝子がある．A と B はそれぞれ O に対して顕性で，A と B の間には優劣がない．まれに，この遺伝子座に cisAB とよばれる対立遺伝子をもつ人がいる．cisAB は，糖を付け加える酵素の遺伝子に突然変異が起こり，1 種類の酵素が A 型抗原をつくる糖と B 型抗原をつくる糖の両方を付け加えられるようになったものである．cisAB をもつ人は，もう一方の対立遺伝子が何であっても AB 型になる．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "ふつうの AB 型（遺伝子型 AB）の父と O 型の母から生まれる子の血液型と，その分離比を答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "遺伝子型 cisAB/O の父（AB 型）と O 型の母から生まれる子の血液型と，その分離比を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "AB 型の父と O 型の母の間に，O 型の子と AB 型の子が生まれた．この結果が，ふつうの ABO 式血液型の遺伝では説明できない理由を述べよ．また，父の遺伝子型を推定せよ（母は O 型であることが確かめられている）．"
+     },
+     {
+      "id": "4",
+      "tex": "遺伝子型 cisAB/B の父と遺伝子型 A/O の母から生まれる子の血液型と，その分離比を答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A 型：B 型＝1：1"
+   },
+   {
+    "id": "2",
+    "tex": "AB 型：O 型＝1：1"
+   },
+   {
+    "id": "3",
+    "tex": "父 AB と母 OO の子は AO（A 型）か BO（B 型）にしかならず，O 型も AB 型も生まれないから．父の遺伝子型は cisAB/O"
+   },
+   {
+    "id": "4",
+    "tex": "AB 型：B 型＝3：1"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 父の配偶子は A，B が $1:1$，母の配偶子は O だけなので，子は AO（A 型）：BO（B 型）$=\\boldsymbol{1:1}$．AB 型と O 型の親から，AB 型や O 型の子は生まれない．\n\\textbf{(2)} 父の配偶子は cisAB と O が $1:1$．子は cisAB/O（AB 型）：O/O（O 型）$=\\boldsymbol{1:1}$．\n\\textbf{(3)} (1) のとおり，ふつうの AB 型の父と O 型の母からは \\textbf{A 型か B 型の子しか生まれない}．O 型の子（O/O）が生まれたことから父は O をもち，AB 型の子が生まれたことから，父のもう一方の対立遺伝子は 1 つで A 型抗原と B 型抗原の両方をつくらせるものである．したがって父は \\textbf{cisAB/O} である．このように cisAB があると，見かけ上は親子関係が否定されるような組合せが生じる．\n\\textbf{(4)} 父の配偶子は cisAB，B が $1:1$，母の配偶子は A，O が $1:1$．\n\\[ \\begin{array}{c|cc} & \\text{A} & \\text{O} \\\\ \\hline \\text{cisAB} & \\text{cisAB/A（AB 型）} & \\text{cisAB/O（AB 型）} \\\\ \\text{B} & \\text{B/A（AB 型）} & \\text{B/O（B 型）} \\end{array} \\]\nよって \\textbf{AB 型：B 型＝3：1}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "1 つの対立遺伝子で A 型抗原と B 型抗原の両方をつくらせる cisAB は，ほかの対立遺伝子に対して顕性にふるまうので，AB 型と O 型の親から AB 型や O 型の子が生まれる．交配表で分離比を求め，ふつうの遺伝で説明できない家系から遺伝子型を推定する．"
+ },
+ "concepts": [
+  "mendel",
+  "body-fluid",
+  "immunity"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ABO式血液型",
+  "複対立遺伝子",
+  "cisAB",
+  "家系",
+  "分離比"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

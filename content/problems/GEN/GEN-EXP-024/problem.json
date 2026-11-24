@@ -1,0 +1,117 @@
+{
+ "id": "GEN-EXP-024",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "1 塩基置換の連鎖からコドンを決める",
+ "course": "生物基礎",
+ "level": 5,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある細菌の酵素 E の 210 番目のアミノ酸は，野生型ではグリシン（Gly）である．この位置のアミノ酸が変わった突然変異株を調べ，次の結果を得た．どの株でも，酵素 E のアミノ酸配列で変わっていたのは 210 番目の 1 か所だけであった．また，ここで扱う突然変異はすべて，mRNA のコドンの 1 塩基だけが別の塩基に置き換わる変化（1 塩基置換）であったとする．\n\n・野生型から得た株 A では 210 番目がアルギニン（Arg），株 B ではグルタミン酸（Glu）であった．\n・株 A からさらに突然変異を起こさせて得た株 A1・A2・A3 では，210 番目がそれぞれセリン（Ser），イソロイシン（Ile），トレオニン（Thr）であった．\n・株 B から得た株 B1・B2 では，210 番目がそれぞれアラニン（Ala），バリン（Val）であった．\n\n必要なアミノ酸のコドン（mRNA）は次のとおりである．\n\\[ \\begin{array}{l|l} \\text{Gly} & \\mathrm{GGU,\\ GGC,\\ GGA,\\ GGG} \\\\ \\text{Arg} & \\mathrm{CGU,\\ CGC,\\ CGA,\\ CGG,\\ AGA,\\ AGG} \\\\ \\text{Glu} & \\mathrm{GAA,\\ GAG} \\\\ \\text{Ser} & \\mathrm{UCU,\\ UCC,\\ UCA,\\ UCG,\\ AGU,\\ AGC} \\\\ \\text{Ile} & \\mathrm{AUU,\\ AUC,\\ AUA} \\\\ \\text{Thr} & \\mathrm{ACU,\\ ACC,\\ ACA,\\ ACG} \\\\ \\text{Ala} & \\mathrm{GCU,\\ GCC,\\ GCA,\\ GCG} \\\\ \\text{Val} & \\mathrm{GUU,\\ GUC,\\ GUA,\\ GUG} \\\\ \\text{終止} & \\mathrm{UAA,\\ UAG,\\ UGA} \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "野生型・株 A・株 B の 210 番目のコドンをそれぞれ決定せよ．どのように絞り込んだかも説明せよ．"
+     },
+     {
+      "id": "2",
+      "tex": "株 A1・A2・A3・B1・B2 のコドンを答えよ．一通りに決まらないものがあれば，考えられるものをすべて答え，なぜ決まらないのかを説明せよ．"
+     },
+     {
+      "id": "3",
+      "tex": "野生型から 1 塩基置換で生じうる 210 番目のアミノ酸の変化をすべて答えよ（同じアミノ酸のままの場合と，翻訳がそこで止まる場合も区別して答えよ）．"
+     },
+     {
+      "id": "4",
+      "tex": "株 A から 1 塩基置換で 210 番目が Glu の株が得られることはあるか．理由とともに答えよ．"
+     },
+     {
+      "id": "5",
+      "tex": "「遺伝暗号は，隣り合うコドンどうしが塩基を共有しながら重なって読まれる（例えば 1 塩基ずつずらしながら 3 塩基を読む）」という仮説がある．この仮説が正しいとすると，1 塩基置換でアミノ酸配列はどのように変わると予想されるか．問題文の結果から，この仮説について何がいえるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "野生型 GGA，株 A AGA，株 B GAA"
+   },
+   {
+    "id": "2",
+    "tex": "A2 AUA，A3 ACA，B1 GCA，B2 GUA．A1 は AGU または AGC（決まらない）．A1 の Ser は株 A のコドン AGA の 3 番目の A が U または C に置き換わったもので，どちらも 1 塩基置換でありアミノ酸も同じ Ser なので，アミノ酸の情報だけでは区別できない．"
+   },
+   {
+    "id": "3",
+    "tex": "Arg（AGA，CGA），Glu（GAA），Ala（GCA），Val（GUA），終止（UGA）．GGU・GGC・GGG では Gly のまま．"
+   },
+   {
+    "id": "4",
+    "tex": "得られない．AGA と Glu のコドン（GAA，GAG）は 1 番目と 2 番目の 2 塩基（GAG とは 3 塩基）が異なり，1 塩基置換では変わらないから．"
+   },
+   {
+    "id": "5",
+    "tex": "1 塩基は 3 つのコドンに含まれるので，1 塩基置換で隣り合う最大 3 つのアミノ酸が同時に変わると予想される．実際はどの株でも 1 か所のアミノ酸だけが変わっていたので，この仮説は否定され，コドンは重ならずに読まれると考えられる．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1) 野生型・A・B のコドン}　株 B の Glu のコドンは GAA か GAG．野生型の Gly（GGN）から 1 塩基置換で Glu になるには，2 番目の G が A に変わる必要があり，そのとき 3 番目はそのまま残るので，野生型は GGA（→ GAA）か GGG（→ GAG）に限られる．\n一方，株 A の Arg は野生型から 1 塩基置換で生じたので，野生型が GGA なら AGA・CGA，GGG なら AGG・CGG の可能性がある．ここで A2 の Ile（AUU・AUC・AUA）は株 A から 1 塩基置換で生じるので，株 A のコドンは AUN と 1 塩基だけ違う Arg のコドンでなければならず，AGA（→ AUA）か AGG（→ AUU，AUC，AUA のどれとも 2 塩基違うので不可）を調べると，\\textbf{AGA} だけが条件を満たす（CGN は 1 番目も違うので不可）．株 A が AGA なので，野生型は \\textbf{GGA}，株 B は \\textbf{GAA} と決まる．\n（確認：株 A の Ser（A1）は AGU・AGC，Thr（A3）は ACA が AGA と 1 塩基違い．B1 の GCA，B2 の GUA は GAA と 1 塩基違い．）\n\n\\textbf{(2) 子孫の株のコドン}　株 A（AGA）から 1 塩基置換で得られるものは，Ile は \\textbf{AUA}，Thr は \\textbf{ACA}．Ser は AGU と AGC のどちらも AGA と 3 番目だけが違うので，\\textbf{AGU または AGC} で一通りには決まらない（どちらも Ser なので，アミノ酸の変化を見るだけでは区別できず，塩基配列を直接調べる必要がある）．株 B（GAA）からは，Ala は \\textbf{GCA}，Val は \\textbf{GUA}．\n\n\\textbf{(3) 野生型 GGA からの 1 塩基置換}　1 番目：AGA（Arg），CGA（Arg），UGA（終止）．2 番目：GAA（Glu），GCA（Ala），GUA（Val）．3 番目：GGU・GGC・GGG（いずれも Gly のまま）．よって生じうる変化は \\textbf{Arg・Glu・Ala・Val・終止}（ほかに同じ Gly のまま）．終止コドンになると，そこで翻訳が止まり短いタンパク質ができる．\n\n\\textbf{(4) A から Glu は得られるか}　AGA と GAA は 1・2 番目の 2 塩基，GAG とは 3 塩基が異なる．1 回の 1 塩基置換では届かないので，\\textbf{得られない}（2 回以上の置換が必要）．このように，1 塩基置換で到達できるアミノ酸がコドンによって限られることが，(1)(2) の推論のよりどころになっている．\n\n\\textbf{(5) 重なった読み方の仮説}　1 塩基ずつずらして読むとすると，1 つの塩基は 3 つのコドンに含まれる．その塩基が置換すると，最大で隣り合う 3 つのアミノ酸が同時に変わると予想される．実際にはどの株でも 1 か所のアミノ酸だけが変わったので，\\textbf{重なった読み方の仮説は否定され}，コドンは重ならずに 3 塩基ずつ区切って読まれると考えられる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "1 塩基置換で到達できるアミノ酸はコドンによって限られることを使い，野生型からの変異と，変異株からの二次変異の連鎖を照合して，各株のコドンを一意に（または候補を残して）決める．同義の置換は区別できないこと，1 塩基置換で 1 アミノ酸だけが変わることから重なった読み方が否定されることも扱う．"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure",
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "コドン",
+  "遺伝暗号",
+  "置換",
+  "突然変異",
+  "トリプトファン合成酵素"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

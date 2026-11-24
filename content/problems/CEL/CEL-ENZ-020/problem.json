@@ -1,0 +1,106 @@
+{
+ "id": "CEL-ENZ-020",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-04",
+ "topic": "同じ酵素を奪い合う2つの基質（メタノール中毒とエタノール）",
+ "course": "生物",
+ "level": 5,
+ "minutes": 30,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "アルコール脱水素酵素（ADH）は，エタノールもメタノールも基質とし，同じ活性部位で反応させる．メタノールから生じるホルムアルデヒドは毒性が強いので，メタノール中毒の治療ではエタノールを投与することがある．2つの基質 M（メタノール），E（エタノール）が同時にあるとき，M の反応速度 $v_\\mathrm{M}$ は次の式で表される．\n\\[ v_\\mathrm{M} = \\frac{V_\\mathrm{M} \\dfrac{[\\mathrm{M}]}{K_\\mathrm{M}}}{1 + \\dfrac{[\\mathrm{M}]}{K_\\mathrm{M}} + \\dfrac{[\\mathrm{E}]}{K_\\mathrm{E}}} \\]\nここで $V_\\mathrm{M}$ は M だけのときの最大反応速度，$K_\\mathrm{M} = 10\\,\\mathrm{mM}$，$K_\\mathrm{E} = 1.0\\,\\mathrm{mM}$ はそれぞれのミカエリス定数である．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "血中のメタノール濃度が $5.0\\,\\mathrm{mM}$，エタノールが $0$ のとき，$v_\\mathrm{M}$ は $V_\\mathrm{M}$ の何倍か．"
+     },
+     {
+      "id": "2",
+      "tex": "エタノールを $20\\,\\mathrm{mM}$ に保つと，$v_\\mathrm{M}$ は (1) の何\\%になるか．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "$v_\\mathrm{M}$ を (1) の $\\dfrac{1}{10}$ にするには，エタノールを何 $\\mathrm{mM}$ に保てばよいか．"
+     },
+     {
+      "id": "4",
+      "tex": "$[\\mathrm{E}] = 20\\,\\mathrm{mM}$ に保ったまま $[\\mathrm{M}]$ を変えて $v_\\mathrm{M}$ を測り，$\\dfrac{1}{v_\\mathrm{M}}$ と $\\dfrac{1}{[\\mathrm{M}]}$ のグラフを描くと，エタノールがないときのグラフと比べて，傾きと縦軸切片はそれぞれ何倍になるか．また，このときの見かけのミカエリス定数を求めよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\dfrac{1}{3}$ 倍"
+   },
+   {
+    "id": "2",
+    "tex": "7.0\\%"
+   },
+   {
+    "id": "3",
+    "tex": "$13.5\\,\\mathrm{mM}$"
+   },
+   {
+    "id": "4",
+    "tex": "傾きは 21 倍，縦軸切片は 1 倍（変わらない）．見かけのミカエリス定数は $210\\,\\mathrm{mM}$．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $[\\mathrm{M}]/K_\\mathrm{M} = 5.0/10 = 0.50$ より $v_\\mathrm{M} = \\dfrac{0.50}{1 + 0.50} V_\\mathrm{M} = \\boldsymbol{\\dfrac{1}{3}} V_\\mathrm{M}$．\n\n\\textbf{(2)} $[\\mathrm{E}]/K_\\mathrm{E} = 20$ より $v_\\mathrm{M} = \\dfrac{0.50}{1 + 0.50 + 20} V_\\mathrm{M} = \\dfrac{0.50}{21.5} V_\\mathrm{M} = 0.0233 V_\\mathrm{M}$．(1) との比は $\\dfrac{1.5}{21.5} = 0.0698$，すなわち \\textbf{7.0\\%}．エタノールの方が親和性が 10 倍高い（$K$ が小さい）うえに濃度も高いので，活性部位の大部分がエタノールに占められる．\n\n\\textbf{(3)} $\\dfrac{0.50}{1.5 + e} = \\dfrac{1}{10} \\times \\dfrac{0.50}{1.5}$ より $1.5 + e = 15$，$e = 13.5$．$[\\mathrm{E}] = e \\times K_\\mathrm{E} = \\boldsymbol{13.5\\,\\mathrm{mM}}$．\n\n\\textbf{(4)} 式の逆数をとると\n\\[ \\frac{1}{v_\\mathrm{M}} = \\frac{1}{V_\\mathrm{M}} + \\frac{K_\\mathrm{M}}{V_\\mathrm{M}} \\left( 1 + \\frac{[\\mathrm{E}]}{K_\\mathrm{E}} \\right) \\frac{1}{[\\mathrm{M}]} \\]\n縦軸切片 $1/V_\\mathrm{M}$ は変わらず（\\textbf{1 倍}），傾きは $1 + 20 = $ \\textbf{21 倍}．見かけのミカエリス定数は $K_\\mathrm{M}(1 + [\\mathrm{E}]/K_\\mathrm{E}) = 10 \\times 21 = \\boldsymbol{210\\,\\mathrm{mM}}$．エタノールはメタノールにとって\\textbf{競争的阻害剤}としてはたらいている（基質が十分多ければ最大速度は変わらない）．\n\n\\textbf{補足}　エタノールも ADH で分解されて減っていくので，治療では濃度を保つように投与を続ける必要がある．メタノールの分解が遅くなる間に，メタノールは腎臓などから少しずつそのまま排出される．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同じ活性部位を2つの基質が奪い合うと，一方の基質は他方の基質にとって競争的阻害剤としてはたらき，反応速度は各基質の濃度÷ミカエリス定数の比で分け合われる．式から阻害の程度と必要な濃度を求め，二重逆数プロットで傾きだけが変わることを導く．"
+ },
+ "concepts": [
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ミカエリス定数",
+  "競争的阻害",
+  "反応速度",
+  "基質特異性",
+  "活性部位"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

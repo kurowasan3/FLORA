@@ -1,0 +1,118 @@
+{
+ "id": "HOM-BLD-054",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-01",
+ "topic": "肺胞の O₂・CO₂ 分圧と換気量（肺胞気の式による換気不足とガス交換障害の区別）",
+ "course": "生物基礎",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "肺胞の気体の分圧は，1 分間に肺胞に出入りする空気の量（肺胞換気量 $V_A$，L/分）と，からだの $\\mathrm{O_2}$ 吸収量・$\\mathrm{CO_2}$ 放出量（mL/分）のつり合いで決まる．適当な単位をとると，定常状態では次の 2 式が成り立つものとする（吸気の $\\mathrm{CO_2}$ 分圧は 0 とみなす）．\n\\[ P_{\\mathrm{CO_2}} = \\frac{(\\mathrm{CO_2}\\text{ 放出量})}{V_A}, \\qquad P_I - P_{\\mathrm{O_2}} = \\frac{(\\mathrm{O_2}\\text{ 吸収量})}{V_A} \\]\nここで $P_{\\mathrm{CO_2}}$，$P_{\\mathrm{O_2}}$ は肺胞の $\\mathrm{CO_2}$ 分圧と $\\mathrm{O_2}$ 分圧，$P_I$ は吸気の $\\mathrm{O_2}$ 分圧（いずれも mmHg）である．海面の高さで空気を吸うときは $P_I=150$ mmHg とする．また，動脈血の $\\mathrm{CO_2}$ 分圧は肺胞の $\\mathrm{CO_2}$ 分圧に等しいとし，健康な人では肺胞と動脈血の $\\mathrm{O_2}$ 分圧の差は 10 mmHg 以下である．\n\n安静時のある人は，$\\mathrm{O_2}$ 吸収量 250 mL/分，$\\mathrm{CO_2}$ 放出量 200 mL/分，$V_A = 5.0$ L/分であった．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "呼吸商を $R$ とすると，2 式から $P_{\\mathrm{O_2}} = P_I - \\dfrac{P_{\\mathrm{CO_2}}}{R}$ が導かれることを示し，この人の海面での $P_{\\mathrm{CO_2}}$ と $P_{\\mathrm{O_2}}$ を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "呼吸を抑える薬のために，代謝は変わらずに $V_A$ が 2.5 L/分に下がった．$P_{\\mathrm{CO_2}}$ と $P_{\\mathrm{O_2}}$ を求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "(2) の状態のまま，$\\mathrm{O_2}$ を多く含む気体を吸わせて $P_I = 250$ mmHg にした．$P_{\\mathrm{CO_2}}$ と $P_{\\mathrm{O_2}}$ を求め，この処置で改善するものと改善しないものを答えよ．また，指先で血液の酸素飽和度だけを測って経過を見ることの危険を述べよ．"
+     },
+     {
+      "id": "4",
+      "tex": "高地（$P_I=80$ mmHg）で，代謝が海面と同じとする．$V_A$ が 5.0 L/分のままなら $P_{\\mathrm{O_2}}$ はいくらか．また，$P_{\\mathrm{O_2}}$ を 50 mmHg に保つには $V_A$ を何 L/分にすればよいか（小数第 1 位まで）．さらに，換気をどれだけ増やしても $P_{\\mathrm{O_2}}$ がこえられない値を答えよ．"
+     },
+     {
+      "id": "5",
+      "tex": "海面で空気を吸っている 2 人の患者 X，Y の動脈血を調べると，どちらも $\\mathrm{CO_2}$ 分圧が 60 mmHg であった（$R=0.80$）．動脈血の $\\mathrm{O_2}$ 分圧は X が 70 mmHg，Y が 45 mmHg であった．それぞれについて，低い $\\mathrm{O_2}$ 分圧が換気の不足だけで説明できるかを判定し，理由を述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "2 式の比をとると $\\dfrac{P_I-P_{\\mathrm{O_2}}}{P_{\\mathrm{CO_2}}}=\\dfrac{\\mathrm{O_2}\\text{ 吸収量}}{\\mathrm{CO_2}\\text{ 放出量}}=\\dfrac{1}{R}$ より導かれる．$P_{\\mathrm{CO_2}}=40$ mmHg，$P_{\\mathrm{O_2}}=100$ mmHg"
+   },
+   {
+    "id": "2",
+    "tex": "$P_{\\mathrm{CO_2}}=80$ mmHg，$P_{\\mathrm{O_2}}=50$ mmHg"
+   },
+   {
+    "id": "3",
+    "tex": "$P_{\\mathrm{CO_2}}=80$ mmHg，$P_{\\mathrm{O_2}}=150$ mmHg．$\\mathrm{O_2}$ の不足は改善するが，$\\mathrm{CO_2}$ のたまり（換気の不足そのもの）は改善しない．酸素飽和度が正常に見えるので，換気の不足が続いて $\\mathrm{CO_2}$ が上がっていく（さらに悪化する）ことに気づけない．"
+   },
+   {
+    "id": "4",
+    "tex": "$P_{\\mathrm{O_2}}=30$ mmHg．$V_A\\approx8.3$ L/分．こえられない値は $P_I$ の 80 mmHg．"
+   },
+   {
+    "id": "5",
+    "tex": "予想される肺胞の $P_{\\mathrm{O_2}}$ は $150-60/0.80=75$ mmHg．X は差 5 mmHg で正常範囲なので換気の不足だけで説明できる．Y は差 30 mmHg で大きすぎるので換気の不足だけでは説明できず，肺でのガス交換（肺胞から血液への $\\mathrm{O_2}$ の移動）にも障害がある．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　肺胞の $\\mathrm{CO_2}$ は「出てくる量÷入れかえる空気の量」で決まり，$\\mathrm{O_2}$ は吸気の値から「使われる量÷入れかえる空気の量」だけ下がる．2 つは同じ $V_A$ で結ばれているので，換気が変わると $\\mathrm{CO_2}$ と $\\mathrm{O_2}$ は呼吸商で決まる一定の比で逆向きに動く．\\\\\n\\textbf{(1)}　第 2 式を第 1 式で割ると $\\dfrac{P_I-P_{\\mathrm{O_2}}}{P_{\\mathrm{CO_2}}}=\\dfrac{250}{200}=\\dfrac{1}{R}$．よって $P_{\\mathrm{O_2}}=P_I-\\dfrac{P_{\\mathrm{CO_2}}}{R}$．$R=200/250=0.80$．$P_{\\mathrm{CO_2}}=200/5.0=\\boldsymbol{40}$ mmHg，$P_{\\mathrm{O_2}}=150-40/0.80=\\boldsymbol{100}$ mmHg（どちらもヒトの標準的な値）．\\\\\n\\textbf{(2)}　$P_{\\mathrm{CO_2}}=200/2.5=\\boldsymbol{80}$ mmHg，$P_{\\mathrm{O_2}}=150-80/0.80=\\boldsymbol{50}$ mmHg．換気を半分にすると $\\mathrm{CO_2}$ は 2 倍になり，$\\mathrm{O_2}$ は吸気との差（50 mmHg）が 2 倍の 100 mmHg に広がる．\\\\\n\\textbf{(3)}　$V_A$ も $\\mathrm{CO_2}$ 放出量も変わらないので $P_{\\mathrm{CO_2}}=\\boldsymbol{80}$ mmHg のまま．$P_{\\mathrm{O_2}}=250-100=\\boldsymbol{150}$ mmHg．吸気の $\\mathrm{O_2}$ を増やすと吸気との差（100 mmHg）はそのままで全体がもち上がるので，$\\mathrm{O_2}$ 不足は解消する．しかし $\\mathrm{CO_2}$ を除く量は $V_A$ だけで決まるので，$\\mathrm{CO_2}$ のたまりと，それによる血液の酸性化は残る．酸素飽和度は $\\mathrm{O_2}$ 分圧だけを反映するので正常に見え，呼吸がさらに弱って $\\mathrm{CO_2}$ が上がっていっても気づけない（$\\mathrm{CO_2}$ 分圧や換気そのものを監視する必要がある）．\\\\\n\\textbf{(4)}　$V_A=5.0$ のままなら $P_{\\mathrm{O_2}}=80-50=\\boldsymbol{30}$ mmHg．$P_{\\mathrm{O_2}}=50$ にするには $\\dfrac{250}{V_A}=80-50=30$，$V_A=\\dfrac{250}{30}\\approx\\boldsymbol{8.3}$ L/分（このとき $P_{\\mathrm{CO_2}}=200/8.33=24$ mmHg に下がる）．換気をいくら増やしても $\\dfrac{250}{V_A}$ は 0 に近づくだけなので，$P_{\\mathrm{O_2}}$ は $P_I=\\boldsymbol{80}$ mmHg をこえられない．高地で換気を増やす効果は，$\\mathrm{CO_2}$ を下げることで $\\mathrm{O_2}$ の「下がり幅」を小さくすることにある．\\\\\n\\textbf{(5)}　動脈血の $\\mathrm{CO_2}$ 分圧 60 mmHg を肺胞の値とすると，換気の不足だけで決まる肺胞の $P_{\\mathrm{O_2}}$ は $150-60/0.80=\\boldsymbol{75}$ mmHg．\\\\\nX：$75-70=5$ mmHg $\\leqq 10$ mmHg で，肺胞から血液への受け渡しは正常．低い $\\mathrm{O_2}$ 分圧は\\textbf{換気の不足だけで説明できる}（換気を増やせば治る）．\\\\\nY：$75-45=30$ mmHg で正常の範囲を大きくこえる．換気の不足による低下（150→75）に加えて，肺胞から血液へ $\\mathrm{O_2}$ が十分に移らない\\textbf{ガス交換の障害が別にある}．$\\mathrm{CO_2}$ だけを見ると X と Y は区別できないが，$\\mathrm{O_2}$ との組合せで原因を分けられる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "肺胞の CO₂ 分圧は CO₂ 放出量÷肺胞換気量，O₂ 分圧の吸気からの低下は O₂ 吸収量÷肺胞換気量で決まるので，両者は呼吸商で結ばれ（P_O2＝P_I−P_CO2/R），換気の不足では CO₂ が上がり O₂ が下がる．O₂ の吸入は O₂ 不足だけを直して CO₂ のたまりを隠し，高地では換気を増やしても P_I をこえられない．動脈血の CO₂ から予想される O₂ 分圧と実測値の差で，換気の不足とガス交換の障害を区別できる．"
+ },
+ "concepts": [
+  "body-fluid",
+  "respiration",
+  "ecosystem"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "肺胞換気量",
+  "二酸化炭素分圧",
+  "酸素分圧",
+  "呼吸商",
+  "低換気",
+  "高地"
+ ],
+ "provenance": {
+  "created": "2026-11-23",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

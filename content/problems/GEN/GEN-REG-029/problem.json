@@ -1,0 +1,109 @@
+{
+ "id": "GEN-REG-029",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-04",
+ "topic": "亜硫酸水素ナトリウム処理による DNA のメチル化の読み取りと転写調節",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "DNA のシトシン（C）のうち，CG の並び（CG 配列）の C はメチル化されてメチルシトシン（$^{\\mathrm{m}}$C）になることがある．DNA を亜硫酸水素ナトリウムで処理すると，メチル化されていない C はウラシル（U）に変わるが，$^{\\mathrm{m}}$C は変わらない．処理後の DNA を PCR で増やすと U は T として増幅され，$^{\\mathrm{m}}$C は C として増幅される．\nある遺伝子 G のプロモーターの一部（片方の鎖）の塩基配列は次のとおりである．\n\\[ \\mathrm{5'\\text{-}TCCGAGCTACGTCCA\\text{-}3'} \\]\n細胞株 K ではこの部分の CG 配列の C がすべてメチル化されており，細胞株 M ではまったくメチル化されていない．CG 配列以外の C はどちらの株でもメチル化されていない．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "細胞株 K と M の DNA を処理して PCR で増やしたとき，この部分の塩基配列（同じ鎖，5' から）をそれぞれ答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "処理後の配列で，CG 配列以外の C が T になっていることを確かめるのはなぜか．"
+     },
+     {
+      "id": "3",
+      "tex": "組織 L から DNA を取り，処理・増幅した DNA 分子を 1 つずつ 10 分子分読んだ．1 つ目の CG 配列の C が C のまま読まれた分子が 7 個，T になった分子が 3 個であった．この CG 配列のメチル化率は何 $\\%$ か．"
+     },
+     {
+      "id": "4",
+      "tex": "転写を促進する調節タンパク質 Q は配列 ACGT に結合するが，その中の C がメチル化されていると結合できない．遺伝子 G がよく転写されるのは細胞株 K と M のどちらか．理由とともに答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "K：$\\mathrm{5'\\text{-}TTCGAGTTACGTTTA\\text{-}3'}$　M：$\\mathrm{5'\\text{-}TTTGAGTTATGTTTA\\text{-}3'}$"
+   },
+   {
+    "id": "2",
+    "tex": "メチル化されないはずの C がすべて T に変わっていれば，処理が完全に進んだことがわかり，CG 配列で C のまま残ったものを「処理が不十分だったため」ではなく「メチル化されていたため」と判断できるから．"
+   },
+   {
+    "id": "3",
+    "tex": "$70\\,\\%$"
+   },
+   {
+    "id": "4",
+    "tex": "M．M では ACGT の C がメチル化されていないので Q が結合して転写を促進するが，K ではメチル化されていて Q が結合できないから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 配列中の C は 5 個あり，CG 配列の C は 3 番目と 10 番目の 2 個である．\n\\[\\begin{array}{c|ccccccccccccccc} \\text{もとの配列} & T&C&C&G&A&G&C&T&A&C&G&T&C&C&A\\\\ \\text{K（CG の C は }^{\\mathrm{m}}\\text{C）} & T&T&C&G&A&G&T&T&A&C&G&T&T&T&A\\\\ \\text{M（すべて C）} & T&T&T&G&A&G&T&T&A&T&G&T&T&T&A \\end{array}\\]\nK では CG 配列の C だけが C のまま残り，ほかの C は T になる．M ではすべての C が T になる．\n\n\\textbf{(2)} 処理が不完全だと，メチル化されていない C も C のまま残る．メチル化されないはずの C（CG 配列以外）がすべて T になっていれば変換は完全であり，C として残った CG 配列の C を\\textbf{メチル化によるもの}と判断できる（変換の効率を確かめる対照になる）．\n\n\\textbf{(3)} 1 分子は 1 つの細胞の 1 本の DNA に由来する．10 分子中 7 分子で C が残ったので，メチル化率は $\\dfrac{7}{10} \\times 100 = \\boldsymbol{70\\,\\%}$．\n\n\\textbf{(4)} 配列中の ACGT は 9〜12 番目にあり，その C は 2 つ目の CG 配列の C である．K ではメチル化されていて Q が結合できず，M では結合できる．よって \\textbf{M} で Q が転写を促進し，遺伝子 G がよく転写される．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "亜硫酸水素ナトリウム処理と PCR では，メチル化されていない C だけが T として読まれるので，処理後の配列で C のまま残る CG 配列の C がメチル化の位置を示す．CG 以外の C の変換で処理の完全さを確かめ，分子ごとの読みの割合からメチル化率を求め，調節タンパク質の結合配列のメチル化から転写の高低を判断する．"
+ },
+ "concepts": [
+  "gene-regulation",
+  "dna-structure",
+  "gene-expression"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "DNAのメチル化",
+  "亜硫酸水素ナトリウム",
+  "PCR",
+  "転写調節",
+  "CG配列"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

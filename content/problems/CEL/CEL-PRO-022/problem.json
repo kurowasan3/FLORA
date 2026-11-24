@@ -1,0 +1,108 @@
+{
+ "id": "CEL-PRO-022",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-03",
+ "topic": "2 種類のタンパク質分解酵素の断片の重なりからアミノ酸配列を決める",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "experiment",
+  "order"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "タンパク質分解酵素のトリプシンは，リシン（K）またはアルギニン（R）のカルボキシ基側（C 末端側）のペプチド結合を切断し，キモトリプシンは，フェニルアラニン（F）・トリプトファン（W）・チロシン（Y）の C 末端側のペプチド結合を切断する．アミノ酸 18 個からなるペプチド X を，それぞれの酵素で十分に長く反応させ，生じた断片の配列を調べた（アミノ酸は一文字表記で，各断片は N 末端から C 末端の向きに書いてある．断片を書いた順番は X の中での順番とは関係ない）．\n\\[\\begin{array}{l|l}\n\\text{酵素} & \\text{断片}\\\\ \\hline\n\\text{トリプシン} & \\text{QFHTK},\\ \\ \\text{AD},\\ \\ \\text{LSWNR},\\ \\ \\text{GMEYAK}\\\\\n\\text{キモトリプシン} & \\text{NRQF},\\ \\ \\text{GMEY},\\ \\ \\text{HTKAD},\\ \\ \\text{AKLSW}\n\\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "トリプシンの断片のうち，X の C 末端にあるものはどれか．そう判断できる理由も述べよ．"
+     },
+     {
+      "id": "2",
+      "tex": "トリプシンの断片だけからは，X の配列として何通りの並べ方が考えられるか．"
+     },
+     {
+      "id": "3",
+      "tex": "2 種類の酵素の断片の重なりを用いて，X のアミノ酸配列を N 末端から順に一文字表記で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "X をトリプシンとキモトリプシンの両方と同時に十分に反応させると，断片はいくつ生じるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "AD．トリプシンの断片は，切断された位置で終わるのでふつう C 末端が K か R になるが，AD は K・R で終わっていないので，切断によってではなく X のもともとの C 末端で終わっている断片だから．"
+   },
+   {
+    "id": "2",
+    "tex": "6 通り"
+   },
+   {
+    "id": "3",
+    "tex": "GMEYAKLSWNRQFHTKAD"
+   },
+   {
+    "id": "4",
+    "tex": "7 個"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} トリプシンは K・R の後ろで切るので，切断でできた断片の C 末端は K か R になる．例外は X のもともとの C 末端を含む断片だけである．QFHTK・LSWNR・GMEYAK はいずれも K・R で終わるが，\\textbf{AD} は D で終わるので，これが C 末端の断片である（同様にキモトリプシンでは F・W・Y で終わらない HTKAD が C 末端）．\n\n\\textbf{(2)} AD を最後に固定すると，残り 3 つの断片の並べ方は $3!=\\boldsymbol{6}$ 通り．1 種類の酵素の断片だけでは並び順は決まらない．\n\n\\textbf{(3)} キモトリプシンの断片は，トリプシンの切断点をまたいでいるので，つなぎ目を教えてくれる．\n・AKLSW は「…A K | L S W…」をまたぐので，GMEYAK の後ろに LSWNR が続く．\n・NRQF は「…N R | Q F…」をまたぐので，LSWNR の後ろに QFHTK が続く．\n・HTKAD は「…H T K | A D」をまたぐので，QFHTK の後ろに AD が続く．\nよって GMEYAK → LSWNR → QFHTK → AD となり，X は\\textbf{ GMEYAKLSWNRQFHTKAD}．N 末端の GMEY（キモトリプシン断片）とも一致する．\n\n\\textbf{(4)} 切断点は Y の後（4 番目），K の後（6 番目），W の後（9 番目），R の後（11 番目），F の後（13 番目），K の後（16 番目）の 6 か所なので，断片は $6+1=\\boldsymbol{7}$ 個（GMEY，AK，LSW，NR，QF，HTK，AD）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "基質特異性の異なる 2 種類のタンパク質分解酵素で切った断片は，一方の切断点を他方の断片がまたぐので，重なりをつなげて配列を決められる．切断点のアミノ酸で終わらない断片がもとの C 末端であり，1 種類の酵素の断片だけでは並び順が決まらない．"
+ },
+ "concepts": [
+  "protein-structure",
+  "enzyme"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "タンパク質分解酵素",
+  "基質特異性",
+  "トリプシン",
+  "一次構造",
+  "ペプチド断片"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

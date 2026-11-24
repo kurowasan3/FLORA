@@ -1,0 +1,101 @@
+{
+ "id": "GEN-EXP-022",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "ランダム共重合体とブロック型人工 mRNA を組み合わせたコドンの決定",
+ "course": "生物基礎",
+ "level": 5,
+ "minutes": 40,
+ "format": [
+  "experiment",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "大腸菌の抽出液に 20 種類のアミノ酸と人工 mRNA を加え，できたポリペプチドを調べた。人工 mRNA には開始コドンがなく，実験 1〜5 ではどの塩基からでも翻訳が始まる。A と G だけからなる 8 種類のコドンは，どれも終止コドンではなく，リシン（Lys），アルギニン（Arg），グルタミン酸（Glu），グリシン（Gly）のいずれかを指定することがわかっている。\n\n〔実験 1〕A と G を $5:1$ の割合でランダムにつないだ mRNA：Lys 150，Arg 30，Glu 30，Gly 6（アミノ酸の数の相対値）\n\n〔実験 2〕A と G を $1:5$ の割合でランダムにつないだ mRNA：Lys 6，Arg 30，Glu 30，Gly 150\n\n〔実験 3〕前半が A だけ，後半が G だけからなる mRNA（5′-AAA…AAGGG…GGG-3′，それぞれ数百個）：ほぼ同量の Lys と Gly に加え，ごく少量の Arg が検出され，Glu は検出されなかった。\n\n〔実験 4〕前半が G だけ，後半が A だけからなる mRNA（5′-GGG…GGAAA…AAA-3′）：ほぼ同量の Gly と Lys に加え，ごく少量の Glu が検出され，Arg は検出されなかった。\n\n〔実験 5〕AG のくり返し（5′-AGAGAG…-3′）：Arg と Glu が交互に並んだポリペプチドができた。\n\n〔実験 6〕5′ 末端の塩基から翻訳が始まるようにくふうした系で，A を 301 個つないだあとに G を 300 個つないだ mRNA を用いると，N 末端から Lys が 100 個，Arg が 1 個，Gly が 99 個の順に並んだポリペプチドができた。\n\nなお，実験 3・4 の mRNA では，翻訳はいずれも 5′ 側から 3′ 側に向かって進む。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "実験 1・2 の結果から，Lys，Arg，Glu，Gly のそれぞれについて，指定するコドンの塩基組成（A と G の数）と，その組成のコドンの数を答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "実験 3〜5 の結果を加えても，8 種類のコドンとアミノ酸の対応は 2 通りまでしか絞れない。その 2 通りを答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "実験 6 の結果も用いて，8 種類のコドンすべてについて，指定するアミノ酸を答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "Lys：A3 個（AAA）と，A2 個 G1 個のコドン 1 つ　Gly：G3 個（GGG）と，A1 個 G2 個のコドン 1 つ　Arg・Glu：それぞれ A2 個 G1 個のコドン 1 つと A1 個 G2 個のコドン 1 つ"
+   },
+   {
+    "id": "2",
+    "tex": "対応ア：AAG Lys，AGA Arg，AGG Arg，GAA Glu，GAG Glu，GGA Gly　対応イ：AAG Arg，AGA Glu，AGG Gly，GAA Lys，GAG Arg，GGA Glu（どちらも AAA Lys，GGG Gly）"
+   },
+   {
+    "id": "3",
+    "tex": "AAA Lys，AAG Lys，AGA Arg，AGG Arg，GAA Glu，GAG Glu，GGA Gly，GGG Gly"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) 実験 1 で各コドンの出現割合は（A を $\\frac{5}{6}$，G を $\\frac{1}{6}$ として）$\\frac{1}{216}$ を単位に，AAA 125，A2G1 型（AAG，AGA，GAA）各 25，A1G2 型（AGG，GAG，GGA）各 5，GGG 1。\n・Lys $150=125+25$：AAA と A2G1 型 1 つ。（実験 2 で $1+5=6$，一致）\n・Gly $6=5+1$：GGG と A1G2 型 1 つ。（実験 2 で $25+125=150$，一致）\n・Arg，Glu $30=25+5$：それぞれ A2G1 型 1 つと A1G2 型 1 つ。（実験 2 で $5+25=30$，一致）\n組成の比は A と G を入れかえても同じになるので，実験 1・2 だけでは「どの並び方か」は決まらない。\n\n(2) A2G1 型 \\{AAG，AGA，GAA\\} を Lys・Arg・Glu に 1 つずつ，A1G2 型 \\{AGG，GAG，GGA\\} を Gly・Arg・Glu に 1 つずつ割り当てる問題になる。\n・実験 3 の境目のコドンは AAG または AGG（読み枠による）。多量の Lys・Gly に隠れずに見えたのは Arg だけなので，AAG・AGG のどちらかは Arg で，どちらも Glu ではない。\n・実験 4 の境目のコドンは GGA または GAA。Glu が見え Arg は見えないので，どちらかは Glu で，どちらも Arg ではない。\n・実験 5 の AGA，GAG は Arg と Glu に 1 つずつ。\n\n\\textbf{場合 1}：AGA = Arg，GAG = Glu。Glu の A2G1 型は AAG か GAA だが，実験 3 より AAG ではないので GAA。Arg の A1G2 型は AGG か GGA だが，実験 4 より GGA ではないので AGG。残りは AAG = Lys，GGA = Gly（対応ア）。\n\n\\textbf{場合 2}：AGA = Glu，GAG = Arg。実験 3 より AAG・AGG のどちらかは Arg で，Arg の A1G2 型はすでに GAG なので AAG = Arg。Glu の A1G2 型は実験 3 より AGG ではないので GGA。残りは GAA = Lys，AGG = Gly（対応イ）。実験 4 の境目 GGA = Glu，GAA = Lys も条件を満たす。\n\nどちらも実験 1〜5 のすべてと矛盾しないので\\textbf{2 通り}が残る。\n\n(3) 実験 6 では 5′ 末端から読むので，A 301 個のうち 300 個が AAA×100（Lys 100 個），境目のコドンは A1 個と G2 個の \\textbf{AGG}，その後 GGG×99（Gly 99 個）となる。AGG が Arg なので\\textbf{対応ア}に決まる：\n\\[ \\text{AAA, AAG}\\to\\text{Lys},\\quad \\text{AGA, AGG}\\to\\text{Arg},\\quad \\text{GAA, GAG}\\to\\text{Glu},\\quad \\text{GGA, GGG}\\to\\text{Gly} \\]\nこれは実際の遺伝暗号表と一致する。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ランダム共重合体の実験はコドンの塩基組成しか決めず、A と G を入れかえた対称性のために並び方が残ることを確率計算で確かめ、ブロック型・くり返し型 mRNA の境目に現れるアミノ酸の有無から候補を 2 通りまで絞り、読み枠を固定した実験で 1 通りに決める。"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "遺伝暗号",
+  "人工mRNA",
+  "コドン",
+  "確率",
+  "場合分け",
+  "読み枠"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "MET-PHS-021",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-03",
+ "topic": "同位体による O₂ の由来の決定",
+ "course": "生物",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "experiment",
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "クロレラを用いて，酸素の同位体 $\\mathrm{^{18}O}$ を含む水または $\\mathrm{CO_2}$（炭酸水素イオン）を与え，光合成で発生した $\\mathrm{O_2}$ に含まれる $\\mathrm{^{18}O}$ の割合を調べた．表の値は，酸素原子全体に占める $\\mathrm{^{18}O}$ の割合（%）である．\n\\[ \\begin{array}{c|c|c|c} & \\text{水} & \\mathrm{CO_2} & \\text{発生した O}_2\\\\ \\hline \\text{実験 1} & 0.85 & 0.20 & 0.85 \\\\ \\text{実験 2} & 0.20 & 0.68 & 0.20 \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この結果から，光合成で発生する $\\mathrm{O_2}$ について何がいえるか．"
+     },
+     {
+      "id": "2",
+      "tex": "もし $\\mathrm{O_2}$ が $\\mathrm{CO_2}$ に由来するとしたら，実験1と実験2の $\\mathrm{O_2}$ の値はそれぞれ何 % に近くなると予想されるか．"
+     },
+     {
+      "id": "3",
+      "tex": "光合成の反応式は，ふつう次のように表される．$\\ce{6CO2 + 12H2O -> C6H12O6 + 6O2 + 6H2O}$　両辺に水が現れるにもかかわらず，左辺の水を 6 分子ではなく 12 分子とする理由を，この実験の結果をもとに説明せよ．"
+     },
+     {
+      "id": "4",
+      "tex": "$\\mathrm{CO_2}$ の酸素原子は，光合成の後，どの物質に含まれることになるか．(3) の反応式から 2 つ答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "発生する $\\mathrm{O_2}$ の $\\mathrm{^{18}O}$ の割合は水の割合と一致し，$\\mathrm{CO_2}$ の割合とは無関係なので，$\\mathrm{O_2}$ は水に由来する（$\\mathrm{CO_2}$ には由来しない）．"
+   },
+   {
+    "id": "2",
+    "tex": "実験1：0.20 %，実験2：0.68 %"
+   },
+   {
+    "id": "3",
+    "tex": "発生する $\\mathrm{O_2}$ 6 分子の酸素原子 12 個がすべて水に由来するので，左辺に水が 12 分子必要だから．"
+   },
+   {
+    "id": "4",
+    "tex": "グルコース（$\\mathrm{C_6H_{12}O_6}$）と，右辺の水（$\\mathrm{H_2O}$）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) 実験1・2とも，$\\mathrm{O_2}$ の値は\\textbf{水の値と同じ}で，$\\mathrm{CO_2}$ の値を変えても影響を受けていない．よって $\\mathrm{O_2}$ は\\textbf{水に由来する}（ルーベンらの実験）．\n\n(2) $\\mathrm{CO_2}$ 由来なら $\\mathrm{CO_2}$ の値に一致するはずなので，実験1は \\textbf{0.20 %}，実験2は \\textbf{0.68 %}．実際の結果と逆になる．\n\n(3) 右辺の $6\\mathrm{O_2}$ には酸素原子が 12 個ある．これがすべて水から来るので，水の分解には $\\mathrm{H_2O}$ が 12 分子必要になる．$\\mathrm{CO_2}$ の酸素 12 個は，グルコースの酸素 6 個と，新しく生じる水 6 分子の酸素 6 個に分配される．このため，両辺の水を差し引いて $6\\mathrm{H_2O}$ とまとめてしまうと，$\\mathrm{O_2}$ の由来が表せなくなる．\n\n(4) \\textbf{グルコース}と\\textbf{右辺の水}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同位体で標識した水と CO₂ を別々に与えると，発生する O₂ の同位体の割合は水と一致する．光合成の反応式で左辺の水を 12 分子とするのは，O₂ の酸素原子がすべて水に由来することを表すためである．"
+ },
+ "concepts": [
+  "photosynthesis"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ルーベンの実験",
+  "同位体",
+  "酸素の由来",
+  "水の分解",
+  "光合成の反応式"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

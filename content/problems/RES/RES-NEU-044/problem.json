@@ -1,0 +1,116 @@
+{
+ "id": "RES-NEU-044",
+ "schema": "flora.problem/1",
+ "field": "RES",
+ "unit": "RES-02",
+ "topic": "遅延線と同時検出の神経核で，細胞の位置・伝導速度・音源の方向の対応を定量化する",
+ "course": "生物",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "音源の方向を左右の耳に音が届く時間の差（両耳間時間差）から求める神経回路を考える．音源が正面から右へ角度 $\\theta$（$0^\\circ \\leqq \\theta \\leqq 90^\\circ$）の方向にあるとき，音は右耳に先に届き，両耳間時間差は $\\tau = \\tau_{\\max}\\sin\\theta$ で，この動物では $\\tau_{\\max} = 600\\,\\mu\\mathrm{s}$ である．\n図のように，長さ $6\\,\\mathrm{mm}$ の神経核に神経細胞 N1〜N7 が $1\\,\\mathrm{mm}$ おきに並ぶ（位置 $x = -3 \\sim 3\\,\\mathrm{mm}$）．左耳からの軸索は $x=-3$ の側から，右耳からの軸索は $x=3$ の側から核に入り，核の中を一定の伝導速度 $v$ で逆向きに進みながら各細胞にシナプスをつくる．耳から核の端までの伝わる時間は左右で等しい．各細胞は，左右からの興奮が同時に届いたときだけ興奮する．\n必要なら $\\sin^{-1}\\frac{1}{3} = 19.5^\\circ$，$\\sin^{-1}\\frac{2}{3} = 41.8^\\circ$ を用いよ．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "右耳に $\\tau$ だけ早く音が届いたとき，興奮する細胞の位置 $x$ を $v$ と $\\tau$ で表せ．また，右からの音で興奮するのは核の左右どちら側の細胞か．"
+     },
+     {
+      "id": "2",
+      "tex": "真右（$\\theta = 90^\\circ$）の音で N1 が興奮した．$v$ は何 $\\mathrm{m/s}$ か．"
+     },
+     {
+      "id": "3",
+      "tex": "N2，N3 が興奮するのは，それぞれ右へ何度の方向の音か．隣りあう細胞が表す方向の差は，正面付近（N4 と N3）と真横付近（N2 と N1）でどう違うか．その違いが方向の聞き分けにもつ意味も答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "頭の小さい動物（$\\tau_{\\max} = 300\\,\\mu\\mathrm{s}$）が同じ大きさの核と同じ $v$ をもつとき，どの細胞は決して興奮しないか．また，7 個すべての細胞を使うには $v$ を何 $\\mathrm{m/s}$ にすればよいか．"
+     },
+     {
+      "id": "5",
+      "tex": "(2) の動物で，病気によって左耳からの軸索だけ伝導速度が半分になった．正面の音（$\\tau = 0$）で興奮する細胞はどれか．また，その音はどの方向から来たように感じられると考えられるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$x = -\\dfrac{v\\tau}{2}$．左側（$x<0$，左耳からの軸索が入る側）の細胞．"
+   },
+   {
+    "id": "2",
+    "tex": "$10\\,\\mathrm{m/s}$"
+   },
+   {
+    "id": "3",
+    "tex": "N2：右へ $41.8^\\circ$，N3：右へ $19.5^\\circ$．正面付近の差は $19.5^\\circ$，真横付近の差は $48.2^\\circ$ で，正面付近のほうが小さい．正面付近の方向ほど細かく聞き分けられる（真横付近の方向の区別は粗い）．"
+   },
+   {
+    "id": "4",
+    "tex": "N1，N2，N6，N7 は決して興奮しない（N3〜N5 だけを使う）．$v = 20\\,\\mathrm{m/s}$"
+   },
+   {
+    "id": "5",
+    "tex": "N3．右へ約 $19.5^\\circ$ の方向から来たように感じられる．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 左耳の音の到着時刻を $t_{\\mathrm{L}}$，右耳を $t_{\\mathrm{R}} = t_{\\mathrm{L}} - \\tau$ とする．位置 $x$ の細胞に左右の興奮が届く時刻は\n\\[ t_{\\mathrm{L}} + \\frac{x+3}{v},\\qquad t_{\\mathrm{R}} + \\frac{3-x}{v} \\]\nこれが等しいとき $\\dfrac{2x}{v} = t_{\\mathrm{R}} - t_{\\mathrm{L}} = -\\tau$ より $\\boldsymbol{x = -\\dfrac{v\\tau}{2}}$．右耳の興奮は早く出発するぶん長く進んでから出会うので，出会う点は\\textbf{左側}にずれる．\n\n\\textbf{(2)} $\\tau = 600\\,\\mu\\mathrm{s}$ で $x = -3\\,\\mathrm{mm}$ なので $v = \\dfrac{2 \\times 3\\,\\mathrm{mm}}{600\\,\\mu\\mathrm{s}} = 10\\,\\mathrm{mm/ms} = \\boldsymbol{10\\,\\mathrm{m/s}}$．\n\n\\textbf{(3)} $\\tau = -\\dfrac{2x}{v}$ より，N3（$x=-1$）は $\\tau = 200\\,\\mu\\mathrm{s}$，N2（$x=-2$）は $400\\,\\mu\\mathrm{s}$．$\\sin\\theta = \\tau/600$ から\n\\[ \\text{N3}: \\sin\\theta = \\tfrac{1}{3},\\ \\theta = 19.5^\\circ \\qquad \\text{N2}: \\sin\\theta = \\tfrac{2}{3},\\ \\theta = 41.8^\\circ \\qquad \\text{N1}: \\theta = 90^\\circ \\]\n細胞は時間差について等間隔（$200\\,\\mu\\mathrm{s}$ ごと）に並ぶが，$\\sin\\theta$ は正面付近で急に，真横付近でゆるやかに変わるので，方向の差は N4–N3 で $19.5^\\circ$，N2–N1 で $48.2^\\circ$ になる．\\textbf{正面付近ほど細かく方向を聞き分けられる}．\n\n\\textbf{(4)} $|\\tau| \\leqq 300\\,\\mu\\mathrm{s}$ なので $|x| \\leqq \\dfrac{10 \\times 0.3}{2} = 1.5\\,\\mathrm{mm}$ の細胞（N3〜N5）しか興奮できず，\\textbf{N1・N2・N6・N7} は使われない．$|x| = 3\\,\\mathrm{mm}$ を $\\tau = 300\\,\\mu\\mathrm{s}$ に対応させるには $v = \\dfrac{6\\,\\mathrm{mm}}{0.3\\,\\mathrm{ms}} = \\boldsymbol{20\\,\\mathrm{m/s}}$．\n\n\\textbf{(5)} 左の軸索の速さは $5\\,\\mathrm{m/s}$．$\\tau = 0$ で $\\dfrac{x+3}{5} = \\dfrac{3-x}{10}$ より $x = -1$，すなわち \\textbf{N3} が興奮する．N3 は本来，右へ $19.5^\\circ$ の音を表す細胞なので，正面の音が\\textbf{右へ約 $19.5^\\circ$ ずれた方向}から来たように感じられる．左からの信号が遅れて届くので，左耳に遅く届いた（＝右からの）音と同じ状態になる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "逆向きに走る左右の軸索と同時検出細胞の回路では，興奮する位置は時間差に比例してずれ（x = −vτ/2），伝導速度と核の長さが表せる時間差の範囲を決める．時間差は方向の正弦に比例するので，等間隔の細胞でも正面付近ほど細かい方向を表し，片側の伝導速度が変わると地図全体がずれて方向を誤る．"
+ },
+ "concepts": [
+  "neuron",
+  "receptor"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "両耳間時間差",
+  "同時検出",
+  "伝導速度",
+  "神経回路",
+  "音源定位"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

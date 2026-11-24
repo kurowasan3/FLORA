@@ -1,0 +1,107 @@
+{
+ "id": "ECO-POP-016",
+ "schema": "flora.problem/1",
+ "field": "ECO",
+ "unit": "ECO-02",
+ "topic": "つつきの記録からの順位の判定",
+ "course": "生物",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "experiment",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "同じ囲いで飼育している雌のニワトリ 5 羽（A〜E）を 1 週間観察し，ある個体が別の個体をつついた回数を記録した．表は，行の個体が列の個体をつついた回数を示す．2 羽の間では，つついた回数の多いほうを優位とする．かっこ内は各個体の体重（kg）である．\n\\[ \\begin{array}{c|ccccc} \\text{つついた} \\backslash \\text{つつかれた} & \\text{A}\\,(1.6) & \\text{B}\\,(2.2) & \\text{C}\\,(2.4) & \\text{D}\\,(1.8) & \\text{E}\\,(2.0) \\\\ \\hline \\text{A} & - & 0 & 0 & 1 & 0 \\\\ \\text{B} & 6 & - & 0 & 1 & 5 \\\\ \\text{C} & 7 & 6 & - & 5 & 6 \\\\ \\text{D} & 5 & 4 & 0 & - & 1 \\\\ \\text{E} & 6 & 0 & 1 & 5 & - \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "最も優位な個体と，最も劣位な個体をそれぞれ答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "3 羽の間で優劣が循環している（3 すくみになっている）組を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "「体重の大きい個体ほど優位である」という考えに反する 2 羽の組をすべて答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "群れの中にこのような順位があることは，個体にとってどのような利点があると考えられるか．簡潔に答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "最も優位：C，最も劣位：A"
+   },
+   {
+    "id": "2",
+    "tex": "B，D，E（B は E に，E は D に，D は B に優位）"
+   },
+   {
+    "id": "3",
+    "tex": "B と D の組（体重の小さい D が B に優位）"
+   },
+   {
+    "id": "4",
+    "tex": "順位が決まっていると，食物などをめぐる争いを毎回くり返さずにすむので，けがやエネルギーの消費が少なくてすむ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{2 羽ずつの優劣}　表の対角線をはさんだ 2 つの数を比べる．\n\\[ \\begin{array}{l} \\text{A 対 B：0 と 6 → B 優位}\\quad \\text{A 対 C：0 と 7 → C}\\quad \\text{A 対 D：1 と 5 → D}\\quad \\text{A 対 E：0 と 6 → E} \\\\ \\text{B 対 C：0 と 6 → C}\\quad \\text{B 対 D：1 と 4 → D}\\quad \\text{B 対 E：5 と 0 → B} \\\\ \\text{C 対 D：5 と 0 → C}\\quad \\text{C 対 E：6 と 1 → C}\\quad \\text{D 対 E：1 と 5 → E} \\end{array} \\]\n\n\\textbf{最上位・最下位}　C は 4 羽すべてに優位なので\\textbf{最も優位}，A は 4 羽すべてに劣位なので\\textbf{最も劣位}．\n\n\\textbf{3 すくみ}　B $>$ E，E $>$ D，D $>$ B となり，\\textbf{B・D・E} の間で優劣が循環している．このような関係があると，直線的な順位（1 位から 5 位まで一列）にはならない．\n\n\\textbf{体重との関係}　優位な側の体重が大きいかどうかを 10 組すべてで調べると，反するのは \\textbf{D（1.8 kg）が B（2.2 kg）に優位な組}だけである．体重は優劣に影響するが，それだけでは決まらない．\n\n\\textbf{順位制の利点}　いったん順位が決まると，劣位の個体は優位の個体に譲るので，激しい争いが減り，けがやエネルギーの浪費を避けられる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "個体間のつつき回数の行列から 2 個体ずつの優劣を判定し，直線的な順位と循環する 3 すくみを見分け，体格だけでは順位が決まらない例を見つける．"
+ },
+ "concepts": [
+  "population"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "順位制",
+  "つつきの順位",
+  "群れ",
+  "優劣",
+  "データ解析"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

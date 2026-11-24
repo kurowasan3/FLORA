@@ -1,0 +1,107 @@
+{
+ "id": "GEN-MEI-017",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "ZW 型の伴性遺伝と正逆交雑（ニワトリの横斑）",
+ "course": "生物",
+ "level": 1,
+ "minutes": 9,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ニワトリの性決定様式は ZW 型（雄 ZZ，雌 ZW）である。羽毛に白黒の横じまが入る横斑の形質は，Z 染色体上の顕性遺伝子 $B$ によって現れ，その対立遺伝子 $b$ をホモ（雌では $b$ を 1 つ）にもつと横斑にならない（非横斑）。W 染色体にはこの遺伝子はない。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "横斑の雌と非横斑の雄を交配したとき，生まれる雄と雌の表現型をそれぞれ答えよ。"
+     },
+     {
+      "id": "2",
+      "tex": "横斑の雄（純系）と非横斑の雌を交配したとき，生まれる雄と雌の表現型をそれぞれ答えよ。"
+     },
+     {
+      "id": "3",
+      "tex": "生まれたばかりのひなの雌雄を羽毛の模様で見分けたい。(1)・(2) のどちらの交配を用いればよいか。"
+     },
+     {
+      "id": "4",
+      "tex": "(1) で得られた雄と雌を交配したとき，次の代の雄と雌の，横斑：非横斑の比をそれぞれ答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "雄：すべて横斑，雌：すべて非横斑"
+   },
+   {
+    "id": "2",
+    "tex": "雄・雌ともすべて横斑"
+   },
+   {
+    "id": "3",
+    "tex": "横斑の雌と非横斑の雄の交配（小問 1 の交配）"
+   },
+   {
+    "id": "4",
+    "tex": "雄 1:1，雌 1:1"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "遺伝子型を $\\mathrm{Z}^{B}$・$\\mathrm{Z}^{b}$・$\\mathrm{W}$ で表す。\n\n\\textbf{(1)} 横斑の雌 $\\mathrm{Z}^{B}\\mathrm{W}$ × 非横斑の雄 $\\mathrm{Z}^{b}\\mathrm{Z}^{b}$。雄の子は母から $\\mathrm{Z}^{B}$，父から $\\mathrm{Z}^{b}$ を受け取り $\\mathrm{Z}^{B}\\mathrm{Z}^{b}$ で\\textbf{すべて横斑}。雌の子は母から W，父から $\\mathrm{Z}^{b}$ を受け取り $\\mathrm{Z}^{b}\\mathrm{W}$ で\\textbf{すべて非横斑}。\n\n\\textbf{(2)} 横斑の雄 $\\mathrm{Z}^{B}\\mathrm{Z}^{B}$ × 非横斑の雌 $\\mathrm{Z}^{b}\\mathrm{W}$。雄の子 $\\mathrm{Z}^{B}\\mathrm{Z}^{b}$，雌の子 $\\mathrm{Z}^{B}\\mathrm{W}$ で，\\textbf{どちらも横斑}。正逆交雑で結果が異なるのは，伴性遺伝の特徴である。\n\n\\textbf{(3)} 雌雄で表現型が分かれる \\textbf{(1) の交配}を用いる（雌の子は Z を父からだけ受け取るので，父の形質が雌の子に現れる）。\n\n\\textbf{(4)} $\\mathrm{Z}^{B}\\mathrm{Z}^{b}$（雄）× $\\mathrm{Z}^{b}\\mathrm{W}$（雌）。雄の子は $\\mathrm{Z}^{B}\\mathrm{Z}^{b}:\\mathrm{Z}^{b}\\mathrm{Z}^{b}=1:1$，雌の子は $\\mathrm{Z}^{B}\\mathrm{W}:\\mathrm{Z}^{b}\\mathrm{W}=1:1$。よって\\textbf{雄・雌とも 1:1}。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ZW 型の伴性遺伝では，雌は Z を父からだけ受け取る。そのため正逆交雑で子の表現型が異なり，顕性形質の雌と潜性形質の雄の交配では子の雌雄で表現型が分かれる（ひなの雌雄判別に利用できる）。"
+ },
+ "concepts": [
+  "mendel"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "伴性遺伝",
+  "ZW型",
+  "正逆交雑",
+  "Z染色体",
+  "雌雄判別"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

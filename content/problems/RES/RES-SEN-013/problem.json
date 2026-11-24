@@ -1,0 +1,108 @@
+{
+ "id": "RES-SEN-013",
+ "schema": "flora.problem/1",
+ "field": "RES",
+ "unit": "RES-01",
+ "topic": "基底膜の振動部位と音の高さ",
+ "course": "生物",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "experiment",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ヒトのうずまき管の基底膜の長さは約 $35\\,\\mathrm{mm}$ である．卵円窓からの距離が異なる6か所について，最もよく振動する音の周波数を調べると，次のようになった．\n卵円窓からの距離 $5\\,\\mathrm{mm}$：$10000\\,\\mathrm{Hz}$，$10\\,\\mathrm{mm}$：$5100\\,\\mathrm{Hz}$，$15\\,\\mathrm{mm}$：$2500\\,\\mathrm{Hz}$，$20\\,\\mathrm{mm}$：$1200\\,\\mathrm{Hz}$，$25\\,\\mathrm{mm}$：$510\\,\\mathrm{Hz}$，$30\\,\\mathrm{mm}$：$190\\,\\mathrm{Hz}$"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "卵円窓からの距離と，最もよく振動する音の高さの関係を簡潔に述べよ．"
+     },
+     {
+      "id": "2",
+      "tex": "$800\\,\\mathrm{Hz}$ の音で最もよく振動するのは，卵円窓からの距離が何 $\\mathrm{mm}$ から何 $\\mathrm{mm}$ の間の部分か．表の値を使って答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "長年大きな騒音にさらされた人で，卵円窓から $5\\sim10\\,\\mathrm{mm}$ の部分の聴細胞が失われていた．この人が特に聞こえにくくなっていると考えられるのは，どのような音か．"
+     },
+     {
+      "id": "4",
+      "tex": "ヒトが音の高さを区別できるしくみを，この結果をもとに簡潔に説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "卵円窓に近い部分ほど高い音で，遠い（うずまき管の先端に近い）部分ほど低い音でよく振動する．"
+   },
+   {
+    "id": "2",
+    "tex": "$20\\,\\mathrm{mm}$ から $25\\,\\mathrm{mm}$ の間"
+   },
+   {
+    "id": "3",
+    "tex": "約 $5000\\sim10000\\,\\mathrm{Hz}$ の高い音"
+   },
+   {
+    "id": "4",
+    "tex": "音の高さによって基底膜の最もよく振動する位置が異なり，その位置の聴細胞が興奮するので，興奮した聴細胞の位置の違いが大脳で音の高さとして区別される．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 距離が $5\\,\\mathrm{mm}$ 増えるごとに周波数はおよそ半分になっている．よって\\textbf{卵円窓に近い（うずまき管の根元の）部分ほど高い音，遠い（先端に近い）部分ほど低い音}でよく振動する．\n\n\\textbf{(2)} $800\\,\\mathrm{Hz}$ は $1200\\,\\mathrm{Hz}$（$20\\,\\mathrm{mm}$）と $510\\,\\mathrm{Hz}$（$25\\,\\mathrm{mm}$）の間にあるので，$\\boldsymbol{20\\,\\mathrm{mm}}$ \\textbf{から} $\\boldsymbol{25\\,\\mathrm{mm}}$ \\textbf{の間}．\n\n\\textbf{(3)} $5\\sim10\\,\\mathrm{mm}$ の部分は約 $10000\\sim5100\\,\\mathrm{Hz}$ の音でよく振動する部分である．ここの聴細胞が失われると，\\textbf{約} $\\boldsymbol{5000\\sim10000\\,\\mathrm{Hz}}$ \\textbf{の高い音}が聞こえにくくなる（低い音は，より奥の聴細胞で受容されるので聞こえる）．\n\n\\textbf{(4)} 音の高さによって基底膜が最もよく振動する位置が異なるため，興奮する聴細胞の位置も異なる．大脳は，\\textbf{どの位置の聴細胞からの興奮か}によって音の高さを区別する．\n\n\\textbf{採点の要点}：音の高さ→振動部位の違い→興奮する聴細胞の違い→大脳で区別．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "基底膜は卵円窓に近いほど高い音で，遠いほど低い音でよく振動するので，興奮する聴細胞の位置で音の高さが区別される．データの読み取りと，特定部位の聴細胞の損失から聞こえにくい音を推定する．"
+ },
+ "concepts": [
+  "receptor",
+  "membrane-transport"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "聴覚",
+  "基底膜",
+  "うずまき管",
+  "音の高さ",
+  "聴細胞"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

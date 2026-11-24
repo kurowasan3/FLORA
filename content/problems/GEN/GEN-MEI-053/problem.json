@@ -1,0 +1,99 @@
+{
+ "id": "GEN-MEI-053",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "ミトコンドリア DNA の母系遺伝を家系図でたどる",
+ "course": "生物",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "図の家系図で，■で示した III-1 の男性は，ミトコンドリア DNA に変異をもつことがわかった．□は男性，○は女性を表し，形質（発症）の有無についての情報はないものとする．ミトコンドリアは細胞質にあり，受精卵のミトコンドリアはすべて卵に由来する（精子のミトコンドリアは受精卵に残らない）ものとし，家系内で新たな変異は生じないものとする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "III-1 と同じ変異ミトコンドリア DNA をもつと考えられる人は，III-1 以外に何人いるか．また，それは誰か．"
+     },
+     {
+      "id": "2",
+      "tex": "(1) の人たちのうち，自分の子どもにこの変異を必ず伝える人をすべて答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "IV-3 はこの変異をもつか．理由とともに答えよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "7 人．I-2，II-1，II-3，III-2，III-3，IV-1，IV-2"
+   },
+   {
+    "id": "2",
+    "tex": "I-2，II-1，III-2，IV-1"
+   },
+   {
+    "id": "3",
+    "tex": "もたない．IV-3 の母 III-7 は III-1 と母系のつながりがなく，父 III-1 のミトコンドリアは子に伝わらないから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}：ミトコンドリア DNA は母から子へだけ伝わる．そこで，III-1 から\\textbf{母方へさかのぼり}，その女性から\\textbf{母系で下る}人を集める．\n\n\\textbf{(1)} III-1 の母は II-1，II-1 の母は I-2．I-2 の子 II-1・II-3 はどちらも I-2 の卵に由来するので変異をもつ．II-1 の子 III-1・III-2・III-3 も変異をもつ．III-2（女性）の子 IV-1・IV-2 も変異をもつ．\n一方，II-3 は男性なので，その子 III-4・III-5 は母 II-4 のミトコンドリアをもち，変異をもたない．父方の I-3・I-4・II-2・II-5，配偶者 II-4・III-6・III-7 も変異をもたない．\nよって III-1 以外に \\textbf{7 人}：I-2，II-1，II-3，III-2，III-3，IV-1，IV-2．\n\n\\textbf{(2)} 子に伝えるのは女性だけ → \\textbf{I-2，II-1，III-2，IV-1}．（男性の II-3・III-3・IV-2 は自分ではもっていても子には伝えない．）\n\n\\textbf{(3)} IV-3 のミトコンドリアは母 III-7 に由来する．III-7 は III-1 と母系でつながっていないので，\\textbf{IV-3 は変異をもたない}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "ミトコンドリア DNA は卵の細胞質を通して母からだけ伝わるので、本人から母方の女性へさかのぼり、その女性の子孫を母系でたどった人だけが同じミトコンドリア DNA をもち、男性は子に伝えない。"
+ },
+ "concepts": [
+  "mendel",
+  "dna-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ミトコンドリアDNA",
+  "母系遺伝",
+  "細胞質遺伝",
+  "家系図"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "draft",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

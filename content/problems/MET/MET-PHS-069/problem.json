@@ -1,0 +1,116 @@
+{
+ "id": "MET-PHS-069",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-03",
+ "topic": "カルビン・ベンソン回路の RuBP と PGA の定常量のモデル（保存量・固定速度・量と流れの区別）",
+ "course": "生物",
+ "level": 4,
+ "minutes": 30,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "単細胞の緑藻を一定の温度で光合成させ，カルビン・ベンソン回路の中間体のうち RuBP（C$_5$ 化合物）と PGA（C$_3$ 化合物）の量を測る。回路を次のように単純化したモデルで考える（$R$：RuBP の量，$P$：PGA の量，量は相対値）。\n・CO$_2$ の固定：RuBP 1 分子と CO$_2$ 1 分子から PGA 2 分子ができる。その速さは $v_{\\mathrm{c}}=\\alpha R$（$\\alpha$ は CO$_2$ 濃度に比例する定数）。\n・PGA の還元：PGA は光でつくられた ATP と NADPH を使って還元され，C$_3$ 化合物（グリセルアルデヒドリン酸）になる。その速さは $v_{\\mathrm{r}}=\\beta P$（$\\beta$ は光の強さで決まる定数）。\n・還元された C$_3$ 化合物の $\\dfrac16$ は糖として回路の外へ出され，残りはすべて RuBP の再生に使われる。再生は速やかで，途中の物質の量は無視できる。\nある条件 I（CO$_2$ 1％，強い光）で十分に時間がたった後，2 種類の中間体 X・Y の量は X $=20$，Y $=5$ で一定であった。次に光は変えずに CO$_2$ 濃度だけを下げると（条件 II），十分に時間がたった後に X $=5$，Y $=12.5$ で一定になった。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "RuBP が再生される速さが $\\dfrac{v_{\\mathrm{r}}}{2}$ になることを，炭素原子の数を使って示せ。また，$R$ と $P$ の増減の速さを表す式を書き，$2R+P$ が時間によらず一定であることを示せ。"
+     },
+     {
+      "id": "2",
+      "tex": "X と Y のどちらが RuBP でどちらが PGA か，(1) の結果を使って判定せよ。また，CO$_2$ 濃度を下げたときの変化が，回路のしくみから考えて妥当であることを説明せよ。"
+     },
+     {
+      "id": "3",
+      "tex": "条件 I と条件 II のそれぞれで $\\alpha/\\beta$ を求め，CO$_2$ 濃度を下げたことで $\\alpha$ が何分の 1 になったかを答えよ。また，CO$_2$ の固定速度 $v_{\\mathrm{c}}$ は条件 II では条件 I の何倍か。$\\alpha$ の減り方と比べて固定速度の減り方が小さい理由も述べよ。さらに，CO$_2$ 濃度を下げた直後（量がまだ条件 I の値のとき）の RuBP と PGA の増減の速さを，$\\beta$ を単位として求めよ。"
+     },
+     {
+      "id": "4",
+      "tex": "条件 I から CO$_2$ 濃度は変えずに光を弱め，$\\beta$ を条件 I の $\\dfrac14$ にした（条件 III）。十分に時間がたった後の RuBP と PGA の量（有効数字 3 桁）と，固定速度が条件 I の何倍になるかを求めよ。"
+     },
+     {
+      "id": "5",
+      "tex": "条件 I から CO$_2$ 濃度と光をともに変え，$\\alpha$ も $\\beta$ も条件 I の $\\dfrac14$ にした（条件 IV）。十分に時間がたった後の RuBP と PGA の量と，固定速度が条件 I の何倍になるかを求めよ。この結果から，中間体の量を測っただけでは何が判断できないといえるか述べよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "PGA 2 分子が還元されるごとに C$_3$ が 2 分子でき，その $\\frac56$ の $\\frac53$ 分子分の C$_3$（炭素 5 個）から C$_5$ の RuBP が 1 分子できる。よって RuBP の再生速度は $\\frac{v_{\\mathrm{r}}}{2}$。$\\dfrac{dR}{dt}=\\dfrac{\\beta P}{2}-\\alpha R$，$\\dfrac{dP}{dt}=2\\alpha R-\\beta P$ で，$\\dfrac{d(2R+P)}{dt}=0$"
+   },
+   {
+    "id": "2",
+    "tex": "X が PGA，Y が RuBP（X＝PGA，Y＝RuBP とすると $2R+P$ が条件 I・II とも 30 で一定になるが，逆では 45 と 22.5 で一致しない）。CO$_2$ が減ると RuBP の消費（固定）が遅くなって RuBP がたまり，PGA の供給が減るので PGA は減る"
+   },
+   {
+    "id": "3",
+    "tex": "条件 I：$\\alpha/\\beta=2$，条件 II：$\\alpha/\\beta=0.2$，$\\alpha$ は $\\frac1{10}$ になった。固定速度は $\\frac14$ 倍。RuBP が 2.5 倍にたまり，$v_{\\mathrm{c}}=\\alpha R$ の低下を一部打ち消すから。直後の速さは RuBP が $+9\\beta$，PGA が $-18\\beta$"
+   },
+   {
+    "id": "4",
+    "tex": "RuBP $1.67$，PGA $26.7$，固定速度は $\\frac13$ 倍"
+   },
+   {
+    "id": "5",
+    "tex": "RuBP $5$，PGA $20$（条件 I と同じ），固定速度は $\\frac14$ 倍。中間体の量は $\\alpha$ と $\\beta$ の比だけで決まるので，量が同じでも光合成（CO$_2$ 固定）の速さは異なりうる。量から速さ（流れ）や，CO$_2$ と光の絶対的な強さは判断できない"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1) 再生の速さと保存量} PGA が $v_{\\mathrm{r}}$ の速さで還元されると，C$_3$ 化合物が $v_{\\mathrm{r}}$ の速さでできる。その $\\frac56$ が RuBP の再生に使われ，炭素の数は $3\\times\\frac56v_{\\mathrm{r}}=\\frac52v_{\\mathrm{r}}$。RuBP は炭素 5 個なので再生速度は $\\frac52v_{\\mathrm{r}}\\div5=\\boldsymbol{\\frac{v_{\\mathrm{r}}}{2}}$（C$_3$ 5 分子から C$_5$ 3 分子）。よって\n\\[\\frac{dR}{dt}=\\frac{\\beta P}{2}-\\alpha R,\\qquad \\frac{dP}{dt}=2\\alpha R-\\beta P\\]\n$2\\times\\dfrac{dR}{dt}+\\dfrac{dP}{dt}=\\beta P-2\\alpha R+2\\alpha R-\\beta P=0$ なので，$2R+P$ \\textbf{は時間によらず一定}である（以下この値を $S$ とする）。固定された炭素はちょうど糖として外へ出る分だけで，回路の中のリン酸化合物の総量（RuBP 1 分子を PGA 2 分子分と数えた量）は変わらない。\n\n\\textbf{(2) X と Y の判定} X＝PGA，Y＝RuBP とすると $2R+P$ は条件 I で $2\\times5+20=30$，条件 II で $2\\times12.5+5=30$ で一定。逆に X＝RuBP とすると $2\\times20+5=45$，$2\\times5+12.5=22.5$ となり (1) に反する。よって \\textbf{X が PGA，Y が RuBP}。\nCO$_2$ が減ると RuBP を消費する固定反応が遅くなるので \\textbf{RuBP がたまり}，PGA をつくる反応も遅くなる一方，PGA の還元は光が同じなので続くから \\textbf{PGA は減る}。この向きはモデルの結果と一致する。\n\n\\textbf{(3) 条件 I・II の比較} 定常状態では $dR/dt=0$ より $\\beta P=2\\alpha R$，すなわち $\\dfrac{\\alpha}{\\beta}=\\dfrac{P}{2R}$。\n\\[\\text{条件 I：}\\frac{20}{2\\times5}=\\boldsymbol{2},\\qquad \\text{条件 II：}\\frac{5}{2\\times12.5}=\\boldsymbol{0.2}\\]\n$\\beta$ は変わらないので $\\alpha$ は $\\boldsymbol{\\frac1{10}}$ になった。固定速度の比は\n\\[\\frac{v_{\\mathrm{c,II}}}{v_{\\mathrm{c,I}}}=\\frac{0.2\\beta\\times12.5}{2\\beta\\times5}=\\frac{2.5}{10}=\\boldsymbol{\\frac14}\\]\nCO$_2$ の効果（$\\alpha$）は $\\frac1{10}$ になったが，基質の RuBP が $2.5$ 倍にたまって $v_{\\mathrm{c}}=\\alpha R$ の低下を一部補うので，固定速度は $\\frac14$ にとどまる。\nCO$_2$ を下げた直後は $R=5,\\ P=20,\\ \\alpha=0.2\\beta$ なので\n\\[\\frac{dR}{dt}=\\frac{20\\beta}{2}-0.2\\beta\\times5=\\boldsymbol{+9\\beta},\\qquad \\frac{dP}{dt}=2\\times0.2\\beta\\times5-20\\beta=\\boldsymbol{-18\\beta}\\]\n（$2R+P$ が一定なので $dP/dt=-2\\,dR/dt$ になっている）。\n\n\\textbf{(4) 光を弱める} 定常状態の量は，$\\beta P=2\\alpha R$ と $2R+P=S$ から\n\\[R^*=\\frac{S}{2}\\cdot\\frac{\\beta}{\\alpha+\\beta},\\qquad P^*=S\\cdot\\frac{\\alpha}{\\alpha+\\beta},\\qquad v_{\\mathrm{c}}=\\alpha R^*=\\frac{S}{2}\\cdot\\frac{\\alpha\\beta}{\\alpha+\\beta}\\]\n条件 III では $\\alpha/\\beta'=2\\beta/(\\beta/4)=8$ なので $R^*=15\\times\\frac19=\\boldsymbol{1.67}$，$P^*=30\\times\\frac89=\\boldsymbol{26.7}$。光を弱めると PGA の還元が遅くなって \\textbf{PGA がたまり RuBP が減る}（CO$_2$ を下げたときと逆向き）。固定速度は $\\alpha R^*=2\\beta\\times\\frac53=\\frac{10}{3}\\beta$ で，条件 I（$10\\beta$）の $\\boldsymbol{\\frac13}$ 倍。\n\n\\textbf{(5) 両方を弱める} $\\alpha/\\beta$ が条件 I と同じ 2 なので，$R^*=\\boldsymbol{5}$，$P^*=\\boldsymbol{20}$ で\\textbf{条件 I と同じ量}になる。一方，固定速度は $\\frac{\\alpha}{4}\\times5=2.5\\beta$ で $\\boldsymbol{\\frac14}$ 倍。\n中間体の量は「固定の能力（$\\alpha$）と還元の能力（$\\beta$）の比」だけで決まり，回路を流れる速さには $\\alpha\\beta/(\\alpha+\\beta)$ のように両方の大きさがかかわる。そのため\\textbf{量が同じでも流れ（光合成速度）は違いうる}。中間体の量の変化からは，どちらの段階が相対的に制限されているか（CO$_2$ 側か光側か）はわかるが，光合成速度そのものは，$^{14}$CO$_2$ の取り込み速度などの流れを直接測らなければ判断できない。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "カルビン・ベンソン回路を固定（CO₂ 濃度に比例）と PGA の還元（光で決まる）の 2 段階のつり合いとみると，定常状態の RuBP と PGA の比は 2 つの能力の比だけで決まり，糖の流出が固定とつり合う限り 2R+P が保存される。この保存量で中間体を同定し，CO₂ を下げると RuBP がたまって固定速度の低下を和らげること，光を下げると逆になること，量が同じでも流れ（固定速度）は異なりうることを導く。"
+ },
+ "concepts": [
+  "photosynthesis"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "カルビン・ベンソン回路",
+  "RuBP",
+  "PGA",
+  "定常状態",
+  "限定要因",
+  "数理モデル"
+ ],
+ "provenance": {
+  "created": "2026-11-23",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

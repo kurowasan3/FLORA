@@ -1,0 +1,99 @@
+{
+ "id": "HOM-IMM-010",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-05",
+ "topic": "ABO 式血液型の判定と人数の計算",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ABO 式血液型の分からない 40 人の血液から赤血球をとり，B 型のヒトの血清と A 型のヒトの血清をそれぞれ加えて凝集が起こるかを調べた．B 型の血清で凝集した人は 17 人，A 型の血清で凝集した人は 12 人で，そのうち両方の血清で凝集した人は 4 人であった．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "B 型のヒトの血清に含まれる凝集素は α・β のどちらか．"
+     },
+     {
+      "id": "2",
+      "tex": "40 人の中の A 型・B 型・AB 型・O 型のヒトは，それぞれ何人か．"
+     },
+     {
+      "id": "3",
+      "tex": "今度は，この 40 人それぞれの血清を，A 型のヒトの赤血球と混ぜた．凝集が起こるのは何人の血清か．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "α"
+   },
+   {
+    "id": "2",
+    "tex": "A 型 13 人，B 型 8 人，AB 型 4 人，O 型 15 人"
+   },
+   {
+    "id": "3",
+    "tex": "23 人"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} B 型のヒトは赤血球に凝集原 B をもち，血清には凝集原 A と反応する凝集素 \\textbf{α} をもつ（凝集原 B と反応する β は，自分の赤血球を凝集させてしまうのでもたない）．\n\n\\textbf{(2)} B 型の血清（α）で凝集する＝凝集原 A をもつ＝A 型か AB 型：17 人．\nA 型の血清（β）で凝集する＝凝集原 B をもつ＝B 型か AB 型：12 人．\n両方で凝集する＝AB 型：\\textbf{4 人}．\nよって A 型 $=17-4=\\boldsymbol{13}$ 人，B 型 $=12-4=\\boldsymbol{8}$ 人，O 型 $=40-13-8-4=\\boldsymbol{15}$ 人．\n\n\\textbf{(3)} A 型の赤血球（凝集原 A）を凝集させるのは，凝集素 α をもつ血清である．α をもつのは B 型と O 型なので $8+15=\\boldsymbol{23}$ 人．（A 型・AB 型の血清は α をもたない．）\n赤血球を調べるのか血清を調べるのかで，対応する血液型が入れかわる点に注意する．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "凝集原と凝集素の対応から，2種類の血清に対する凝集の有無を集合として数えて各血液型の人数を求め，さらに血清と赤血球の役割を入れかえたときの凝集を判定する．"
+ },
+ "concepts": [
+  "immunity",
+  "body-fluid"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ABO式血液型",
+  "凝集原",
+  "凝集素",
+  "抗原抗体反応",
+  "血清"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

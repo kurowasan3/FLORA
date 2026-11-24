@@ -1,0 +1,109 @@
+{
+ "id": "GEN-REG-019",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-04",
+ "topic": "小さな RNA と選択的スプライシングによる性決定の因果",
+ "course": "生物",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "causal",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ZW 型の性決定をするある昆虫（雄 ZZ，雌 ZW）では，常染色体上の遺伝子 S の mRNA 前駆体から，エキソン 3 を含む雌型 mRNA と，エキソン 3 を除いた雄型 mRNA がつくられ，どちらがつくられるかで性が決まる。常染色体上の遺伝子 M のタンパク質は，S の mRNA 前駆体のエキソン 3 を除く（雄型にする）スプライシングを促進する。また，W 染色体には，タンパク質に翻訳されない小さな RNA（R とする）を転写する領域があり，R は M の mRNA と相補的に結合して，RNA 干渉によって M の mRNA を分解させる。\n次の (1)〜(4) について答えよ。ただし，ほかの条件は変わらないものとする。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "ZW の細胞では，ZZ の細胞と比べて M の mRNA の量は増えるか，減るか。"
+     },
+     {
+      "id": "2",
+      "tex": "ZZ の細胞に，R と同じ配列の小さな RNA を人工的に導入した。S の mRNA は主に雄型と雌型のどちらになるか。"
+     },
+     {
+      "id": "3",
+      "tex": "ZW の細胞に，アミノ酸配列は変えずに R と相補的に結合する部分の塩基配列だけを変えた M 遺伝子を導入し，発現させた。S の mRNA は主に雄型と雌型のどちらになるか。"
+     },
+     {
+      "id": "4",
+      "tex": "ZW の個体で，W 染色体上の R を転写する領域を壊した。S の mRNA は主に雄型と雌型のどちらになるか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "減る"
+   },
+   {
+    "id": "2",
+    "tex": "雌型"
+   },
+   {
+    "id": "3",
+    "tex": "雄型"
+   },
+   {
+    "id": "4",
+    "tex": "雄型"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "しくみを矢印で書くと次のようになる（$\\dashv$ は抑制）。\n\\[ \\text{W 染色体} \\to \\text{R} \\dashv \\text{M の mRNA} \\to \\text{M タンパク質} \\to \\text{雄型スプライシング（エキソン 3 を除く）} \\]\n\n\\textbf{(1)}　ZW の細胞では R がつくられ，M の mRNA が分解されるので\\textbf{減る}。\n\n\\textbf{(2)}　ZZ の細胞でも R があれば M の mRNA が分解され，M タンパク質が不足する。エキソン 3 を除くスプライシングが起こらず，\\textbf{雌型}になる。性染色体の構成ではなく，R の有無が決め手であることがわかる。\n\n\\textbf{(3)}　導入した M の mRNA は R と結合できないので分解されず，M タンパク質がつくられる。ZW の細胞でもエキソン 3 が除かれ，\\textbf{雄型}になる。（タンパク質のアミノ酸配列は同じなので，M のはたらきは保たれている。）\n\n\\textbf{(4)}　R がつくられなくなるので M の mRNA は分解されず，\\textbf{雄型}になる。\n\nこのように，W 染色体が「R をつくる」ことで雌になる。性の決定に，翻訳されない小さな RNA による遺伝子発現の抑制と，選択的スプライシングの両方が使われている。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "性染色体上の領域から転写される小さな RNA が RNA 干渉で調節因子の mRNA を分解し，その因子の有無で別の遺伝子の選択的スプライシング（雄型・雌型）が切り替わる。この因果の連鎖をたどると，各段階を操作したときの結果を予測できる。"
+ },
+ "concepts": [
+  "gene-regulation",
+  "gene-expression",
+  "linkage"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "選択的スプライシング",
+  "RNA干渉",
+  "性決定",
+  "ZW型",
+  "小さなRNA"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

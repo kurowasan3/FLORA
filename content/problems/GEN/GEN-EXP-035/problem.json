@@ -1,0 +1,109 @@
+{
+ "id": "GEN-EXP-035",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "分岐した代謝経路の酵素欠損株と必要な栄養",
+ "course": "生物基礎",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "experiment",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある細菌は，グルコースと無機塩だけを含む最少培地で生育でき，前駆物質 S から次の経路で 4 種類のアミノ酸 W，X，Y，Z を合成する（$E_1$〜$E_6$ は反応を触媒する酵素）．\n\\[\\begin{array}{l}\nS \\xrightarrow{E_1} I_1 \\xrightarrow{E_2} I_2 \\xrightarrow{E_3} I_3 \\xrightarrow{E_4} W \\\\\nI_1 \\xrightarrow{E_5} Z \\\\\nI_2 \\xrightarrow{E_6} X \\longrightarrow Y\n\\end{array}\\]\n（$X \\longrightarrow Y$ の反応の酵素はどの変異株でも正常で，Y から X をつくる反応はない．）\n最少培地には S は含まれるが中間体 $I_1$〜$I_3$ は含まれない．中間体を培地に加えると細胞内に取り込まれるものとする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "酵素 $E_2$ をつくれない変異株を生育させるために，最少培地に必ず加えなければならないアミノ酸の組合せとして最も少ないものを答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "$E_2$ をつくれない変異株に，W と Y だけを加えた．この株は生育できるか．理由とともに答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "酵素 $E_1$ をつくれない変異株を生育させるために，最少培地に必ず加えなければならないアミノ酸の組合せとして最も少ないものを答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "$E_2$ をつくれない変異株に，アミノ酸の代わりに中間体を 1 種類だけ加えて生育させたい．$I_1$，$I_2$，$I_3$ のどれを加えればよいか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "W と X"
+   },
+   {
+    "id": "2",
+    "tex": "生育できない．X がつくれず，Y から X はつくれないので，X が不足するから．"
+   },
+   {
+    "id": "3",
+    "tex": "W，X，Z"
+   },
+   {
+    "id": "4",
+    "tex": "$I_2$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　止まった反応より後の物質はすべてつくれなくなる．ただし，後の物質が 1 つ与えられれば，それより先の物質は細胞がつくれる．\n\n\\textbf{(1)}　$E_2$ が欠けると $I_2$ 以降（$I_3$，W，X，Y）がつくれない．Z は $I_1$ からつくれる．W と X を与えれば，X から Y はつくれるので，必要なのは \\textbf{W と X}．\n\n\\textbf{(2)}　Y を与えても，Y から X をつくる反応はないので X が不足し，\\textbf{生育できない}．\n\n\\textbf{(3)}　$E_1$ が欠けると $I_1$ 以降すべて（W，X，Y，Z）がつくれない．X から Y はつくれるので，必要なのは \\textbf{W，X，Z}．\n\n\\textbf{(4)}　$I_2$ を与えれば，$E_3$・$E_4$ により W が，$E_6$ により X とそこから Y がつくられ，Z は $I_1$ からつくれる．$I_1$ では $E_2$ で止まり，$I_3$ では X がつくれない．よって \\textbf{$I_2$}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "分岐した合成経路で 1 つの酵素が欠けると，その反応より下流の分岐の産物がすべて不足するが，同じ枝の後ろの産物は前の産物から合成できるので，必要最小限の栄養は各枝の最も上流の産物になる．"
+ },
+ "concepts": [
+  "gene-expression",
+  "enzyme",
+  "atp"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "栄養要求性",
+  "代謝経路",
+  "分岐",
+  "一遺伝子一酵素説",
+  "突然変異株"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

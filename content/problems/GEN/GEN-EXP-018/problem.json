@@ -1,0 +1,100 @@
+{
+ "id": "GEN-EXP-018",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "コドンの位置による塩基置換の影響の違い",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "choice",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "次の表は遺伝暗号表の一部である．\n\\[ \\begin{array}{llll} \\mathrm{GCU,\\ GCC,\\ GCA,\\ GCG}:\\text{アラニン} & \\mathrm{ACU}:\\text{トレオニン} & \\mathrm{UCU}:\\text{セリン} & \\mathrm{CCU}:\\text{プロリン}\\\\ \\mathrm{GAU}:\\text{アスパラギン酸} & \\mathrm{GUU}:\\text{バリン} & \\mathrm{GGU}:\\text{グリシン} & \\\\ \\mathrm{UGG}:\\text{トリプトファン} & \\mathrm{UGU,\\ UGC}:\\text{システイン} & \\mathrm{UGA}:\\text{終止コドン} & \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "mRNA のコドン GCU に 1 塩基の置換が起こるとき，1 番目の塩基・2 番目の塩基・3 番目の塩基の置換のそれぞれについて，指定されるアミノ酸が変わる置換は 3 通りのうち何通りか．"
+     },
+     {
+      "id": "2",
+      "tex": "(1) の結果から，コドンの何番目の塩基の置換がタンパク質に影響しにくいといえるか．その理由も述べよ．"
+     },
+     {
+      "id": "3",
+      "tex": "コドン UGG の 3 番目の塩基に置換が起こる 3 通りについて，それぞれ指定されるものを答えよ．また，このうちタンパク質に最も大きな影響を与えると考えられるものを選び，理由を述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "1 番目：3 通り，2 番目：3 通り，3 番目：0 通り"
+   },
+   {
+    "id": "2",
+    "tex": "3 番目．同じアミノ酸を指定するコドンどうしは 3 番目の塩基だけが異なることが多く，3 番目が置換されても同じアミノ酸が指定される場合が多いから．"
+   },
+   {
+    "id": "3",
+    "tex": "UGA：終止コドン，UGU：システイン，UGC：システイン．最も影響が大きいのは UGA で，そこで翻訳が終わり，後ろの部分が欠けた短いポリペプチドになるから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "(1) 1 番目：GCU → ACU（トレオニン）・UCU（セリン）・CCU（プロリン）で\\textbf{3 通り}とも変わる．2 番目：GCU → GAU・GUU・GGU で\\textbf{3 通り}とも変わる．3 番目：GCC・GCA・GCG はすべてアラニンで\\textbf{0 通り}．\n\n(2) 遺伝暗号には，1 つのアミノ酸を複数のコドンが指定する\\textbf{縮退}がある．その多くは 3 番目の塩基だけが異なるので，\\textbf{3 番目}の置換はアミノ酸を変えない（同義置換）ことが多い．\n\n(3) UGG の 3 番目の置換は UGA（\\textbf{終止}）・UGU（\\textbf{システイン}）・UGC（\\textbf{システイン}）．3 番目の置換でもアミノ酸が変わったり終止コドンになったりすることがある．\\textbf{UGA}（ナンセンス変異）では翻訳がそこで止まり，タンパク質の後半が失われるので，影響が最も大きい．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "遺伝暗号の縮退により，コドンの 3 番目の塩基の置換はアミノ酸を変えないことが多いが，1・2 番目の置換はアミノ酸を変えやすい．ただし 3 番目の置換でも終止コドンが生じる例外がある．"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "コドン",
+  "塩基置換",
+  "同義置換",
+  "ナンセンス変異",
+  "遺伝暗号の縮退"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "MET-RSP-011",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-02",
+ "topic": "呼吸と発酵のエネルギー効率",
+ "course": "生物",
+ "level": 1,
+ "minutes": 12,
+ "format": [
+  "calc"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "グルコース $1\\,\\mathrm{mol}$ が完全に酸化されると $2870\\,\\mathrm{kJ}$ のエネルギーが放出される．ATP $1\\,\\mathrm{mol}$ を合成するには $30\\,\\mathrm{kJ}$ のエネルギーが必要であるとする．呼吸ではグルコース1分子あたり最大 $38$ 分子の ATP が，アルコール発酵では $2$ 分子の ATP がつくられる．また，アルコール発酵でグルコース $1\\,\\mathrm{mol}$ が分解されると $235\\,\\mathrm{kJ}$ のエネルギーが放出される．原子量は $\\mathrm{H}=1.0$，$\\mathrm{C}=12$，$\\mathrm{O}=16$，気体 $1\\,\\mathrm{mol}$ の体積は $0^\\circ\\mathrm{C}$，$1.013\\times10^5\\,\\mathrm{Pa}$ で $22.4\\,\\mathrm{L}$ とする．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "呼吸で，グルコースのもつ $2870\\,\\mathrm{kJ}$ のうち何％が ATP に蓄えられるか．整数で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "アルコール発酵で放出される $235\\,\\mathrm{kJ}$ のうち，何％が ATP に蓄えられるか．整数で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "グルコース $90\\,\\mathrm{g}$ が呼吸で完全に分解されたとき，消費される $\\ce{O2}$ の体積（$0^\\circ\\mathrm{C}$，$1.013\\times10^5\\,\\mathrm{Pa}$）と，生じる $\\ce{CO2}$ の質量を求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "アルコール発酵で放出されるエネルギーは，グルコースのもつ $2870\\,\\mathrm{kJ}$ の何％か（有効数字2桁）．また，(2) の割合は (1) と大きく変わらないのに，グルコース1分子あたりの ATP が呼吸よりはるかに少ない理由を説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$40\\,\\%$"
+   },
+   {
+    "id": "2",
+    "tex": "$26\\,\\%$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\ce{O2}$：$67.2\\,\\mathrm{L}$，$\\ce{CO2}$：$132\\,\\mathrm{g}$"
+   },
+   {
+    "id": "4",
+    "tex": "$8.2\\,\\%$．アルコール発酵ではグルコースが完全には分解されず，もとのエネルギーの大部分がエタノール（有機物）の中に残ったままで取り出されないから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $\\dfrac{38\\times30}{2870}=\\dfrac{1140}{2870}\\fallingdotseq0.397$ より\\textbf{約 40 \\%}．残りは熱として放出される．\n\\textbf{(2)} $\\dfrac{2\\times30}{235}=\\dfrac{60}{235}\\fallingdotseq0.255$ より\\textbf{約 26 \\%}．\n\\textbf{(3)} $\\ce{C6H12O6 + 6O2 + 6H2O -> 6CO2 + 12H2O}$．グルコース $90\\,\\mathrm{g}$ は $\\dfrac{90}{180}=0.50\\,\\mathrm{mol}$．$\\ce{O2}$ は $3.0\\,\\mathrm{mol}$ で $3.0\\times22.4=\\textbf{67.2 L}$，$\\ce{CO2}$ は $3.0\\,\\mathrm{mol}$ で $3.0\\times44=\\textbf{132 g}$．\n\\textbf{(4)} $\\dfrac{235}{2870}\\fallingdotseq0.082$ より\\textbf{8.2 \\%}．$\\ce{C6H12O6 -> 2C2H5OH + 2CO2}$ で生じるエタノールにはまだ多くの化学エネルギーが残っている．発酵は「取り出したエネルギーを ATP にする割合」は低くないが，「取り出すエネルギーそのもの」が少ないので，グルコースあたりの ATP は呼吸の $\\dfrac{2}{38}=\\dfrac{1}{19}$ にすぎない．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "呼吸と発酵について，放出されたエネルギーのうち ATP に蓄えられる割合（効率）と，グルコースのエネルギーのうち放出される割合を区別して計算する．発酵の ATP が少ないのは効率が低いからではなく，エネルギーが有機物に残るからである．"
+ },
+ "concepts": [
+  "respiration",
+  "atp",
+  "ecosystem"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "呼吸",
+  "アルコール発酵",
+  "エネルギー効率",
+  "ATP",
+  "計算"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

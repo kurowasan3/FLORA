@@ -1,0 +1,108 @@
+{
+ "id": "GEN-EXP-059",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "突然変異と復帰で現れたアミノ酸からコドンを 1 つに決める",
+ "course": "生物基礎",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある細菌の酵素タンパク質の 54 番目のアミノ酸は，野生型ではグリシンである．この位置のアミノ酸だけが変わって酵素の活性を失った突然変異株 M1（54 番目がアルギニン）と M2（54 番目がグルタミン酸）が得られた．さらに，M1 と M2 から活性が回復した株（復帰株）を多数選び，54 番目のアミノ酸を調べたところ，次のようになった．\n\\[\\begin{array}{l|l}\n\\text{株} & \\text{54 番目のアミノ酸}\\\\ \\hline\n\\text{M1 からの復帰株} & \\text{グリシン，セリン，トレオニン，イソロイシン}\\\\\n\\text{M2 からの復帰株} & \\text{グリシン，アラニン，バリン}\\\\\n\\end{array}\\]\n突然変異も復帰も，すべて mRNA のコドンの 1 塩基だけが別の塩基に置き換わる変化によるものとする．次の表は，必要なアミノ酸のコドンである（mRNA，$5'$ 側から）．\n\\[\\begin{array}{l|l}\n\\text{アミノ酸} & \\text{コドン}\\\\ \\hline\n\\text{グリシン} & \\text{GGU，GGC，GGA，GGG}\\\\\n\\text{アルギニン} & \\text{CGU，CGC，CGA，CGG，AGA，AGG}\\\\\n\\text{グルタミン酸} & \\text{GAA，GAG}\\\\\n\\text{セリン} & \\text{UCU，UCC，UCA，UCG，AGU，AGC}\\\\\n\\text{トレオニン} & \\text{ACU，ACC，ACA，ACG}\\\\\n\\text{イソロイシン} & \\text{AUU，AUC，AUA}\\\\\n\\text{アラニン} & \\text{GCU，GCC，GCA，GCG}\\\\\n\\text{バリン} & \\text{GUU，GUC，GUA，GUG}\\\\\n\\text{メチオニン} & \\text{AUG}\\\\\n\\text{リシン} & \\text{AAA，AAG}\\\\\n\\text{グルタミン} & \\text{CAA，CAG}\\\\\n\\text{アスパラギン酸} & \\text{GAU，GAC}\\\\\n\\text{終止} & \\text{UAA，UAG，UGA}\\\\\n\\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "野生型のグリシンのコドンのうち，M1（アルギニン）と M2（グルタミン酸）の両方を 1 塩基の置換で生じうるものをすべて答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "M1 からの復帰株の結果も使って，野生型・M1・M2 の 54 番目のコドンをそれぞれ 1 つに決めよ．決め手となった復帰株のアミノ酸を挙げて説明せよ．"
+     },
+     {
+      "id": "3",
+      "tex": "M2 のコドンに 1 塩基の置換が起こったとき，54 番目で翻訳が終わってしまうのは，どの塩基がどの塩基に置き換わった場合か．置換後のコドンとともに答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "M2 のコドンの 1 塩基の置換で生じうるアミノ酸のうち，復帰株として得られなかったもの（グルタミン酸以外）をすべて挙げよ．これらが復帰株として得られなかった理由として考えられることを述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "GGA，GGG"
+   },
+   {
+    "id": "2",
+    "tex": "野生型 GGA，M1 AGA，M2 GAA（M1 からイソロイシンの復帰株が得られたことが決め手．イソロイシンのコドンに 1 塩基の置換で移れるアルギニンのコドンは AGA だけで，AGA を 1 塩基で生じるグリシンのコドンは GGA，GGA から 1 塩基で生じるグルタミン酸のコドンは GAA）"
+   },
+   {
+    "id": "3",
+    "tex": "1 番目の G が U に置き換わり，終止コドン UAA になる場合"
+   },
+   {
+    "id": "4",
+    "tex": "リシン（AAA），グルタミン（CAA），アスパラギン酸（GAU，GAC）．これらのアミノ酸が 54 番目に入っても酵素の活性が回復しない（グリシンに近い性質のアミノ酸でないとはたらけない）ため，活性の回復で選んだ復帰株には含まれなかったと考えられる．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方} 1 塩基の置換で移り合えるコドンの組は限られる．突然変異と復帰で現れたアミノ酸の「どれとも 1 塩基の差でつながる」コドンを，暗号表の中から探していく．\n\n\\textbf{(1)} グリシンは GGN（N は任意の塩基）．\n・アルギニンへ：GGN の 1 番目を C に変えると CGN（アルギニン），GGA→AGA，GGG→AGG もアルギニン．→ GGU，GGC，GGA，GGG のどれでも可能．\n・グルタミン酸へ：GAA，GAG と 1 塩基だけ違うグリシンのコドンは GGA（2 番目 G→A で GAA）と GGG（GAG）だけ．\nよって両方を生じうるのは \\textbf{GGA と GGG}．\n\n\\textbf{(2)} 候補は次の 4 通り．\n\\[\\begin{array}{c|c|c}\n\\text{野生型} & \\text{M1} & \\text{M2}\\\\ \\hline\n\\text{GGA} & \\text{CGA または AGA} & \\text{GAA}\\\\\n\\text{GGG} & \\text{CGG または AGG} & \\text{GAG}\\\\\n\\end{array}\\]\nM1 からイソロイシン（AUU，AUC，AUA）の復帰株が出ている．4 つのアルギニンのコドンのうち，イソロイシンのコドンと 1 塩基だけ違うのは \\textbf{AGA}（2 番目 G→U で AUA）だけである（CGA→AUA，AGG→AUA は 2 塩基の違い．AGG→AUG はメチオニン）．\nしたがって M1 は AGA，野生型は GGA，M2 は GAA に決まる．\n確認：AGA→GGA（グリシン），AGU・AGC（セリン），ACA（トレオニン），AUA（イソロイシン）．GAA→GGA（グリシン），GCA（アラニン），GUA（バリン）．すべて 1 塩基の置換で説明できる．\\textbf{野生型 GGA，M1 AGA，M2 GAA}．\n\n\\textbf{(3)} GAA の 1 番目の G が U になると \\textbf{UAA}（終止コドン）．ほかの 1 塩基の置換では終止コドン（UAA，UAG，UGA）にならない（UAG，UGA は GAA と 2 塩基以上違う）．\n\n\\textbf{(4)} GAA の 1 塩基の置換でできるコドンは，1 番目：AAA（リシン），CAA（グルタミン），UAA（終止）／2 番目：GGA（グリシン），GCA（アラニン），GUA（バリン）／3 番目：GAG（グルタミン酸，同義），GAU・GAC（アスパラギン酸）．\n復帰株として得られなかったのは \\textbf{リシン，グルタミン，アスパラギン酸}．復帰株は「活性の回復」で選んでいるので，置換が起こっても活性がもどらないアミノ酸は選ばれない．得られたグリシン・アラニン・バリンなどは側鎖が小さい（または電荷をもたない）アミノ酸であり，この位置には小さく電荷のないアミノ酸が必要だと推定できる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "1 塩基の置換で移り合えるコドンは限られるので，突然変異で生じたアミノ酸と，そこからの復帰で現れたアミノ酸のすべてと 1 塩基の差でつながるコドンを暗号表で探すと，野生型と変異型のコドンを 1 つに決められる．活性の回復で選んだ復帰株には，置換が可能でも機能しないアミノ酸は現れない．"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "遺伝暗号",
+  "塩基置換",
+  "復帰突然変異",
+  "コドン",
+  "ナンセンス突然変異"
+ ],
+ "provenance": {
+  "created": "2026-11-23",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

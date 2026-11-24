@@ -1,0 +1,118 @@
+{
+ "id": "HOM-GLU-020",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-04",
+ "topic": "熱伝導度のモデルで求める下限臨界温度・断熱の効果・蒸発に必要な水の量",
+ "course": "生物基礎",
+ "level": 4,
+ "minutes": 30,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "体温 $T_\\mathrm{b}=37\\,^\\circ\\mathrm{C}$ を一定に保つ小形の哺乳類 X について，安静時の熱産生量 $M$（W）を気温 $T_\\mathrm{a}$ を変えて測定した．\n\\[\\begin{array}{c|cccccc}\nT_\\mathrm{a}\\ (^\\circ\\mathrm{C}) & 0 & 10 & 20 & 25 & 30\\\\ \\hline\nM\\ (\\mathrm{W}) & 7.4 & 5.4 & 3.4 & 3.0 & 3.0\n\\end{array}\\]\n蒸発以外の経路（伝導・対流・放射）で体から失われる熱は $C\\,(T_\\mathrm{b}-T_\\mathrm{a})$ と表せる．$C$（$\\mathrm{W/^\\circ C}$）は熱の逃げやすさで，皮膚の血管の収縮・拡張や立毛によって最小値 $C_\\mathrm{min}$ から最大値 $C_\\mathrm{max}$ の範囲で調節される．安静時の最小の熱産生量（基礎代謝）は $3.0\\,\\mathrm{W}$ である．寒いときは $C=C_\\mathrm{min}$ にしたうえで熱産生量を増やし，熱産生量と放熱量をつり合わせる．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "表の $T_\\mathrm{a}=0\\sim20\\,^\\circ\\mathrm{C}$ の値から $C_\\mathrm{min}$ を求めよ．また，このとき $M$ と $T_\\mathrm{a}$ の関係を表す直線を延長すると，$M=0$ となる気温は何 $^\\circ\\mathrm{C}$ になるか．その気温になる理由も述べよ．"
+     },
+     {
+      "id": "2",
+      "tex": "熱産生量を基礎代謝より増やさなければならなくなる最も高い気温（下限臨界温度）を求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "冬になると X の毛が厚くなり，$C_\\mathrm{min}$ が夏の半分になった．下限臨界温度と，$0\\,^\\circ\\mathrm{C}$ での熱産生量を求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "$C_\\mathrm{max}=0.60\\,\\mathrm{W/^\\circ C}$ とする．熱産生量は基礎代謝のまま変わらないとして，(a) 蒸発による放熱なしで体温を保てる最も高い気温を求めよ．(b) 気温 $40\\,^\\circ\\mathrm{C}$ で体温を保つのに必要な蒸発による放熱量（W）と，そのために 1 時間に蒸発させる必要のある水の量（g，有効数字 2 桁）を求めよ．水 1 g の蒸発には $2.4\\,\\mathrm{kJ}$ の熱が必要とする．"
+     },
+     {
+      "id": "5",
+      "tex": "別の動物 Y で同じ測定をしたところ，体温は $37\\,^\\circ\\mathrm{C}$ で一定であったのに，下限臨界温度より低い気温での $M$ と $T_\\mathrm{a}$ の関係の直線を延長すると，$M=0$ となる気温が $30\\,^\\circ\\mathrm{C}$ になった．この結果は，Y の $C$ について何を示しているか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$C_\\mathrm{min}=0.20\\,\\mathrm{W/^\\circ C}$，$37\\,^\\circ\\mathrm{C}$．熱産生量は放熱量 $C_\\mathrm{min}(T_\\mathrm{b}-T_\\mathrm{a})$ に等しいので，気温が体温と等しくなると放熱量が 0 になり，必要な熱産生量も 0 になるから．"
+   },
+   {
+    "id": "2",
+    "tex": "$22\\,^\\circ\\mathrm{C}$"
+   },
+   {
+    "id": "3",
+    "tex": "下限臨界温度 $7\\,^\\circ\\mathrm{C}$，熱産生量 $3.7\\,\\mathrm{W}$"
+   },
+   {
+    "id": "4",
+    "tex": "(a) $32\\,^\\circ\\mathrm{C}$　(b) 放熱量 $4.8\\,\\mathrm{W}$，水 $7.2\\,\\mathrm{g}$"
+   },
+   {
+    "id": "5",
+    "tex": "下限臨界温度より低い範囲で $C$ は一定ではなく，気温が低いほど大きくなっている（寒いほど熱が逃げやすくなっている．例えば熱産生を増やすための呼吸量の増加で呼気から失われる熱が増えるなど）．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 寒い範囲では $M=C_\\mathrm{min}(T_\\mathrm{b}-T_\\mathrm{a})$．$0\\to20\\,^\\circ\\mathrm{C}$ で $M$ は $7.4\\to3.4$ と $4.0\\,\\mathrm{W}$ 減るので，傾きの大きさは $4.0/20=\\boldsymbol{0.20\\,\\mathrm{W/^\\circ C}}$．直線 $M=7.4-0.20\\,T_\\mathrm{a}$ は $T_\\mathrm{a}=37\\,^\\circ\\mathrm{C}$ で $M=0$ となり，\\textbf{体温と一致}する．体温と気温の差がなければ熱は逃げないので，つり合いに必要な熱産生は 0 になるからである（実際には基礎代謝より下がらないので，この点は延長線上の仮想的な点）．\n\n\\textbf{(2)} $C_\\mathrm{min}(37-T_\\mathrm{a})=3.0$ より $37-T_\\mathrm{a}=15$，$T_\\mathrm{a}=\\boldsymbol{22\\,^\\circ\\mathrm{C}}$．これより暖かければ基礎代謝のまま $C$ を大きくして調節でき（熱的中性域），寒ければ熱産生を増やすしかない．表の $20\\,^\\circ\\mathrm{C}$ で $3.4\\,\\mathrm{W}$，$25\\,^\\circ\\mathrm{C}$ で $3.0\\,\\mathrm{W}$ とも合う．\n\n\\textbf{(3)} $C_\\mathrm{min}=0.10\\,\\mathrm{W/^\\circ C}$．下限臨界温度は $37-3.0/0.10=\\boldsymbol{7\\,^\\circ\\mathrm{C}}$．$0\\,^\\circ\\mathrm{C}$ での熱産生量は $0.10\\times37=\\boldsymbol{3.7\\,\\mathrm{W}}$（夏毛の $7.4\\,\\mathrm{W}$ の半分）．断熱を高めると，熱的中性域が低温側に広がり，寒冷時のエネルギー消費が大きく減る．\n\n\\textbf{(4)} (a) 放熱を最大にしても $C_\\mathrm{max}(37-T_\\mathrm{a})\\ge3.0$ が必要．$37-T_\\mathrm{a}\\ge5$ より $T_\\mathrm{a}\\le\\boldsymbol{32\\,^\\circ\\mathrm{C}}$（熱的中性域の上限）．\n(b) $40\\,^\\circ\\mathrm{C}$ では $C_\\mathrm{max}(37-40)=-1.8\\,\\mathrm{W}$，つまり伝導などで $1.8\\,\\mathrm{W}$ の熱を\\textbf{受けとる}．蒸発で捨てる熱は $3.0+1.8=\\boldsymbol{4.8\\,\\mathrm{W}}$．1 時間では $4.8\\times3600=17280\\,\\mathrm{J}$ なので，水は $17280/2400=\\boldsymbol{7.2\\,\\mathrm{g}}$．（この量は小形の動物の体の水にとって大きく，暑い環境では水の確保や，活動を涼しい時間帯に限るなどの行動が重要になる．）\n\n\\textbf{(5)} $C$ が一定なら，直線を延長して $M=0$ になる気温は体温（$37\\,^\\circ\\mathrm{C}$）になるはずである（(1)）．Y の直線を $M=k(30-T_\\mathrm{a})$ とすると，体温は $37\\,^\\circ\\mathrm{C}$ なので，各気温での実際の $C$ は\n\\[ C=\\frac{M}{37-T_\\mathrm{a}}=k\\cdot\\frac{30-T_\\mathrm{a}}{37-T_\\mathrm{a}}=k\\left(1-\\frac{7}{37-T_\\mathrm{a}}\\right) \\]\nとなり，$T_\\mathrm{a}$ が低いほど $\\dfrac{7}{37-T_\\mathrm{a}}$ が小さくなって $C$ は\\textbf{大きくなる}（$T_\\mathrm{a}=15\\,^\\circ\\mathrm{C}$ で $0.68k$，$0\\,^\\circ\\mathrm{C}$ で $0.81k$）．つまり Y は\\textbf{寒いほど熱が逃げやすくなっている}．体温は一定なので体温の低下では説明できず，熱産生を増やすための呼吸量の増加（呼気とともに失われる熱の増加）や，ふるえによる体表近くの筋の血流の増加などで，断熱が下がっていると考えられる．（逆に，延長線が体温より高い気温で 0 になれば，寒いほど $C$ が小さくなる，すなわち断熱を高めていることになる．）\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "恒温動物の熱の収支を「熱産生＝C（体温−気温）＋蒸発」で表すと，寒冷域の熱産生の直線の傾きが最小の熱伝導度 C を，延長線が熱産生 0 となる気温が体温を与え，基礎代謝との交点が下限臨界温度になる．断熱の向上は C を下げて熱的中性域を低温側に広げ，気温が体温を超えると産生した熱と受けとった熱の和を蒸発で捨てる必要がある．延長線が体温からずれることから，気温による C の変化を読みとれる．"
+ },
+ "concepts": [
+  "homeostasis",
+  "atp",
+  "neuron"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "体温調節",
+  "熱伝導度",
+  "下限臨界温度",
+  "断熱",
+  "蒸発",
+  "熱の収支"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

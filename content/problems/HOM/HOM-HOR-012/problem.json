@@ -1,0 +1,100 @@
+{
+ "id": "HOM-HOR-012",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-03",
+ "topic": "ホルモン濃度からの病変部位の推定（甲状腺系）",
+ "course": "生物基礎",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "experiment",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "チロキシンの分泌は，視床下部の甲状腺刺激ホルモン放出ホルモン（TRH）→ 脳下垂体前葉の甲状腺刺激ホルモン（TSH）→ 甲状腺のチロキシン という経路で促され，チロキシンは負のフィードバックで TRH と TSH の分泌を抑える．\n血液中のチロキシン濃度が低く，代謝が低下している患者 P・Q・R がいる．病変は視床下部・脳下垂体前葉・甲状腺のどれか1か所にあり，3人の病変の場所はすべて異なる．3人の血液中の TSH 濃度を測定し，さらに TRH を注射して TSH 濃度の変化を調べた．\n\\[ \\begin{array}{c|c|c} \\text{患者} & \\text{TSH 濃度（注射前）} & \\text{TRH 注射後の TSH 濃度} \\\\ \\hline \\text{P} & \\text{正常より高い} & \\text{さらに上がる} \\\\ \\text{Q} & \\text{正常より低い} & \\text{上がる} \\\\ \\text{R} & \\text{正常より低い} & \\text{ほとんど変わらない} \\end{array} \\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "P の病変はどこか．また，P の TSH 濃度が高い理由を説明せよ．"
+     },
+     {
+      "id": "2",
+      "tex": "Q と R の病変はそれぞれどこか．"
+     },
+     {
+      "id": "3",
+      "tex": "P に適量のチロキシンを毎日投与すると，血液中の TSH 濃度はどう変化すると考えられるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "甲状腺．チロキシンが少ないので負のフィードバックがはたらかず，視床下部と脳下垂体前葉が TRH と TSH をさかんに分泌するから．"
+   },
+   {
+    "id": "2",
+    "tex": "Q　視床下部，R　脳下垂体前葉"
+   },
+   {
+    "id": "3",
+    "tex": "下がる（正常に近づく）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　チロキシンが低いのに上位のホルモンがどうなっているか，また上位のホルモンを補うと回復するかで，こわれている段階を見分ける．\n\n\\textbf{(1)} TSH が高いのにチロキシンが低い → 脳下垂体前葉は TSH を出せていて，それを受けとる\\textbf{甲状腺}がはたらいていない．チロキシンが少ないため負のフィードバックによる抑制がなくなり，TRH・TSH の分泌が増えている．\n\n\\textbf{(2)} Q・R はどちらも TSH が低いので，甲状腺より上の段階に原因がある．\nQ：TRH を補うと TSH が上がる → 脳下垂体前葉は正常で，TRH をつくる\\textbf{視床下部}に病変がある．\nR：TRH を補っても TSH が上がらない → TRH を受けとる\\textbf{脳下垂体前葉}に病変がある．\n\n\\textbf{(3)} チロキシンが補われると負のフィードバックが再びはたらき，TSH は\\textbf{下がる}．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "TRH→TSH→チロキシンの階層と負のフィードバックを使い，チロキシンが低い患者の TSH の高低と TRH 注射への反応から，病変が視床下部・脳下垂体前葉・甲状腺のどこにあるかを推定する．"
+ },
+ "concepts": [
+  "hormone"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "チロキシン",
+  "甲状腺刺激ホルモン",
+  "TRH",
+  "負のフィードバック",
+  "脳下垂体前葉",
+  "視床下部"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

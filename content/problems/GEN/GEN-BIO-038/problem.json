@@ -1,0 +1,117 @@
+{
+ "id": "GEN-BIO-038",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-05",
+ "topic": "同じ付着末端をつくる別々の制限酵素の末端をつないだ配列（ハイブリッド部位）",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "experiment",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "3 種類の制限酵素 XbaI，SpeI，EcoRI は，2 本鎖 DNA の次の配列（上の鎖を $5'\\to3'$ で示す．下の鎖は相補的な配列）を認識し，記号 | の位置で上下の鎖を切る．下の鎖も同じ認識配列を $5'\\to3'$ に読んで同じ位置で切られるので，切り口には 1 本鎖の突出した末端（付着末端）ができる．\n\\[\n\\begin{array}{ll}\n\\text{XbaI}： & \\mathrm{T|CTAGA}\\\\\n\\text{SpeI}： & \\mathrm{A|CTAGT}\\\\\n\\text{EcoRI}： & \\mathrm{G|AATTC}\n\\end{array}\n\\]\nDNA リガーゼは，突出した 1 本鎖どうしが相補的に塩基対をつくれる末端どうしを連結する．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "XbaI と SpeI で切ったときにできる突出した 1 本鎖の配列を，それぞれ $5'\\to3'$ で答えよ．また，次の末端の組合せのうち DNA リガーゼで連結できるものをすべて選べ．ア　XbaI の末端と SpeI の末端，イ　XbaI の末端と EcoRI の末端，ウ　SpeI の末端と SpeI の末端"
+     },
+     {
+      "id": "2",
+      "tex": "DNA 断片 P の右端が XbaI で切られた末端（上の鎖が $\\cdots\\mathrm{T}$ で終わる），DNA 断片 Q の左端が SpeI で切られた末端（上の鎖が $\\mathrm{CTAGT}\\cdots$ で始まる）である．P の右端と Q の左端を連結したとき，つなぎ目の 6 塩基の配列（上の鎖）を答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "(2) のつなぎ目は，XbaI と SpeI のどちらで切られるか．理由とともに答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "ある環状プラスミドの 1 か所を XbaI で切り，両端に XbaI の末端をもつ別の DNA 断片を連結した．つなぎ目は再び XbaI で切ることができるか．(3) と比べて答えよ．"
+     },
+     {
+      "id": "5",
+      "tex": "遺伝子をつぎつぎにつなげていく作業で，(2) のような「つないだ後はどちらの酵素でも切れないつなぎ目」が役に立つのはなぜか．次のア〜ウから最も適当なものを選べ．ア　つなぎ目で DNA の 2 本鎖がほどけやすくなるから．イ　あとで同じ酵素（XbaI や SpeI）を使って次の断片を加えるとき，すでにつないだ場所が再び切られないから．ウ　つなぎ目が新たな遺伝子の開始コドンになるから．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "XbaI：$5'$-CTAG-$3'$，SpeI：$5'$-CTAG-$3'$（どちらも同じ）．連結できるもの：ア，ウ"
+   },
+   {
+    "id": "2",
+    "tex": "TCTAGT"
+   },
+   {
+    "id": "3",
+    "tex": "どちらでも切られない．XbaI の認識配列は TCTAGA，SpeI の認識配列は ACTAGT であり，つなぎ目の TCTAGT（下の鎖は ACTAGA）はどちらとも一致しないから．"
+   },
+   {
+    "id": "4",
+    "tex": "切ることができる．XbaI の末端どうしをつなぐと，もとの認識配列 TCTAGA が再生するから．前問のつなぎ目は異なる酵素の末端をつないだものなので，どちらの認識配列も再生しない．"
+   },
+   {
+    "id": "5",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} XbaI：上の鎖を T|CTAGA で切り，下の鎖も同じ位置で切るので，切り口から $5'$-\\textbf{CTAG}-$3'$ が 1 本鎖で突出する．SpeI（A|CTAGT）も中央の 4 塩基が同じ CTAG なので，同じ突出末端ができる．突出部は CTAG どうしで相補的（CTAG の相補鎖を $5'\\to3'$ に読むと CTAG）なので，\\textbf{ア}（XbaI と SpeI）も\\textbf{ウ}（SpeI どうし）も連結できる．EcoRI の突出部は AATT なので，CTAG とは塩基対をつくれない（\\textbf{イ}は不可）．\n\n\\textbf{(2)} P の上の鎖 $\\cdots$T と，Q の上の鎖 CTAGT$\\cdots$ がつながるので，つなぎ目は \\textbf{TCTAGT}（下の鎖は相補的な ACTAGA）．\n\n\\textbf{(3)} TCTAGT は，XbaI の TCTAGA とも SpeI の ACTAGT とも 1 塩基ずつ異なり，下の鎖 ACTAGA も同様である．したがって\\textbf{どちらの酵素でも切られない}（ハイブリッド部位）．\n\n\\textbf{(4)} 同じ酵素の末端どうしでは，切る前と同じ T＋CTAGA がそろうので，\\textbf{XbaI の認識配列が再生し，再び切られる}．\n\n\\textbf{(5)} 中央の突出部が同じで両外側の塩基が異なる酵素の組合せを使うと，つないだ部分はどちらの酵素でも切れなくなる．そのため，あとで同じ酵素で次の断片を加えても，以前のつなぎ目は切られずに残り，同じ酵素の組をくり返し使って断片をつぎつぎに加えられる（\\textbf{イ}）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "認識配列は異なるが同じ突出末端をつくる 2 つの制限酵素の末端どうしは連結でき，そのつなぎ目は両外側の塩基が入れかわるのでどちらの酵素の認識配列にもならず，切られない．同じ酵素の末端どうしでは認識配列が再生する．"
+ },
+ "concepts": [
+  "biotech",
+  "enzyme",
+  "dna-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "制限酵素",
+  "付着末端",
+  "DNAリガーゼ",
+  "認識配列",
+  "遺伝子組換え"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

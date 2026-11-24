@@ -1,0 +1,100 @@
+{
+ "id": "GEN-EXP-034",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "遺伝暗号の縮重と同義置換が起こりうる位置",
+ "course": "生物基礎",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "あるタンパク質の一部は，アミノ末端側からメチオニン・アルギニン・フェニルアラニン・グリシン・セリンの順に並んでいる．これらのアミノ酸を指定するコドン（mRNA）は次のとおりである（終止コドンはこれらと別にある）．\n\\[\\begin{array}{l|l}\n\\text{メチオニン} & \\mathrm{AUG} \\\\\n\\text{アルギニン} & \\mathrm{CGU,\\ CGC,\\ CGA,\\ CGG,\\ AGA,\\ AGG} \\\\\n\\text{フェニルアラニン} & \\mathrm{UUU,\\ UUC} \\\\\n\\text{グリシン} & \\mathrm{GGU,\\ GGC,\\ GGA,\\ GGG} \\\\\n\\text{セリン} & \\mathrm{UCU,\\ UCC,\\ UCA,\\ UCG,\\ AGU,\\ AGC}\n\\end{array}\\]\nこの 5 つのアミノ酸に対応する mRNA の 15 塩基のうち 1 か所で 1 塩基の置換が起こったが，アミノ酸配列は変わらなかった（同義置換）．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "もとの塩基配列がわからないとき，同義置換が起こった可能性のある位置は 15 塩基のうち何か所あるか．"
+     },
+     {
+      "id": "2",
+      "tex": "もとの mRNA の配列が 5'-AUG CGA UUU GGC UCA-3' であるとわかった．15 塩基のそれぞれを他の 3 種類の塩基に置き換える 45 通りの 1 塩基置換のうち，同義置換になるものは何通りか．"
+     },
+     {
+      "id": "3",
+      "tex": "(2) の配列で，コドンの 1 番目の塩基の置換なのに同義置換になるのは，5' 末端から何番目の塩基のどの置換か．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "5 か所"
+   },
+   {
+    "id": "2",
+    "tex": "11 通り"
+   },
+   {
+    "id": "3",
+    "tex": "4 番目の塩基 C が A に置換されたとき（CGA → AGA，どちらもアルギニン）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　アミノ酸ごとに，あるコドンの 1 塩基を変えて同じアミノ酸のコドンになる位置を探す．\nメチオニン：AUG だけなので 0 か所．\\\\\nアルギニン：3 番目（CGU↔CGC など）と 1 番目（CGA↔AGA，CGG↔AGG）の 2 か所．\\\\\nフェニルアラニン：3 番目（UUU↔UUC）の 1 か所．\\\\\nグリシン：3 番目の 1 か所．\\\\\nセリン：3 番目（UCU↔UCC など）の 1 か所（UCU と AGU は 2 塩基違うので，1 番目は同義にならない）．\\\\\n合計 $0+2+1+1+1=\\boldsymbol{5}$ か所．\n\n\\textbf{(2)}　コドンごとに同義になる置換を数える．\nAUG：0．CGA：3 番目 A→U, C, G の 3 通りと 1 番目 C→A の 1 通りで 4．UUU：3 番目 U→C の 1．GGC：3 番目の 3．UCA：3 番目の 3．\n合計 $0+4+1+3+3=\\boldsymbol{11}$ 通り．\n\n\\textbf{(3)}　5' 末端から \\textbf{4 番目}（2 つ目のコドンの 1 番目）の C→A で，CGA が AGA になり，どちらもアルギニンを指定する．\n\n遺伝暗号の縮重はおもに 3 番目の塩基にあるので，同義置換の多くは 3 番目で起こる．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "遺伝暗号の縮重はおもにコドンの 3 番目にあるが，アルギニンのように 1 番目の置換でも同じアミノ酸になるものがあり，アミノ酸ごとに同義置換の起こりうる位置と数を数え上げる．"
+ },
+ "concepts": [
+  "gene-expression",
+  "protein-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "遺伝暗号",
+  "コドン",
+  "縮重",
+  "同義置換",
+  "点突然変異"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

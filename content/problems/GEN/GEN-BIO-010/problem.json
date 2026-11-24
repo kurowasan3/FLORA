@@ -1,0 +1,101 @@
+{
+ "id": "GEN-BIO-010",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-05",
+ "topic": "異なる制限酵素の突出末端どうしの連結",
+ "course": "生物",
+ "level": 3,
+ "minutes": 10,
+ "format": [
+  "choice",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "プラスミドを制限酵素 BamHI（認識配列 G↓GATCC，↓は上の鎖の切断位置）で切断し，そこに別の制限酵素で切り出した DNA 断片をつなぎたい。各制限酵素の認識配列と切断位置は次のとおりで，どれも相補鎖でも同じ位置（相補鎖を 5′ 側から読んだときの同じ位置）で切断する。\nア　BglII：A↓GATCT，イ　EcoRI：G↓AATTC，ウ　BclI：T↓GATCA，エ　HindIII：A↓AGCTT，オ　Sau3AI：↓GATC，カ　PstI：CTGCA↓G"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "BamHI で切断したプラスミドの末端と，DNA リガーゼでそのままつなぐことができる末端をつくる制限酵素を，ア〜カからすべて選べ。"
+     },
+     {
+      "id": "2",
+      "tex": "BamHI で切断した末端と BglII で切断した末端をつないだ。つなぎ目の塩基配列（6 塩基）を，BamHI 側を左にして上の鎖について書け。また，このつなぎ目は BamHI と BglII で再び切断できるか。"
+     },
+     {
+      "id": "3",
+      "tex": "BamHI で切断したプラスミドに，Sau3AI で切り出した断片をつないだ。つなぎ目は Sau3AI では必ず再び切断できるが，BamHI で再び切断できるとは限らない。その理由を説明せよ。また，断片側の塩基の並びに偏りがないとすると，1 か所のつなぎ目が BamHI で切断できる確率はいくらか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ア，ウ，オ"
+   },
+   {
+    "id": "2",
+    "tex": "GGATCT，BamHI でも BglII でも切断できない"
+   },
+   {
+    "id": "3",
+    "tex": "つなぎ目には GATC が必ず再生されるが，BamHI の認識配列 GGATCC になるには，GATC の右隣の（断片側の）塩基が C でなければならないから。確率は $\\dfrac{1}{4}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　BamHI で切ると，G↓GATCC の G と G の間（相補鎖でも同様）で切れるので，5′ 末端に \\textbf{GATC} の 4 塩基が 1 本鎖で突き出す。同じ突出（GATC）をつくる酵素の末端なら，相補的に対合して DNA リガーゼでつなげる。\nア BglII（A↓GATCT）：GATC，ウ BclI（T↓GATCA）：GATC，オ Sau3AI（↓GATC）：GATC → つなげる。\nイ EcoRI：AATT，エ HindIII：AGCT は突出の配列が異なる。カ PstI は 3′ 側に TGCA が突き出す型で，向きも配列も合わない。よって\\textbf{ア，ウ，オ}。\n\\textbf{(2)}　BamHI 側の G と BglII 側の T の間に GATC が入るので，つなぎ目は \\textbf{GGATCT}。これは BamHI の認識配列（GGATCC）とも BglII の認識配列（AGATCT）とも異なるので，\\textbf{どちらでも切断できない}。異なる酵素の末端をつなぐと，つなぎ目が元の酵素で切れなくなることがある。\n\\textbf{(3)}　Sau3AI の認識配列は GATC だけなので，つなぎ目の GATC は必ず再び認識される。一方，BamHI には「G＋GATC＋C」が必要で，左側の G はプラスミド側にあるが，右隣の塩基は断片の配列によって A・T・G・C のどれにもなりうる。C である確率は $\\boldsymbol{\\dfrac14}$。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "異なる制限酵素でも同じ配列の突出末端をつくれば互いに連結できるが，つなぎ目の配列はどちらの認識配列とも一致しないことがある。突出末端の配列と向きを切断位置から求め，連結の可否と再切断の可否を判断する。"
+ },
+ "concepts": [
+  "biotech",
+  "enzyme",
+  "dna-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "制限酵素",
+  "突出末端",
+  "付着末端",
+  "DNAリガーゼ",
+  "遺伝子組換え"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

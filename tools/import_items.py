@@ -11,6 +11,8 @@
   ・問題文の enumerate を小問に、答え "(1) … (2) …" を小問ごとの答えに分ける（入力採点はしない：自己採点）。
   ・参考元（source・src_no）はアプリに出さないので取り込まない。
   ・管理表があれば、作成日・作成方法・検証3項目（二重解答／SymPy等／人間確認）を quality と provenance に写す。
+  ・item.json が図（problem_fig・solution_fig）を指しているのに SVG が無い問題は、図なしで非公開（draft）として取り込む。
+  ・管理表だけ（item.json のフォルダ無し）のときは tools/sheet_to_items.py で item.json のフォルダを作ってから取り込む。
   ・--verify があれば検証スクリプト <ID>.py を verify/ にコピーする。
   ・SVG の id は図ごとに接頭辞を付けて、同じページに並んでも衝突しないようにする。
 """
@@ -219,7 +221,7 @@ def main(argv):
     tax = json.loads((CONTENT / 'taxonomy.json').read_text(encoding='utf-8'))
     units = {u['name']: u for u in tax['units']}
     concepts = {c['id'] for c in json.loads((CONTENT / 'concepts.json').read_text(encoding='utf-8'))['concepts']}
-    n, merged, problems = 0, [], []
+    n, merged, problems, nofig = 0, [], [], []
     for d in sorted(p for p in src.iterdir() if (p / 'item.json').exists()):
         it = json.loads((d / 'item.json').read_text(encoding='utf-8'))
         pid = it['id']
@@ -240,6 +242,12 @@ def main(argv):
         if out.exists():
             shutil.rmtree(out)
         out.mkdir(parents=True)
+        # 管理表に図のパスがあるのに SVG が無い問題は、図なしで取り込んで非公開（draft）にする（SVG を入れて取り込み直すと公開）
+        missing = [k for k in ('problem_fig', 'solution_fig') if it.get(k) and not (d / it[k]).exists()]
+        for k in missing:
+            it[k] = None
+        if missing:
+            nofig.append(pid)
         if it.get('problem_fig'):
             svg = prefix_svg_ids((d / it['problem_fig']).read_text(encoding='utf-8'), 'q')
             (out / 'q-fig.svg').write_text(svg, encoding='utf-8')
@@ -272,7 +280,7 @@ def main(argv):
             'concepts': cs, 'laws': [], 'misconceptions': [],
             'tags': [t.strip() for t in re.split(r'[,，、]', it.get('tags') or '') if t.strip()],
             'provenance': {'created': created, 'method': str(row.get('作成方法') or 'AI生成') + '（問題管理表から取り込み）'},
-            'quality': {'status': 'published',
+            'quality': {'status': 'draft' if missing else 'published',
                         'checks': {'schema': True, 'units': False, 'figures': False,
                                    'biology': bool(it.get('verified')) or done('検証:SymPy等'), 'human': done('検証:人間確認')},
                         'verified': all(done(k) for k in ('検証:二重解答', '検証:SymPy等', '検証:人間確認'))},
@@ -286,6 +294,8 @@ def main(argv):
         problems.append(pid)
         n += 1
     print(f'{n}問を取り込みました')
+    if nofig:
+        print(f'図の SVG が無いので非公開（draft）にした問題 {len(nofig)}問：' + ' '.join(nofig))
     if merged:
         print(f'答えを小問に分けられず、1つにまとめた問題 {len(merged)}問：' + ' '.join(merged))
     return 0

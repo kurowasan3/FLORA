@@ -1,0 +1,107 @@
+{
+ "id": "CEL-CST-033",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-01",
+ "topic": "血球計算盤による生細胞数と生存率の測定",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "培養細胞の懸濁液に含まれる生きた細胞の数を，血球計算盤で調べた．血球計算盤の計算室は深さ $0.1\\,\\mathrm{mm}$ で，$1\\,\\mathrm{mm}\\times1\\,\\mathrm{mm}$ の大区画が刻まれている．\n懸濁液を培養液で 5 倍に薄め，それをトリパンブルー溶液と等量ずつ混ぜてから計算室に入れ，4 つの大区画の細胞を数えた．トリパンブルーで青く染まった細胞と，染まらなかった細胞の数は次のとおりである．\n\\[\\begin{array}{l|cccc|c} \\text{大区画} & 1 & 2 & 3 & 4 & \\text{合計} \\\\ \\hline \\text{染まらなかった細胞} & 52 & 47 & 55 & 46 & 200 \\\\ \\text{青く染まった細胞} & 9 & 12 & 10 & 9 & 40 \\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "大区画 1 つの体積は何 mL か．"
+     },
+     {
+      "id": "2",
+      "tex": "トリパンブルーは，細胞膜がこわれた死細胞の中には入るが，生細胞の中には入らない．元の懸濁液 1 mL あたりの生細胞の数を有効数字 2 桁で求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "生細胞の割合（生存率）は何 ％か．整数で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "生細胞を $1.0\\times10^{5}$ 個だけ新しい培養皿にまきたい．元の懸濁液を何 $\\mu\\mathrm{L}$ とればよいか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$1.0\\times10^{-4}\\,\\mathrm{mL}$"
+   },
+   {
+    "id": "2",
+    "tex": "$5.0\\times10^{6}$ 個/mL"
+   },
+   {
+    "id": "3",
+    "tex": "$83\\,\\%$"
+   },
+   {
+    "id": "4",
+    "tex": "$20\\,\\mu\\mathrm{L}$"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} $1\\,\\mathrm{mm}\\times1\\,\\mathrm{mm}\\times0.1\\,\\mathrm{mm}=0.1\\,\\mathrm{mm^3}$．$1\\,\\mathrm{mL}=1\\,\\mathrm{cm^3}=1000\\,\\mathrm{mm^3}$ なので $\\boldsymbol{1.0\\times10^{-4}\\,\\mathrm{mL}}$．\n\\textbf{(2)} 生細胞は染まらなかった細胞で，1 区画あたり $200\\div4=50$ 個．計算室の液 1 mL あたり $50\\div(1.0\\times10^{-4})=5.0\\times10^{5}$ 個．元の懸濁液は，5 倍に薄めたうえトリパンブルーと等量混ぜて 2 倍に薄めたので，合わせて 10 倍に薄まっている．\n\\[ 5.0\\times10^{5}\\times10=\\boldsymbol{5.0\\times10^{6}}\\ \\text{個/mL} \\]\n\\textbf{(3)} $\\dfrac{200}{200+40}\\times100=83.3\\cdots\\approx\\boldsymbol{83}\\,\\%$（生存率は希釈倍率によらない）．\n\\textbf{(4)} $\\dfrac{1.0\\times10^{5}}{5.0\\times10^{6}\\ \\text{個/mL}}=0.020\\,\\mathrm{mL}=\\boldsymbol{20\\,\\mu\\mathrm{L}}$．\n\\textbf{注意} 色素との混合による 2 倍の希釈を忘れやすい．また，区画の境界線上の細胞は 2 辺（例：上と左）の線上のものだけを数え，同じ細胞を 2 度数えないようにする．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "血球計算盤の区画の体積（面積×深さ）と，培養液での希釈・色素との等量混合を合わせた希釈倍率から，元の懸濁液 1 mL あたりの生細胞数を求める．死細胞だけを染める色素を使うと生存率も求められる．"
+ },
+ "concepts": [
+  "cell-structure"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "血球計算盤",
+  "細胞数",
+  "希釈",
+  "トリパンブルー",
+  "生存率"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

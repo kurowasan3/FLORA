@@ -1,0 +1,99 @@
+{
+ "id": "GEN-EXP-038",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "1 本の RNA 内での相補的な塩基対（逆平行）",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "choice",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "次の 1 本鎖 RNA には，6 塩基ずつの区間 P・Q・R・S がある（それぞれの区間の配列を 5′→3′ の向きで示す）．区間の並び順は 5′ 側から P，Q，R，S である．\n\\[\n\\begin{array}{c|c}\n\\text{区間} & \\text{配列（5′→3′）} \\\\ \\hline\n\\text{P} & \\text{GCAUCC} \\\\\n\\text{Q} & \\text{CGUAGG} \\\\\n\\text{R} & \\text{GGAUGC} \\\\\n\\text{S} & \\text{GCAUCC}\n\\end{array}\n\\]\nRNA は折れ曲がって，同じ分子の中で相補的な塩基どうしが対をつくることがある．ただし，対をつくる 2 つの区間は，DNA の 2 本鎖と同じく互いに逆向き（逆平行）でなければならない．G と U の対は考えない．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "区間 P と 6 塩基すべてで逆平行に対をつくる配列を，5′→3′ の向きで書け．"
+     },
+     {
+      "id": "2",
+      "tex": "Q・R・S のうち，P と 6 塩基すべてで対をつくることができる区間を選べ．"
+     },
+     {
+      "id": "3",
+      "tex": "選ばなかった区間のうち，P の塩基と 1 塩基ずつ相補的に向かい合う並びをもつものがある．それが P と対をつくれない理由を説明せよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "5′-GGAUGC-3′"
+   },
+   {
+    "id": "2",
+    "tex": "R"
+   },
+   {
+    "id": "3",
+    "tex": "Q は P の各塩基と相補的な塩基を同じ向き（5′→3′ どうし）に並べた配列なので，対をつくるには 2 つの区間が平行に並ぶ必要があるが，1 本の RNA が折れ曲がってできる対は必ず逆平行になるから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 対をつくる相手は，P（5′-GCAUCC-3′）を逆向きに読んだ 3′-GCAUCC-5′ の各塩基に相補的な塩基を並べたものである．P を右から読むと C,C,U,A,C,G で，それぞれの相補塩基は G,G,A,U,G,C．よって \\textbf{5′-GGAUGC-3′}．\n\\textbf{(2)} R（5′-GGAUGC-3′）は (1) と一致するので，RNA が P と R の間で折れ曲がると，P の 5′ 端の G と R の 3′ 端の C が対をつくり，6 塩基すべてで対ができる．よって \\textbf{R}．S は P と同じ配列なので相補的でない．\n\\textbf{(3)} Q（5′-CGUAGG-3′）は P の塩基（G,C,A,U,C,C）にそれぞれ相補的な塩基（C,G,U,A,G,G）を同じ向きに並べた配列である．これと対をつくるには P の 5′ 端と Q の 5′ 端が向かい合う\\textbf{平行}の並びが必要だが，1 本の鎖が折り返すと，2 つの区間は必ず\\textbf{逆平行}になる．よって対はつくれない．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "RNA の分子内の塩基対は鎖が折り返してできるので必ず逆平行になる．ある区間と対をつくる配列は，その区間を 3′ 側から読んだ相補配列（逆相補配列）であり，同じ向きに相補塩基を並べただけの配列とは対をつくれない．"
+ },
+ "concepts": [
+  "gene-expression"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "RNA",
+  "相補性",
+  "逆平行",
+  "ヘアピン構造",
+  "塩基対"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

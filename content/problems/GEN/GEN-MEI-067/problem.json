@@ -1,0 +1,107 @@
+{
+ "id": "GEN-MEI-067",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "三毛ネコの毛色（伴性遺伝と常染色体の遺伝子の組合せ）",
+ "course": "生物",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "written"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "イエネコの毛色について，次の 2 つの遺伝子を考える．X 染色体上の 1 つの遺伝子座には，茶色の毛をつくる対立遺伝子 $O$ と黒色の毛をつくる対立遺伝子 $B$ がある．$O$ と $B$ を 1 つずつもつ雌は，茶と黒の毛がまだらに混じる（茶黒）．常染色体上の遺伝子座には，白斑をつくる顕性の対立遺伝子 $S$ と，白斑をつくらない $s$ がある．$S$ をもつ個体は体の一部が白くなり，ほかの部分の色は X 染色体上の遺伝子で決まる．ネコの性決定はヒトと同じ XY 型である．\n\n三毛（茶黒白）の雌（遺伝子型 $X^OX^B\\ Ss$）と，白斑のない黒の雄（$X^BY\\ ss$）を交配した．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "子ネコ全体のうち三毛（茶黒白）の割合を分数で答えよ．"
+     },
+     {
+      "id": "2",
+      "tex": "雄の子ネコのうち，茶白の割合を分数で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "子ネコ全体のうち，白斑のない黒の割合を分数で答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "この交配で，三毛の雄が生まれることはふつうはない．その理由を答えよ．また，まれに生まれる三毛の雄は，性染色体の構成がどうなっていると考えられるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\dfrac{1}{8}$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\dfrac{1}{4}$"
+   },
+   {
+    "id": "3",
+    "tex": "$\\dfrac{1}{4}$"
+   },
+   {
+    "id": "4",
+    "tex": "茶と黒の両方をもつには X 染色体が 2 本必要だが，雄は X 染色体を 1 本しかもたないから．まれな三毛の雄は $X^OX^BY$（XXY）の構成をもつ．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{考え方}　X 染色体上の遺伝子と常染色体上の遺伝子は独立に伝わるので，それぞれの確率をかける．\n\n\\textbf{X 染色体}　母 $X^OX^B$ × 父 $X^BY$ の子は\n\\[X^OX^B,\\ X^BX^B,\\ X^OY,\\ X^BY \\quad\\text{（各 }\\tfrac14\\text{）}\\]\n雌は茶黒か黒，雄は茶か黒になる．\\textbf{常染色体}　$Ss\\times ss$ の子は $Ss : ss = 1 : 1$（白斑あり：なし）．\n\n\\textbf{(1)}　三毛 ＝ $X^OX^B$ かつ $Ss$：$\\dfrac14\\times\\dfrac12=\\boldsymbol{\\dfrac18}$．\n\n\\textbf{(2)}　雄の子は $X^OY$ と $X^BY$ が半々．茶白 ＝ $X^OY$ かつ $Ss$：$\\dfrac12\\times\\dfrac12=\\boldsymbol{\\dfrac14}$．\n\n\\textbf{(3)}　黒（白斑なし）＝（$X^BX^B$ または $X^BY$）かつ $ss$：$\\left(\\dfrac14+\\dfrac14\\right)\\times\\dfrac12=\\boldsymbol{\\dfrac14}$．\n\n\\textbf{(4)}　茶と黒が混じるには $O$ と $B$ の両方が必要で，それには X 染色体が 2 本いる．ふつうの雄（XY）は X を 1 本しかもたないので，茶か黒の一方になる．まれな三毛の雄は，減数分裂で性染色体が分離しなかったことなどによって $\\boldsymbol{X^OX^BY}$ の構成をもつ（Y があるので雄になる）．このような雄は多くの場合，生殖能力をもたない．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "X 染色体上の 2 つの対立遺伝子（茶・黒）を両方もつのは X を 2 本もつ個体だけなので三毛はふつう雌に限られ，常染色体上の白斑の遺伝子とは独立に伝わる．交配の子の毛色の確率を伴性と常染色体の確率の積で求め，三毛の雄の染色体構成（XXY）を推定する．"
+ },
+ "concepts": [
+  "mendel"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "伴性遺伝",
+  "三毛ネコ",
+  "独立の法則",
+  "性染色体",
+  "XXY"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

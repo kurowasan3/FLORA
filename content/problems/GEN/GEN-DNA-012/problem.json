@@ -1,0 +1,108 @@
+{
+ "id": "GEN-DNA-012",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-01",
+ "topic": "1本鎖の塩基組成と2本鎖・mRNA",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc",
+  "experiment"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある 2 本鎖 DNA の一方の鎖（鎖 I）の塩基組成を調べると，A 34％，T 20％，G 28％，C 18％ であった．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "もう一方の鎖（鎖 II）の A・T・G・C の割合をそれぞれ求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "この 2 本鎖 DNA 全体の A・T・G・C の割合をそれぞれ求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "鎖 I を鋳型として転写された mRNA の A・U・G・C の割合をそれぞれ求めよ（転写はこの DNA の全長にわたって起こるものとする）．"
+     },
+     {
+      "id": "4",
+      "tex": "次の表は 3 種類の材料から得た DNA の塩基組成（％）である．このうち，1 本鎖の DNA をもつと考えられるものを選び，そう判断した理由を答えよ．\n\\begin{tabular}{c|c|c|c|c}\n材料 & A & T & G & C \\\\ \\hline\nウシの胸腺 & 28.2 & 27.8 & 21.5 & 22.5 \\\\\nある細菌 & 17.5 & 17.6 & 32.4 & 32.5 \\\\\nファージ X & 24.7 & 32.7 & 24.1 & 18.5\n\\end{tabular}"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A 20％，T 34％，G 18％，C 28％"
+   },
+   {
+    "id": "2",
+    "tex": "A 27％，T 27％，G 23％，C 23％"
+   },
+   {
+    "id": "3",
+    "tex": "A 20％，U 34％，G 18％，C 28％"
+   },
+   {
+    "id": "4",
+    "tex": "ファージ X．A と T，G と C の割合が等しくなっておらず，相補的な塩基対をつくる相手の鎖がないと考えられるから．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 鎖 II の塩基は鎖 I の塩基と相補的（A–T，G–C）に対応する．\n鎖 II の A ＝ 鎖 I の T ＝ \\textbf{20％}，T ＝ 鎖 I の A ＝ \\textbf{34％}，G ＝ 鎖 I の C ＝ \\textbf{18％}，C ＝ 鎖 I の G ＝ \\textbf{28％}．\n\n\\textbf{(2)} 2 本の鎖は同じ長さなので，2 本鎖全体の割合は 2 本の鎖の平均．\n\\[ A=\\frac{34+20}{2}=27,\\quad T=\\frac{20+34}{2}=27,\\quad G=\\frac{28+18}{2}=23,\\quad C=\\frac{18+28}{2}=23 \\]\n\\textbf{A 27％，T 27％，G 23％，C 23％}．2 本鎖では必ず $A=T$，$G=C$ になるが，1 本の鎖の中ではそうならない．\n\n\\textbf{(3)} mRNA は鎖 I に相補的で，T のかわりに U をもつ．鎖 I の A に対して U，T に対して A，G に対して C，C に対して G が入るので，\n\\textbf{A 20％，U 34％，G 18％，C 28％}（鎖 II の T を U にかえたものと同じ）．\n\n\\textbf{(4)} 2 本鎖 DNA ならシャルガフの規則（$A=T$，$G=C$）が成り立つ．ウシの胸腺と細菌はほぼ成り立つが，\\textbf{ファージ X} は A 24.7 と T 32.7，G 24.1 と C 18.5 が大きく異なる．相補的な鎖がない 1 本鎖 DNA と考えられる（実際に，1 本鎖 DNA をもつファージが知られている）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "シャルガフの規則（A=T, G=C）は2本鎖全体で成り立ち、1本の鎖の中では成り立たない。相補性から相手の鎖・2本鎖全体・転写された mRNA の組成を求め、規則が成り立たない DNA は1本鎖と推定する。"
+ },
+ "concepts": [
+  "dna-structure",
+  "gene-expression"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "シャルガフの規則",
+  "相補性",
+  "塩基組成",
+  "1本鎖DNA",
+  "転写"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

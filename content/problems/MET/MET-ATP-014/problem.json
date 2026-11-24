@@ -1,0 +1,107 @@
+{
+ "id": "MET-ATP-014",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-01",
+ "topic": "ホスファゲンの反応の自由エネルギー変化と ATP/ADP 比",
+ "course": "生物基礎",
+ "level": 4,
+ "minutes": 25,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "筋細胞では，クレアチンキナーゼが次の反応を触媒する．\n\\[\\mathrm{CrP}+\\mathrm{ADP}\\rightleftarrows\\mathrm{Cr}+\\mathrm{ATP}\\quad\\cdots(\\ast)\\]\n（CrP：クレアチンリン酸，Cr：クレアチン）．ATP と CrP のリン酸基の加水分解の標準自由エネルギー変化はそれぞれ $-30.5\\,\\mathrm{kJ/mol}$，$-43.1\\,\\mathrm{kJ/mol}$ である．反応 $\\mathrm{A+B\\rightleftarrows C+D}$ の自由エネルギー変化は\n\\[\\Delta G=\\Delta G^{\\circ\\prime}+RT\\ln\\frac{[\\mathrm{C}][\\mathrm{D}]}{[\\mathrm{A}][\\mathrm{B}]}\\]\nで表され，$\\Delta G<0$ の向きに反応が自発的に進み，$\\Delta G=0$ で平衡になる．37℃ で $RT=2.58\\,\\mathrm{kJ/mol}$ とし，必要なら $e^{4.88}=132$，$e^{1.16}=3.2$ を用いよ．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "反応 $(\\ast)$ の $\\Delta G^{\\circ\\prime}$ と，平衡定数 $K=\\dfrac{[\\mathrm{Cr}][\\mathrm{ATP}]}{[\\mathrm{CrP}][\\mathrm{ADP}]}$ を求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "反応 $(\\ast)$ はいつも平衡に近い状態にあるとする．安静時の筋で $[\\mathrm{CrP}]/[\\mathrm{Cr}]=2$ のとき，$[\\mathrm{ATP}]/[\\mathrm{ADP}]$ はいくらか．また，激しい運動で $[\\mathrm{CrP}]/[\\mathrm{Cr}]$ が 0.5 まで下がったときはいくらか．$[\\mathrm{ATP}]+[\\mathrm{ADP}]=5.0\\,\\mathrm{mmol/L}$ として，それぞれの ATP 濃度を有効数字 3 けたで求め，CrP の役割を説明せよ．"
+     },
+     {
+      "id": "3",
+      "tex": "ミトコンドリアの近くでは，反応 $(\\ast)$ を逆向きに進めて ATP から CrP をつくる．$[\\mathrm{CrP}]/[\\mathrm{Cr}]=1$ のとき，この逆向きの反応が自発的に進むための $[\\mathrm{ATP}]/[\\mathrm{ADP}]$ の条件を求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "多くの無脊椎動物の筋では，CrP の代わりにアルギニンリン酸（ArgP）が使われる．ここでは ArgP の加水分解の $\\Delta G^{\\circ\\prime}$ を $-33.5\\,\\mathrm{kJ/mol}$ とする．$[\\mathrm{ArgP}]/[\\mathrm{Arg}]=2$ で平衡にあるときの $[\\mathrm{ATP}]/[\\mathrm{ADP}]$ を求め，CrP の場合と比べて，ATP 濃度を保つはたらきの違いを述べよ．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$\\Delta G^{\\circ\\prime}=-12.6\\,\\mathrm{kJ/mol}$，$K=132$"
+   },
+   {
+    "id": "2",
+    "tex": "安静時 264（ATP 4.98 mmol/L），運動時 66（ATP 4.93 mmol/L）．CrP が大きく減っても ATP はほとんど減らず，CrP は ADP を ATP にもどして ATP 濃度を一定に保つ緩衝の役割をもつ"
+   },
+   {
+    "id": "3",
+    "tex": "$[\\mathrm{ATP}]/[\\mathrm{ADP}]>132$"
+   },
+   {
+    "id": "4",
+    "tex": "6.4．平衡定数が小さいので，ArgP が十分にあっても ATP/ADP 比は低くしか保てず，ATP 濃度を高く保つはたらきは CrP より弱い（その代わり，ATP から ArgP をつくる逆反応は低い ATP/ADP 比でも進む）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　反応 $(\\ast)$ は「CrP の加水分解」と「ATP の合成（ATP の加水分解の逆）」の和なので\n\\[\\Delta G^{\\circ\\prime}=-43.1-(-30.5)=\\boldsymbol{-12.6\\,\\mathrm{kJ/mol}}\\]\n平衡では $\\Delta G=0$ より $\\ln K=-\\dfrac{\\Delta G^{\\circ\\prime}}{RT}=\\dfrac{12.6}{2.58}=4.88$，$K=e^{4.88}=\\boldsymbol{132}$．\n\n\\textbf{(2)}　$\\dfrac{[\\mathrm{ATP}]}{[\\mathrm{ADP}]}=K\\times\\dfrac{[\\mathrm{CrP}]}{[\\mathrm{Cr}]}$．\n安静時：$132\\times2=\\boldsymbol{264}$，ATP $=5.0\\times\\dfrac{264}{265}=\\boldsymbol{4.98\\,\\mathrm{mmol/L}}$．\n運動時：$132\\times0.5=\\boldsymbol{66}$，ATP $=5.0\\times\\dfrac{66}{67}=\\boldsymbol{4.93\\,\\mathrm{mmol/L}}$．\nクレアチン全体のうち CrP の割合は $\\dfrac{2}{3}$ から $\\dfrac{1}{3}$ へ半減したのに，ATP は約 1％ しか減っていない．ATP が使われて ADP が増えると，すぐに反応 $(\\ast)$ が右に進んで ATP にもどるので，\\textbf{CrP は ATP 濃度を一定に保つ緩衝（貯蔵）}としてはたらく．\n\n\\textbf{(3)}　逆向きの反応 $\\mathrm{ATP+Cr\\rightarrow CrP+ADP}$ の $\\Delta G^{\\circ\\prime}=+12.6$ なので\n\\[\\Delta G=12.6+RT\\ln\\frac{[\\mathrm{CrP}][\\mathrm{ADP}]}{[\\mathrm{Cr}][\\mathrm{ATP}]}<0\\]\n$[\\mathrm{CrP}]/[\\mathrm{Cr}]=1$ では $\\ln\\dfrac{[\\mathrm{ATP}]}{[\\mathrm{ADP}]}>\\dfrac{12.6}{2.58}=4.88$，すなわち $\\boldsymbol{[\\mathrm{ATP}]/[\\mathrm{ADP}]>132}$．標準状態では進まない向きの反応も，ATP 合成の場の近くで ATP が ADP よりはるかに多ければ進む．\n\n\\textbf{(4)}　ArgP の反応の $\\Delta G^{\\circ\\prime}=-33.5-(-30.5)=-3.0\\,\\mathrm{kJ/mol}$，$K=e^{3.0/2.58}=e^{1.16}=3.2$．$[\\mathrm{ATP}]/[\\mathrm{ADP}]=3.2\\times2=\\boldsymbol{6.4}$．CrP の場合（264）よりずっと低い．ArgP は ADP を ATP にもどす力（平衡を ATP 側に寄せる力）が弱いので，\\textbf{ATP/ADP 比を高く保つはたらきは CrP より弱い}．一方で，ATP から ArgP をつくる向きの反応は低い ATP/ADP 比でも進むので，蓄えをつくりやすい．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "共役した反応の標準自由エネルギー変化は各反応の値の差で求まり，平衡定数 K=exp(−ΔG°′/RT) により，平衡近くにあるホスファゲンの反応は ATP/ADP 比を [ホスファゲン]/[塩基] に比例して保つ．ΔG°′ が正の向きの反応も濃度比が十分に大きければ進み，ΔG°′ の大きさがホスファゲンの緩衝能力の違いを決める．"
+ },
+ "concepts": [
+  "atp"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "自由エネルギー変化",
+  "クレアチンリン酸",
+  "ATP",
+  "平衡定数",
+  "化学平衡"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

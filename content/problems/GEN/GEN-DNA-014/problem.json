@@ -1,0 +1,108 @@
+{
+ "id": "GEN-DNA-014",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-01",
+ "topic": "組織の細胞の大きさと DNA の取れる量",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 10,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "同じ動物から2種類の組織 A・B をとり，含まれる DNA の量を比べた．この動物の体細胞の核1個あたりの DNA 量は $6.0\\,\\mathrm{pg}$（$1\\,\\mathrm{pg}=10^{-12}\\,\\mathrm{g}$）で，どの細胞も核を1個もつものとする．組織の密度は $1.0\\,\\mathrm{g/cm^3}$ で，組織はすべて細胞でできている（細胞の間の物質は無視できる）とし，細胞1個の平均の体積は，組織 A では $250\\,\\mu\\mathrm{m}^3$，組織 B では $3000\\,\\mu\\mathrm{m}^3$ とする（$1\\,\\mathrm{cm}^3=10^{12}\\,\\mu\\mathrm{m}^3$）．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "組織 A $1.0\\,\\mathrm{g}$ に含まれる細胞の数を有効数字2桁で求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "組織 A，B それぞれ $1.0\\,\\mathrm{g}$ に含まれる DNA の質量は何 mg か．有効数字2桁で答えよ．"
+     },
+     {
+      "id": "3",
+      "tex": "ヒトの血液とニワトリの血液を同じ体積ずつ用いて DNA の抽出を行った．多くの DNA が得られるのはどちらか．理由とともに答えよ．"
+     },
+     {
+      "id": "4",
+      "tex": "同じ質量の材料から最も多くの DNA が得られると考えられるものを，次のア〜エから1つ選べ．\\\\\nア　ニワトリの卵の卵黄　イ　ニシンの精巣（しらこ）　ウ　ウシの骨格筋　エ　ブタの脂肪組織"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$4.0\\times10^{9}$ 個"
+   },
+   {
+    "id": "2",
+    "tex": "A：$24\\,\\mathrm{mg}$，B：$2.0\\,\\mathrm{mg}$"
+   },
+   {
+    "id": "3",
+    "tex": "ニワトリの血液．血液中の細胞の大部分は赤血球で，鳥類の赤血球は核をもつが，ヒト（哺乳類）の赤血球は核をもたないから．"
+   },
+   {
+    "id": "4",
+    "tex": "イ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)}　$1.0\\,\\mathrm{g}$ の組織の体積は $1.0\\,\\mathrm{cm^3}=1.0\\times10^{12}\\,\\mu\\mathrm{m}^3$．\n\\[ \\frac{1.0\\times10^{12}}{250}=\\textbf{4.0}\\boldsymbol{\\times10^{9}}\\ \\textbf{個} \\]\n\n\\textbf{(2)}　A：$4.0\\times10^{9}\\times6.0\\times10^{-12}\\,\\mathrm{g}=2.4\\times10^{-2}\\,\\mathrm{g}=\\textbf{24 mg}$．\\\\\nB：細胞数は $1.0\\times10^{12}\\div3000\\fallingdotseq3.3\\times10^{8}$ 個なので，$3.33\\times10^{8}\\times6.0\\times10^{-12}\\,\\mathrm{g}=2.0\\times10^{-3}\\,\\mathrm{g}=\\textbf{2.0 mg}$．\\\\\n核1個あたりの DNA 量は同じなので，細胞が小さい（同じ質量に核が多い）組織ほど多くの DNA が取れる．A と B では細胞の体積の比 12 倍がそのまま DNA 量の比になる．\n\n\\textbf{(3)}　DNA は核にある．血液中の細胞の大部分を占める赤血球は，哺乳類では核をもたないが，鳥類では核をもつ．よって\\textbf{ニワトリの血液}のほうが多い（ヒトの血液では，数の少ない白血球の核からしか DNA が取れない）．\n\n\\textbf{(4)}　精子は細胞質が少なく，細胞のほとんどが核でできた非常に小さな細胞である．核相は $n$ でも，同じ質量に含まれる核の数が圧倒的に多いので，\\textbf{イ}が最も多い．卵黄（ア）は1個の巨大な細胞の大部分が栄養分，脂肪組織（エ）は細胞の大部分が脂肪，骨格筋（ウ）は大きな筋繊維でできている．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "核1個あたりの DNA 量が一定なら，同じ質量から取れる DNA の量は質量あたりの核の数（細胞の大きさ・核の有無）で決まる．"
+ },
+ "concepts": [
+  "dna-structure",
+  "fertilization"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "DNA抽出",
+  "細胞の大きさ",
+  "核",
+  "赤血球",
+  "精子"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

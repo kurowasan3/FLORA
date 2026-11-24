@@ -1,0 +1,108 @@
+{
+ "id": "GEN-MEI-015",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "性染色体の観察からの性の推定（XY型と ZW型）",
+ "course": "生物",
+ "level": 1,
+ "minutes": 7,
+ "format": [
+  "experiment",
+  "qa"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある動物の生殖腺から細胞を取り出し，減数分裂第一分裂中期の細胞を観察した。この動物の体細胞の染色体数は $2n=16$ である。どの細胞でも，赤道面に並んだ二価染色体のうち 1 個だけが，大きさの異なる 2 本の染色体が対合したもの（性染色体）であった。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この細胞では，二価染色体はいくつ見られるか。"
+     },
+     {
+      "id": "2",
+      "tex": "この動物の性決定様式が XY 型であるとき，観察した個体は雄・雌のどちらか。また，ZW 型であるときはどちらか。"
+     },
+     {
+      "id": "3",
+      "tex": "この動物が ZW 型であるとする。観察した個体がつくる配偶子の性染色体の種類とその比を答えよ。"
+     },
+     {
+      "id": "4",
+      "tex": "同じ種（ZW 型）の別の個体の生殖腺を観察すると，すべての細胞で性染色体の二価染色体は同じ大きさの 2 本からなっていた。この個体の性と性染色体の構成を答えよ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "8 個"
+   },
+   {
+    "id": "2",
+    "tex": "XY 型：雄，ZW 型：雌"
+   },
+   {
+    "id": "3",
+    "tex": "Z をもつ卵：W をもつ卵 ＝ 1:1"
+   },
+   {
+    "id": "4",
+    "tex": "雄，ZZ"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 二価染色体は相同染色体 1 組からなるので，$2n=16$ では $n=$\\textbf{8 個}。\n\n\\textbf{(2)} 大きさの異なる性染色体の組をもつのは，性染色体がヘテロの性である。XY 型では XY の\\textbf{雄}，ZW 型では ZW の\\textbf{雌}がヘテロになる。\n\n\\textbf{(3)} ZW の雌の減数分裂では Z と W が別々の細胞に分かれるので，Z をもつ卵と W をもつ卵が \\textbf{1:1} でできる（子の性は卵で決まる）。\n\n\\textbf{(4)} ZW 型で性染色体が同形（ホモ）なのは \\textbf{ZZ の雄}である。\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "同じ観察結果（大きさの異なる性染色体の対合）でも，XY 型なら雄，ZW 型なら雌と判断が逆になる。性染色体がヘテロの個体だけが2種類の配偶子をつくる。"
+ },
+ "concepts": [
+  "mendel",
+  "fertilization"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "性染色体",
+  "ZW型",
+  "XY型",
+  "二価染色体",
+  "性決定"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

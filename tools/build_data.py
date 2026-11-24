@@ -64,7 +64,8 @@ def blocks_html(blocks, ctx):
 def answer_html(parts, ctx):
     if len(parts) == 1 and parts[0]['id'] == 'main':
         return render(parts[0]['tex'], ctx)
-    return '　'.join(f'({p["id"]}) {render(p["tex"], ctx)}' for p in parts)
+    sep = '　' if all(len(plain(p['tex'])) <= 24 for p in parts) else '<br class="p">'   # 長い答え（論述）は小問ごとに改行
+    return sep.join(f'({p["id"]}) {render(p["tex"], ctx)}' for p in parts)
 
 
 def grading_spec(parts):

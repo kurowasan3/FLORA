@@ -1,0 +1,107 @@
+{
+ "id": "CEL-CST-014",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-01",
+ "topic": "ミクロメーターと倍率の変更",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 8,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "接眼レンズ 10 倍・対物レンズ 10 倍で，接眼ミクロメーターと対物ミクロメーター（$1\\,\\mathrm{mm}$ を 100 等分した目盛り）を重ねて見ると，接眼ミクロメーターの 25 目盛りと対物ミクロメーターの 10 目盛りがちょうど重なっていた．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "このとき，接眼ミクロメーター 1 目盛りは何 $\\mu\\mathrm{m}$ にあたるか．"
+     },
+     {
+      "id": "2",
+      "tex": "接眼レンズはそのままで，対物レンズを 40 倍にかえた．接眼ミクロメーター 1 目盛りは何 $\\mu\\mathrm{m}$ にあたるか．"
+     },
+     {
+      "id": "3",
+      "tex": "(2) の倍率で，ある細胞の長径が接眼ミクロメーター 30 目盛りであった．この細胞の長径は何 $\\mu\\mathrm{m}$ か．また，対物レンズを 10 倍に戻すと，この細胞の長径は接眼ミクロメーター何目盛りになるか．"
+     },
+     {
+      "id": "4",
+      "tex": "対物レンズを 10 倍から 40 倍にかえたとき，視野の中で見える次のア〜ウはそれぞれどうなるか．「大きくなる」「小さくなる」「変わらない」で答えよ．\nア　接眼ミクロメーターの目盛りの間隔　イ　対物ミクロメーターの目盛りの間隔　ウ　視野の明るさ"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$4\\,\\mu\\mathrm{m}$"
+   },
+   {
+    "id": "2",
+    "tex": "$1\\,\\mu\\mathrm{m}$"
+   },
+   {
+    "id": "3",
+    "tex": "$30\\,\\mu\\mathrm{m}$，7.5 目盛り"
+   },
+   {
+    "id": "4",
+    "tex": "ア 変わらない　イ 大きくなる　ウ 小さくなる（暗くなる）"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 対物ミクロメーター 1 目盛りは $1\\,\\mathrm{mm}\\div100=10\\,\\mu\\mathrm{m}$．\n\\[ \\text{接眼 1 目盛り}=\\frac{10\\,\\mu\\mathrm{m}\\times10}{25}=\\boldsymbol{4\\,\\mu\\mathrm{m}} \\]\n\n\\textbf{(2)} 接眼ミクロメーターは接眼レンズの中にあり，対物レンズをかえても見かけの間隔は変わらない．一方，標本の像は 4 倍に拡大されるので，接眼 1 目盛りにあたる実際の長さは $\\dfrac{1}{4}$ になる．\n\\[ 4\\,\\mu\\mathrm{m}\\times\\frac{10}{40}=\\boldsymbol{1\\,\\mu\\mathrm{m}} \\]\n\n\\textbf{(3)} $1\\,\\mu\\mathrm{m}\\times30=\\boldsymbol{30\\,\\mu\\mathrm{m}}$．対物 10 倍では 1 目盛り $4\\,\\mu\\mathrm{m}$ なので $30\\div4=\\boldsymbol{7.5}$ \\textbf{目盛り}．細胞の実際の長さは変わらず，目盛り数のほうが倍率に応じて変わる．\n\n\\textbf{(4)} ア：接眼ミクロメーターは対物レンズを通らないので\\textbf{変わらない}．\nイ：対物ミクロメーターは標本と同じく拡大されるので\\textbf{大きくなる}（4 倍）．\nウ：高倍率では狭い範囲の光を広げて見るので，視野は\\textbf{暗くなる}（視野も狭くなる）．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "対物レンズの倍率を変えると、接眼ミクロメーター1目盛りが表す長さは倍率に反比例して変わるが、標本の実際の長さは変わらない（目盛り数が変わる）。"
+ },
+ "concepts": [
+  "cell-structure",
+  "receptor"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "ミクロメーター",
+  "顕微鏡",
+  "倍率",
+  "計算"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}

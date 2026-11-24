@@ -1,0 +1,110 @@
+{
+ "id": "MET-RSP-032",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-02",
+ "topic": "アミノ酸の呼吸商は窒素をどの形で排出するかで変わる",
+ "course": "生物",
+ "level": 3,
+ "minutes": 12,
+ "format": [
+  "calc",
+  "causal"
+ ],
+ "examStyle": "national-2nd",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "アミノ酸が呼吸基質になるとき，アミノ基は脱アミノ反応でアンモニアとして外され，炭素骨格は $\\mathrm{CO_2}$ と $\\mathrm{H_2O}$ にまで分解される．アンモニアは，動物によってそのまま，あるいは尿素や尿酸に変えて排出される．アラニン（$\\mathrm{C_3H_7NO_2}$）を呼吸基質として，窒素の排出のしかたと呼吸商（$\\mathrm{RQ}=$ 放出した $\\mathrm{CO_2}$ の体積 / 吸収した $\\mathrm{O_2}$ の体積）の関係を考える．"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "哺乳類のように窒素を尿素 $\\mathrm{CO(NH_2)_2}$ として排出する場合の，アラニンの分解の反応式を，係数が最小の整数になるように書け（生成物は $\\mathrm{CO_2}$，$\\mathrm{H_2O}$，尿素）．また，このときの RQ を小数第 2 位まで求めよ．"
+     },
+     {
+      "id": "2",
+      "tex": "多くの硬骨魚類のように窒素をアンモニア $\\mathrm{NH_3}$ のまま排出する場合の反応式と RQ を求めよ．"
+     },
+     {
+      "id": "3",
+      "tex": "鳥類のように窒素を尿酸 $\\mathrm{C_5H_4N_4O_3}$ として排出する場合，反応式は $8\\,\\mathrm{C_3H_7NO_2} + 21\\,\\mathrm{O_2} \\longrightarrow 2\\,\\mathrm{C_5H_4N_4O_3} + 14\\,\\mathrm{CO_2} + 24\\,\\mathrm{H_2O}$ となる．このときの RQ を小数第 2 位まで求めよ．"
+     },
+     {
+      "id": "4",
+      "tex": "(1)〜(3) で，同じアラニンなのに RQ が異なる理由を，アラニンの炭素の行き先に着目して説明せよ．また，排出の形をアンモニア → 尿素 → 尿酸と変えたとき，アラニン 1 分子あたりに放出される $\\mathrm{CO_2}$ はどう変わるか．"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "$2\\,\\mathrm{C_3H_7NO_2} + 6\\,\\mathrm{O_2} \\longrightarrow 5\\,\\mathrm{CO_2} + 5\\,\\mathrm{H_2O} + \\mathrm{CO(NH_2)_2}$，RQ $=0.83$"
+   },
+   {
+    "id": "2",
+    "tex": "$\\mathrm{C_3H_7NO_2} + 3\\,\\mathrm{O_2} \\longrightarrow 3\\,\\mathrm{CO_2} + 2\\,\\mathrm{H_2O} + \\mathrm{NH_3}$，RQ $=1.00$"
+   },
+   {
+    "id": "3",
+    "tex": "$0.67$"
+   },
+   {
+    "id": "4",
+    "tex": "尿素や尿酸は炭素を含むので，アラニンの炭素の一部が $\\mathrm{CO_2}$ にならずに窒素排出物として出ていき，放出される $\\mathrm{CO_2}$ が減るから（吸収する $\\mathrm{O_2}$ も変わるが，$\\mathrm{CO_2}$ の減り方のほうが大きい）．アラニン 1 分子あたりの $\\mathrm{CO_2}$ は 3 → 2.5 → 1.75 と減る．"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "\\textbf{(1)} 尿素は窒素を 2 個含むので，アラニン 2 分子から尿素 1 分子ができる．C：$6=x+1$ より $\\mathrm{CO_2}$ は 5．H：$14=2y+4$ より $\\mathrm{H_2O}$ は 5．O：左辺 $4+2z$，右辺 $10+5+1=16$ より $z=6$．\n\\[2\\,\\mathrm{C_3H_7NO_2} + 6\\,\\mathrm{O_2} \\longrightarrow 5\\,\\mathrm{CO_2} + 5\\,\\mathrm{H_2O} + \\mathrm{CO(NH_2)_2}\\]\nRQ $=5/6=\\boldsymbol{0.83}$．\n\n\\textbf{(2)} N は $\\mathrm{NH_3}$ 1 分子へ．C：$\\mathrm{CO_2}$ 3，H：$7=2y+3$ より $\\mathrm{H_2O}$ 2，O：$2+2z=6+2$ より $z=3$．RQ $=3/3=\\boldsymbol{1.00}$．\n\n\\textbf{(3)} RQ $=14/21=\\boldsymbol{0.67}$．\n\n\\textbf{(4)} アンモニアで出す場合はアラニンの炭素 3 個がすべて $\\mathrm{CO_2}$ になる．尿素は 1 分子に C を 1 個，尿酸は C を 5 個含むので，炭素の一部が\\textbf{窒素排出物として体外に出て} $\\mathrm{CO_2}$ にならない．アラニン 1 分子あたりの $\\mathrm{CO_2}$ は $3 \\to 5/2=2.5 \\to 14/8=1.75$ と減り，$\\mathrm{O_2}$（$3\\to3\\to2.625$）よりも大きく減るので，RQ は $1.00\\to0.83\\to0.67$ と小さくなる．したがって RQ からタンパク質の利用を推定するときは，その動物の窒素の排出の形を考える必要がある．\\hfill$\\square$"
+    }
+   ]
+  }
+ ],
+ "idea": {
+  "tex": "アミノ酸の呼吸商は炭素骨格だけで決まらず，窒素をアンモニア・尿素・尿酸のどの形で排出するかで変わる．尿素や尿酸は炭素を含むので炭素の一部が CO₂ にならず，同じアミノ酸でも呼吸商が小さくなる．"
+ },
+ "concepts": [
+  "respiration",
+  "protein-structure",
+  "kidney-liver"
+ ],
+ "laws": [],
+ "misconceptions": [],
+ "tags": [
+  "呼吸商",
+  "アミノ酸",
+  "脱アミノ反応",
+  "尿素",
+  "尿酸",
+  "窒素排出物"
+ ],
+ "provenance": {
+  "created": "2026-11-15",
+  "method": "AI生成（問題管理表から取り込み）"
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "units": false,
+   "figures": false,
+   "biology": true,
+   "human": false
+  },
+  "verified": false
+ }
+}
