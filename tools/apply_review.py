@@ -4,9 +4,12 @@
     python3 tools/apply_review.py <review-YYYY-MM-DD-名前.json> [--dry-run]
 
 反映のしかた（docs/review.md）：
-  出典・権利   rights.review = {status, by, date, note}
-               確認済み（cleared）にした「着想を得た問題」は permission を not-needed にする（表現を写していないと人が判断したため）。
-               確認待ち（quality.status: review）の問題は、確認済みにすると公開する（図が無い draft はそのまま）。
+  出典・権利   4つの確認を別々に記録する：rights.review.checks = {source: 出典の特定, originality: 独自性の確認,
+               license: 利用許諾（permission: granted に）, approved: 公開の承認}、あわせて by・date・note。
+               「公開の承認」＋（「出典の特定」と「独自性の確認」、または「利用許諾」）がそろったときだけ確認済み（cleared）にする
+               （tools/rights_lib.py の cleared_ok）。そろわなければ、記録だけ残して公開の状態は変えない。
+               確認済みで、独自性の確認により許諾が要らないと判断したものは permission を not-needed にする。
+               確認待ち（quality.status: review）の問題は、確認済みになると公開する（図が無い draft はそのまま）。
                書き直しが必要・使わない にした公開中の問題は非公開（hidden）にする。
                「保留（provisional）」は 2026-12 の台帳（content/rights/provisional.json）にある問題だけ。
   内容         正しい → quality.checks.human = true。直す必要がある → checks.human = false、公開中なら確認待ち（review）に戻し、
@@ -21,8 +24,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from content_lib import CONTENT, load_concepts, load_provisional  # noqa: E402
+import rights_lib as RL  # noqa: E402
 
-RIGHTS = ('cleared', 'needs-rewrite', 'rejected', 'provisional')
+CHECKS = ('source', 'originality', 'license', 'approved')
 LINKS = ('confirmed', 'needs-fix', 'weak', 'auto')
 
 
@@ -47,20 +51,36 @@ def apply(dec, content=CONTENT, dry=False):
         p = json.loads(f.read_text(encoding='utf-8'))
         q = p['quality']
         r = d.get('rights') or {}
-        if r.get('status') in RIGHTS:
-            st = r['status']
-            if st == 'provisional' and pid not in provisional:
-                warn.append(f'{pid}：台帳に無い問題は保留（provisional）にできません。未確認のままにします')
-                st = 'unreviewed'
-            p['rights']['review'] = {'status': st, 'by': by, 'date': date, **({'note': r['note']} if r.get('note') else {})}
-            if st == 'cleared' and p['rights']['origin'] == 'inspired':
-                p['rights']['permission'] = 'not-needed'
-            if st == 'cleared' and q['status'] == 'review':
-                q['status'] = 'published'
-                log.append(f'{pid}：出典の確認済み → 公開')
-            if st in ('needs-rewrite', 'rejected') and q['status'] == 'published':
-                q['status'] = 'hidden'
-                log.append(f'{pid}：{st} → 非公開')
+        if r:
+            rr = p['rights']
+            cur = (rr.get('review') or {})
+            checks = {**(cur.get('checks') or {}), **{k: bool(r[k]) for k in CHECKS if k in r}}
+            if checks.get('license'):
+                rr['permission'] = 'granted'
+            out = r.get('outcome')
+            rr['review'] = {'status': cur.get('status', 'unreviewed'), 'by': by, 'date': date,
+                            **({'note': r['note']} if r.get('note') else {}), 'checks': {k: checks[k] for k in CHECKS if k in checks}}
+            if out in ('needs-rewrite', 'rejected'):
+                rr['review']['status'] = out
+                if q['status'] == 'published':
+                    q['status'] = 'hidden'
+                    log.append(f'{pid}：{out} → 非公開')
+            elif RL.cleared_ok(rr):
+                rr['review']['status'] = 'cleared'
+                if rr['origin'] == 'inspired' and checks.get('originality') and rr.get('permission') != 'granted':
+                    rr['permission'] = 'not-needed'   # 表現を写していないと人が判断したため
+                if q['status'] == 'review':
+                    q['status'] = 'published'
+                log.append(f'{pid}：出典・権利の確認済み・公開を承認' + (' → 公開' if q['status'] == 'published' else '（図待ちなどで非公開のまま）'))
+            else:
+                st = 'provisional' if (out == 'provisional' or cur.get('status') == 'provisional') else 'unreviewed'
+                if st == 'provisional' and pid not in provisional:
+                    warn.append(f'{pid}：台帳に無い問題は保留（provisional）にできません。未確認のままにします')
+                    st = 'unreviewed'
+                rr['review']['status'] = st
+                missing = [n for k, n in (('approved', '公開の承認'), ('source', '出典の特定'), ('originality', '独自性の確認')) if not checks.get(k)]
+                if missing and any(checks.get(k) for k in CHECKS):
+                    log.append(f'{pid}：確認の途中（足りないもの：{"・".join(missing)}）。公開の状態は変えない')
         c = d.get('content') or {}
         if c.get('status') == 'ok':
             q['checks']['human'] = True

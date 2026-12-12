@@ -36,8 +36,15 @@ ok(RL.publish_block(insp, set()) is not None, '着想を得た問題は未確認
 prov = {**insp, 'rights': {**insp['rights'], 'review': {'status': 'provisional'}}}
 ok(RL.publish_block(prov, {'X-1'}) is None, '台帳にある問題は確認中でも公開を続ける')
 ok(RL.publish_block(prov, set()) is not None, '台帳に無い問題は確認中にできない')
-clr = {**insp, 'rights': {**insp['rights'], 'review': {'status': 'cleared'}}}
-ok(RL.publish_block(clr, set()) is None, '確認済みなら公開できる')
+full = {'source': True, 'originality': True, 'approved': True}
+clr = {**insp, 'rights': {**insp['rights'], 'review': {'status': 'cleared', 'checks': full}}}
+ok(RL.publish_block(clr, set()) is None, '確認済み（出典の特定・独自性・公開の承認）なら公開できる')
+for k, why in (('approved', '公開の承認'), ('source', '出典の特定'), ('originality', '独自性の確認')):
+    part = {**insp, 'rights': {**insp['rights'], 'review': {'status': 'cleared', 'checks': {**full, k: False}}}}
+    ok(RL.publish_block(part, set()) is not None, f'{why}が無ければ、確認済みと書いてあっても公開しない')
+lic = {**insp, 'rights': {**insp['rights'], 'permission': 'granted', 'review': {'status': 'cleared', 'checks': {'license': True, 'approved': True}}}}
+ok(RL.publish_block(lic, set()) is None, '利用許諾＋公開の承認なら公開できる')
+ok(RL.publish_block({**lic, 'rights': {**lic['rights'], 'permission': 'requested'}}, set()) is not None, '許諾の印があっても permission が granted でなければ公開しない')
 ok(RL.publish_block({**orig, 'rights': {**orig['rights'], 'review': {'status': 'needs-rewrite'}}}, set()) is not None, '書き直しが必要なら自作でも公開しない')
 quoted = {**base, 'rights': {'origin': 'quoted', 'sourceKind': 'textbook', 'permission': 'requested', 'modification': 'unknown', 'review': {'status': 'cleared'}}}
 ok(RL.publish_block(quoted, set()) is not None, '引用は許諾が granted でなければ公開しない')
@@ -67,7 +74,7 @@ try:
     c = tmp / 'content'
     shutil.copytree(ROOT / 'content', c)
     prov_ids = sorted(load_provisional(c))
-    a, b = prov_ids[0], prov_ids[1]
+    a, b, c3 = prov_ids[0], prov_ids[1], prov_ids[2]
     files = {f.parent.name: f for f in c.glob('problems/*/*/problem.json')}
     pa = json.loads(files[a].read_text(encoding='utf-8'))
     cid = pa['concepts'][-1]
@@ -77,15 +84,20 @@ try:
     mc = M['misconceptions'][0]
     rp = mc['remedy'][0]
     dec = {'schema': 'flora.review-decisions/1', 'by': 'テスト', 'date': '2026-12-12', 'decisions': {
-        a: {'rights': {'status': 'cleared', 'note': '数値・文面とも独自'}, 'content': {'status': 'ok'},
+        a: {'rights': {'source': True, 'originality': True, 'approved': True, 'note': '数値・文面とも独自'}, 'content': {'status': 'ok'},
             'concepts': {cid: 'weak'}, 'add': ['denaturation']},
-        b: {'rights': {'status': 'needs-rewrite', 'note': '表の値が同じ'}},
-        unpub: {'rights': {'status': 'provisional'}},
+        b: {'rights': {'source': True, 'outcome': 'needs-rewrite', 'note': '表の値が同じ'}},
+        unpub: {'rights': {'outcome': 'provisional'}},
+        c3: {'rights': {'source': True, 'originality': True}},
         rp: {'remedy': {mc['id']: 'confirmed'}, 'content': {'status': 'fix', 'note': '(1) の答えを直す'}},
     }}
     log, warn = apply(dec, c)
     pa = json.loads(files[a].read_text(encoding='utf-8'))
-    ok(pa['rights']['review'] == {'status': 'cleared', 'by': 'テスト', 'date': '2026-12-12', 'note': '数値・文面とも独自'}, '出典の確認を記録する（誰が・いつ）')
+    ok(pa['rights']['review'] == {'status': 'cleared', 'by': 'テスト', 'date': '2026-12-12', 'note': '数値・文面とも独自',
+                                  'checks': {'source': True, 'originality': True, 'approved': True}}, '出典の確認を4項目別々に記録する（誰が・いつ）')
+    p3 = json.loads(files[c3].read_text(encoding='utf-8'))
+    ok(p3['rights']['review']['status'] == 'provisional' and p3['rights']['review']['checks'] == {'source': True, 'originality': True}
+       and any('公開の承認' in x for x in log), '公開の承認が無ければ、記録だけ残して状態は変えない')
     ok(pa['rights']['permission'] == 'not-needed', '確認済みの着想問題は permission を not-needed に')
     ok(pa['quality']['checks']['human'] is True, '内容の確認（正しい）')
     ok(pa['conceptStatus'][cid] == 'weak' and pa['conceptStatus']['denaturation'] == 'confirmed' and 'denaturation' in pa['concepts'], '概念の結びつきの状態と、足した概念')

@@ -6,6 +6,10 @@
   3. 自作（original）なら公開できる
   4. 引用・改変・使用許諾（quoted・adapted・licensed）は、許諾（permission）が granted のときだけ
   5. 着想を得て新しく書いた（inspired）ものは、人が元の問題と照らして「確認済み（cleared）」にしたときだけ。
+     確認済みには、review.checks の4項目のうち「公開の承認（approved）」に加えて、
+       ・出典を特定した（source）かつ 独自性を確認した（originality）、または
+       ・利用許諾を得た（license。permission: granted）
+     が要る（出典を確かめただけ・許諾を得ただけでは公開しない。cleared_ok() で検査する）。
      ただし 2026-12 の時点で公開していた問題は、台帳 content/rights/provisional.json に載っていれば「確認中（provisional）」
      のまま公開を続ける（利用者の判断。新しい問題には使えない）
   6. ただし content/rights/withheld.json に載っている問題は、確認済み（cleared）になるまで公開しない
@@ -45,7 +49,7 @@ def publish_block(p, provisional, withheld=frozenset()):
         return '引用・改変・使用許諾の部分があるのに、許諾（permission）が granted でない'
     if 'inspired' in origins:
         if rv == 'cleared':
-            return None
+            return None if cleared_ok(r) else '確認済み（cleared）なのに、公開の承認と（出典の特定・独自性の確認、または利用許諾）がそろっていない'
         if rv == 'provisional':
             if p['id'] in withheld:
                 return WITHHELD + '（content/rights/withheld.json）'
@@ -55,6 +59,13 @@ def publish_block(p, provisional, withheld=frozenset()):
 
 
 WITHHELD = '権利の確認ができるまで公開対象から外した問題'
+
+
+def cleared_ok(r):
+    """確認済み（cleared）にしてよいか：公開の承認 ＋（出典の特定と独自性の確認、または利用許諾）"""
+    c = (r.get('review') or {}).get('checks') or {}
+    lic = bool(c.get('license')) and r.get('permission') == 'granted'
+    return bool(c.get('approved')) and ((bool(c.get('source')) and bool(c.get('originality'))) or lic)
 
 
 def is_withheld_block(why):

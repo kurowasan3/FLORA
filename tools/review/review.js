@@ -9,16 +9,19 @@ let D = {};
 try { D = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { D = {}; }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(D)); } catch { /* 保存できない環境 */ } count(); };
 
-const RIGHTS = [
-  ['cleared', '確認済み：元の問題と照らし、文面・数値・図・設定の組み立てを写していない'],
-  ['needs-rewrite', '書き直しが必要：元の問題に似すぎている部分がある'],
-  ['rejected', '使わない'],
-  ['provisional', '保留（確認中のまま）'],
+// 出典・権利は4つの確認を別々に記録する（「公開の承認」＋（「出典の特定」と「独自性の確認」、または「利用許諾」）で確認済み）
+const RCHECKS = [
+  ['source', '出典を特定した', '参考元の問題を手元で開いて、この問題と照らした'],
+  ['originality', '独自性を確認した', '問題文・数値（表やグラフの値）・図表・選択肢・実験設定の組み立てを写していない。考え方や生物学の事実が同じなのは問題ない'],
+  ['license', '利用許諾を得た', '権利者から、この使い方（公開・改変・有料での提供を含む）の許諾を得た。条件はメモに'],
+  ['approved', '公開を承認する', '運営者として、この問題を公開してよいと判断した'],
 ];
+const OUTCOME = [['', '（下の2つでなければ空のまま）'], ['needs-rewrite', '書き直しが必要：元の問題に似すぎている部分がある'], ['rejected', '使わない'], ['provisional', '保留（確認中のまま）']];
 const CONTENT = [['ok', '正しい'], ['fix', '直す必要がある']];
 const LINK = [['confirmed', '確認済み'], ['needs-fix', '要修正'], ['weak', '関連性が低い'], ['auto', '自動推定のまま']];
 const LINK_NOTE = { confirmed: 'この問題で実際に問われている概念', 'needs-fix': '結びつき自体は近いが概念の選び方が違う', weak: '語が出てくるだけで、この問題の中心ではない', auto: '判断しない' };
 
+const clearedOk = (r) => !!r.approved && ((!!r.source && !!r.originality) || !!r.license);
 function count() {
   if (!B) return;
   const n = B.items.filter(it => D[it.id] && Object.keys(D[it.id]).length > 1).length;
@@ -37,7 +40,8 @@ async function load(path) {
 function drawList() {
   $('#list').innerHTML = B.items.map((it, i) => {
     const d = D[it.id] || {};
-    const mark = d.rights ? ({ cleared: '✓', 'needs-rewrite': '✎', rejected: '✗', provisional: '…' }[d.rights.status] || '') : '';
+    const r = d.rights || {};
+    const mark = r.outcome === 'needs-rewrite' ? '✎' : r.outcome === 'rejected' ? '✗' : clearedOk(r) ? '✓' : RCHECKS.some(([k]) => r[k]) ? '…' : '';
     return `<button class="${i === cur ? 'on' : ''}" data-i="${i}"><b>${mark || '○'}</b> ${esc(it.id)}<small>${esc(it.topic)}</small></button>`;
   }).join('');
   $('#list').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { cur = +b.dataset.i; drawList(); draw(); }));
@@ -70,7 +74,9 @@ function draw() {
           <p>参考元（手元だけ）：<b>${esc(it.source || '（なし）')}</b></p>
           <p class="muted">種類：${esc(r.sourceKind)}・作り方：${esc(B.origins[r.origin] || r.origin)}${r.relation === 'variant' ? '（難関類題）' : ''}・いまの状態：${esc(B.reviews[(r.review || {}).status] || '')}</p>
           <p class="muted">元の問題を手元で開き、文面・数値（表やグラフの値）・図・実験設定の組み立てを写していないかを確かめてください。考え方や生物学の事実が同じなのは問題ありません。</p>
-          ${radios('rights', RIGHTS, (d.rights || {}).status)}
+          ${RCHECKS.map(([k, label, note]) => `<label class="r"><input type="checkbox" data-rc="${k}" ${(d.rights || {})[k] ? 'checked' : ''}> <b>${esc(label)}</b><small>${esc(note)}</small></label>`).join('')}
+          <p class="verdict-line">${clearedOk(d.rights || {}) ? '✓ 確認済みとして記録されます（公開の条件を満たす）' : '記録だけ残り、公開の状態は変わりません（公開の承認＋「出典の特定と独自性の確認」または「利用許諾」が要る）'}</p>
+          ${radios('outcome', OUTCOME, (d.rights || {}).outcome || '')}
           <textarea id="rnote" placeholder="メモ（例：表の数値が元の問題と同じ）">${esc((d.rights || {}).note || '')}</textarea>
         </fieldset>
         <fieldset><legend>2. 内容の正しさ（生物学・答え・解説）</legend>
@@ -96,11 +102,15 @@ function draw() {
   const set = () => { d.at = Date.now(); save(); drawList(); };
   $('#item').querySelectorAll('input[type=radio]').forEach(x => x.addEventListener('change', () => {
     const [kind, id] = x.name.includes(':') ? x.name.split(':') : [x.name, null];
-    if (kind === 'rights') d.rights = { ...(d.rights || {}), status: x.value };
+    if (kind === 'outcome') d.rights = { ...(d.rights || {}), outcome: x.value || undefined };
     if (kind === 'content') d.content = { ...(d.content || {}), status: x.value };
     if (kind === 'c') (d.concepts = d.concepts || {})[id] = x.value;
     if (kind === 'm') (d.remedy = d.remedy || {})[id] = x.value;
     set();
+  }));
+  $('#item').querySelectorAll('[data-rc]').forEach(x => x.addEventListener('change', () => {
+    d.rights = { ...(d.rights || {}), [x.dataset.rc]: x.checked };
+    set(); draw();
   }));
   $('#rnote').addEventListener('change', (ev) => { d.rights = { ...(d.rights || {}), note: ev.target.value }; set(); });
   $('#cnote').addEventListener('change', (ev) => { d.content = { ...(d.content || {}), note: ev.target.value }; set(); });

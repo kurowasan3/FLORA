@@ -27,3 +27,4 @@ textarea { width: 100%; min-height: 48px; box-sizing: border-box; margin-top: 6p
 .idea { font-size: 13px; }
 .added span { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; margin: 2px; }
 .tex ol { list-style: none; padding-left: 0; }
+.verdict-line { font-size: 13px; font-weight: 600; margin: 6px 0; }

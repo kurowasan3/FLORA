@@ -135,7 +135,10 @@ try {
     ok(await page.locator('#list button').count() === 3, '束の問題が並ぶ');
     ok(await page.locator('.katex').count() > 0 || !(await page.locator('.tex').innerText()).includes('$'), '数式を描画する');
     await page.fill('#who', 'e2e'); await page.locator('#who').dispatchEvent('change');
-    await page.check('input[name="rights"][value="cleared"]');
+    for (const k of ['source', 'originality']) { await page.check(`[data-rc="${k}"]`); await wait(100); }
+    ok((await page.locator('.verdict-line').innerText()).includes('公開の状態は変わりません'), '公開の承認が無ければ確認済みにならないと示す');
+    await page.check('[data-rc="approved"]'); await wait(100);
+    ok((await page.locator('.verdict-line').innerText()).includes('確認済みとして記録'), '4項目のうち必要なものがそろうと確認済み');
     await page.check('input[name="content"][value="ok"]');
     const c0 = await page.locator('input[name^="c:"]').first().getAttribute('name');
     await page.check(`input[name="${c0}"][value="confirmed"]`);
@@ -144,7 +147,7 @@ try {
     await dl.saveAs(out);
     const dec = JSON.parse(fs.readFileSync(out, 'utf8'));
     const first = Object.values(dec.decisions)[0];
-    ok(dec.schema === 'flora.review-decisions/1' && dec.by === 'e2e' && first.rights.status === 'cleared' && first.content.status === 'ok' && first.concepts[c0.slice(2)] === 'confirmed', '確認の結果を書き出せる');
+    ok(dec.schema === 'flora.review-decisions/1' && dec.by === 'e2e' && first.rights.source && first.rights.originality && first.rights.approved && !first.rights.license && first.content.status === 'ok' && first.concepts[c0.slice(2)] === 'confirmed', '確認の結果を書き出せる');
     const dry = spawnSync('python3', ['tools/apply_review.py', out, '--dry-run'], { cwd: root, encoding: 'utf8' });
     ok(dry.status === 0 && dry.stdout.includes('反映します（試し）'), `反映ツールが読める ${dry.stderr}`);
     ok(page.errors.length === 0, `エラーなし ${page.errors}`);

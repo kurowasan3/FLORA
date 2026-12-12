@@ -287,6 +287,29 @@
       },
       "note": {
        "type": "string"
+      },
+      "checks": {
+       "type": "object",
+       "additionalProperties": false,
+       "description": "人による出典・権利の確認（docs/rights.md）",
+       "properties": {
+        "source": {
+         "type": "boolean",
+         "description": "出典を特定した（参考元の問題を手元で開いて照らした）"
+        },
+        "originality": {
+         "type": "boolean",
+         "description": "独自性を確認した（文面・数値・図表・設定の組み立てを写していない）"
+        },
+        "license": {
+         "type": "boolean",
+         "description": "利用許諾を得た（permission: granted と対応）"
+        },
+        "approved": {
+         "type": "boolean",
+         "description": "公開を承認した（運営者として公開してよいと判断した）"
+        }
+       }
       }
      }
     }
