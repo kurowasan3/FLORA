@@ -60,7 +60,39 @@
     "GEN-REG-042",
     "GEN-BIO-033",
     "GEN-MEI-073"
-   ]
+   ],
+   "status": "開封・反映済み（人の確認との突き合わせは中止）",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "event": "封印。sha256 を記録"
+    },
+    {
+     "date": "2026-12-12",
+     "event": "利用者の判断で、人の確認（最初の 50 問）と突き合わせは中止。sha256 の一致を確かめてから開封した"
+    },
+    {
+     "date": "2026-12-12",
+     "event": "指摘 7 件（重大 0・中 2・軽微 5）を 6 問に反映（人の確認なし）。各問題の provenance.revisions に記録。0-nu の胚が死ぬ時期は原典の要旨（Brown & Gurdon 1964：泳ぐオタマジャクシの段階まで生存）を確かめてから直した"
+    }
+   ],
+   "findings_summary": {
+    "problems_checked": 50,
+    "problems_with_findings": 6,
+    "findings": 7,
+    "重大": 0,
+    "中": 2,
+    "軽微": 5,
+    "fixed": [
+     "RES-MUS-015",
+     "GEN-BIO-032",
+     "GEN-REG-042",
+     "GEN-DNA-027",
+     "GEN-BIO-028",
+     "DEV-EMB-023"
+    ]
+   },
+   "published_copy": "reviews/ai-check-2026-12-12-first50.json"
   }
  ]
 }
