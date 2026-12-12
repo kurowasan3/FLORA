@@ -1,0 +1,112 @@
+{
+ "schema": "flora.ai-audit-findings/1",
+ "batch": 1,
+ "checked": [
+  "CEL-CST-001",
+  "CEL-MEM-001",
+  "CEL-PRO-001",
+  "CEL-ENZ-001",
+  "DEV-FER-001",
+  "DEV-EMB-001",
+  "DEV-IND-001",
+  "DEV-PDV-001",
+  "ECO-VEG-001",
+  "ECO-POP-001",
+  "ECO-CYC-001",
+  "ECO-CON-001",
+  "EVO-HIS-001",
+  "EVO-MEC-001",
+  "EVO-PHY-001",
+  "GEN-DNA-001",
+  "GEN-MIT-001",
+  "GEN-EXP-001",
+  "GEN-REG-001",
+  "GEN-BIO-001",
+  "GEN-MEI-001",
+  "GEN-LNK-001",
+  "HOM-BLD-001",
+  "HOM-KID-001",
+  "HOM-HOR-001",
+  "HOM-GLU-001",
+  "HOM-IMM-001",
+  "MET-ATP-001",
+  "MET-RSP-001",
+  "MET-PHS-001",
+  "PLA-PHM-001",
+  "PLA-FLW-001",
+  "RES-SEN-001",
+  "RES-NEU-001",
+  "RES-MUS-001",
+  "RES-BEH-001",
+  "CEL-CST-002",
+  "CEL-MEM-002",
+  "CEL-PRO-002",
+  "CEL-ENZ-002",
+  "DEV-FER-002",
+  "DEV-EMB-002",
+  "DEV-IND-002",
+  "DEV-PDV-002",
+  "ECO-VEG-002",
+  "ECO-POP-002",
+  "ECO-CYC-002",
+  "ECO-CON-002",
+  "EVO-HIS-002",
+  "EVO-MEC-002"
+ ],
+ "checked_at": "2026-12-12T21:40+09:00",
+ "model": "Claude（claude-opus-5-5）",
+ "notes": "図のある 5 問（HOM-KID-001・RES-NEU-001・CEL-CST-002・DEV-EMB-002・DEV-PDV-002）は、アプリで描画した図の印の位置と答えを照らした。選択式の選択肢（content/choices.json）も、誤答が正解とも言えないかを見た。計算問題（ECO-POP-001・ECO-CYC-002・DEV-FER-002・EVO-MEC-002）はすべて手で検算した。",
+ "findings": [
+  {
+   "id": "GEN-BIO-001",
+   "part": "解説",
+   "kind": "説明・表記",
+   "severity": "軽微",
+   "summary": "解説の「同じ制限酵素で切ると同じ形の切り口（付着末端）ができる」は、平滑末端をつくる制限酵素もあるので言い過ぎ。付着末端をつくる制限酵素の場合と限定する",
+   "basis": "制限酵素には、ずれた位置で切って付着末端をつくるもの（EcoRI など）と、同じ位置で切って平滑末端をつくるもの（SmaI など）がある",
+   "confidence": "高",
+   "method": "知識（制限酵素の切断のしかた）",
+   "decision": "fix",
+   "replace": [
+    [
+     "同じ制限酵素で切ると同じ形の切り口（付着末端）ができるので",
+     "付着末端をつくる制限酵素では，同じ酵素で切ると同じ形の切り口（付着末端）ができるので"
+    ]
+   ]
+  },
+  {
+   "id": "GEN-REG-001",
+   "part": "解説",
+   "kind": "生物学の事実",
+   "severity": "軽微",
+   "summary": "解説の「ラクトースの取り込み・分解にかかわる 3 つの遺伝子」は、3 つ目（lacA：アセチル基転移酵素）が取り込みにも分解にもかかわらないので不正確。「ラクトースの利用にかかわる」とする",
+   "basis": "lac オペロンの構造遺伝子は lacZ（β-ガラクトシダーゼ：分解）・lacY（透過酵素：取り込み）・lacA（ガラクトシドアセチル基転移酵素）",
+   "confidence": "高",
+   "method": "知識（ラクトースオペロンの構成）",
+   "decision": "fix",
+   "replace": [
+    [
+     "ラクトースの取り込み・分解にかかわる 3 つの遺伝子が並んでいる",
+     "ラクトースの利用にかかわる 3 つの遺伝子（ラクトースを分解する酵素や、取り込む輸送体の遺伝子など）が並んでいる"
+    ]
+   ]
+  },
+  {
+   "id": "CEL-MEM-002",
+   "part": "選択式の選択肢（誤答「イオンポンプ」）",
+   "kind": "条件不足・複数解釈",
+   "severity": "軽微",
+   "summary": "選択式の誤答「イオンポンプ」は、ナトリウムポンプを含むより広い呼び名で、誤りとは言い切れない。誤答から外す（正解とも言える語を選んだ学習者を不正解にしないため）",
+   "basis": "ナトリウムポンプ（Na⁺-K⁺-ATPアーゼ）はイオンポンプの一種。問いは「膜タンパク質を何というか」で、具体名を求めていることが選択肢の段階では区別しにくい",
+   "confidence": "中",
+   "method": "論理（問いと選択肢の対応）",
+   "decision": "fix",
+   "choices_exclude": [
+    {
+     "field": 0,
+     "value": "イオンポンプ"
+    }
+   ]
+  }
+ ]
+}

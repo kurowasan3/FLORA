@@ -9,6 +9,7 @@
 //   約{ }・数 … 値を 2倍・半分・10倍・1/10 などに変える（有効数字は正解と同じ）。
 //   比     … 項の数をそろえて、よく出る別の比・項を入れ替えた比を使う。
 //   選ぶ・すべて選ぶ・並べる・記述 … もともと選ぶ形か自己採点なので作らない（null）。
+//   content/choices_exclude.json に書いた語は誤答に使わない（正解とも言える語など）。
 //   どの候補も、アプリの採点（js/answer.js の checkField）で「不正解」になることを確かめる。3つそろわない欄は null（入力式のまま）。
 //   誤概念の誤答 … content/misconceptions.json の distractors（{problem, field, value}）に書いた値は、必ず誤答の先頭に入れ、
 //            その誤答を選んだら誤概念として記録できるよう choices.json の mc に { 欄: { 値: 誤概念ID } } を書く。
@@ -39,6 +40,9 @@ for (const fd of fs.readdirSync(path.join(content, 'problems')).sort()) {
   }
 }
 const terms = read(path.join(content, 'bio', 'terms.json')).terms;
+// 誤答に使わない語：{ 問題ID: [{ field?, value, why }] }（正解とも言える・紛らわしい誤答。tools/ai_audit.py などが足す）
+const exPath = path.join(content, 'choices_exclude.json');
+const EXCLUDE = fs.existsSync(exPath) ? read(exPath).exclude : {};
 // build_data.py の grading_spec と同じ：小問ごとに1行
 export function specOf(p) {
   const lines = p.answer.parts.filter(pt => pt.grading).map(pt => (pt.id === 'main' ? pt.grading : `(${pt.id}) ${pt.grading}`));
@@ -81,6 +85,8 @@ function wordChoices(p, f, k, others = []) {
   for (const c of cands.values()) {
     const w = c.w, nw = normWord(w);
     if (nc.has(nw) || taken.has(nw)) continue;
+    // 人や点検で「正解とも言える」とした語は誤答に使わない（content/choices_exclude.json）
+    if ((EXCLUDE[p.id] || []).some(x => (x.field === undefined || x.field === k) && normWord(x.value) === nw)) continue;
     // 正解を含む・正解に含まれる語（ミトコンドリア と ミトコンドリアDNA など）は、紛らわしいので使わない
     if ([...nc].some(x => x.includes(nw) || nw.includes(x))) continue;
     // 言い換えのおそれ：どちらかの説明に、もう一方の語が出てくる

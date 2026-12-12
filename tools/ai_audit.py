@@ -11,7 +11,8 @@
   findings.json … 指摘（問題・該当箇所・種類・重大度・根拠・確信度・確かめ方・判断・修正案）。封印後は変えない
   applied.json  … 実際に反映した修正（指摘ごと）と、反映しなかった指摘の理由
 判断（decision）：
-  fix         … 修正する。修正案（replace：[[前, 後], …]）を必ず書く。重大のものは、別の確かめ方（verification）を書いたときだけ
+  fix         … 修正する。修正案（replace：[[前, 後], …]、または選択式の誤答の除外 choices_exclude：[{field, value}]）を必ず書く。
+                重大のものは、別の確かめ方（verification）を書いたときだけ
   hold        … 要人の確認（原典が要る・複数の解釈が成り立つ・確信度が低い）。問題は変えない
   no-change   … 指摘として残すが、直さない（表現の好みなど）
 内容の点検は出典・権利（rights）と公開の判定に関係しない。apply は rights と quality.status を変えない。
@@ -129,8 +130,8 @@ def check_findings(n):
             if not x.get(k):
                 errs.append(f'{w}：{k} が空')
         if x.get('decision') == 'fix':
-            if not x.get('replace'):
-                errs.append(f'{w}：fix なのに修正案（replace）がない')
+            if not x.get('replace') and not x.get('choices_exclude'):
+                errs.append(f'{w}：fix なのに修正案（replace または choices_exclude）がない')
             if x.get('confidence') == '低':
                 errs.append(f'{w}：確信度が低いのに fix')
             if x.get('severity') == '重大' and not x.get('verification'):
@@ -184,13 +185,22 @@ def apply(n, dry=False):
             if x['decision'] != 'fix':
                 skipped.append({'finding': k, 'id': pid, 'decision': x['decision'], 'why': x.get('decision_note', '')})
                 continue
-            for a, b in x['replace']:
+            for ce in x.get('choices_exclude') or []:
+                ex_path = CONTENT / 'choices_exclude.json'
+                ex = read(ex_path) if ex_path.exists() else {'schema': 'flora.choices-exclude/1', 'exclude': {}}
+                lst = ex['exclude'].setdefault(pid, [])
+                item = {**ce, 'why': f'AI の点検 バッチ {int(n)} 指摘 {k}：{x["summary"]}'}
+                if not any(y.get('value') == ce['value'] and y.get('field') == ce.get('field') for y in lst):
+                    lst.append(item)
+                if not dry:
+                    write(ex_path, ex)
+            for a, b in x.get('replace') or []:
                 cnt = [0]
                 p = walk(p, a, b, cnt)
                 if cnt[0] != 1:
                     raise SystemExit(f'指摘 {k}（{pid}）：置きかえる文字列が {cnt[0]} か所にあります（ちょうど 1 か所のはず）：{a[:40]}')
             p['provenance'].setdefault('revisions', []).append({'date': date, 'by': f'{MODEL}・AI の点検 バッチ {int(n)} 指摘 {k}（人の確認なし）', 'note': x['summary']})
-            applied.append({'finding': k, 'id': pid, 'replace': x['replace']})
+            applied.append({'finding': k, 'id': pid, 'replace': x.get('replace') or [], 'choices_exclude': x.get('choices_exclude') or []})
         holds = [x for _, x in fs if x['decision'] == 'hold']
         fixes = [x for _, x in fs if x['decision'] == 'fix']
         result = '指摘あり・要人の確認' if holds else '指摘あり・修正済み' if fixes else '指摘なし'
@@ -204,6 +214,8 @@ def apply(n, dry=False):
     if not dry:
         write(bdir(n) / 'applied.json', out)
     print(f'{"（試し）" if dry else ""}修正を反映：{len(applied)}件、反映しない指摘：{len(skipped)}件（要人の確認 {sum(1 for s in skipped if s["decision"] == "hold")}）')
+    if any(a['choices_exclude'] for a in applied):
+        print('選択肢の除外を足したので：node tools/make_choices.mjs を実行する')
     print('次に：python3 tools/validate_content.py && python3 tools/build_data.py && node tests/run.mjs、そのあと git commit')
 
 
