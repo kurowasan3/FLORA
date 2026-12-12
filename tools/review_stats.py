@@ -9,7 +9,8 @@
   残り（--rest、既定は確認中として公開中の問題数）を同じ手間で確認したときの見込み時間。
 あわせて、単元別・参考元の種類別（入試・オリンピック…）の内容修正率・公開不可率・迷った割合を出す。
 --csv で1問1行の記録（ID・単元・参考元の種類・確認の点数・時間・各確認・結果）を書き出す。
-時間は確認の画面が自動で記録したもの（タブが隠れている間・2分以上操作がない間は数えない）。
+時間は確認の画面が自動で記録したもの2種類：操作のあった時間（2分以上操作が無い間は数えない）と、表示していた時間
+（別の窓で元の資料を読んでいた時間も含む）。本当の確認時間はこの間にある。見込みは中央値から出す。
 数は記録から数えたもので、少ない数の割合は大きくぶれる（確認した数をあわせて出す）。
 """
 import json
@@ -35,6 +36,7 @@ def stats(decs):
     if not n:
         return {'n': 0}
     mins = [d['ms'] / 60000 for d in rows if d.get('ms')]
+    walls = [d['wall'] / 60000 for d in rows if d.get('wall')]
     r = [d.get('rights') or {} for d in rows]
     pct = lambda k: round(100 * k / n, 1)   # noqa: E731
     out = {
@@ -42,6 +44,8 @@ def stats(decs):
         'minutes_median': round(statistics.median(mins), 1) if mins else None,
         'minutes_mean': round(statistics.mean(mins), 1) if mins else None,
         'timed': len(mins),
+        'wall_median': round(statistics.median(walls), 1) if walls else None,
+        'wall_mean': round(statistics.mean(walls), 1) if walls else None,
         'content_fix_pct': pct(sum(1 for d in rows if (d.get('content') or {}).get('status') == 'fix')),
         'unpublishable_pct': pct(sum(1 for x in r if x.get('outcome') in ('needs-rewrite', 'rejected'))),
         'cleared_pct': pct(sum(1 for x in r if x.get('outcome') not in ('needs-rewrite', 'rejected') and cleared(x))),
@@ -71,11 +75,11 @@ def write_csv(path, decs, meta):
     import csv
     with open(path, 'w', newline='', encoding='utf-8-sig') as f:
         w = csv.writer(f)
-        w.writerow(['ID', '単元', '参考元の種類', '確認の点数', '分', *CHECKS, *[f'比較:{k}' for k in COMPARE], '結果', '内容', '迷った', '確認した人', '日付', 'メモ'])
+        w.writerow(['ID', '単元', '参考元の種類', '確認の点数', '分（操作）', '分（表示）', *CHECKS, *[f'比較:{k}' for k in COMPARE], '結果', '内容', '迷った', '確認した人', '日付', 'メモ'])
         for dec in decs:
             for pid, d in dec['decisions'].items():
                 r, m = d.get('rights') or {}, meta.get(pid, {})
-                w.writerow([pid, m.get('unit', ''), m.get('source', ''), m.get('risk', ''), round(d.get('ms', 0) / 60000, 1),
+                w.writerow([pid, m.get('unit', ''), m.get('source', ''), m.get('risk', ''), round(d.get('ms', 0) / 60000, 1), round(d.get('wall', 0) / 60000, 1),
                             *[int(bool(r.get(k))) for k in CHECKS], *[int(bool((r.get('compared') or {}).get(k))) for k in COMPARE],
                             r.get('outcome') or ('確認済み' if cleared(r) else '途中' if any(r.get(k) for k in CHECKS) else ''),
                             (d.get('content') or {}).get('status', ''), int(bool(d.get('unsure'))), dec.get('by', ''), dec.get('date', ''),
@@ -96,13 +100,17 @@ def main(argv):
         return 0
     print(f'確認した問題 {s["n"]}問（時間の記録あり {s["timed"]}問）')
     if s['minutes_median'] is not None:
-        print(f'  1問あたり 中央値 {s["minutes_median"]}分・平均 {s["minutes_mean"]}分')
+        print(f'  1問あたり（操作のあった時間）中央値 {s["minutes_median"]}分・平均 {s["minutes_mean"]}分')
+    if s['wall_median'] is not None:
+        print(f'  1問あたり（表示していた時間。別の窓で資料を読んだ時間を含む）中央値 {s["wall_median"]}分・平均 {s["wall_mean"]}分')
     print(f'  内容の修正が要る {s["content_fix_pct"]}%／公開できない（書き直し・使わない）{s["unpublishable_pct"]}%')
     print(f'  確認済み（公開の条件を満たした）{s["cleared_pct"]}%／確認の途中 {s["partial_pct"]}%')
     print(f'  判断に迷った {s["unsure_pct"]}%／概念の結びつきを変えた {s["concept_changed_pct"]}%')
-    if s['minutes_mean']:
-        h = rest * s['minutes_mean'] / 60
-        print(f'  残り {rest}問を同じ手間で確認すると 約 {h:.0f} 時間（1日2時間なら 約 {h / 2:.0f} 日）')
+    lo, hi = s['minutes_median'], s['wall_median'] or s['minutes_median']
+    if lo:
+        a, b = rest * lo / 60, rest * max(lo, hi) / 60
+        rng = f'約 {a:.0f}' + (f'〜{b:.0f}' if round(b) > round(a) else '')
+        print(f'  残り {rest}問を同じ手間（中央値）で確認すると {rng} 時間（1日2時間なら {a / 2:.0f}' + (f'〜{b / 2:.0f}' if round(b / 2) > round(a / 2) else '') + ' 日）')
     from review_bundle import risk
     from content_lib import load_knowledge
     unit_name = {u['key']: u['name'] for u in load_knowledge()['taxonomy']['units']}

@@ -27,7 +27,7 @@ const LINK_NOTE = { confirmed: 'この問題で実際に問われている概念
 const clearedOk = (r) => !!r.approved && ((!!r.source && !!r.originality && allCompared(r)) || !!r.license);
 function count() {
   if (!B) return;
-  const n = B.items.filter(it => D[it.id] && Object.keys(D[it.id]).some(k => !['at', 'ms'].includes(k))).length;
+  const n = B.items.filter(it => D[it.id] && Object.keys(D[it.id]).some(k => !['at', 'ms', 'wall'].includes(k))).length;
   $('#count').textContent = `${n} / ${B.items.length}問を確認`;
 }
 
@@ -61,7 +61,13 @@ let shownId = null, shownAt = 0, lastInput = Date.now();
 function tick() {
   const now = Date.now();
   const end = Math.min(now, lastInput + IDLE);
-  if (shownId && shownAt && !document.hidden && end > shownAt) { const d0 = D[shownId] || (D[shownId] = { at: 0 }); d0.ms = (d0.ms || 0) + Math.min(end - shownAt, 10 * 60000); save(); }
+  // ms：操作のあった時間（離席を除く）、wall：表示していた時間（別の窓で元の資料を読んでいた時間も含む。1回最大30分）
+  if (shownId && shownAt && !document.hidden) {
+    const d0 = D[shownId] || (D[shownId] = { at: 0 });
+    if (end > shownAt) d0.ms = (d0.ms || 0) + Math.min(end - shownAt, 10 * 60000);
+    d0.wall = (d0.wall || 0) + Math.min(now - shownAt, 30 * 60000);
+    save();
+  }
   shownAt = document.hidden ? 0 : now;
 }
 for (const ev of ['mousemove', 'mousedown', 'keydown', 'wheel', 'touchstart', 'scroll']) {
@@ -165,7 +171,7 @@ $('#export').addEventListener('click', () => {
   const who = $('#who').value.trim();
   if (!who) { alert('「確認した人」を入れてください（記録に残ります）'); return; }
   const out = { schema: 'flora.review-decisions/1', by: who, date: new Date().toISOString().slice(0, 10),
-    decisions: Object.fromEntries(Object.entries(D).filter(([, v]) => Object.keys(v).some(k => !['at', 'ms'].includes(k))).map(([k, v]) => { const { at, ...rest } = v; return [k, rest]; })) };
+    decisions: Object.fromEntries(Object.entries(D).filter(([, v]) => Object.keys(v).some(k => !['at', 'ms', 'wall'].includes(k))).map(([k, v]) => { const { at, ...rest } = v; return [k, rest]; })) };
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }));
   a.download = `review-${out.date}-${who}.json`;
