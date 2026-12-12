@@ -37,10 +37,13 @@ prov = {**insp, 'rights': {**insp['rights'], 'review': {'status': 'provisional'}
 ok(RL.publish_block(prov, {'X-1'}) is None, '台帳にある問題は確認中でも公開を続ける')
 ok(RL.publish_block(prov, set()) is not None, '台帳に無い問題は確認中にできない')
 full = {'source': True, 'originality': True, 'approved': True}
-clr = {**insp, 'rights': {**insp['rights'], 'review': {'status': 'cleared', 'checks': full}}}
+CMP = {k: True for k in RL.COMPARE}
+clr = {**insp, 'rights': {**insp['rights'], 'review': {'status': 'cleared', 'checks': full, 'compared': CMP}}}
+ok(RL.publish_block({**insp, 'rights': {**insp['rights'], 'review': {'status': 'cleared', 'checks': full, 'compared': {**CMP, 'numbers': False}}}}, set()) is not None,
+   '数値を比べた記録が無ければ、独自性の確認として数えない')
 ok(RL.publish_block(clr, set()) is None, '確認済み（出典の特定・独自性・公開の承認）なら公開できる')
 for k, why in (('approved', '公開の承認'), ('source', '出典の特定'), ('originality', '独自性の確認')):
-    part = {**insp, 'rights': {**insp['rights'], 'review': {'status': 'cleared', 'checks': {**full, k: False}}}}
+    part = {**insp, 'rights': {**insp['rights'], 'review': {'status': 'cleared', 'checks': {**full, k: False}, 'compared': CMP}}}
     ok(RL.publish_block(part, set()) is not None, f'{why}が無ければ、確認済みと書いてあっても公開しない')
 lic = {**insp, 'rights': {**insp['rights'], 'permission': 'granted', 'review': {'status': 'cleared', 'checks': {'license': True, 'approved': True}}}}
 ok(RL.publish_block(lic, set()) is None, '利用許諾＋公開の承認なら公開できる')
@@ -74,7 +77,7 @@ try:
     c = tmp / 'content'
     shutil.copytree(ROOT / 'content', c)
     prov_ids = sorted(load_provisional(c))
-    a, b, c3 = prov_ids[0], prov_ids[1], prov_ids[2]
+    a, b, c3, c4 = prov_ids[0], prov_ids[1], prov_ids[2], prov_ids[3]
     files = {f.parent.name: f for f in c.glob('problems/*/*/problem.json')}
     pa = json.loads(files[a].read_text(encoding='utf-8'))
     cid = pa['concepts'][-1]
@@ -84,17 +87,22 @@ try:
     mc = M['misconceptions'][0]
     rp = mc['remedy'][0]
     dec = {'schema': 'flora.review-decisions/1', 'by': 'テスト', 'date': '2026-12-12', 'decisions': {
-        a: {'rights': {'source': True, 'originality': True, 'approved': True, 'note': '数値・文面とも独自'}, 'content': {'status': 'ok'},
+        a: {'rights': {'source': True, 'originality': True, 'approved': True, 'compared': {k: True for k in RL.COMPARE}, 'note': '数値・文面とも独自'}, 'content': {'status': 'ok'},
             'concepts': {cid: 'weak'}, 'add': ['denaturation']},
         b: {'rights': {'source': True, 'outcome': 'needs-rewrite', 'note': '表の値が同じ'}},
         unpub: {'rights': {'outcome': 'provisional'}},
-        c3: {'rights': {'source': True, 'originality': True}},
+        c3: {'rights': {'source': True, 'originality': True, 'compared': {k: True for k in RL.COMPARE}}},
+        c4: {'rights': {'source': True, 'originality': True, 'approved': True, 'compared': {'statement': True}}},
         rp: {'remedy': {mc['id']: 'confirmed'}, 'content': {'status': 'fix', 'note': '(1) の答えを直す'}},
     }}
     log, warn = apply(dec, c)
     pa = json.loads(files[a].read_text(encoding='utf-8'))
     ok(pa['rights']['review'] == {'status': 'cleared', 'by': 'テスト', 'date': '2026-12-12', 'note': '数値・文面とも独自',
-                                  'checks': {'source': True, 'originality': True, 'approved': True}}, '出典の確認を4項目別々に記録する（誰が・いつ）')
+                                  'checks': {'source': True, 'originality': True, 'approved': True}, 'compared': {k: True for k in RL.COMPARE}},
+       '出典の確認を4項目別々に、比べた部分とともに記録する（誰が・いつ）')
+    p4 = json.loads(files[c4].read_text(encoding='utf-8'))
+    ok(p4['rights']['review']['status'] == 'provisional' and p4['rights']['review']['checks']['originality'] is False
+       and any('比べていない部分' in w for w in warn), '比べていない部分があれば独自性の確認を付けず、公開の状態を変えない')
     p3 = json.loads(files[c3].read_text(encoding='utf-8'))
     ok(p3['rights']['review']['status'] == 'provisional' and p3['rights']['review']['checks'] == {'source': True, 'originality': True}
        and any('公開の承認' in x for x in log), '公開の承認が無ければ、記録だけ残して状態は変えない')

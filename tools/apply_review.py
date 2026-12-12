@@ -55,11 +55,16 @@ def apply(dec, content=CONTENT, dry=False):
             rr = p['rights']
             cur = (rr.get('review') or {})
             checks = {**(cur.get('checks') or {}), **{k: bool(r[k]) for k in CHECKS if k in r}}
+            compared = {**(cur.get('compared') or {}), **{k: bool(v) for k, v in (r.get('compared') or {}).items() if k in RL.COMPARE}}
+            if checks.get('originality') and not all(compared.get(k) for k in RL.COMPARE):
+                checks['originality'] = False
+                warn.append(f'{pid}：比べていない部分があるので「独自性の確認」は付けません')
             if checks.get('license'):
                 rr['permission'] = 'granted'
             out = r.get('outcome')
             rr['review'] = {'status': cur.get('status', 'unreviewed'), 'by': by, 'date': date,
-                            **({'note': r['note']} if r.get('note') else {}), 'checks': {k: checks[k] for k in CHECKS if k in checks}}
+                            **({'note': r['note']} if r.get('note') else {}), 'checks': {k: checks[k] for k in CHECKS if k in checks},
+                            **({'compared': {k: compared[k] for k in RL.COMPARE if k in compared}} if compared else {})}
             if out in ('needs-rewrite', 'rejected'):
                 rr['review']['status'] = out
                 if q['status'] == 'published':

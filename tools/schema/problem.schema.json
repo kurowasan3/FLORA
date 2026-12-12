@@ -310,6 +310,28 @@
          "description": "公開を承認した（運営者として公開してよいと判断した）"
         }
        }
+      },
+      "compared": {
+       "type": "object",
+       "additionalProperties": false,
+       "description": "独自性の確認で、元の問題と比べて写していないと確かめた部分",
+       "properties": {
+        "statement": {
+         "type": "boolean"
+        },
+        "numbers": {
+         "type": "boolean"
+        },
+        "figures": {
+         "type": "boolean"
+        },
+        "choices": {
+         "type": "boolean"
+        },
+        "setup": {
+         "type": "boolean"
+        }
+       }
       }
      }
     }

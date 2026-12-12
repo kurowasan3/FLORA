@@ -61,11 +61,18 @@ def publish_block(p, provisional, withheld=frozenset()):
 WITHHELD = '権利の確認ができるまで公開対象から外した問題'
 
 
+COMPARE = ('statement', 'numbers', 'figures', 'choices', 'setup')   # 独自性の確認で比べる部分
+
+
 def cleared_ok(r):
-    """確認済み（cleared）にしてよいか：公開の承認 ＋（出典の特定と独自性の確認、または利用許諾）"""
-    c = (r.get('review') or {}).get('checks') or {}
+    """確認済み（cleared）にしてよいか：公開の承認 ＋（出典の特定と独自性の確認、または利用許諾）。
+    独自性の確認は、問題文・数値・図表・選択肢・設定のすべてを元の問題と比べた記録（review.compared）があるときだけ数える"""
+    rv = r.get('review') or {}
+    c = rv.get('checks') or {}
+    cmp = rv.get('compared') or {}
     lic = bool(c.get('license')) and r.get('permission') == 'granted'
-    return bool(c.get('approved')) and ((bool(c.get('source')) and bool(c.get('originality'))) or lic)
+    orig = bool(c.get('originality')) and all(cmp.get(k) for k in COMPARE)
+    return bool(c.get('approved')) and ((bool(c.get('source')) and orig) or lic)
 
 
 def is_withheld_block(why):

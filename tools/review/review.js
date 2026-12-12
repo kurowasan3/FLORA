@@ -12,19 +12,22 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify(D)); } catch
 // 出典・権利は4つの確認を別々に記録する（「公開の承認」＋（「出典の特定」と「独自性の確認」、または「利用許諾」）で確認済み）
 const RCHECKS = [
   ['source', '出典を特定した', '参考元の問題を手元で開いて、この問題と照らした'],
-  ['originality', '独自性を確認した', '問題文・数値（表やグラフの値）・図表・選択肢・実験設定の組み立てを写していない。考え方や生物学の事実が同じなのは問題ない'],
+  ['originality', '独自性を確認した', '下の5つをすべて元の問題と比べ、どれも写していない（比べた記録が残る）。考え方や生物学の事実が同じなのは問題ない'],
   ['license', '利用許諾を得た', '権利者から、この使い方（公開・改変・有料での提供を含む）の許諾を得た。条件はメモに'],
   ['approved', '公開を承認する', '運営者として、この問題を公開してよいと判断した'],
 ];
+// 独自性は部分ごとに比べた記録を残す（すべて比べたときだけ「独自性を確認した」を付けられる）
+const COMPARE = [['statement', '問題文の文面'], ['numbers', '数値・データ（表やグラフの値）'], ['figures', '図表'], ['choices', '選択肢'], ['setup', '実験・状況の設定の組み立て']];
+const allCompared = (r) => COMPARE.every(([k]) => (r.compared || {})[k]);
 const OUTCOME = [['', '（下の2つでなければ空のまま）'], ['needs-rewrite', '書き直しが必要：元の問題に似すぎている部分がある'], ['rejected', '使わない'], ['provisional', '保留（確認中のまま）']];
 const CONTENT = [['ok', '正しい'], ['fix', '直す必要がある']];
 const LINK = [['confirmed', '確認済み'], ['needs-fix', '要修正'], ['weak', '関連性が低い'], ['auto', '自動推定のまま']];
 const LINK_NOTE = { confirmed: 'この問題で実際に問われている概念', 'needs-fix': '結びつき自体は近いが概念の選び方が違う', weak: '語が出てくるだけで、この問題の中心ではない', auto: '判断しない' };
 
-const clearedOk = (r) => !!r.approved && ((!!r.source && !!r.originality) || !!r.license);
+const clearedOk = (r) => !!r.approved && ((!!r.source && !!r.originality && allCompared(r)) || !!r.license);
 function count() {
   if (!B) return;
-  const n = B.items.filter(it => D[it.id] && Object.keys(D[it.id]).length > 1).length;
+  const n = B.items.filter(it => D[it.id] && Object.keys(D[it.id]).some(k => !['at', 'ms'].includes(k))).length;
   $('#count').textContent = `${n} / ${B.items.length}問を確認`;
 }
 
@@ -51,9 +54,18 @@ function radios(name, opts, val, notes = {}) {
   return opts.map(([v, label]) => `<label class="r"><input type="radio" name="${esc(name)}" value="${esc(v)}" ${val === v ? 'checked' : ''}> ${esc(label)}${notes[v] ? `<small>${esc(notes[v])}</small>` : ''}</label>`).join('');
 }
 
+// 確認にかかった時間：その問題を表示していて、タブが見えている間だけ数える（tools/review_stats.py が集計）
+let shownId = null, shownAt = 0;
+function tick() {
+  if (shownId && shownAt && !document.hidden) { const d0 = D[shownId] || (D[shownId] = { at: 0 }); d0.ms = (d0.ms || 0) + Math.min(Date.now() - shownAt, 10 * 60000); save(); }
+  shownAt = document.hidden ? 0 : Date.now();
+}
+document.addEventListener('visibilitychange', tick);
+window.addEventListener('beforeunload', tick);
 function draw() {
   const it = B.items[cur];
   if (!it) return;
+  if (shownId !== it.id) { tick(); shownId = it.id; shownAt = Date.now(); }
   const d = D[it.id] || (D[it.id] = { at: 0 });
   const r = it.rights || {};
   const conceptName = (id) => (B.allConcepts.find(c => c.id === id) || {}).name || id;
@@ -74,10 +86,12 @@ function draw() {
           <p>参考元（手元だけ）：<b>${esc(it.source || '（なし）')}</b></p>
           <p class="muted">種類：${esc(r.sourceKind)}・作り方：${esc(B.origins[r.origin] || r.origin)}${r.relation === 'variant' ? '（難関類題）' : ''}・いまの状態：${esc(B.reviews[(r.review || {}).status] || '')}</p>
           <p class="muted">元の問題を手元で開き、文面・数値（表やグラフの値）・図・実験設定の組み立てを写していないかを確かめてください。考え方や生物学の事実が同じなのは問題ありません。</p>
-          ${RCHECKS.map(([k, label, note]) => `<label class="r"><input type="checkbox" data-rc="${k}" ${(d.rights || {})[k] ? 'checked' : ''}> <b>${esc(label)}</b><small>${esc(note)}</small></label>`).join('')}
+          ${RCHECKS.map(([k, label, note]) => `<label class="r"><input type="checkbox" data-rc="${k}" ${(d.rights || {})[k] ? 'checked' : ''} ${k === 'originality' && !allCompared(d.rights || {}) ? 'disabled' : ''}> <b>${esc(label)}</b><small>${esc(note)}</small></label>
+            ${k === 'originality' ? `<div class="cmp">元の問題と比べて、写していないことを確かめた部分：${COMPARE.map(([c, cl]) => `<label><input type="checkbox" data-cmp="${c}" ${((d.rights || {}).compared || {})[c] ? 'checked' : ''}> ${esc(cl)}</label>`).join('')}<small>（この問題に無い部分は「無いことを確かめた」として付ける）</small></div>` : ''}`).join('')}
           <p class="verdict-line">${clearedOk(d.rights || {}) ? '✓ 確認済みとして記録されます（公開の条件を満たす）' : '記録だけ残り、公開の状態は変わりません（公開の承認＋「出典の特定と独自性の確認」または「利用許諾」が要る）'}</p>
           ${radios('outcome', OUTCOME, (d.rights || {}).outcome || '')}
-          <textarea id="rnote" placeholder="メモ（例：表の数値が元の問題と同じ）">${esc((d.rights || {}).note || '')}</textarea>
+          <label class="r unsure"><input type="checkbox" id="unsure" ${d.unsure ? 'checked' : ''}> 判断に迷った（基準を見直すための記録）</label>
+          <textarea id="rnote" placeholder="メモ（例：表の数値が元の問題と同じ／迷った理由）">${esc((d.rights || {}).note || '')}</textarea>
         </fieldset>
         <fieldset><legend>2. 内容の正しさ（生物学・答え・解説）</legend>
           ${radios('content', CONTENT, (d.content || {}).status)}
@@ -108,6 +122,14 @@ function draw() {
     if (kind === 'm') (d.remedy = d.remedy || {})[id] = x.value;
     set();
   }));
+  $('#item').querySelectorAll('[data-cmp]').forEach(x => x.addEventListener('change', () => {
+    const r = { ...(d.rights || {}) };
+    r.compared = { ...(r.compared || {}), [x.dataset.cmp]: x.checked };
+    if (!allCompared(r)) r.originality = false;
+    d.rights = r;
+    set(); draw();
+  }));
+  $('#unsure').addEventListener('change', (ev) => { d.unsure = ev.target.checked; set(); });
   $('#item').querySelectorAll('[data-rc]').forEach(x => x.addEventListener('change', () => {
     d.rights = { ...(d.rights || {}), [x.dataset.rc]: x.checked };
     set(); draw();
@@ -132,10 +154,11 @@ $('#load').addEventListener('click', () => load($('#bundle').value.trim()));
 $('#who').value = localStorage.getItem(KEY + '.who') || '';
 $('#who').addEventListener('change', (ev) => localStorage.setItem(KEY + '.who', ev.target.value.trim()));
 $('#export').addEventListener('click', () => {
+  tick();
   const who = $('#who').value.trim();
   if (!who) { alert('「確認した人」を入れてください（記録に残ります）'); return; }
   const out = { schema: 'flora.review-decisions/1', by: who, date: new Date().toISOString().slice(0, 10),
-    decisions: Object.fromEntries(Object.entries(D).filter(([, v]) => Object.keys(v).length > 1).map(([k, v]) => { const { at, ...rest } = v; return [k, rest]; })) };
+    decisions: Object.fromEntries(Object.entries(D).filter(([, v]) => Object.keys(v).some(k => !['at', 'ms'].includes(k))).map(([k, v]) => { const { at, ...rest } = v; return [k, rest]; })) };
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }));
   a.download = `review-${out.date}-${who}.json`;
