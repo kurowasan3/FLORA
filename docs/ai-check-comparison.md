@@ -15,7 +15,7 @@
 python3 tools/review_bundle.py --filter provisional --limit 50
 python3 tools/check_bundle_ids.py reports/review/provisional.json
 ```
-数・重複の有無・ID の集合が台帳と一致しなければ、確認を始めない。content/ が AI の点検のときと同じ版であること（`git log -- content/` で 2026-12-12 以降に問題の変更が無いこと）もあわせて確かめる。
+数・重複の有無・ID の集合が台帳と一致しなければ、確認を始めない。content/ が AI の点検のときと同じ版であること（`git log --oneline -- content/` の最新が `9e87394` であること）もあわせて確かめる。
 
 ## 3. 人の確認で記録するもの
 
