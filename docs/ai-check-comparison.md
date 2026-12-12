@@ -15,7 +15,15 @@
 python3 tools/review_bundle.py --filter provisional --limit 50
 python3 tools/check_bundle_ids.py reports/review/provisional.json
 ```
-数・重複の有無・ID の集合が台帳と一致しなければ、確認を始めない。content/ が AI の点検のときと同じ版であること（`git log --oneline -- content/` の最新が `9e87394` であること）もあわせて確かめる。
+数・重複の有無・ID の集合が台帳と一致しなければ、確認を始めない。content/ が AI の点検のときと同じ版であることも確かめる。コミットの履歴だけでは未コミットの変更が分からないので、次の4つを実行し、content/ についての出力が何も無いことを確かめる。
+
+```
+git log --oneline -1 -- content/     # 最新が 9e87394
+git status --short -- content/
+git diff -- content/
+git diff --cached -- content/
+git diff 9e87394 -- content/
+```
 
 ## 3. 人の確認で記録するもの
 
@@ -67,6 +75,8 @@ python3 tools/review_stats.py <書き出したファイル> --csv reports/review
 | AI の重大な見逃し | 人が「重大」とした指摘のうち、AI に対応する指摘が無いもの |
 | 重大度の不一致 | 対応がついた組のうち、AI と人で重大度が違うもの（どちら向きか） |
 | 人の指摘数・AI の指摘数 | それぞれの総数（重大度別） |
+
+「両方が見逃した欠陥」は、この 2 つの確認だけでは数えられない（どちらも見つけていないため）。のちの確認（別の人・利用者からの報告）で見つかったものを、あとから加える。
 
 AI の誤検出率 ＝ AI の誤検出 ÷ AI の指摘数。AI の見逃し率 ＝（人だけ）÷（人の指摘数）。50 問なので割合は大きくぶれる。両者の一致が多いことだけでは十分としない（同じ誤りを両方が見逃している可能性がある）。
 
