@@ -1253,7 +1253,7 @@ function renderWritten(step, e) {
     // 誤概念：選んだ誤答・解けなかった問題から記録し、補強問題を完答したら「直した」とする（js/misc_model.js）
     const det = M_MISC.detect({ fields, cm: useChoice ? b.cm : null, m: e.m, full: sg === 'full' });
     M_MISC.record(state, det);
-    M_MISC.resolve(state, e.id, sg === 'full', (knowledgeCache || {}).misconceptions);
+    M_MISC.resolve(state, e.id, sg === 'full', (knowledgeCache || {}).misconceptions, e.m);
     if (det.strong.length) a.log.mc = det.strong.slice();
     save();
     const after = $('#after');
@@ -1320,6 +1320,8 @@ async function addRemedy(mid, btn) {
   btn.disabled = true; btn.textContent = '読み込んでいます…';
   try { await ensureBodies(ids); } catch (err) { btn.disabled = false; btn.textContent = 'もう一度'; toast('問題を読み込めませんでした'); return; }
   session.steps.splice(session.i + 1, 0, ...ids.map(pid => ({ kind: 'problem', pid, why: `誤解の確認：${m.wrong}` })));
+  M_MISC.startPractice(state, mid);
+  save();
   saveSession();
   btn.textContent = `次に ${ids.length}問 追加しました`;
 }

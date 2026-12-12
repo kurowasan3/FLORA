@@ -3,7 +3,7 @@
 //   #kmap=<単元>     … 単元の概念の図（前提の向きに上から下へ）と一覧
 //   #concept=<ID>    … 概念の詳細：定義・説明・関係の図・前提を遡る・発展へ進む・関連する問題・用語カード・学ぶ・法則・誤解
 // 計算（習得状況・前提のたどり方）は js/kmap_model.js。表示だけをここに置く。
-import { isActive } from './misc_model.js';
+import { isActive, stage, STAGE_LABEL } from './misc_model.js';
 import { MASTERY, STATUS_LABEL, STATUS_MARK, masteryMap, prerequisiteChain, missingPrerequisites, dependents, unitLayers, searchConcepts } from './kmap_model.js';
 
 export const FILE_VERSION = '0.4.0';
@@ -244,7 +244,7 @@ async function conceptPage(view, env, id) {
       const r = (C.state().misc || {})[x.id];
       const rem = (x.remedy || []).filter(p => C.entryById.has(p));
       return `<div class="misc"><span class="wrong">✗ ${e(x.wrong)}</span><span class="right">→ ${e(x.right)}</span>
-        ${r && r.n ? `<span class="muted small">${isActive(r) ? '<b>! いま気をつけたい誤解</b>：' : '✓ 補強問題で確かめ済み：'}これまでに ${r.n}回（選んだ誤答から確かに ${r.s || 0}回）</span>` : ''}
+        ${r && r.n ? `<span class="muted small">${isActive(r) ? '<b>! いま気をつけたい誤解</b>' : ''}（${STAGE_LABEL[stage(r)]}・推定）：これまでに ${r.n}回検出（選んだ誤答から確かに ${r.s || 0}回）</span>` : ''}
         ${rem.length ? `<button class="btn small" data-remedy="${e(rem.join(','))}">確かめる問題（${rem.length}問）</button>` : ''}</div>`;
     }).join('')}</div>` : ''}
   </div>`;

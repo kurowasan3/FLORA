@@ -600,7 +600,15 @@ export function mergeState(L, R) {
     const a = (L.misc || {})[k], b = (R.misc || {})[k];
     if (!a || !b) { out.misc[k] = a || b; continue; }
     const nw = (a.last || 0) >= (b.last || 0) ? a : b;
-    out.misc[k] = { ...nw, n: Math.max(a.n || 0, b.n || 0), last: Math.max(a.last || 0, b.last || 0) };
+    const last = Math.max(a.last || 0, b.last || 0);
+    // 補強の記録（js/misc_model.js）：最後の検出より後のものだけを合わせる（片方の端末で再び検出されたら、補強はやり直し）
+    const fixes = [a, b].map(x => x.fix || 0).filter(t => t > last);
+    const fix = fixes.length ? Math.min(...fixes) : undefined;
+    const chk = fix ? [...new Set([...(a.fix === fix || (a.fix || 0) > last ? a.chk || [] : []), ...(b.fix === fix || (b.fix || 0) > last ? b.chk || [] : [])])].filter(t => t > fix).sort((x, y) => x - y) : undefined;
+    out.misc[k] = { ...nw, n: Math.max(a.n || 0, b.n || 0), ...(a.s || b.s ? { s: Math.max(a.s || 0, b.s || 0) } : {}), last,
+      ...(Math.max(a.tr || 0, b.tr || 0) ? { tr: Math.max(a.tr || 0, b.tr || 0) } : {}) };
+    delete out.misc[k].fix; delete out.misc[k].chk;
+    if (fix) { out.misc[k].fix = fix; out.misc[k].chk = chk; }
   }
   // 予測 → 実験の記録：両方を足す（同じ問題・同じ時刻は1つ）
   if (L.predictions || R.predictions) {
