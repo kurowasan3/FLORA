@@ -92,7 +92,13 @@
   "status": "published",
   "checks": {
    "schema": true,
-   "biology": true
+   "biology": true,
+   "ai": {
+    "date": "2026-12-12",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-01/findings.json",
+    "result": "指摘なし"
+   }
   }
  },
  "learn": {

@@ -36,7 +36,7 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "同じ制限酵素で切ると同じ形の切り口（付着末端）ができるので、別の DNA どうしを DNA リガーゼでつなぐことができる。"
+     "tex": "付着末端をつくる制限酵素では，同じ酵素で切ると同じ形の切り口（付着末端）ができるので、別の DNA どうしを DNA リガーゼでつなぐことができる。"
     }
    ]
   }
@@ -53,7 +53,14 @@
  ],
  "provenance": {
   "created": "2026-11-12",
-  "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+  "method": "FLORA 学ぶのデータをもとに作成（Claude）",
+  "revisions": [
+   {
+    "date": "2026-12-12",
+    "by": "Claude（claude-opus-5-5）・AI の点検 バッチ 1 指摘 1（人の確認なし）",
+    "note": "解説の「同じ制限酵素で切ると同じ形の切り口（付着末端）ができる」は、平滑末端をつくる制限酵素もあるので言い過ぎ。付着末端をつくる制限酵素の場合と限定する"
+   }
+  ]
  },
  "rights": {
   "origin": "original",
@@ -70,7 +77,13 @@
   "status": "published",
   "checks": {
    "schema": true,
-   "biology": true
+   "biology": true,
+   "ai": {
+    "date": "2026-12-12",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-01/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   }
  }
 }

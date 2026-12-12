@@ -4,6 +4,7 @@
     python3 tools/ai_audit.py prepare <バッチ番号> [--size 50]   … 対象を選び、点検前の状態を封印する（manifest.json）
     python3 tools/ai_audit.py seal <バッチ番号>                    … 点検の記録（findings.json）を検査し、sha256 を manifest に書く
     python3 tools/ai_audit.py apply <バッチ番号> [--dry-run]       … findings.json で「修正する」とした修正案だけを反映する（applied.json）
+    python3 tools/ai_audit.py verify <バッチ番号>                  … 受入の条件（復元・封印・提案と反映の区別・出典と公開の状態）を確かめる
     python3 tools/ai_audit.py report <バッチ番号>                  … 集計
 
 記録は reviews/ai-audit/batch-NN/ に置き、段階ごとに git にコミットする（点検前 → 記録の封印 → 反映）。
@@ -219,6 +220,43 @@ def apply(n, dry=False):
     print('次に：python3 tools/validate_content.py && python3 tools/build_data.py && node tests/run.mjs、そのあと git commit')
 
 
+def verify(n):
+    """受入の条件を確かめる：点検前の復元・記録の封印・提案と反映の区別・出典と公開の状態が変わっていないこと・反映後の一致"""
+    m = read(bdir(n) / 'manifest.json')
+    fd = read(bdir(n) / 'findings.json')
+    ap = read(bdir(n) / 'applied.json') if (bdir(n) / 'applied.json').exists() else None
+    F = files_by_id()
+    ok = True
+
+    def say(cond, msg):
+        nonlocal ok
+        ok = ok and cond
+        print(('  ✓ ' if cond else '  ✗ ') + msg)
+    rel = {pid: str(F[pid].relative_to(ROOT)) for pid in m['ids']}
+    restored = 0
+    for pid in m['ids']:
+        blob = subprocess.run(['git', 'show', f'{m["git_commit"]}:{rel[pid]}'], cwd=ROOT, capture_output=True).stdout
+        restored += hashlib.sha256(blob).hexdigest() == m['before_sha256'][pid]
+    say(restored == len(m['ids']), f'点検前のデータを git から復元でき、sha256 が一致する（{restored}/{len(m["ids"])}）')
+    say(sha(bdir(n) / 'findings.json') == m.get('findings_sha256'), '点検の記録が封印のときから変わっていない')
+    if ap:
+        say(ap['findings_sha256'] == m['findings_sha256'], '反映は封印した記録にもとづく')
+        fixes = {i + 1 for i, x in enumerate(fd['findings']) if x['decision'] == 'fix'}
+        say({a['finding'] for a in ap['applied']} == fixes, '反映したのは「修正する」とした指摘だけ（提案と反映を区別）')
+        say(all(sha(F[pid]) == h for pid, h in ap['after_sha256'].items()), '反映のあと、問題が変わっていない（反映後の sha256 が一致）')
+        changed_rights = 0
+        for pid in m['ids']:
+            blob = subprocess.run(['git', 'show', f'{m["git_commit"]}:{rel[pid]}'], cwd=ROOT, capture_output=True).stdout
+            old = json.loads(blob)
+            new = json.loads(F[pid].read_text(encoding='utf-8'))
+            changed_rights += json.dumps(old.get('rights'), sort_keys=True) != json.dumps(new.get('rights'), sort_keys=True) or old['quality']['status'] != new['quality']['status']
+        say(changed_rights == 0, '出典・権利と公開の状態が変わっていない')
+        holds = [x['id'] for x in fd['findings'] if x['decision'] == 'hold']
+        kept = all(json.loads(F[pid].read_text(encoding='utf-8'))['quality']['checks']['ai']['result'] == '指摘あり・要人の確認' for pid in holds)
+        say(kept, f'要人の確認の状態を問題に残している（{len(holds)}件）')
+    return ok
+
+
 def report(n):
     m = read(bdir(n) / 'manifest.json')
     fd = read(bdir(n) / 'findings.json')
@@ -233,7 +271,7 @@ def report(n):
         '要人の確認（保留）の指摘': sum(1 for x in f if x['decision'] == 'hold'),
         '要人の確認の問題': len({x['id'] for x in f if x['decision'] == 'hold'}),
         '直さない指摘': sum(1 for x in f if x['decision'] == 'no-change'),
-        '反映済み': bool(ap), 'テスト': fd.get('tests', '未記録'),
+        '反映済み': bool(ap), 'テスト': (ap or {}).get('tests', '未記録'),
     }
     for k, v in s.items():
         print(f'  {k}：{v}')
@@ -241,7 +279,7 @@ def report(n):
 
 
 def main(argv):
-    if len(argv) < 2 or argv[0] not in ('prepare', 'seal', 'apply', 'report'):
+    if len(argv) < 2 or argv[0] not in ('prepare', 'seal', 'apply', 'report', 'verify'):
         print(__doc__)
         return 0
     cmd, n = argv[0], argv[1]
@@ -251,6 +289,8 @@ def main(argv):
         seal(n)
     elif cmd == 'apply':
         apply(n, '--dry-run' in argv)
+    elif cmd == 'verify':
+        return 0 if verify(n) else 1
     else:
         report(n)
     return 0

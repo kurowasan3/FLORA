@@ -52,7 +52,14 @@
  ],
  "provenance": {
   "created": "2026-11-12",
-  "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+  "method": "FLORA 学ぶのデータをもとに作成（Claude）",
+  "revisions": [
+   {
+    "date": "2026-12-12",
+    "by": "Claude（claude-opus-5-5）・AI の点検 バッチ 1 指摘 3（人の確認なし）",
+    "note": "選択式の誤答「イオンポンプ」は、ナトリウムポンプを含むより広い呼び名で、誤りとは言い切れない。誤答から外す（正解とも言える語を選んだ学習者を不正解にしないため）"
+   }
+  ]
  },
  "rights": {
   "origin": "original",
@@ -69,7 +76,13 @@
   "status": "published",
   "checks": {
    "schema": true,
-   "biology": true
+   "biology": true,
+   "ai": {
+    "date": "2026-12-12",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-01/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   }
  },
  "learn": {

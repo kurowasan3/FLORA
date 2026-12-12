@@ -36,7 +36,7 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "ラクトースオペロンには、ラクトースの取り込み・分解にかかわる 3 つの遺伝子が並んでいる。"
+     "tex": "ラクトースオペロンには、ラクトースの利用にかかわる 3 つの遺伝子（ラクトースを分解する酵素や、取り込む輸送体の遺伝子など）が並んでいる。"
     }
    ]
   }
@@ -52,7 +52,14 @@
  ],
  "provenance": {
   "created": "2026-11-12",
-  "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+  "method": "FLORA 学ぶのデータをもとに作成（Claude）",
+  "revisions": [
+   {
+    "date": "2026-12-12",
+    "by": "Claude（claude-opus-5-5）・AI の点検 バッチ 1 指摘 2（人の確認なし）",
+    "note": "解説の「ラクトースの取り込み・分解にかかわる 3 つの遺伝子」は、3 つ目（lacA：アセチル基転移酵素）が取り込みにも分解にもかかわらないので不正確。「ラクトースの利用にかかわる」とする"
+   }
+  ]
  },
  "rights": {
   "origin": "original",
@@ -69,7 +76,13 @@
   "status": "published",
   "checks": {
    "schema": true,
-   "biology": true
+   "biology": true,
+   "ai": {
+    "date": "2026-12-12",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-01/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   }
  },
  "learn": {

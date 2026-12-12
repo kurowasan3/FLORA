@@ -1,0 +1,95 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 1,
+ "date": "2026-12-12",
+ "findings_sha256": "c17bde3ce4b9efaf75bc7b417b653ff950f4b1f507a1b00842ce6736bd742842",
+ "applied": [
+  {
+   "finding": 2,
+   "id": "GEN-REG-001",
+   "replace": [
+    [
+     "ラクトースの取り込み・分解にかかわる 3 つの遺伝子が並んでいる",
+     "ラクトースの利用にかかわる 3 つの遺伝子（ラクトースを分解する酵素や、取り込む輸送体の遺伝子など）が並んでいる"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 1,
+   "id": "GEN-BIO-001",
+   "replace": [
+    [
+     "同じ制限酵素で切ると同じ形の切り口（付着末端）ができるので",
+     "付着末端をつくる制限酵素では，同じ酵素で切ると同じ形の切り口（付着末端）ができるので"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "CEL-MEM-002",
+   "replace": [],
+   "choices_exclude": [
+    {
+     "field": 0,
+     "value": "イオンポンプ"
+    }
+   ]
+  }
+ ],
+ "not_applied": [],
+ "after_sha256": {
+  "CEL-CST-001": "882d19deafca0d90290381a3af226fd6f0eceaa922e138bbae0856f45eea701b",
+  "CEL-MEM-001": "0b4295e806f71800928260162af48359c9b2edc062c976efc6408a6dfa98cae6",
+  "CEL-PRO-001": "51d11b82f74c791fd2dc449deea7a48cdf1559207d12b04ecbb2641ece3aa79a",
+  "CEL-ENZ-001": "68a40048bba94702c9a8c6fe61a058264b679833c0478fa4179c2de59433935d",
+  "DEV-FER-001": "25f4017eb0dbc28c21c1231d00ad47a02f1c68915e2ff959d8ec380e93d4f4cb",
+  "DEV-EMB-001": "ae29b01f90172a01c1c26dfec6d3eae31217df58f15e2ced85fb6e2486dfd27f",
+  "DEV-IND-001": "8e1a6b1119f2583d6f6bab4552d10fb4ee066e18acd07f99692018269d173685",
+  "DEV-PDV-001": "905fdf9124c5c147badc60dfdfecbbe9373cda18f22941e9a1d2e0d225276a4c",
+  "ECO-VEG-001": "ed2a1f415b4ac03a58c5bee25a7cf28b81b46042a7704619820a3dd8cfa0b903",
+  "ECO-POP-001": "2accd33ec5e67e762a720a292f42e0374763c2022cf8d22b36b4216c2159056e",
+  "ECO-CYC-001": "27877702482a5c2eafa61eec8acca18a8cf172ec1615e99b8c8b09d3e25fb1a9",
+  "ECO-CON-001": "4e932d97016ef78ea3dd4d33af47b24700330771143d35eeb9d6fcf53764ce34",
+  "EVO-HIS-001": "b13e7995efbb796b2de7d7fd79f6352b943091ffe635ef8cbca45f18935dfdac",
+  "EVO-MEC-001": "5fd45abfae9b7f62b4840626f8ac9e5a96846e9652a352aabc23685a3498b9de",
+  "EVO-PHY-001": "665597eedc0950469d04d9e8224ac30ac05eba8ad9a8f193ad0dbbe30d1a6f7e",
+  "GEN-DNA-001": "dd5d84a0255ffeba2656497383801a7b74c57735772ad999c7b2798ff7c835e0",
+  "GEN-MIT-001": "ff8877de26752f1b2df49a27986d5a7851db10a127784313c7d866ec09567eb1",
+  "GEN-EXP-001": "b5ff8013df3fb3a37c928c2feb9637c20fffaf5df747803791188d3b4ca6faa2",
+  "GEN-REG-001": "4a699a41098f7f6bb8b81188802b8d1dad1defae2963bf2f1517cb7be30edeca",
+  "GEN-BIO-001": "c0b5347873f33d8c22a022c0311076b118ea039c83598d0d8d3849d4ddf50b12",
+  "GEN-MEI-001": "5f41080f93ab0ab6d1457acd5bc63ee6ac398bb5326d12770bcabc5d8ae8e344",
+  "GEN-LNK-001": "2dd3ea2d46bb323c3f05aa650dbb9af381cbed187b3e50cdf77b99ea79c8dc07",
+  "HOM-BLD-001": "22f5e227cec5ec13e1badd303d10d61fffcd508e8c7a0058d4bbbec698f1bcf4",
+  "HOM-KID-001": "6799f320a327cc025c71122a47da660d46a691f2de8997abe4ac4e8ba0a0717a",
+  "HOM-HOR-001": "a4283108e9c588db2d07076face0549c94ff46f0527b5d436c1718ca035323a4",
+  "HOM-GLU-001": "4f86d1c2d29d6c5a6d780f5c0e4de7e3c047ef13510d8520bdbd15c8af22f5f1",
+  "HOM-IMM-001": "f24ed65fe0013fbf1d043474d417fb1d9bb9ebd7cc69728ee6d5ad186a7e3021",
+  "MET-ATP-001": "363d67efe7f49ac46b3627ba88b1209f8de63164347480f4bebefe97cef1d844",
+  "MET-RSP-001": "d4ba9745044e309bd4caab34b881591dea82be49d36a17a5a2ac4f409731f61d",
+  "MET-PHS-001": "931c1afd393dbcada91f485331ec48d772273861bdc494acf4db492f1a920e4c",
+  "PLA-PHM-001": "959a78797c883ca9358609ba17f9bd3c158aadb4310f424942367023ffc13a7d",
+  "PLA-FLW-001": "6e22d4e24b17391c723b62c43c8137eb27cfabc3a3b23768ca7a19b51f84f42b",
+  "RES-SEN-001": "b96be285e1b7f9527b1ba2fa448e69c38c3bcacae4aa276876924157a96b57ba",
+  "RES-NEU-001": "7177d8f86ab3fb0503e7b1da432c8f72e82495acf45e360829494c4a0edea203",
+  "RES-MUS-001": "4a762a93501abf97beb30e5616205e3028c00088c0e41a988bb2a9172ea3ace7",
+  "RES-BEH-001": "19379c8b71692685e917e81e3ccfd63bfad6bec2d55e4f26a9cab017a0238839",
+  "CEL-CST-002": "860283f27beea62932b31eda6534a8dcd88f208b1bb30f3d53ec42dce0c2e3af",
+  "CEL-MEM-002": "c74abfc39f883966a7193013048e50b8fb7f59f5e82fe79dcee8a37dbfc19835",
+  "CEL-PRO-002": "cfa0d119e2a75beee74139c7ae290294f875c36b2eb42823ada7f27e1b117400",
+  "CEL-ENZ-002": "6794f258f61faedeb008a3688d863c739e609ef2b5847ba0b0746e485394e3b3",
+  "DEV-FER-002": "33c5d2d1639b1809ce3cd6a6cd3d0c211bcd0809fdcb01098efaacb2ef0e42d1",
+  "DEV-EMB-002": "075c8ae438c35ae551fafc343916c0f39b7d2d6dd3029948e4e522fcbfe4d7ed",
+  "DEV-IND-002": "5f8125c9878dc06305bbae1d34facfaef0c2b3e54a82527bb0acde33df2b2b3b",
+  "DEV-PDV-002": "4c4d1954c7452bef46a4cc5873f4aa6ddd6a608c89ee5e95d11654c47afeeb59",
+  "ECO-VEG-002": "b9b32a86b49ca9b1be0e47a83be884a78e82e662bae5c015506dba48382bb30c",
+  "ECO-POP-002": "93393967c80448f4db699ef7195dca548cf7f3c9dd6de38fe4fb30ee88f2b017",
+  "ECO-CYC-002": "d402d018584dbf3e76967bc1405c552eb1a82eadc075c3b2cf9032af3ee1ead8",
+  "ECO-CON-002": "3302d22dae986dccd37cb989263fdefd69af2bef5e86d8771bb9c70fe9bd7dfd",
+  "EVO-HIS-002": "1d70e5f0ac9cb03992c7270d56c837a9ecc3ec27531f848c3c7bdda2f353d939",
+  "EVO-MEC-002": "80ddcd8778ab239193f6677ef6206e1b067a20146110fed436ebd6de24f6bc96"
+ },
+ "tests": "通過（2026-12-12：check_schema・validate_content・build_data・make_choices --check・node tests/run.mjs --e2e すべて通過）"
+}
