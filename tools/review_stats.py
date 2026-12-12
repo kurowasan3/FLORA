@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """確認の結果（tools/review/ で書き出した JSON）から、確認の手間と結果の割合を集計する
 
-    python3 tools/review_stats.py review-2026-12-20-名前.json [ほかの結果…] [--rest 791]
+    python3 tools/review_stats.py review-2026-12-20-名前.json [ほかの結果…] [--rest 791] [--csv 出力.csv]
 
 出すもの：確認した問題数、1問あたりの時間（中央値・平均。画面を表示していた時間）、
   内容の修正が要る割合、公開できない（書き直し・使わない）割合、確認済み（公開の条件を満たした）割合、
   確認の途中（条件がそろわない）割合、判断に迷った割合、概念の結びつきを変えた割合、
   残り（--rest、既定は確認中として公開中の問題数）を同じ手間で確認したときの見込み時間。
+あわせて、単元別・参考元の種類別（入試・オリンピック…）の内容修正率・公開不可率・迷った割合を出す。
+--csv で1問1行の記録（ID・単元・参考元の種類・確認の点数・時間・各確認・結果）を書き出す。
+時間は確認の画面が自動で記録したもの（タブが隠れている間・2分以上操作がない間は数えない）。
 数は記録から数えたもので、少ない数の割合は大きくぶれる（確認した数をあわせて出す）。
 """
 import json
@@ -15,7 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from content_lib import load_provisional, load_withheld  # noqa: E402
+from content_lib import load_problems, load_provisional, load_withheld  # noqa: E402
 
 CHECKS = ('source', 'originality', 'license', 'approved')
 COMPARE = ('statement', 'numbers', 'figures', 'choices', 'setup')
@@ -49,8 +52,39 @@ def stats(decs):
     return out
 
 
+def breakdown(decs, meta, key):
+    """key（unit・source）ごとの 件数・内容修正率・公開不可率・迷った割合"""
+    groups = {}
+    for dec in decs:
+        for pid, d in dec['decisions'].items():
+            g = meta.get(pid, {}).get(key, '?')
+            x = groups.setdefault(g, [0, 0, 0, 0])
+            x[0] += 1
+            x[1] += (d.get('content') or {}).get('status') == 'fix'
+            x[2] += (d.get('rights') or {}).get('outcome') in ('needs-rewrite', 'rejected')
+            x[3] += bool(d.get('unsure'))
+    return {g: {'n': x[0], 'fix': round(100 * x[1] / x[0]), 'unpub': round(100 * x[2] / x[0]), 'unsure': round(100 * x[3] / x[0])}
+            for g, x in sorted(groups.items(), key=lambda kv: -kv[1][0])}
+
+
+def write_csv(path, decs, meta):
+    import csv
+    with open(path, 'w', newline='', encoding='utf-8-sig') as f:
+        w = csv.writer(f)
+        w.writerow(['ID', '単元', '参考元の種類', '確認の点数', '分', *CHECKS, *[f'比較:{k}' for k in COMPARE], '結果', '内容', '迷った', '確認した人', '日付', 'メモ'])
+        for dec in decs:
+            for pid, d in dec['decisions'].items():
+                r, m = d.get('rights') or {}, meta.get(pid, {})
+                w.writerow([pid, m.get('unit', ''), m.get('source', ''), m.get('risk', ''), round(d.get('ms', 0) / 60000, 1),
+                            *[int(bool(r.get(k))) for k in CHECKS], *[int(bool((r.get('compared') or {}).get(k))) for k in COMPARE],
+                            r.get('outcome') or ('確認済み' if cleared(r) else '途中' if any(r.get(k) for k in CHECKS) else ''),
+                            (d.get('content') or {}).get('status', ''), int(bool(d.get('unsure'))), dec.get('by', ''), dec.get('date', ''),
+                            ' / '.join(x for x in ((r.get('note') or ''), ((d.get('content') or {}).get('note') or '')) if x)])
+
+
 def main(argv):
-    files = [a for a in argv if not a.startswith('--') and not (argv.index(a) > 0 and argv[argv.index(a) - 1] == '--rest')]
+    skip = {argv[i + 1] for i, a in enumerate(argv) if a in ('--rest', '--csv') and i + 1 < len(argv)}
+    files = [a for a in argv if not a.startswith('--') and a not in skip]
     if not files:
         print(__doc__)
         return 0
@@ -69,6 +103,19 @@ def main(argv):
     if s['minutes_mean']:
         h = rest * s['minutes_mean'] / 60
         print(f'  残り {rest}問を同じ手間で確認すると 約 {h:.0f} 時間（1日2時間なら 約 {h / 2:.0f} 日）')
+    from review_bundle import risk
+    from content_lib import load_knowledge
+    unit_name = {u['key']: u['name'] for u in load_knowledge()['taxonomy']['units']}
+    kind = {'entrance-exam': '大学入試', 'olympiad': '生物学オリンピック', 'commercial-workbook': '市販問題集', 'textbook': '教科書・図説', 'other': 'その他', 'none': '自作'}
+    meta = {p['id']: {'unit': unit_name.get(p['unit'], p['unit']), 'source': kind.get((p.get('rights') or {}).get('sourceKind', ''), ''),
+                      'risk': risk(p, p.get('rights'))[0]} for _, p in load_problems()}
+    for key, title in (('source', '参考元の種類別'), ('unit', '単元別')):
+        print(f'  {title}（件数・内容修正・公開不可・迷った）：')
+        for g, x in breakdown(decs, meta, key).items():
+            print(f'    {g}：{x["n"]}問・{x["fix"]}%・{x["unpub"]}%・{x["unsure"]}%')
+    if '--csv' in argv:
+        write_csv(argv[argv.index('--csv') + 1], decs, meta)
+        print(f'  1問1行の記録：{argv[argv.index("--csv") + 1]}')
     if s['n'] < 30:
         print('  ※ 確認した数が少ないので、割合は大きくぶれます')
     return 0

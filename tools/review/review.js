@@ -55,10 +55,17 @@ function radios(name, opts, val, notes = {}) {
 }
 
 // 確認にかかった時間：その問題を表示していて、タブが見えている間だけ数える（tools/review_stats.py が集計）
-let shownId = null, shownAt = 0;
+//   操作（マウス・キー・スクロール）が IDLE 以上ないあいだは離席とみなして数えない
+const IDLE = 2 * 60000;
+let shownId = null, shownAt = 0, lastInput = Date.now();
 function tick() {
-  if (shownId && shownAt && !document.hidden) { const d0 = D[shownId] || (D[shownId] = { at: 0 }); d0.ms = (d0.ms || 0) + Math.min(Date.now() - shownAt, 10 * 60000); save(); }
-  shownAt = document.hidden ? 0 : Date.now();
+  const now = Date.now();
+  const end = Math.min(now, lastInput + IDLE);
+  if (shownId && shownAt && !document.hidden && end > shownAt) { const d0 = D[shownId] || (D[shownId] = { at: 0 }); d0.ms = (d0.ms || 0) + Math.min(end - shownAt, 10 * 60000); save(); }
+  shownAt = document.hidden ? 0 : now;
+}
+for (const ev of ['mousemove', 'mousedown', 'keydown', 'wheel', 'touchstart', 'scroll']) {
+  window.addEventListener(ev, () => { const now = Date.now(); if (now - lastInput > IDLE) { tick(); shownAt = now; } lastInput = now; }, { passive: true, capture: true });
 }
 document.addEventListener('visibilitychange', tick);
 window.addEventListener('beforeunload', tick);
