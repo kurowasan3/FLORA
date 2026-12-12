@@ -70,8 +70,7 @@
   "tex": "代謝経路の酵素が欠けると，止まった段階より前の物質がたまって別の経路に流れ，後の物質が不足する．枝分かれより後ろの段階の欠損は他方の枝に影響せず，前の段階の欠損では後ろの物質（チロシン）を食物から補う必要が生じる．"
  },
  "concepts": [
-  "gene-expression",
-  "metabolism"
+  "gene-expression"
  ],
  "laws": [],
  "misconceptions": [],
@@ -85,6 +84,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "olympiad",
+  "relation": "based-on",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

@@ -46,10 +46,14 @@ def build_kmap(concepts, laws, miscs, index_entries, units, learn):
                 incoming[r['to']].append({'type': r['type'], 'from': c['id']})
     # 問題（公開分）
     probs = {c['id']: [] for c in concepts}
+    confirmed = {c['id']: [] for c in concepts}   # 人が確認した結びつき（e['cv']）。それ以外は自動推定の候補
     for e in index_entries:
         for cid in e.get('c', []):
             if cid in probs:
                 probs[cid].append(e['id'])
+        for cid in e.get('cv', []):
+            if cid in confirmed:
+                confirmed[cid].append(e['id'])
     # 用語カード：完全一致
     word_to_concept = {}
     for c in concepts:
@@ -97,7 +101,7 @@ def build_kmap(concepts, laws, miscs, index_entries, units, learn):
             'id': c['id'], 'name': c['name'], 'aliases': c['aliases'], 'unit': c['unit'], 'kind': c['kind'],
             'stage': c['stage'], 'importance': c['importance'], 'def': c['def'],
             **({'detail': c['detail']} if c.get('detail') else {}), **({'exam': c['exam']} if c.get('exam') else {}),
-            'out': rel, 'in': inc, 'problems': probs[c['id']], 'terms': terms_of[c['id']],
+            'out': rel, 'in': inc, 'problems': probs[c['id']], 'confirmed': confirmed[c['id']], 'terms': terms_of[c['id']],
             'learn': learn_of[c['id']], 'laws': laws_of[c['id']], 'misconceptions': misc_of[c['id']],
         })
     return index, detail, term_links

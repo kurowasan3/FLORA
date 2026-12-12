@@ -1,5 +1,5 @@
 :root {
-  --flora-version: '0.3.0';
+  --flora-version: '0.4.0';
   --paper: #f6f4ee;
   --card: #ffffff;
   --ink: #1c1d21;
@@ -1119,3 +1119,7 @@ details.howto ol { margin: 8px 0 0; padding-left: 1.2em; line-height: 1.8; }
 .km-cap { font-size: 10px; fill: var(--ink-2); text-anchor: middle; font-weight: 700; }
 .km-more { font-size: 10px; fill: var(--ink-2); text-anchor: middle; }
 @media (max-width: 520px) { .km-rel { grid-template-columns: 1fr; gap: 2px; } }
+.chip.rv { border-style: dashed; }
+.misc-alert { margin: 10px 0; display: grid; gap: 8px; }
+.misc-alert .misc { display: grid; gap: 4px; padding: 10px 12px; border-radius: 10px; border: 1.5px dashed var(--warn); background: var(--warn-soft); }
+.misc-alert .btn { justify-self: start; margin-top: 4px; }

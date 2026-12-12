@@ -10,9 +10,15 @@
     出てくるかを調べ、出てきた場所の重み（テーマ・タグ 4、核となる考え方 2、問題文 1、答え・解説 0.5）を足して点数にする。
   ・問題と同じ単元の概念は 2倍、同じ分野は 1倍、ほかの分野は 0.6倍（複合問題も拾う）。
   ・1文字の別名は使わない。2文字の別名は重みを半分にする（「受容体」と「受容器」の取り違えなどを減らす）。
+  ・最長一致：別の概念のより長い語の一部として出てくる語は数えない（「フィードバック阻害」の中の「フィードバック」など）。
+  ・別の分野の細かい概念は、点数 4.5 以上のときだけ付ける（同じ分野は 3 以上）。
   ・先頭は必ず問題の単元の要の概念（topic）。続けて点数 3 以上の概念を高い順に最大4つ。
   ・単元の要の概念（topic）どうしは、ほかの単元の要の概念も点数が 6 以上なら含める（複合問題）。
   ・手で作った問題（provenance.method が「問題管理表から取り込み」でないもの）は、もとの概念を残し、見つかった概念を足す。
+  ・人が確認した結びつき（conceptStatus に書かれた概念：確認済み・要修正・関連性が低い）は消さない（自動で付け直しても残る）。
+    自動で付けた結びつきは「自動推定」の候補であって、正しいと確かめたものではない（docs/knowledge-map.md）。
+
+    python3 tools/link_concepts.py --write --only ID1,ID2  … 指定の問題だけ（取り込みのとき）
 """
 import json
 import re
@@ -57,14 +63,54 @@ def words_of(c):
     return out
 
 
+_VOCAB = {}
+
+
+def vocab(concepts):
+    """すべての概念の語 → その語を持つ概念 ID（最長一致に使う）"""
+    key = id(concepts)
+    if key not in _VOCAB:
+        v = {}
+        for c in concepts:
+            for w, _ in words_of(c):
+                v.setdefault(w, set()).add(c['id'])
+        _VOCAB[key] = v
+    return _VOCAB[key]
+
+
+def hits(text, w, owner, V):
+    """語 w が text に、別の概念のより長い語の一部としてではなく出てくるか（最長一致）。
+    例：「フィードバック阻害」の中の「フィードバック」、「促進拡散」の中の「拡散」は数えない"""
+    i = text.find(w)
+    while i >= 0:
+        covered = False
+        for lw, owners in V.items():
+            if len(lw) <= len(w) or w not in lw or owner in owners:
+                continue
+            k = lw.find(w)
+            while k >= 0:
+                st = i - k
+                if st >= 0 and text.startswith(lw, st):
+                    covered = True
+                    break
+                k = lw.find(w, k + 1)
+            if covered:
+                break
+        if not covered:
+            return True
+        i = text.find(w, i + 1)
+    return False
+
+
 def score(p, concepts, unit_field):
     T = {k: norm(v) for k, v in texts(p).items()}
+    V = vocab(concepts)
     res = {}
     for c in concepts:
         sc, why = 0.0, []
         for w, ww in words_of(c):
             for k, wt in W.items():
-                if w in T[k]:
+                if w in T[k] and hits(T[k], w, c['id'], V):
                     sc += wt * ww
                     why.append(f'{k}:{w}')
         if not sc:
@@ -86,7 +132,7 @@ def link(p, concepts, by_id, hub_of, unit_field, manual):
         if c['kind'] == 'topic':
             if s >= 6:
                 picked.append(cid)
-        elif s >= 3:
+        elif s >= (4.5 if unit_field[c['unit']] != p['field'] else 3):   # 別の分野の細かい概念は、より確かなときだけ
             picked.append(cid)
         if len(picked) >= 5:
             break
@@ -125,9 +171,14 @@ def main(argv):
         return 0
     changed = 0
     sizes = {}
+    only = set(argv[argv.index('--only') + 1].split(',')) if '--only' in argv else None
     for d, p in probs:
+        if only is not None and p['id'] not in only:
+            continue
         manual = '問題管理表から取り込み' not in p['provenance']['method']
         picked, _ = link(p, concepts, by_id, hub_of, unit_field, manual)
+        human = [c for c in p['concepts'] if c in p.get('conceptStatus', {})]
+        picked = human + [c for c in picked if c not in human]
         sizes[len(picked)] = sizes.get(len(picked), 0) + 1
         if picked != p['concepts']:
             changed += 1

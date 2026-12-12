@@ -78,8 +78,7 @@
   "tex": "拡散による酸素の取り込みは表面積に比例し隔てる層の厚さに反比例し分圧差に比例するので，呼吸器官の能力は「表面積÷厚さ」で比べられる．両対数グラフの直線の傾きはべき乗の指数で，体重あたりの量の変化を読み取れる．"
  },
  "concepts": [
-  "body-fluid",
-  "diffusion-osmosis"
+  "body-fluid"
  ],
  "laws": [],
  "misconceptions": [],
@@ -93,6 +92,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "olympiad",
+  "relation": "based-on",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

@@ -13,7 +13,7 @@ const py = process.env.PYTHON || 'python3';
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'flora-'));
 
 const steps = [
-  ['正規データの Schema（問題・概念・法則・誤概念・問題セット）', py, ['tools/check_schema.py']],
+  ['正規データの Schema（問題・出典と権利・概念・法則・誤概念・問題セット）', py, ['tools/check_schema.py']],
   ['正規データの整合（ID の台帳・図の参照と漏れ・SVG の安全性・反応式のつり合い・学ぶのデータ・因果の答え・参照・単位）', py, ['tools/validate_content.py']],
   ['content/ から data/ を作り直すと同じになる', py, ['-c', `
 import filecmp, sys
@@ -39,6 +39,8 @@ sys.exit(0 if ok else 1)`]],
   ['自動採点の回帰テスト', 'node', ['tests/answer.test.mjs']],
   ['catalog.js・anim.js の単体テスト（共通ビュー・図・概念・学ぶのデータ・アニメーション・因果の計算・出題形式・検索・問題セット）', 'node', ['tests/catalog.test.mjs']],
   ['知識の地図（習得状況・前提のたどり方の計算、data/kmap/ の参照・つながり・問題との対応）', 'node', ['tests/kmap.test.mjs']],
+  ['誤概念の検出と補強（js/misc_model.js）・補強問題と選択肢の整合', 'node', ['tests/misc.test.mjs']],
+  ['出典・権利の公開の条件と、人の確認の反映（content/ の写しで）', py, ['tests/review_test.py']],
   ['選択式の選択肢（content/choices.json）が入力用の答えと合っている', 'node', ['tools/make_choices.mjs', 'content', '--check']],
   ['同期の単体テスト（記録の合わせ方・にせ Supabase との通信）', 'node', ['tests/sync.test.mjs']],
   ['学習記録の保存・点検・バックアップ・移行（store.js）の単体テスト', 'node', ['tests/store.test.mjs']],
@@ -47,7 +49,7 @@ sys.exit(0 if ok else 1)`]],
   ['配信用の dist/（必要なファイルだけ・CSP・配信してはいけないものが無い）', py, ['tools/build_dist.py', path.join(tmp, 'dist')]],
   ['すべての JS モジュールを読み込める（構文エラーがない）', 'node', ['tests/syntax.test.mjs']],
 ];
-if (process.argv.includes('--e2e')) steps.push(['ブラウザでの通し操作', 'node', ['tests/e2e.mjs']], ['今日の学習・解答の形式・ブックマーク・バックアップ（v0.2）', 'node', ['tests/e2e_modes.mjs']], ['知識の地図（PC・スマートフォン、ライト・ダーク、オフライン、問題・用語カードからの移動）', 'node', ['tests/e2e_kmap.mjs']]);
+if (process.argv.includes('--e2e')) steps.push(['ブラウザでの通し操作', 'node', ['tests/e2e.mjs']], ['今日の学習・解答の形式・ブックマーク・バックアップ（v0.2）', 'node', ['tests/e2e_modes.mjs']], ['知識の地図（PC・スマートフォン、ライト・ダーク、オフライン、問題・用語カードからの移動）', 'node', ['tests/e2e_kmap.mjs']], ['出典の確認中の印・誤概念の検出と補強問題・確認の画面（v0.4）', 'node', ['tests/e2e_phase2.mjs']]);
 
 let failed = 0;
 for (const [name, cmd, args] of steps) {

@@ -1,7 +1,7 @@
 // 知識の地図の計算（表示から切り離した純粋な関数。tests/kmap.test.mjs で確かめる）
 //   習得状況：概念に結びついた問題の最新の結果と、用語カードの記憶の状態から求める
 //   前提をたどる・発展へ進む：関係（prerequisite）の向きにたどる
-export const FILE_VERSION = '0.3.0';
+export const FILE_VERSION = '0.4.0';
 
 // 判定の目安（docs/knowledge-map.md に書いた規則と同じ）
 export const MASTERY = { minEvidence: 3, mastered: 0.7, weak: 0.5 };

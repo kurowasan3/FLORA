@@ -86,9 +86,7 @@
   "tex": "極細胞の形成に必要な母性因子の変異では，子の稔性が母親の遺伝子型で決まるので不稔は遺伝子型より1世代遅れて現れ，不稔の個体自身の遺伝子型は一致しない（Gg と gg が半々）．卵への細胞質の注入で母親由来の細胞質の因子であることを示し，生殖細胞と卵巣の体細胞の遺伝子型を変えた移植キメラの正逆の組合せで，遺伝子がはたらく細胞を決める．"
  },
  "concepts": [
-  "induction",
-  "segregation-dominance",
-  "mutation"
+  "induction"
  ],
  "laws": [],
  "misconceptions": [],
@@ -102,6 +100,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "entrance-exam",
+  "relation": "variant",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

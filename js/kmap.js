@@ -3,9 +3,10 @@
 //   #kmap=<単元>     … 単元の概念の図（前提の向きに上から下へ）と一覧
 //   #concept=<ID>    … 概念の詳細：定義・説明・関係の図・前提を遡る・発展へ進む・関連する問題・用語カード・学ぶ・法則・誤解
 // 計算（習得状況・前提のたどり方）は js/kmap_model.js。表示だけをここに置く。
+import { isActive } from './misc_model.js';
 import { MASTERY, STATUS_LABEL, STATUS_MARK, masteryMap, prerequisiteChain, missingPrerequisites, dependents, unitLayers, searchConcepts } from './kmap_model.js';
 
-export const FILE_VERSION = '0.3.0';
+export const FILE_VERSION = '0.4.0';
 
 let C = null;   // app.js から渡すもの（esc・math・状態・問題の一覧・開く関数など）
 const $ = (s, el = document) => el.querySelector(s);
@@ -16,7 +17,7 @@ const shortName = (n) => n.replace(/（.*?）/g, '').trim();
 const statusChip = (m) => `<span class="km-st st-${m.status}" title="${e(statusNote(m))}"><b aria-hidden="true">${STATUS_MARK[m.status]}</b>${STATUS_LABEL[m.status]}</span>`;
 function statusNote(m) {
   if (m.status === 'new') return m.nProbAll ? `まだ記録がありません（関連する問題 ${m.nProbAll}問）` : 'まだ記録がありません';
-  return `問題 ${m.nProb}問・用語カード ${m.nCard}枚の記録から（得点 ${Math.round(m.score * 100)}）`;
+  return `問題 ${m.nProb}問・用語カード ${m.nCard}枚の記録から求めた目安（得点 ${Math.round(m.score * 100)}）`;
 }
 const stars = (i) => `<span class="km-imp" aria-label="入試での重要度 ${i}">${'★'.repeat(i)}${'☆'.repeat(3 - i)}</span>`;
 
@@ -56,10 +57,10 @@ function homePage(view, env) {
       <label>状態 <select id="kmstatus">${[['all', 'すべて'], ...Object.entries(STATUS_LABEL)].map(([k, v]) => `<option value="${k}" ${k === st ? 'selected' : ''}>${e(v)}</option>`).join('')}</select></label>
     </div>
     <div id="kmfilt"></div>
-    ${weak.length ? `<h2>理解が不十分な概念</h2><p class="muted small km-note">最近の問題・用語カードの結果から。前提の概念から確かめると効果的です。</p>
+    ${weak.length ? `<h2>理解が不十分かもしれない概念</h2><p class="muted small km-note">最近の問題・用語カードの結果からの目安です。前提の概念から確かめると効果的です。</p>
       <div class="km-list">${weak.map(c => row(c, mastery)).join('')}</div>` : ''}
     <h2>単元から探す</h2>
-    <p class="muted small km-note">記号：${Object.entries(STATUS_LABEL).map(([k, v]) => `${STATUS_MARK[k]} ${v}`).join('　')}（記録が ${MASTERY.minEvidence} つ以上で、得点 ${Math.round(MASTERY.mastered * 100)} 以上なら習得）</p>
+    <p class="muted small km-note">記号：${Object.entries(STATUS_LABEL).map(([k, v]) => `${STATUS_MARK[k]} ${v}`).join('　')}。習得の状態は、問題と用語カードの記録から機械的に求めた<b>目安</b>です（記録が ${MASTERY.minEvidence} つ以上で得点 ${Math.round(MASTERY.mastered * 100)} 以上なら「習得」、記録が2つ以上で得点 ${Math.round(MASTERY.weak * 100)} 未満なら「要復習」。この基準は仮のもので、実際の理解度を保証するものではありません）。</p>
     ${subjects.map(sub => `<h3 class="km-sub">${e(sub)}</h3><div class="km-units">${C.FIELDS.filter(f => f.subject === sub).map(f => {
       const list = index.filter(c => c.u === f.key);
       const m = count(list, 'mastered'), w = count(list, 'weak');
@@ -232,14 +233,20 @@ async function conceptPage(view, env, id) {
       ${deps.length ? `<p class="muted small">この概念を前提とする概念：</p><div class="km-chips">${deps.map(chip).join('')}</div>` : ''}
       ${parts.length ? `<p class="muted small">この概念を構成する概念：</p><div class="km-chips">${parts.map(chip).join('')}</div>` : ''}` : ''}
     <h2>関連する問題</h2>
-    ${probs.length ? `<p class="muted small">${probs.length}問（解いた問題 ${solved}問）。単元をまたぐ問題も含みます。</p>
+    ${probs.length ? `<p class="muted small">${probs.length}問（解いた問題 ${solved}問）。単元をまたぐ問題も含みます。${km_linkNote(c)}</p>
       <div class="btn-row"><button class="btn primary" id="kmgo">この概念の問題を解く</button>${probs.length > solved ? '<button class="btn" id="kmnew">まだ解いていない問題から</button>' : ''}</div>`
       : '<p class="muted">この概念に結びついた公開中の問題はまだありません。</p>'}
     ${terms.length ? `<h2>用語カード（${terms.length}枚）</h2><div class="km-terms">${terms.map(t => `<details class="km-term"><summary>${e(t.term)}</summary><p>${e(t.def)}</p></details>`).join('')}</div>
       <p><a class="btn small" href="#learn=cards/${e(c.unit)}">この単元の用語カードで練習</a></p>` : ''}
     ${c.learn.length ? `<h2>学ぶで確かめる</h2><div class="km-chips">${c.learn.map(x => `<a class="chip link" href="#learn=${e(x)}">${e(learnName(x))}</a>`).join('')}</div>` : ''}
     ${laws.length ? `<h2>法則</h2><div class="km-chips">${laws.map(l => `<a class="chip link" href="#law=${e(l.id)}">${e(l.name)}</a>`).join('')}</div>` : ''}
-    ${miscs.length ? `<h2>よくある誤解</h2><div class="misc-list">${miscs.map(x => `<div class="misc"><span class="wrong">✗ ${e(x.wrong)}</span><span class="right">→ ${e(x.right)}</span></div>`).join('')}</div>` : ''}
+    ${miscs.length ? `<h2>よくある誤解</h2><div class="misc-list">${miscs.map(x => {
+      const r = (C.state().misc || {})[x.id];
+      const rem = (x.remedy || []).filter(p => C.entryById.has(p));
+      return `<div class="misc"><span class="wrong">✗ ${e(x.wrong)}</span><span class="right">→ ${e(x.right)}</span>
+        ${r && r.n ? `<span class="muted small">${isActive(r) ? '<b>! いま気をつけたい誤解</b>：' : '✓ 補強問題で確かめ済み：'}これまでに ${r.n}回（選んだ誤答から確かに ${r.s || 0}回）</span>` : ''}
+        ${rem.length ? `<button class="btn small" data-remedy="${e(rem.join(','))}">確かめる問題（${rem.length}問）</button>` : ''}</div>`;
+    }).join('')}</div>` : ''}
   </div>`;
   C.math(view);
   $$('.km-node', view).forEach(g => {
@@ -247,8 +254,17 @@ async function conceptPage(view, env, id) {
     g.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); location.hash = '#concept=' + g.dataset.id; } });
   });
   const ids = probs.map(p => p.id);
+  $$('[data-remedy]', view).forEach(btn => btn.addEventListener('click', () => C.openIds(btn.dataset.remedy.split(','))));
   $('#kmgo')?.addEventListener('click', () => C.openIds(C.shuffle(ids.slice()).slice(0, 30)));
   $('#kmnew')?.addEventListener('click', () => C.openIds(C.shuffle(ids.filter(x => !C.state().problems[x])).slice(0, 30)));
+}
+
+// 問題との結びつきの確かさ：人が確認したものと、自動推定の候補を分けて示す（docs/knowledge-map.md）
+function km_linkNote(c) {
+  const v = (c.confirmed || []).length, n = c.problems.length;
+  return v === n ? '結びつきはすべて人が確認済みです。'
+    : v ? `うち ${v}問は人が結びつきを確認済み、残り ${n - v}問は問題文の語から自動で推定した候補です。`
+    : 'どの問題も、問題文の語から自動で推定した候補です（人の確認はまだ）。';
 }
 
 // 概念を中心にした図：上＝上位（一部である・一種である）、左＝前提、右＝これを前提とする、下＝そのほかの関係（矢印の言葉つき）

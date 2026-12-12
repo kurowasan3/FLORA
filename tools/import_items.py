@@ -9,7 +9,10 @@
   ・難易度 1〜5 → level：1=基礎(0)、2=標準(1)、3=入試標準(3)、4=入試発展(4)、5=生物探究(5)（Lemma と同じ6段階の名前）。
   ・頻出度（任意）：item.json の "frequency"（1〜3、または 低・中・高）→ value。無ければ自動判定（build_data.py）。
   ・問題文の enumerate を小問に、答え "(1) … (2) …" を小問ごとの答えに分ける（入力採点はしない：自己採点）。
-  ・参考元（source・src_no）はアプリに出さないので取り込まない。
+  ・参考元はアプリにも公開リポジトリにも出さない：種類（sourceKind）だけを rights に書き、名前は private/sources.json（git に入れない）へ。
+  ・新しく取り込んだ問題は、出典の確認（docs/rights.md）が済むまで公開しない（quality.status: review、rights.review: unreviewed）。
+    すでにある問題を取り込み直すときは、rights・conceptStatus・公開状態・概念・誤概念・法則を引き継ぐ（人の確認を消さない）。
+  ・概念は tools/link_concepts.py の手順で付ける。
   ・管理表があれば、作成日・作成方法・検証3項目（二重解答／SymPy等／人間確認）を quality と provenance に写す。
   ・item.json が図（problem_fig・solution_fig）を指しているのに SVG が無い問題は、図なしで非公開（draft）として取り込む。
   ・管理表だけ（item.json のフォルダ無し）のときは tools/sheet_to_items.py で item.json のフォルダを作ってから取り込む。
@@ -24,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from content_lib import CONTENT, ROOT, load_concepts  # noqa: E402
+from rights_lib import classify_source  # noqa: E402
 
 # 単元名の略し方・言い換え → taxonomy.json の単元名
 ALIASES = {'細胞の構造': '生物の共通性と細胞の構造', '細胞小器官': '生物の共通性と細胞の構造', '生体膜': '生体膜と物質輸送', '物質輸送': '生体膜と物質輸送',
@@ -222,6 +226,9 @@ def main(argv):
     units = {u['name']: u for u in tax['units']}
     concepts = {c['id'] for c in load_concepts()}
     n, merged, problems, nofig = 0, [], [], []
+    lpath = ROOT / 'private' / 'sources.json'
+    led = json.loads(lpath.read_text(encoding='utf-8')) if lpath.exists() else {'note': '問題ごとの参考元（公開しない。git に入れない）', 'sources': {}}
+    ledger = led['sources']
     for d in sorted(p for p in src.iterdir() if (p / 'item.json').exists()):
         it = json.loads((d / 'item.json').read_text(encoding='utf-8'))
         pid = it['id']
@@ -239,10 +246,11 @@ def main(argv):
             blocks = [{'type': 'text', 'tex': it['problem']}]
         figs, sol_blocks = [], []
         out = CONTENT / 'problems' / u['field'] / pid
+        prev = json.loads((out / 'problem.json').read_text(encoding='utf-8')) if (out / 'problem.json').exists() else None
         if out.exists():
             shutil.rmtree(out)
         out.mkdir(parents=True)
-        # 管理表に図のパスがあるのに SVG が無い問題は、図なしで取り込んで非公開（draft）にする（SVG を入れて取り込み直すと公開）
+        # 管理表に図のパスがあるのに SVG が無い問題は、図なしで取り込んで非公開（draft）にする（SVG を入れて取り込み直すと確認待ち（review）になり、出典を確認済みにすると公開）
         missing = [k for k in ('problem_fig', 'solution_fig') if it.get(k) and not (d / it[k]).exists()]
         for k in missing:
             it[k] = None
@@ -287,13 +295,38 @@ def main(argv):
         }
         if p['idea'] is None:
             del p['idea']
+        raw = str(row.get('参考元（非公開）') or it.get('source') or '').strip()
+        kind = classify_source(raw)
+        if prev:   # 取り込み直し：人の確認・判断を引き継ぐ
+            for k in ('rights', 'conceptStatus', 'concepts', 'laws', 'misconceptions'):
+                if k in prev:
+                    p[k] = prev[k]
+            if prev['quality']['status'] == 'published' and not missing:
+                p['quality']['status'] = 'published'
+            elif not missing:
+                p['quality']['status'] = prev['quality']['status'] if prev['quality']['status'] != 'draft' else 'review'
+        else:
+            p['quality']['status'] = 'draft' if missing else 'review'
+            p['rights'] = {'origin': 'inspired' if kind != 'none' else 'unknown', 'sourceKind': kind,
+                           'relation': 'variant' if '難関類題' in raw else 'based-on',
+                           'permission': 'unknown', 'modification': 'unknown', 'components': {'choices': 'original'},
+                           'review': {'status': 'unreviewed', 'note': '問題管理表から取り込み。元の問題との類似は未確認'}}
+        if raw:
+            ledger[pid] = raw
+        p = {k: p[k] for k in [*[k for k in p if k not in ('rights', 'quality')], 'rights', 'quality'] if k in p}
         (out / 'problem.json').write_text(json.dumps(p, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         if verify and (verify / f'{pid}.py').exists():
             (ROOT / 'verify').mkdir(exist_ok=True)
             shutil.copy(verify / f'{pid}.py', ROOT / 'verify' / f'{pid}.py')
         problems.append(pid)
         n += 1
-    print(f'{n}問を取り込みました')
+    if ledger:
+        lpath.parent.mkdir(exist_ok=True)
+        lpath.write_text(json.dumps(led, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    if problems:
+        import subprocess
+        subprocess.run([sys.executable, str(ROOT / 'tools' / 'link_concepts.py'), '--write', '--only', ','.join(problems)], check=True)
+    print(f'{n}問を取り込みました（新しい問題は出典の確認が済むまで非公開：docs/rights.md）')
     if nofig:
         print(f'図の SVG が無いので非公開（draft）にした問題 {len(nofig)}問：' + ' '.join(nofig))
     if merged:

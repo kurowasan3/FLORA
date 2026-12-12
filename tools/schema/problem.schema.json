@@ -19,7 +19,8 @@
   "misconceptions",
   "tags",
   "provenance",
-  "quality"
+  "quality",
+  "rights"
  ],
  "additionalProperties": false,
  "$defs": {
@@ -154,6 +155,142 @@
      }
     }
    ]
+  },
+  "rights": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "origin",
+    "sourceKind",
+    "permission",
+    "modification",
+    "review"
+   ],
+   "properties": {
+    "origin": {
+     "enum": [
+      "original",
+      "inspired",
+      "adapted",
+      "quoted",
+      "licensed",
+      "unknown"
+     ]
+    },
+    "sourceKind": {
+     "enum": [
+      "none",
+      "entrance-exam",
+      "olympiad",
+      "commercial-workbook",
+      "textbook",
+      "other"
+     ]
+    },
+    "relation": {
+     "enum": [
+      "based-on",
+      "variant"
+     ]
+    },
+    "permission": {
+     "enum": [
+      "not-needed",
+      "granted",
+      "requested",
+      "unknown",
+      "denied"
+     ]
+    },
+    "modification": {
+     "enum": [
+      "allowed",
+      "not-allowed",
+      "unknown",
+      "not-applicable"
+     ]
+    },
+    "license": {
+     "type": "string"
+    },
+    "credit": {
+     "type": "string"
+    },
+    "components": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "statement": {
+       "enum": [
+        "original",
+        "inspired",
+        "adapted",
+        "quoted",
+        "licensed",
+        "unknown"
+       ]
+      },
+      "figures": {
+       "enum": [
+        "original",
+        "inspired",
+        "adapted",
+        "quoted",
+        "licensed",
+        "unknown"
+       ]
+      },
+      "solution": {
+       "enum": [
+        "original",
+        "inspired",
+        "adapted",
+        "quoted",
+        "licensed",
+        "unknown"
+       ]
+      },
+      "choices": {
+       "enum": [
+        "original",
+        "inspired",
+        "adapted",
+        "quoted",
+        "licensed",
+        "unknown"
+       ]
+      }
+     }
+    },
+    "review": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "status"
+     ],
+     "properties": {
+      "status": {
+       "enum": [
+        "unreviewed",
+        "provisional",
+        "cleared",
+        "needs-rewrite",
+        "rejected"
+       ]
+      },
+      "by": {
+       "type": "string"
+      },
+      "date": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "note": {
+       "type": "string"
+      }
+     }
+    }
+   }
   }
  },
  "properties": {
@@ -574,6 +711,10 @@
      "items": {
       "type": "string"
      }
+    },
+    "note": {
+     "type": "string",
+     "description": "人の確認で見つかった、直す点"
     }
    }
   },
@@ -602,6 +743,23 @@
      "type": "string"
     }
    }
+  },
+  "rights": {
+   "$ref": "#/$defs/rights"
+  },
+  "conceptStatus": {
+   "type": "object",
+   "propertyNames": {
+    "pattern": "^[a-z0-9-]+$"
+   },
+   "additionalProperties": {
+    "enum": [
+     "confirmed",
+     "needs-fix",
+     "weak"
+    ]
+   },
+   "description": "概念との結びつきの確認状態。書かれていない概念は自動推定（auto）"
   }
  }
 }

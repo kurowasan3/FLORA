@@ -10,7 +10,9 @@
 //   比     … 項の数をそろえて、よく出る別の比・項を入れ替えた比を使う。
 //   選ぶ・すべて選ぶ・並べる・記述 … もともと選ぶ形か自己採点なので作らない（null）。
 //   どの候補も、アプリの採点（js/answer.js の checkField）で「不正解」になることを確かめる。3つそろわない欄は null（入力式のまま）。
-// choices.json：{ 問題ID: { spec: 入力用の答え, f: [ [正解, 誤答, 誤答, 誤答] | null, …（欄の順） ] } }
+//   誤概念の誤答 … content/misconceptions.json の distractors（{problem, field, value}）に書いた値は、必ず誤答の先頭に入れ、
+//            その誤答を選んだら誤概念として記録できるよう choices.json の mc に { 欄: { 値: 誤概念ID } } を書く。
+// choices.json：{ 問題ID: { spec: 入力用の答え, f: [ [正解, 誤答, 誤答, 誤答] | null, …（欄の順） ], mc?: { 欄: { 値: 誤概念ID } } } }
 // 入力用の答えが変わった問題は spec が合わなくなるので、build_data.py はその問題の選択肢を使わない（ここを実行し直す）。
 import fs from 'fs';
 import path from 'path';
@@ -165,6 +167,15 @@ function ratioChoices(p, f, k) {
   return out.length === 3 ? [correct, ...out] : null;
 }
 
+// ---- 誤概念から作った誤答（content/misconceptions.json の distractors）
+const mcDistractors = new Map();   // 問題ID → [{ field, value, mc }]
+for (const m of read(path.join(content, 'misconceptions.json')).misconceptions) {
+  for (const d of m.distractors || []) {
+    if (!mcDistractors.has(d.problem)) mcDistractors.set(d.problem, []);
+    mcDistractors.get(d.problem).push({ field: d.field, value: d.value, mc: m.id });
+  }
+}
+
 // ---- 作る
 const result = {};
 let nProb = 0, nField = 0, nMade = 0;
@@ -180,10 +191,18 @@ for (const p of probs) {
     let c = f.kind === 'word' ? wordChoices(p, f, k, others) : f.kind === 'ratio' ? ratioChoices(p, f, k) : numberChoices(p, f, k);
     // 正解の選択肢は、入力したときにも正解になる書き方であること（選択式と記述式で採点が食い違わないように）
     if (c && !ok(f, c[0])) { console.error(`${p.id} 欄${k + 1}：正解の選択肢「${c[0]}」が採点で正解になりません`); c = null; }
+    // 誤概念の誤答を先頭の誤答に入れる（採点で不正解になることを確かめる）
+    for (const d of (mcDistractors.get(p.id) || []).filter(d => d.field === k)) {
+      if (!c) { console.error(`${p.id} 欄${k + 1}：選択肢を作れないので、誤概念の誤答「${d.value}」を入れられません`); break; }
+      if (ok(f, d.value)) { console.error(`${p.id} 欄${k + 1}：誤概念の誤答「${d.value}」が採点で正解になります`); process.exitCode = 1; continue; }
+      c = [c[0], d.value, ...c.slice(1).filter(x => x !== d.value)].slice(0, 4);
+    }
     if (c) nMade++;
     return c;
   });
-  if (ch.some(Boolean)) { result[p.id] = { spec: s, f: ch }; nProb++; }
+  const mc = {};
+  for (const d of mcDistractors.get(p.id) || []) if (ch[d.field] && ch[d.field].includes(d.value)) (mc[d.field] = mc[d.field] || {})[d.value] = d.mc;
+  if (ch.some(Boolean)) { result[p.id] = { spec: s, f: ch, ...(Object.keys(mc).length ? { mc } : {}) }; nProb++; }
 }
 
 // 1問1行（差分を見やすく）

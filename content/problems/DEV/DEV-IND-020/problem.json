@@ -78,8 +78,7 @@
   "tex": "細胞系譜のうち，ある組織が別の系譜の細胞からの誘導によって生じる場合，遺伝子の欠損胚にその mRNA をどちらの細胞へ注入すると回復するかで，遺伝子が誘導する側・受け取る側のどちらではたらくかを特定できる．"
  },
  "concepts": [
-  "induction",
-  "transcription"
+  "induction"
  ],
  "laws": [],
  "misconceptions": [],
@@ -93,6 +92,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "commercial-workbook",
+  "relation": "based-on",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

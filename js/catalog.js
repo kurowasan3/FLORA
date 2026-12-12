@@ -2,7 +2,7 @@
 //   一覧 data/index.json、本文 data/f-<単元ID>.json、概念・法則・誤概念 data/knowledge.json、学ぶ data/learn.json
 import { retrievability, dueAt, TARGET_R } from './scheduler.js';
 
-export const FILE_VERSION = '0.3.0';
+export const FILE_VERSION = '0.4.0';
 
 // 難易度（data/index.json の levels で上書きされる）。Lemma と同じ6段階（数学探究 → 生物探究）
 export let LEVELS = { 0: '基礎', 1: '標準', 2: '入試基礎', 3: '入試標準', 4: '入試発展', 5: '生物探究' };

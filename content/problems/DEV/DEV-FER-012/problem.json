@@ -86,9 +86,7 @@
   "tex": "自家不和合性で，花粉の S 産物が花粉自身の遺伝子型で決まる配偶体型と，親植物の遺伝子型で決まる胞子体型とでは，同じ交配でも受精できる花粉が異なる．交配ごとに受精できる花粉と子の遺伝子型を求め，配偶体型でホモ接合体が生じない理由を説明する．"
  },
  "concepts": [
-  "fertilization",
-  "segregation-dominance",
-  "gene-interaction"
+  "fertilization"
  ],
  "laws": [],
  "misconceptions": [],
@@ -102,6 +100,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "commercial-workbook",
+  "relation": "based-on",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

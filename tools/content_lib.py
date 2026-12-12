@@ -39,6 +39,12 @@ def load_concepts(content=CONTENT):
     return out
 
 
+def load_provisional(content=CONTENT):
+    """確認中として公開を続ける問題の台帳（content/rights/provisional.json。rights_lib.py を参照）"""
+    p = Path(content) / 'rights' / 'provisional.json'
+    return set(read(p)['ids']) if p.exists() else set()
+
+
 def load_knowledge(content=CONTENT):
     c = Path(content)
     return {
@@ -46,6 +52,7 @@ def load_knowledge(content=CONTENT):
         'concepts': load_concepts(content),
         'laws': read(c / 'laws.json')['laws'],
         'misconceptions': read(c / 'misconceptions.json')['misconceptions'],
+        'provisional': load_provisional(c),
     }
 
 

@@ -78,8 +78,7 @@
   "tex": "胎盤にだけ分布する四倍体細胞と胎仔にだけ分布する ES 細胞を組み合わせたキメラでは，胎盤と胎仔の遺伝子型を別々に入れ替えられるので，遺伝子が必要な組織を決め，胎仔の異常が胎盤の機能不全による二次的なものかを判定できる．二倍体どうしのキメラで正常細胞が欠陥を補う場合は，細胞自律的か非細胞自律的かを変異細胞の分布で区別する．"
  },
  "concepts": [
-  "animal-development",
-  "genome-gene"
+  "animal-development"
  ],
  "laws": [],
  "misconceptions": [],
@@ -94,6 +93,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "entrance-exam",
+  "relation": "variant",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

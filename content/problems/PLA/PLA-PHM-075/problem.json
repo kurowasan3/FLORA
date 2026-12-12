@@ -78,8 +78,7 @@
   "tex": "合成できない変異体に上流のホルモンを与えても反応せず下流のホルモンなら反応すること，合成変異体で他方のホルモン量が下がることから，2 つのホルモンのはたらく順序を決める．抑制因子の欠損との二重変異体でどちらの表現型が現れるかから，未知の変異の位置（上流か下流か）を判定する．"
  },
  "concepts": [
-  "plant-hormone",
-  "hormone"
+  "plant-hormone"
  ],
  "laws": [],
  "misconceptions": [],
@@ -93,6 +92,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "olympiad",
+  "relation": "variant",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

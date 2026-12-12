@@ -94,8 +94,7 @@
   "tex": "合成→輸送（または分解）→膜上での切断→放出という段階のある系で，定常状態の流入と流出のつり合いから各段階の量を式で表すと，放出量は合成量と輸送される割合だけで決まり切断の速さによらない．合成の減少と輸送の低下は膜上の量・放出量では区別できず，途中の段階の量（小胞体内の前駆体）と mRNA 量で区別できる．"
  },
  "concepts": [
-  "protein-structure",
-  "transcription"
+  "protein-structure"
  ],
  "laws": [],
  "misconceptions": [],
@@ -109,6 +108,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "entrance-exam",
+  "relation": "variant",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

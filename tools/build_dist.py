@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = ['index.html', 'privacy.html', 'terms.html', 'manifest.webmanifest', 'sw.js']
 DIRS = ['css', 'js', 'vendor', 'icons']
-FORBIDDEN = ['content', 'tools', 'tests', 'docs', 'supabase', '.github', 'README.md']
+FORBIDDEN = ['content', 'tools', 'tests', 'docs', 'supabase', '.github', 'README.md', 'private', 'reports']
 
 
 def supabase_origin():

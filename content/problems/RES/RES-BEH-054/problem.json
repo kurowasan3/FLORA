@@ -78,8 +78,7 @@
   "tex": "群れの最適な大きさは警戒と争いの時間の和が最小になる点，すなわち群れを 1 羽大きくしたときの両者の増減（傾き）がつり合う点で決まり，値が等しい交点ではない．したがって大きさによらない時間の変化は最適値を変えず，係数の変化だけが最適値を動かす．単独の個体は単独より得なら加入するので，加入を拒めない群れは最適な大きさを大きく超える．"
  },
  "concepts": [
-  "behavior",
-  "intraspecific"
+  "behavior"
  ],
  "laws": [],
  "misconceptions": [],
@@ -94,6 +93,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "entrance-exam",
+  "relation": "variant",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

@@ -5,3 +5,6 @@ node_modules/
 __pycache__/
 reports/
 dist/
+
+# 参考元の台帳（問題集名・問題番号。公開しない）
+private/

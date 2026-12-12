@@ -1,0 +1,55 @@
+# 出典・権利の管理（v0.4）
+
+問題を公開してよいかは、内容の正しさとは別に**出典・権利**で決める。判定は `tools/rights_lib.py` の `publish_block()` だけで行い、検査（`validate_content.py`）とビルド（`build_data.py`）が同じ関数を使う。
+
+## problem.json の `rights`
+
+| 項目 | 値 | 意味 |
+| --- | --- | --- |
+| `origin` | `original` 自作／`inspired` 既存の問題から着想を得て新しく作成／`adapted` 改変／`quoted` 引用・転載／`licensed` 使用許諾／`unknown` 不明 | 問題全体の作り方 |
+| `components` | `{statement, figures, solution, choices}` → origin | 部分ごとに違うときだけ書く（書かない部分は `origin` と同じ） |
+| `sourceKind` | `none`・`entrance-exam`・`olympiad`・`commercial-workbook`・`textbook`・`other` | 参考元の**種類**だけ。名前は書かない |
+| `relation` | `based-on`（元の問題をもとに）／`variant`（難関類題） | 着想を得た問題のとき |
+| `permission` | `not-needed`・`granted`・`requested`・`unknown`・`denied` | 権利者の許諾 |
+| `modification` | `allowed`・`not-allowed`・`unknown`・`not-applicable` | 改変してよいか |
+| `license` `credit` | 文字列 | 使用許諾の条件・表示する出典（必要なとき） |
+| `review` | `{status, by, date, note}` | 人による確認。status は下の表 |
+
+| review.status | 意味 |
+| --- | --- |
+| `unreviewed` | 未確認 |
+| `provisional` | 確認中のまま公開を続ける（2026-12 の台帳にある問題だけ） |
+| `cleared` | 確認済み：元の問題と照らし、文面・数値・図・設定の組み立てを写していない |
+| `needs-rewrite` | 書き直しが必要 |
+| `rejected` | 使わない |
+
+参考元の具体的な名前（問題集名・年度・問題番号）は**公開リポジトリに置かない**。`private/sources.json`（`.gitignore` 済み）に問題 ID ごとに置き、確認の画面だけが読む。
+
+## 公開の条件
+
+1. 確認の結果が「書き直しが必要」「使わない」なら公開しない
+2. 使っている部分（問題文・図・解説・選択肢）のどれかの出典が `unknown` なら公開しない
+3. `original` は公開できる
+4. `quoted`・`adapted`・`licensed` を含むなら、`permission: granted` のときだけ
+5. `inspired` を含むなら、`review.status: cleared` のときだけ。例外として、`content/rights/provisional.json` にある問題は `provisional` のまま公開を続ける
+
+`quality.status: published` なのに条件を満たさない問題は、検査でエラーになる（ビルドも出さない）。
+
+## 2026-12 の判断（利用者の決定）
+
+問題管理表から取り込んだ 1580問は、すべて大学入試の過去問・生物学オリンピック予選・市販の問題集を参考元として AI が作成したもので、元の問題との類似は未確認だった。
+
+- 公開中だった **1345問**：人が確認するまで「確認中（provisional）」として公開を続ける。画面に「出典の確認中」の印を出し、利用規約に説明と連絡先を書いた。一覧は `content/rights/provisional.json`。**この台帳に問題を足してはいけない**（検査が 2026-12-12 より後に作った問題を拒む）
+- 非公開だった **235問**（図の SVG 待ち）：`unreviewed`。SVG を入れても、確認済みにするまで公開されない
+- FLORA の学ぶのデータから作った **293問**：`original`
+
+| 参考元の種類 | 公開中（確認中） | 非公開 |
+| --- | --- | --- |
+| 市販問題集 | 554 | 141 |
+| 大学入試 | 537 | 70 |
+| 生物学オリンピック | 254 | 24 |
+
+## 新しく問題を取り込むとき
+
+`tools/import_items.py` は、新しい問題を `quality.status: review`・`rights.review: unreviewed` で取り込む（公開しない）。参考元は `private/sources.json` に足す。取り込み直すときは、すでにある問題の `rights`・`conceptStatus`・公開状態・概念を引き継ぐ（人の確認を消さない）。
+確認は [review.md](review.md) の手順で行う。

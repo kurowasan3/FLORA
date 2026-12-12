@@ -47,6 +47,44 @@
        "type": "string",
        "pattern": "^[A-Z]{3}-[A-Z]{3}-\\d{3,}$"
       }
+     },
+     "remedyStatus": {
+      "type": "object",
+      "additionalProperties": {
+       "enum": [
+        "confirmed",
+        "needs-fix",
+        "weak"
+       ]
+      },
+      "description": "補強問題の確認状態。書かれていない問題は自動推定"
+     },
+     "distractors": {
+      "type": "array",
+      "description": "この誤概念から生まれる選択式の誤答（tools/make_choices.mjs が選択肢に入れる）",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "problem",
+        "field",
+        "value"
+       ],
+       "properties": {
+        "problem": {
+         "type": "string",
+         "pattern": "^[A-Z]{3}-[A-Z]{3}-\\d{3,}$"
+        },
+        "field": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "value": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      }
      }
     }
    }

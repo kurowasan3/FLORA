@@ -9,7 +9,7 @@
 import { sanitizeSVG } from './problem/figures.js';
 import { frame, ANIMS, VIEWBOX } from './anim.js';
 
-export const FILE_VERSION = '0.3.0';
+export const FILE_VERSION = '0.4.0';
 
 let L = null, C = null;   // 学ぶのデータ、アプリから渡される道具
 const $ = (s, el = document) => el.querySelector(s);

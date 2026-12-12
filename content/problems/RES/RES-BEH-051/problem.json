@@ -86,8 +86,7 @@
   "tex": "遺伝子の型と行動の相関から因果を主張するには，経験が受容体を変えた逆の因果（経験のない個体で比較）と，連鎖した別の違いが原因である可能性（組換え型の染色体）を除き，さらに受容体の阻害（必要性）と導入（十分性）の操作実験で確かめる必要がある。培養細胞のレポーター実験は転写を変えうることを示すだけで，脳内での差や行動への効果は示さない。操作実験には注入操作の対照と行動の特異性の対照が要る。"
  },
  "concepts": [
-  "behavior",
-  "osmoregulation"
+  "behavior"
  ],
  "laws": [],
  "misconceptions": [],
@@ -101,6 +100,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "entrance-exam",
+  "relation": "variant",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

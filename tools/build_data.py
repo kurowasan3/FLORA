@@ -31,6 +31,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from content_lib import CONTENT, ROOT, load_bio, load_knowledge, load_problems, read  # noqa: E402
 from kmap_lib import build_kmap  # noqa: E402
+import rights_lib as RL  # noqa: E402
 from biolib import propagate  # noqa: E402
 from latex_html import WARN, render  # noqa: E402
 import tags as TG  # noqa: E402
@@ -94,7 +95,7 @@ def plain(tex):
 def data_version(content, problem_dirs):
     h = hashlib.sha256()
     files = [content / n for n in ('taxonomy.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json')] \
-        + sorted((content / 'knowledge').rglob('*.json'))
+        + sorted((content / 'knowledge').rglob('*.json')) + sorted((content / 'rights').glob('*.json'))
     files += sorted((content / 'bio').rglob('*.*'))
     files += sorted((content / 'collections').glob('*.json')) if (content / 'collections').exists() else []
     for d in problem_dirs:
@@ -106,10 +107,10 @@ def data_version(content, problem_dirs):
     return h.hexdigest()[:12]
 
 
-def auto_values(probs, cmap):
+def auto_values(probs, cmap, provisional=frozenset()):
     """頻出度の自動判定：{問題ID: 1|2|3}"""
     from collections import Counter
-    pub = [p for _, p in probs if p['quality']['status'] == 'published']
+    pub = [p for _, p in probs if p['quality']['status'] == 'published' and not RL.publish_block(p, provisional)]
     keys = {p['id']: {('t', TG.to_canonical(t, cmap)) for t in p.get('tags', [])} | {('c', c) for c in p['concepts']} for p in pub}
     freq = Counter(k for ks in keys.values() for k in ks)
     score = {pid: max((freq[k] for k in ks), default=0) for pid, ks in keys.items()}
@@ -135,7 +136,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
     concept_name = {c['id']: c['name'] for c in K['concepts']}
     law_name = {x['id']: x['name'] for x in K['laws']}
     unknown = set()
-    values = auto_values(probs, cmap)
+    values = auto_values(probs, cmap, K['provisional'])
     cpath = content / 'choices.json'
     choices = read(cpath) if cpath.exists() else {}
 
@@ -147,7 +148,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
 
     index, bodies, search, hidden = [], {}, [], 0
     for d, p in probs:
-        if p['quality']['status'] != 'published':
+        if p['quality']['status'] != 'published' or RL.publish_block(p, K['provisional']):
             hidden += 1
             continue
         ctx = {'id': p['id'], 'unknown': unknown}
@@ -161,8 +162,14 @@ def build(content=CONTENT, out=ROOT / 'data'):
         tg = list(dict.fromkeys(TG.to_canonical(t, cmap) for t in p.get('tags', [])))
         if tg:
             e['tg'] = tg
-        if p['concepts']:
-            e['c'] = p['concepts']
+        # 概念との結びつき：関連性が低い・要修正と人が判断したものは使わない。cv は人が確認したもの（それ以外は自動推定の候補）
+        cst = p.get('conceptStatus', {})
+        cs = [c for c in p['concepts'] if cst.get(c) not in ('weak', 'needs-fix')]
+        if cs:
+            e['c'] = cs
+        cv = [c for c in cs if cst.get(c) == 'confirmed']
+        if cv:
+            e['cv'] = cv
         if p['misconceptions']:
             e['m'] = p['misconceptions']
         if p['laws']:
@@ -171,6 +178,8 @@ def build(content=CONTENT, out=ROOT / 'data'):
             e['ln'] = p['learn']['page'] + ('/' + p['learn']['key'] if p['learn'].get('key') else '')
         if p['quality'].get('verified'):
             e['ok'] = 1
+        if RL.is_provisional(p, K['provisional']):
+            e['rv'] = 'p'   # 出典の確認中（既存の問題から着想を得た問題。元の問題との類似を人がまだ確かめていない）
         v = p.get('value') or values.get(p['id'], 2)
         if v != 2:
             e['v'] = v
@@ -208,6 +217,8 @@ def build(content=CONTENT, out=ROOT / 'data'):
             if ch and ch['spec'] == spec and any(ch['f']):
                 b['ch'] = ch['f']
                 e['ch'] = 1
+                if ch.get('mc'):
+                    b['cm'] = ch['mc']   # 誤概念から作った誤答：{ 欄: { 値: 誤概念ID } }
         wrong = {pt['id']: pt['wrong'] for pt in p['answer']['parts'] if pt.get('wrong')}
         if wrong:
             b['wrong'] = wrong
@@ -231,13 +242,17 @@ def build(content=CONTENT, out=ROOT / 'data'):
            'subjects': [f['name'] for f in sorted(tax['fields'], key=lambda f: f['order'])],
            'fields': fields, 'problems': index}
     dump(out / 'index.json', idx)
+    pub_ids = {e['id'] for e in index}
     for key, b in bodies.items():
         dump(out / f'f-{key}.json', b)
     # 問題を解くときの登録簿（概念は名前と単元だけ。詳しい内容は知識の地図 data/kmap/ に）
     knowledge = {'dataVersion': version,
                  'concepts': [{'id': c['id'], 'name': c['name'], 'unit': c['unit'], 'field': c['field']} for c in K['concepts']],
                  'laws': [law_html(x, unknown) for x in K['laws']],
-                 'misconceptions': K['misconceptions']}
+                 # 補強問題は公開中のものだけ。rs：人が確認した補強問題（それ以外は自動推定の候補）
+                 'misconceptions': [{**{k: v for k, v in m.items() if k != 'remedyStatus'},
+                                     'remedy': [x for x in m['remedy'] if x in pub_ids and m.get('remedyStatus', {}).get(x) not in ('weak', 'needs-fix')],
+                                     'rs': [x for x in m['remedy'] if m.get('remedyStatus', {}).get(x) == 'confirmed']} for m in K['misconceptions']]}
     dump(out / 'knowledge.json', knowledge)
     z = build_learn(content, out, version)
     kidx, kdet, term_links = build_kmap(K['concepts'], K['laws'], K['misconceptions'], index, tax['units'], z)

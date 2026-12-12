@@ -32,6 +32,8 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 | `learn` | | 解いたあとに開く学ぶのページ `{page, key?, label?}`。page は `labels`（key＝図ID）・`cards`（単元ID）・`anim`（アニメーションID）・`causal`（ネットワークID）・`tree`（系統樹ID または `eras` `popgen` `ranks`）・`laws`（法則ID） |
 | `choices` | | 選択問題の選択肢。誤答の選択肢に `misconception` を付けると、選んだときに誤概念として記録できる（Phase 5） |
 | `concepts` `laws` `misconceptions` | ○ | 概念・法則・誤概念の ID（無ければ `[]`） |
+| `conceptStatus` | | 概念との結びつきの人の確認 `{概念ID: confirmed / needs-fix / weak}`。書かれていない概念は自動推定（[knowledge-map.md](knowledge-map.md)） |
+| `rights` | ○ | 出典・権利（[rights.md](rights.md)）。公開の条件を満たさないと公開できない |
 | `tags` `provenance` `quality` | ○ | `quality.status` は `draft`／`review`／`published`／`hidden`。アプリに出るのは `published` だけ。`quality.checks.biology` は内容（計算・資料・因果の向き）を確かめた印 |
 
 ### ブロック
@@ -89,7 +91,7 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 | --- | --- |
 | `knowledge/concepts/<分野>.json` | 知識の地図。`{id, name, aliases, unit, kind, stage, importance, def, detail?, exam?, relations: [{type, to}], learn?}`。詳しくは [knowledge-map.md](knowledge-map.md)（v0.2 の `concepts.json` は v0.3 で置き換え。ID はそのまま） |
 | `laws.json` | `{id, name, tex, conditions, concepts, origin, basis?, derivation?}`。`origin` は `fundamental`／`empirical`／`derived`／`definition`。`derived` は `derivation`（1段ずつ）が必須、`fundamental`・`empirical` は `basis` が必須 |
-| `misconceptions.json` | `{id, wrong, right, concepts, remedy: [補強問題の ID]}` |
+| `misconceptions.json` | `{id, wrong, right, concepts, remedy: [補強問題の ID], remedyStatus?, distractors?: [{problem, field, value}]}`（[misconceptions.md](misconceptions.md)） |
 
 ## 学ぶのデータ（`content/bio/`）
 

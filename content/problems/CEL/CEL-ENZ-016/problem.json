@@ -78,8 +78,7 @@
   "tex": "連続した2段階の酵素反応では、中間産物は「生成速度＝分解速度」となる濃度で定常になり、最終産物の生成速度は前段で、中間産物の濃度は前段と後段の比で決まる。両方を測ると、どちらの酵素が何倍弱いかが一意に決まり、後段が飽和すると中間産物はたまり続ける。"
  },
  "concepts": [
-  "enzyme",
-  "gibberellin"
+  "enzyme"
  ],
  "laws": [],
  "misconceptions": [],
@@ -94,6 +93,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "commercial-workbook",
+  "relation": "variant",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

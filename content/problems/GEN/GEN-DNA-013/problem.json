@@ -78,8 +78,7 @@
   "tex": "DNA 抽出の各操作（洗剤で生体膜を壊す・塩でリン酸の電荷を打ち消してエタノール沈殿させる・加熱で DNA 分解酵素を失活させる）の意味を，操作を省いたり変えたりしたときの結果から考える．DNA が細長い分子であることが繊維として巻き取れる理由である．"
  },
  "concepts": [
-  "dna-structure",
-  "fluid-mosaic"
+  "dna-structure"
  ],
  "laws": [],
  "misconceptions": [],
@@ -93,6 +92,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "commercial-workbook",
+  "relation": "based-on",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

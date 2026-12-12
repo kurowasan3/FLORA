@@ -7,7 +7,7 @@
 //     ・移行・読み込み（置き換え）・全消去の前に、端末の中に控えを残す
 import { review } from './scheduler.js';
 
-export const FILE_VERSION = '0.3.0';
+export const FILE_VERSION = '0.4.0';
 export const KEY = 'flora.v1';                  // 学習記録の本体（v0.1 から同じキー。同じドメインの Lemma・CELESTIA と混ざらない名前）
 export const SNAP_KEY = 'flora.snap.v1';        // 自動で残す控え（最大 SNAP_MAX 件。同期しない）
 export const BROKEN_PREFIX = 'flora.v1.broken.'; // 読めなかった記録の退避先（キー名に時刻）

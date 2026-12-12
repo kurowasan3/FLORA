@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from content_lib import CONTENT, ROOT, figure_refs, load_bio, load_knowledge, load_problems, part_ids  # noqa: E402
 from chemlib import check_equation  # noqa: E402
 from biolib import propagate, tree_nodes, tree_leaves  # noqa: E402
+import rights_lib as RL  # noqa: E402
 
 GOLDEN = ROOT / 'tests' / 'golden' / 'ids.txt'
 SVGNS = '{http://www.w3.org/2000/svg}'
@@ -188,6 +189,22 @@ def check_problem(d, p, K, R, ids_seen):
     q = p['quality']
     if q['status'] == 'published' and any(f.get('format') in ('png', 'webp') for f in p['figures']) and not q['checks'].get('human'):
         R.warn(where, '写真・画像の図は人の確認（checks.human）を付けてから公開してください')
+
+    # 出典・権利（tools/rights_lib.py の条件。公開中なのに条件を満たさないとエラー）
+    why = RL.publish_block(p, K['provisional'])
+    if q['status'] == 'published' and why:
+        R.err(where, f'公開できません：{why}（docs/rights.md）')
+    r = p.get('rights') or {}
+    if r.get('origin') == 'original' and r.get('sourceKind') != 'none':
+        R.err(where, '自作（original）なのに sourceKind が none でない')
+    if r.get('origin') in ('inspired', 'adapted', 'quoted') and r.get('sourceKind') == 'none':
+        R.err(where, '既存の問題に基づくのに sourceKind が none')
+    # 概念との結びつきの確認状態：問題の concepts にある概念だけ
+    for c in p.get('conceptStatus', {}):
+        if c not in p['concepts']:
+            R.err(where, f'conceptStatus の {c} が concepts にない')
+    if q['status'] == 'published' and not [c for c in p['concepts'] if p.get('conceptStatus', {}).get(c) not in ('weak', 'needs-fix')]:
+        R.err(where, '使える概念の結びつきがない（すべて「関連性が低い」か「要修正」）。正しい概念を足してください')
 
 
 def problem_texts(p):
@@ -432,6 +449,11 @@ def check_knowledge(K, problem_ids, R):
         for pid in m['remedy']:
             if pid not in problem_ids:
                 R.err('misconceptions.json', f'{m["id"]} の補強問題 {pid} がありません')
+        for pid in m.get('remedyStatus', {}):
+            if pid not in m['remedy']:
+                R.err('misconceptions.json', f'{m["id"]} の remedyStatus の {pid} が remedy にない')
+        if not m['remedy']:
+            R.warn('misconceptions.json', f'{m["id"]} に補強問題がありません')
 
 def main():
     R = Report()
@@ -441,6 +463,13 @@ def main():
     for d, p in probs:
         check_problem(d, p, K, R, ids_seen)
     check_knowledge(K, set(ids_seen), R)
+    # 確認中として公開を続ける台帳：2026-12 の時点の問題だけ（新しい問題は足せない）
+    created = {p['id']: p['provenance'].get('created', '') for _, p in probs}
+    for x in sorted(K['provisional']):
+        if x not in created:
+            R.err('rights/provisional.json', f'{x} という問題がありません')
+        elif created[x] > '2026-12-12':
+            R.err('rights/provisional.json', f'{x} は 2026-12-12 より後に作った問題なので、確認中の台帳には入れられません')
     check_bio_data(R)
     ids = sorted(ids_seen)
     if '--write-golden' in sys.argv:

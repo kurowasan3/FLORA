@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLORA 問題の確認（手元用）</title>
+<link rel="stylesheet" href="../../vendor/katex.min.css">
+<link rel="stylesheet" href="review.css">
+<script defer src="../../vendor/katex.min.js"></script>
+<script defer src="../../vendor/mhchem.min.js"></script>
+<script defer src="../../vendor/auto-render.min.js"></script>
+<script type="module" src="review.js"></script>
+</head>
+<body>
+<header>
+  <h1>FLORA 問題の確認 <small>手元だけで使う画面（配信しない）</small></h1>
+  <div class="bar">
+    <label>束 <input id="bundle" size="42" placeholder="reports/review/provisional.json"></label>
+    <button id="load">読み込む</button>
+    <label>確認した人 <input id="who" size="10" placeholder="名前"></label>
+    <span id="count"></span>
+    <button id="export">確認の結果を書き出す</button>
+  </div>
+  <p class="note">手順：<code>python3 tools/review_bundle.py</code> で束を作る → ここで1問ずつ確認 → 「確認の結果を書き出す」 →
+    <code>python3 tools/apply_review.py &lt;書き出したファイル&gt;</code> で content/ に反映（docs/review.md）。確認の途中経過はこのブラウザに保存されます。</p>
+</header>
+<main>
+  <nav id="list" aria-label="問題の一覧"></nav>
+  <section id="item" aria-live="polite"><p class="muted">束を読み込んでください。</p></section>
+</main>
+</body>
+</html>

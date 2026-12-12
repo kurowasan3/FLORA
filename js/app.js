@@ -7,6 +7,7 @@ import * as M_CAT from './catalog.js';
 import * as M_ANS from './answer.js';
 import * as M_UI from './ui.js';
 import * as M_STORE from './store.js';
+import * as M_MISC from './misc_model.js';
 import { freshState, createStore, audit, makeBackup, readBackup, restoreState, counts, mergeState, BROKEN_PREFIX } from './store.js';
 import { parseSpec, checkField, fieldHint, fieldUnit, fieldTeX, condTeX, exprTeX, fieldAnswerHTML, ceFix, CHEM_KINDS } from './answer.js';
 import { ICON, play, setSound, applyTheme, MASCOT_SVG, MASCOT_NAME, mascotMessage } from './ui.js';
@@ -17,7 +18,7 @@ import {
   loadKmapIndex, loadKmapField, normText,
 } from './catalog.js';
 
-const VERSION = '0.3.0';
+const VERSION = '0.4.0';
 const KEY = M_STORE.KEY;   // 'flora.v1'：同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -686,8 +687,11 @@ function metaChips(e) {
         <span class="chip lv${p.level}">${p.levelName}</span>
         ${valueChip(e)}
         ${p.minutes ? `<span class="chip plain">目安 ${p.minutes}分</span>` : ''}
-        ${p.kind === 'written' ? `<span class="chip plain">${gradingLabel(e, p)}</span>` : ''}`;
+        ${p.kind === 'written' ? `<span class="chip plain">${gradingLabel(e, p)}</span>` : ''}
+        ${e.rv === 'p' ? `<span class="chip plain rv" title="${esc(RV_NOTE)}">出典の確認中</span>` : ''}`;
 }
+// 出典の確認中（docs/rights.md）：既存の問題から着想を得て作った問題で、元の問題との類似を人がまだ確かめていないもの
+const RV_NOTE = '入試問題・問題集などから着想を得て新しく作った問題です。元の問題と文面・数値・図が似すぎていないかを、まだ人が確かめていません。';
 // ---------- ブックマーク：{ 問題ID: { on, t } }（外したときも on:false で残し、同期でよみがえらないようにする）
 function isMarked(id) { const b = (state.bookmarks || {})[id]; return !!(b && b.on); }
 function markedIds() {
@@ -1246,9 +1250,16 @@ function renderWritten(step, e) {
     $$('#self button').forEach(x => { x.disabled = true; x.classList.toggle('on', x.dataset.g === selfSg); });
     play(sg === 'full' ? 'full' : sg === 'part' ? 'part' : 'wrong');
     a.log = recordResult(e.id, gradeOf(sg), { h: a.hint ? 1 : 0, c: a.conf, ok: sg === 'full', sg, min: a.min, in: spec ? 1 : 0, md: useChoice ? 'choice' : spec ? 'input' : 'self', disp: a.disputes.length ? a.disputes.slice() : undefined });
+    // 誤概念：選んだ誤答・解けなかった問題から記録し、補強問題を完答したら「直した」とする（js/misc_model.js）
+    const det = M_MISC.detect({ fields, cm: useChoice ? b.cm : null, m: e.m, full: sg === 'full' });
+    M_MISC.record(state, det);
+    M_MISC.resolve(state, e.id, sg === 'full', (knowledgeCache || {}).misconceptions);
+    if (det.strong.length) a.log.mc = det.strong.slice();
+    save();
     const after = $('#after');
     after.innerHTML = `
       <div class="verdict v-${sg} fade-in">${ICON[sg]}<b>${SELF.find(x => x.id === sg).label}</b></div>
+      ${miscBoxHTML(det, e.id)}
       ${confNoteHTML(sg, a.conf, $('#solbox') ? '' : b.k)}
       ${$('#solbox') ? '' : solutionHTML()}
       <div class="label">手応え（任意）</div>
@@ -1263,6 +1274,7 @@ function renderWritten(step, e) {
     mountFigures(after, b.figs, { allowAnswer: true, onDone: (box) => math(box) });
     if ($('#solbox', after)) learnButton($('#solbox', after), b.ln);
     $('#similar')?.addEventListener('click', (ev) => addSimilar(e.id, ev.currentTarget));
+    $$('[data-remedy]', after).forEach(btn => btn.addEventListener('click', () => addRemedy(btn.dataset.remedy, btn)));
     $$('#feel button').forEach(btn => btn.addEventListener('click', () => {
       a.feel = +btn.dataset.k;
       $$('#feel button').forEach(x => x.classList.toggle('on', x === btn));
@@ -1285,6 +1297,31 @@ function confNoteHTML(sg, conf, key) {
   if (sg === 'full' && conf === 'low') return `<p class="conf-note fade-in">自信がないまま正解しました。定着しきっていないので、早めに復習に出します。</p>`;
   if (sg !== 'full' && conf === 'high') return `<div class="conf-note warn fade-in"><b>「確実」だったのに解けませんでした。</b>思い込みや見落としがなかったか、解説の「核となる考え方」と照らし合わせてください。復習でも優先して出します。${key ? `<div class="keypoint">${key}</div>` : ''}</div>`;
   return '';
+}
+// 誤概念の知らせ：確か（誤概念から作った誤答を選んだ）なら言い切り、疑い（解けなかった）なら「かもしれない」
+function miscBoxHTML(det, pid) {
+  const K = knowledgeCache;
+  if (!K) return '';
+  const list = [...det.strong.map(id => [id, true]), ...det.weak.map(id => [id, false])].map(([id, sure]) => [K.misconception[id], sure]).filter(([m]) => m);
+  if (!list.length) return '';
+  const exclude = session ? session.steps.map(st => st.pid) : [pid];
+  return `<div class="misc-alert fade-in">${list.map(([m, sure]) => {
+    const rem = M_MISC.remedyFor(m, { exclude, published: (x) => entryById.has(x) });
+    return `<div class="misc"><b class="cb-label">${sure ? '選んだ答えは、次の誤解から生まれやすい答えです' : '次の誤解が原因かもしれません'}</b>
+      <span class="wrong">✗ ${esc(m.wrong)}</span><span class="right">→ ${esc(m.right)}</span>
+      ${rem.length ? `<button class="btn small" data-remedy="${esc(m.id)}">この誤解を確かめる問題を次に追加（${rem.length}問）</button>` : ''}</div>`;
+  }).join('')}</div>`;
+}
+async function addRemedy(mid, btn) {
+  const m = (knowledgeCache || {}).misconception?.[mid];
+  if (!m || !session) return;
+  const ids = M_MISC.remedyFor(m, { exclude: session.steps.map(st => st.pid), published: (x) => entryById.has(x) });
+  if (!ids.length) return;
+  btn.disabled = true; btn.textContent = '読み込んでいます…';
+  try { await ensureBodies(ids); } catch (err) { btn.disabled = false; btn.textContent = 'もう一度'; toast('問題を読み込めませんでした'); return; }
+  session.steps.splice(session.i + 1, 0, ...ids.map(pid => ({ kind: 'problem', pid, why: `誤解の確認：${m.wrong}` })));
+  saveSession();
+  btn.textContent = `次に ${ids.length}問 追加しました`;
 }
 // 類題を今の問題の次に差し込む
 async function addSimilar(pid, btn) {
@@ -1886,7 +1923,7 @@ loadCatalog().then((meta) => {
 // アップロード漏れの検出：各ファイルの版が app.js と一致するか
 function staleFiles() {
   const cssV = getComputedStyle(document.documentElement).getPropertyValue('--flora-version').replace(/['"\s]/g, '');
-  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'css/style.css': cssV };
+  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/misc_model.js': M_MISC.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'css/style.css': cssV };
   return Object.entries(list).filter(([, v]) => v !== VERSION).map(([k]) => k);
 }
 // 起動時の記録の読み込みで起きたこと（読めない・一部壊れていた・新しい版の記録）

@@ -9,7 +9,11 @@
     "cell-structure",
     "respiration"
    ],
-   "remedy": []
+   "remedy": [
+    "CEL-CST-004",
+    "CEL-CST-019",
+    "CEL-CST-001"
+   ]
   },
   {
    "id": "MC-ENZ-HEAT",
@@ -18,7 +22,11 @@
    "concepts": [
     "enzyme"
    ],
-   "remedy": []
+   "remedy": [
+    "CEL-ENZ-008",
+    "CEL-ENZ-002",
+    "CEL-ENZ-018"
+   ]
   },
   {
    "id": "MC-ENZ-USEDUP",
@@ -27,7 +35,10 @@
    "concepts": [
     "enzyme"
    ],
-   "remedy": []
+   "remedy": [
+    "CEL-ENZ-011",
+    "CEL-ENZ-002"
+   ]
   },
   {
    "id": "MC-PLANT-NORESP",
@@ -37,7 +48,18 @@
     "photosynthesis",
     "respiration"
    ],
-   "remedy": []
+   "remedy": [
+    "MET-PHS-004",
+    "MET-PHS-005",
+    "MET-PHS-012"
+   ],
+   "distractors": [
+    {
+     "problem": "MET-PHS-004",
+     "field": 0,
+     "value": "16"
+    }
+   ]
   },
   {
    "id": "MC-O2-CO2",
@@ -46,7 +68,12 @@
    "concepts": [
     "photosynthesis"
    ],
-   "remedy": []
+   "remedy": [
+    "MET-PHS-021",
+    "MET-PHS-018",
+    "MET-PHS-002",
+    "MET-PHS-045"
+   ]
   },
   {
    "id": "MC-DNA-DOUBLE",
@@ -55,7 +82,18 @@
    "concepts": [
     "cell-cycle"
    ],
-   "remedy": []
+   "remedy": [
+    "GEN-MIT-004",
+    "GEN-MIT-008",
+    "GEN-MIT-002"
+   ],
+   "distractors": [
+    {
+     "problem": "GEN-MIT-002",
+     "field": 0,
+     "value": "M期"
+    }
+   ]
   },
   {
    "id": "MC-GENE-PROTEIN",
@@ -64,7 +102,11 @@
    "concepts": [
     "gene-expression"
    ],
-   "remedy": []
+   "remedy": [
+    "GEN-EXP-011",
+    "GEN-EXP-039",
+    "GEN-EXP-056"
+   ]
   },
   {
    "id": "MC-DOMINANT-COMMON",
@@ -74,7 +116,11 @@
     "mendel",
     "evolution-mechanism"
    ],
-   "remedy": []
+   "remedy": [
+    "EVO-MEC-002",
+    "EVO-MEC-013",
+    "EVO-MEC-017"
+   ]
   },
   {
    "id": "MC-MEIOSIS-SEP2",
@@ -83,7 +129,11 @@
    "concepts": [
     "meiosis"
    ],
-   "remedy": []
+   "remedy": [
+    "GEN-MEI-002",
+    "GEN-MEI-013",
+    "GEN-MEI-041"
+   ]
   },
   {
    "id": "MC-ANTIBODY-KILL",
@@ -92,7 +142,11 @@
    "concepts": [
     "immunity"
    ],
-   "remedy": []
+   "remedy": [
+    "HOM-IMM-050",
+    "HOM-IMM-032",
+    "HOM-IMM-012"
+   ]
   },
   {
    "id": "MC-INSULIN-LIVER",
@@ -101,7 +155,11 @@
    "concepts": [
     "homeostasis"
    ],
-   "remedy": []
+   "remedy": [
+    "HOM-GLU-001",
+    "HOM-GLU-004",
+    "HOM-GLU-010"
+   ]
   },
   {
    "id": "MC-STIM-STRONG",
@@ -110,7 +168,11 @@
    "concepts": [
     "neuron"
    ],
-   "remedy": []
+   "remedy": [
+    "RES-NEU-005",
+    "RES-NEU-019",
+    "RES-MUS-013"
+   ]
   },
   {
    "id": "MC-MUSCLE-SHORT",
@@ -119,7 +181,11 @@
    "concepts": [
     "muscle"
    ],
-   "remedy": []
+   "remedy": [
+    "RES-MUS-002",
+    "RES-MUS-005",
+    "RES-MUS-006"
+   ]
   },
   {
    "id": "MC-EVO-NEED",
@@ -128,7 +194,11 @@
    "concepts": [
     "evolution-mechanism"
    ],
-   "remedy": []
+   "remedy": [
+    "EVO-MEC-012",
+    "EVO-MEC-005",
+    "EVO-MEC-087"
+   ]
   },
   {
    "id": "MC-ENERGY-CYCLE",
@@ -137,7 +207,11 @@
    "concepts": [
     "ecosystem"
    ],
-   "remedy": []
+   "remedy": [
+    "ECO-CYC-004",
+    "ECO-CYC-005",
+    "ECO-CYC-048"
+   ]
   },
   {
    "id": "MC-SUCCESSION-SUN",
@@ -146,7 +220,11 @@
    "concepts": [
     "vegetation"
    ],
-   "remedy": []
+   "remedy": [
+    "ECO-VEG-003",
+    "ECO-VEG-020",
+    "ECO-VEG-029"
+   ]
   },
   {
    "id": "MC-LONGDAY-LIGHT",
@@ -155,7 +233,11 @@
    "concepts": [
     "photoperiodism"
    ],
-   "remedy": []
+   "remedy": [
+    "PLA-FLW-002",
+    "PLA-FLW-009",
+    "PLA-FLW-018"
+   ]
   },
   {
    "id": "MC-HUMAN-CHIMP",
@@ -165,7 +247,11 @@
     "phylogeny",
     "history-of-life"
    ],
-   "remedy": []
+   "remedy": [
+    "EVO-PHY-007",
+    "EVO-PHY-005",
+    "EVO-PHY-009"
+   ]
   }
  ]
 }

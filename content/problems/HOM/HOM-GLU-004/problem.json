@@ -47,7 +47,9 @@
   "diabetes"
  ],
  "laws": [],
- "misconceptions": [],
+ "misconceptions": [
+  "MC-INSULIN-LIVER"
+ ],
  "tags": [
   "糖尿病",
   "実験考察"
@@ -55,6 +57,17 @@
  "provenance": {
   "created": "2026-11-12",
   "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-12",
+   "note": "FLORA の学ぶのデータをもとに作成（外部の問題を参照していない）"
+  }
  },
  "quality": {
   "status": "published",

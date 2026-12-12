@@ -94,8 +94,7 @@
   "tex": "複製時に一方の鎖だけで起こる変化は 1 個の娘細胞系列にだけ伝わるので，k 回目の卵割の前に起こると変化をもつ細胞は 1/2^k になる．組織の対立遺伝子の割合を安定な対立遺伝子を基準に細胞の割合へ直すと，変化の時期・最少回数を逆算でき，組織ごとの違いからは系列が分かれた後の変化であることがわかる．受精前と受精卵の複製前の変化は区別できない．"
  },
  "concepts": [
-  "cell-cycle",
-  "cleavage"
+  "cell-cycle"
  ],
  "laws": [],
  "misconceptions": [],
@@ -110,6 +109,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "entrance-exam",
+  "relation": "variant",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",

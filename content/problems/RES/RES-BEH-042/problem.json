@@ -62,8 +62,7 @@
   "tex": "行動の説明には，しくみ（神経・ホルモン・発達・学習）による至近要因と，適応的な意味や進化の道すじによる究極要因があり，同じ行動に両方の説明が同時に成り立つ．"
  },
  "concepts": [
-  "behavior",
-  "natural-selection"
+  "behavior"
  ],
  "laws": [],
  "misconceptions": [],
@@ -77,6 +76,21 @@
  "provenance": {
   "created": "2026-11-15",
   "method": "AI生成（問題管理表から取り込み）"
+ },
+ "rights": {
+  "origin": "inspired",
+  "sourceKind": "olympiad",
+  "relation": "based-on",
+  "permission": "unknown",
+  "modification": "unknown",
+  "components": {
+   "choices": "original"
+  },
+  "review": {
+   "status": "provisional",
+   "date": "2026-12-12",
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+  }
  },
  "quality": {
   "status": "published",
