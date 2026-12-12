@@ -178,6 +178,11 @@ def build(content=CONTENT, out=ROOT / 'data'):
             e['ln'] = p['learn']['page'] + ('/' + p['learn']['key'] if p['learn'].get('key') else '')
         if p['quality'].get('verified'):
             e['ok'] = 1
+        # 内容の確認の状態（出典・権利とは別。公開の判定には使わない）：h＝人が確認済み、a＝AI が点検済み
+        if p['quality']['checks'].get('human'):
+            e['qc'] = 'h'
+        elif p['quality']['checks'].get('ai'):
+            e['qc'] = 'a'
         if RL.is_provisional(p, K['provisional']):
             e['rv'] = 'p'   # 出典の確認中（既存の問題から着想を得た問題。元の問題との類似を人がまだ確かめていない）
         v = p.get('value') or values.get(p['id'], 2)

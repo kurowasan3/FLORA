@@ -688,7 +688,9 @@ function metaChips(e) {
         ${valueChip(e)}
         ${p.minutes ? `<span class="chip plain">目安 ${p.minutes}分</span>` : ''}
         ${p.kind === 'written' ? `<span class="chip plain">${gradingLabel(e, p)}</span>` : ''}
-        ${e.rv === 'p' ? `<span class="chip plain rv" title="${esc(RV_NOTE)}">出典の確認中</span>` : ''}`;
+        ${e.rv === 'p' ? `<span class="chip plain rv" title="${esc(RV_NOTE)}">出典の確認中</span>` : ''}
+        ${e.qc === 'h' ? '<span class="chip plain" title="問題文・答え・解説を人が確認しました（出典の確認とは別です）">内容：人が確認済み</span>'
+          : e.qc === 'a' ? '<span class="chip plain" title="問題文・答え・解説を AI が点検しました。人の確認はまだです（出典の確認とは別です）">内容：AI が点検済み</span>' : ''}`;
 }
 // 出典の確認中（docs/rights.md）：既存の問題から着想を得て作った問題で、元の問題との類似を人がまだ確かめていないもの
 const RV_NOTE = '入試問題・問題集などから着想を得て新しく作った問題です。元の問題と文面・数値・図が似すぎていないかを、まだ人が確かめていません。';

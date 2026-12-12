@@ -770,6 +770,35 @@
       "biology": {
        "type": "boolean",
        "description": "内容を確かめた（計算・資料・因果の向きなど）"
+      },
+      "ai": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "date",
+        "scope",
+        "record"
+       ],
+       "description": "AI による内容の点検（人の確認 checks.human とは別。出典・権利とも無関係で、公開の判定には使わない）",
+       "properties": {
+        "date": {
+         "type": "string",
+         "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "scope": {
+         "type": "string"
+        },
+        "record": {
+         "type": "string"
+        },
+        "result": {
+         "enum": [
+          "指摘なし",
+          "指摘あり・修正済み",
+          "指摘あり・未修正"
+         ]
+        }
+       }
       }
      }
     },
