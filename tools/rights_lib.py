@@ -8,6 +8,8 @@
   5. 着想を得て新しく書いた（inspired）ものは、人が元の問題と照らして「確認済み（cleared）」にしたときだけ。
      ただし 2026-12 の時点で公開していた問題は、台帳 content/rights/provisional.json に載っていれば「確認中（provisional）」
      のまま公開を続ける（利用者の判断。新しい問題には使えない）
+  6. ただし content/rights/withheld.json に載っている問題は、確認済み（cleared）になるまで公開しない
+     （2026-12-12 の判断：市販問題集から着想を得た 554問を公開対象から外す。問題データ・ID・学習記録は残す）
 参考元の具体的な名前（問題集名・年度・問題番号）は公開リポジトリに置かず、private/sources.json（git に入れない）に置く。
 """
 ORIGINS = ('original', 'inspired', 'adapted', 'quoted', 'licensed', 'unknown')
@@ -26,8 +28,8 @@ def component_origins(r):
     return {k: comp.get(k, r['origin']) for k in COMPONENTS}
 
 
-def publish_block(p, provisional):
-    """公開できない理由（日本語）。公開できるなら None"""
+def publish_block(p, provisional, withheld=frozenset()):
+    """公開できない理由（日本語）。公開できるなら None。withheld で外したものは WITHHELD で始まる"""
     r = p.get('rights')
     if not r:
         return '出典・権利（rights）が書かれていない'
@@ -45,9 +47,18 @@ def publish_block(p, provisional):
         if rv == 'cleared':
             return None
         if rv == 'provisional':
+            if p['id'] in withheld:
+                return WITHHELD + '（content/rights/withheld.json）'
             return None if p['id'] in provisional else '「確認中（provisional）」は 2026-12 の台帳にある問題だけに使える'
         return '既存の問題から着想を得た問題は、人が元の問題と照らして確認済み（cleared）にするまで公開しない'
     return None
+
+
+WITHHELD = '権利の確認ができるまで公開対象から外した問題'
+
+
+def is_withheld_block(why):
+    return bool(why) and why.startswith(WITHHELD)
 
 
 def is_provisional(p, provisional):

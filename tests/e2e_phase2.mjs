@@ -63,6 +63,42 @@ try {
     await page.context().close();
   }
 
+  // 1'. 権利の確認ができるまで外した問題（content/rights/withheld.json）：学習記録を残したまま、出題・検索・復習・定着度・同期が壊れない
+  {
+    const W = JSON.parse(fs.readFileSync(path.join(root, 'content/rights/withheld.json'), 'utf8')).ids;
+    const wid = W[0];
+    const pid = IDX.problems.find(e => e.rv === 'p').id;
+    ok(W.length === 554 && !IDX.problems.some(e => W.includes(e.id)), '外した 554問は公開データに無い');
+    const now = Date.now();
+    const seed = { schema: 5, log: [{ p: wid, t: now - 5 * 86400000, g: 1 }, { p: pid, t: now - 5 * 86400000, g: 1 }],
+      problems: { [wid]: { last: now - 5 * 86400000, n: 1 }, [pid]: { last: now - 5 * 86400000, n: 1 } },
+      pstat: { [wid]: { S: 1, D: 5, due: now - 86400000, last: now - 5 * 86400000, reps: 1, lapses: 1 }, [pid]: { S: 1, D: 5, due: now - 86400000, last: now - 5 * 86400000, reps: 1, lapses: 1 } },
+      bookmarks: { [wid]: { on: true, t: now }, [pid]: { on: true, t: now } }, explains: { [wid]: [{ t: now, text: 'メモ' }] }, cstat: {}, misc: {} };
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block', acceptDownloads: true });
+    await ctx.addInitScript((s) => { if (!sessionStorage.getItem('seeded')) { sessionStorage.setItem('seeded', '1'); localStorage.setItem('flora.v1', s); } }, JSON.stringify(seed));
+    const page = await ctx.newPage();
+    page.errors = [];
+    page.on('pageerror', e => page.errors.push(String(e)));
+    page.on('console', m => { if (m.type() === 'error') page.errors.push(m.text()); });
+    for (const h of ['#today', '#map', '#search=' + encodeURIComponent('酵素'), '#learn', '#kmap', '#settings', '#ids=' + wid]) { await page.goto(U + h); await wait(1000); }
+    ok(!(await page.locator('#view').innerText()).includes(wid), '外した問題は出題・検索・一覧に出ない');
+    await page.goto(U + '#today'); await wait(1000);
+    const btn = page.locator('#bmset');
+    if (await btn.count()) { await btn.click(); await wait(1200); ok(await page.locator('[data-pid], #inputs, .qhtml').count() > 0, 'ブックマークから出題（外した問題は除いて）'); }
+    await page.goto(U + '#ids=' + pid); await wait(1500);
+    await page.locator('#conf button').nth(0).click().catch(() => {});
+    if (await page.locator('#inputs input').count()) { await page.locator('#inputs input').first().fill('x'); await page.click('#judge'); await wait(500); }
+    if (await page.locator('#giveup').count()) { await page.click('#giveup'); await wait(500); }
+    if (await page.locator('#self button[data-g="none"]').count()) { await page.click('#self button[data-g="none"]'); await wait(500); }
+    const st = await LS(page);
+    ok(st.log.some(l => l.p === wid) && st.pstat[wid] && st.problems[wid] && st.bookmarks[wid].on && st.explains[wid], '外した問題の学習記録（解答・復習・ブックマーク・メモ）は保存しても残る');
+    const S = await import('../js/store.js');
+    const merged = S.mergeState(structuredClone(st), structuredClone(seed));
+    ok(merged.log.filter(l => l.p === wid).length === 1 && merged.pstat[wid] && merged.bookmarks[wid].on, '同期で合わせても外した問題の記録は消えない・増えない');
+    ok(page.errors.length === 0, `エラーなし ${page.errors}`);
+    await ctx.close();
+  }
+
   // 2. 誤概念：選択式で誤概念から作った誤答を選ぶ → 記録・補強問題を次に追加 → 補強問題を完答すると解消
   {
     const page = await newPage();

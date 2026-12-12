@@ -191,8 +191,8 @@ def check_problem(d, p, K, R, ids_seen):
         R.warn(where, '写真・画像の図は人の確認（checks.human）を付けてから公開してください')
 
     # 出典・権利（tools/rights_lib.py の条件。公開中なのに条件を満たさないとエラー）
-    why = RL.publish_block(p, K['provisional'])
-    if q['status'] == 'published' and why:
+    why = RL.publish_block(p, K['provisional'], K['withheld'])
+    if q['status'] == 'published' and why and not RL.is_withheld_block(why):
         R.err(where, f'公開できません：{why}（docs/rights.md）')
     r = p.get('rights') or {}
     if r.get('origin') == 'original' and r.get('sourceKind') != 'none':
@@ -465,6 +465,9 @@ def main():
     check_knowledge(K, set(ids_seen), R)
     # 確認中として公開を続ける台帳：2026-12 の時点の問題だけ（新しい問題は足せない）
     created = {p['id']: p['provenance'].get('created', '') for _, p in probs}
+    for x in sorted(K['withheld']):
+        if x not in created:
+            R.err('rights/withheld.json', f'{x} という問題がありません')
     for x in sorted(K['provisional']):
         if x not in created:
             R.err('rights/provisional.json', f'{x} という問題がありません')

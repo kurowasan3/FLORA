@@ -107,10 +107,10 @@ def data_version(content, problem_dirs):
     return h.hexdigest()[:12]
 
 
-def auto_values(probs, cmap, provisional=frozenset()):
+def auto_values(probs, cmap, provisional=frozenset(), withheld=frozenset()):
     """頻出度の自動判定：{問題ID: 1|2|3}"""
     from collections import Counter
-    pub = [p for _, p in probs if p['quality']['status'] == 'published' and not RL.publish_block(p, provisional)]
+    pub = [p for _, p in probs if p['quality']['status'] == 'published' and not RL.publish_block(p, provisional, withheld)]
     keys = {p['id']: {('t', TG.to_canonical(t, cmap)) for t in p.get('tags', [])} | {('c', c) for c in p['concepts']} for p in pub}
     freq = Counter(k for ks in keys.values() for k in ks)
     score = {pid: max((freq[k] for k in ks), default=0) for pid, ks in keys.items()}
@@ -136,7 +136,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
     concept_name = {c['id']: c['name'] for c in K['concepts']}
     law_name = {x['id']: x['name'] for x in K['laws']}
     unknown = set()
-    values = auto_values(probs, cmap, K['provisional'])
+    values = auto_values(probs, cmap, K['provisional'], K['withheld'])
     cpath = content / 'choices.json'
     choices = read(cpath) if cpath.exists() else {}
 
@@ -148,7 +148,7 @@ def build(content=CONTENT, out=ROOT / 'data'):
 
     index, bodies, search, hidden = [], {}, [], 0
     for d, p in probs:
-        if p['quality']['status'] != 'published' or RL.publish_block(p, K['provisional']):
+        if p['quality']['status'] != 'published' or RL.publish_block(p, K['provisional'], K['withheld']):
             hidden += 1
             continue
         ctx = {'id': p['id'], 'unknown': unknown}

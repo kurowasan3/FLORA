@@ -45,6 +45,12 @@ def load_provisional(content=CONTENT):
     return set(read(p)['ids']) if p.exists() else set()
 
 
+def load_withheld(content=CONTENT):
+    """権利の確認ができるまで公開対象から外した問題の台帳（content/rights/withheld.json）"""
+    p = Path(content) / 'rights' / 'withheld.json'
+    return set(read(p)['ids']) if p.exists() else set()
+
+
 def load_knowledge(content=CONTENT):
     c = Path(content)
     return {
@@ -53,6 +59,7 @@ def load_knowledge(content=CONTENT):
         'laws': read(c / 'laws.json')['laws'],
         'misconceptions': read(c / 'misconceptions.json')['misconceptions'],
         'provisional': load_provisional(c),
+        'withheld': load_withheld(c),
     }
 
 

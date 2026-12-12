@@ -9,7 +9,7 @@
    ```
    python3 tools/review_bundle.py --filter provisional --unit CEL-04 --limit 50
    ```
-   `--filter`：`provisional`（確認中として公開中）・`unreviewed`（未確認）・`draft`（非公開）・`all`
+   `--filter`：`provisional`（確認中として公開中）・`withheld`（権利の確認ができるまで外した問題）・`unreviewed`（未確認）・`draft`（非公開）・`all`
 
 2. 確認の画面を開く（配信はしない。手元で）
 

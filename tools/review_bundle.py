@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """人による確認のための束（reports/review/*.json）を作る。確認の画面は tools/review/index.html
 
-    python3 tools/review_bundle.py [--filter provisional|unreviewed|draft|all] [--unit CEL-04] [--limit 50] [--out reports/review/<名前>.json]
+    python3 tools/review_bundle.py [--filter provisional|withheld|unreviewed|draft|all] [--unit CEL-04] [--limit 50] [--out reports/review/<名前>.json]
 
 束に入るもの（1問ごと）：問題文・答え・解説（HTML）、出典・権利（rights）と参考元（private/sources.json。手元だけ）、
 概念の結びつきとその状態、ほかの概念の候補（tools/link_concepts.py の点数）、補強問題になっている誤概念。
@@ -51,6 +51,10 @@ def main(argv):
             continue
         if flt == 'unreviewed' and rv != 'unreviewed':
             continue
+        if flt == 'withheld' and p['id'] not in K['withheld']:
+            continue
+        if flt == 'provisional' and p['id'] in K['withheld']:
+            continue
         if flt == 'draft' and p['quality']['status'] == 'published':
             continue
         if unit and p['unit'] != unit:
@@ -68,7 +72,7 @@ def main(argv):
             'solution': '<br class="p">'.join(blocks_html(s['blocks'], ctx) for s in p['solutions']),
             'idea': (p.get('idea') or {}).get('tex', ''),
             'rights': p.get('rights'), 'source': sources.get(p['id'], ''),
-            'publishBlock': RL.publish_block(p, K['provisional']),
+            'publishBlock': RL.publish_block(p, K['provisional'], K['withheld']),
             'concepts': [{'id': c, 'name': by_id[c]['name'], 'status': cst.get(c, 'auto'),
                           'score': round(sc.get(c, (0,))[0], 1)} for c in p['concepts'] if c in by_id],
             'candidates': cands,
