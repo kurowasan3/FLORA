@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """確認の結果（tools/review/ で書き出した JSON）から、確認の手間と結果の割合を集計する
 
-    python3 tools/review_stats.py review-2026-12-20-名前.json [ほかの結果…] [--rest 791] [--csv 出力.csv]
+    python3 tools/review_stats.py review-2026-12-20-名前.json [ほかの結果…] [--rest 791] [--csv 出力.csv] [--findings-csv 指摘.csv]
 
 出すもの：確認した問題数、1問あたりの時間（中央値・平均。画面を表示していた時間）、
   内容の修正が要る割合、公開できない（書き直し・使わない）割合、確認済み（公開の条件を満たした）割合、
@@ -47,6 +47,9 @@ def stats(decs):
         'wall_median': round(statistics.median(walls), 1) if walls else None,
         'wall_mean': round(statistics.mean(walls), 1) if walls else None,
         'content_fix_pct': pct(sum(1 for d in rows if (d.get('content') or {}).get('status') == 'fix')),
+        'content_hold_pct': pct(sum(1 for d in rows if (d.get('content') or {}).get('status') == 'hold')),
+        'findings': sum(len((d.get('content') or {}).get('findings') or []) for d in rows),
+        'findings_by_severity': {k: sum(1 for d in rows for x in (d.get('content') or {}).get('findings') or [] if x.get('severity') == k) for k in ('重大', '中', '軽微')},
         'unpublishable_pct': pct(sum(1 for x in r if x.get('outcome') in ('needs-rewrite', 'rejected'))),
         'cleared_pct': pct(sum(1 for x in r if x.get('outcome') not in ('needs-rewrite', 'rejected') and cleared(x))),
         'partial_pct': pct(sum(1 for x in r if x.get('outcome') not in ('needs-rewrite', 'rejected') and not cleared(x) and any(x.get(k) for k in CHECKS))),
@@ -75,19 +78,36 @@ def write_csv(path, decs, meta):
     import csv
     with open(path, 'w', newline='', encoding='utf-8-sig') as f:
         w = csv.writer(f)
-        w.writerow(['ID', '単元', '参考元の種類', '確認の点数', '分（操作）', '分（表示）', *CHECKS, *[f'比較:{k}' for k in COMPARE], '結果', '内容', '迷った', '確認した人', '日付', 'メモ'])
+        w.writerow(['ID', '単元', '参考元の種類', '確認の点数', '分（操作）', '分（表示）', '内容の判定', '内容の指摘数', '最も重い指摘', *CHECKS, *[f'比較:{k}' for k in COMPARE], '結果', '内容', '迷った', '確認した人', '日付', 'メモ'])
         for dec in decs:
             for pid, d in dec['decisions'].items():
                 r, m = d.get('rights') or {}, meta.get(pid, {})
                 w.writerow([pid, m.get('unit', ''), m.get('source', ''), m.get('risk', ''), round(d.get('ms', 0) / 60000, 1), round(d.get('wall', 0) / 60000, 1),
+                            (d.get('content') or {}).get('status', ''), len((d.get('content') or {}).get('findings') or []),
+                            next((k for k in ('重大', '中', '軽微') if any(x.get('severity') == k for x in (d.get('content') or {}).get('findings') or [])), ''),
                             *[int(bool(r.get(k))) for k in CHECKS], *[int(bool((r.get('compared') or {}).get(k))) for k in COMPARE],
                             r.get('outcome') or ('確認済み' if cleared(r) else '途中' if any(r.get(k) for k in CHECKS) else ''),
                             (d.get('content') or {}).get('status', ''), int(bool(d.get('unsure'))), dec.get('by', ''), dec.get('date', ''),
                             ' / '.join(x for x in ((r.get('note') or ''), ((d.get('content') or {}).get('note') or '')) if x)])
 
 
+def write_findings_csv(path, decs, meta):
+    """内容の指摘を1件1行で（AI の事前点検との突き合わせに使う。docs/ai-check-comparison.md）"""
+    import csv
+    with open(path, 'w', newline='', encoding='utf-8-sig') as f:
+        w = csv.writer(f)
+        w.writerow(['ID', '単元', '参考元の種類', '内容の判定', '指摘の番号', '該当箇所', '種類', '重大度', '根拠', '修正が必要', '全体のメモ・保留の理由', '確認した人', '日付'])
+        for dec in decs:
+            for pid, d in dec['decisions'].items():
+                c, m = d.get('content') or {}, meta.get(pid, {})
+                fs = c.get('findings') or [{}]
+                for i, x in enumerate(fs, 1):
+                    w.writerow([pid, m.get('unit', ''), m.get('source', ''), c.get('status', ''), i if x else '', x.get('part', ''), x.get('kind', ''),
+                                x.get('severity', ''), x.get('basis', ''), ('1' if x.get('fix', True) else '0') if x else '', c.get('note', ''), dec.get('by', ''), dec.get('date', '')])
+
+
 def main(argv):
-    skip = {argv[i + 1] for i, a in enumerate(argv) if a in ('--rest', '--csv') and i + 1 < len(argv)}
+    skip = {argv[i + 1] for i, a in enumerate(argv) if a in ('--rest', '--csv', '--findings-csv') and i + 1 < len(argv)}
     files = [a for a in argv if not a.startswith('--') and a not in skip]
     if not files:
         print(__doc__)
@@ -103,7 +123,8 @@ def main(argv):
         print(f'  1問あたり（操作のあった時間）中央値 {s["minutes_median"]}分・平均 {s["minutes_mean"]}分')
     if s['wall_median'] is not None:
         print(f'  1問あたり（表示していた時間。別の窓で資料を読んだ時間を含む）中央値 {s["wall_median"]}分・平均 {s["wall_mean"]}分')
-    print(f'  内容の修正が要る {s["content_fix_pct"]}%／公開できない（書き直し・使わない）{s["unpublishable_pct"]}%')
+    print(f'  内容の修正が要る {s["content_fix_pct"]}%／内容の判断を保留 {s["content_hold_pct"]}%／公開できない（書き直し・使わない）{s["unpublishable_pct"]}%')
+    print(f'  内容の指摘 {s["findings"]}件（重大 {s["findings_by_severity"]["重大"]}・中 {s["findings_by_severity"]["中"]}・軽微 {s["findings_by_severity"]["軽微"]}）')
     print(f'  確認済み（公開の条件を満たした）{s["cleared_pct"]}%／確認の途中 {s["partial_pct"]}%')
     print(f'  判断に迷った {s["unsure_pct"]}%／概念の結びつきを変えた {s["concept_changed_pct"]}%')
     lo, hi = s['minutes_median'], s['wall_median'] or s['minutes_median']
@@ -124,6 +145,9 @@ def main(argv):
     if '--csv' in argv:
         write_csv(argv[argv.index('--csv') + 1], decs, meta)
         print(f'  1問1行の記録：{argv[argv.index("--csv") + 1]}')
+    if '--findings-csv' in argv:
+        write_findings_csv(argv[argv.index('--findings-csv') + 1], decs, meta)
+        print(f'  内容の指摘（1件1行）：{argv[argv.index("--findings-csv") + 1]}')
     if s['n'] < 30:
         print('  ※ 確認した数が少ないので、割合は大きくぶれます')
     return 0

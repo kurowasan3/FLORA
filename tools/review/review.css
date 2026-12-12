@@ -29,3 +29,4 @@ textarea { width: 100%; min-height: 48px; box-sizing: border-box; margin-top: 6p
 .tex ol { list-style: none; padding-left: 0; }
 .verdict-line { font-size: 13px; font-weight: 600; margin: 6px 0; }
 .cmp { margin: 0 0 6px 24px; font-size: 13px; } .cmp label { display: inline-block; margin-right: 10px; } .cmp small { display: block; color: var(--muted); } .unsure { margin-top: 8px; }
+.find { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; border-top: 1px dashed var(--line); padding: 4px 0; } .find input { min-width: 0; } .find .wide { flex: 1 1 100%; } #addf { margin: 4px 0; }

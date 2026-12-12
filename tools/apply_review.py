@@ -13,7 +13,7 @@
                書き直しが必要・使わない にした公開中の問題は非公開（hidden）にする。
                「保留（provisional）」は 2026-12 の台帳（content/rights/provisional.json）にある問題だけ。
   内容         正しい → quality.checks.human = true。直す必要がある → checks.human = false、公開中なら確認待ち（review）に戻し、
-               quality.note に直す点を残す。
+               quality.note に直す点（指摘ごとの該当箇所・種類・重大度・根拠）を残す。判断を保留 → checks.human = false、理由を quality.note に。
   概念         conceptStatus（確認済み・要修正・関連性が低い。「自動推定のまま」は消す）。足す概念は確認済みとして concepts に足す。
   補強問題     content/misconceptions.json の remedyStatus。
 問題 ID は変えない。反映のあと python3 tools/validate_content.py と tools/build_data.py を実行する。
@@ -90,9 +90,13 @@ def apply(dec, content=CONTENT, dry=False):
         if c.get('status') == 'ok':
             q['checks']['human'] = True
             q.pop('note', None)
+        elif c.get('status') == 'hold':
+            q['checks']['human'] = False
+            q['note'] = f'{date} {by}：内容の判断を保留（{c.get("note") or "理由なし"}）'
         elif c.get('status') == 'fix':
             q['checks']['human'] = False
-            q['note'] = f'{date} {by}：{c.get("note") or "内容を直す必要がある"}'
+            fs = '；'.join(f'{x.get("part") or "?"}［{x.get("kind", "")}・{x.get("severity", "")}］{x.get("basis", "")}' for x in c.get('findings') or [] if x.get('fix', True))
+            q['note'] = f'{date} {by}：{"／".join(t for t in (fs, c.get("note")) if t) or "内容を直す必要がある"}'
             if q['status'] == 'published':
                 q['status'] = 'review'
                 log.append(f'{pid}：内容を直す必要がある → 確認待ち（非公開）')
