@@ -78,7 +78,9 @@
   "tex": "家系図の遺伝様式は、各様式について「どの個体の表現型・遺伝子情報と矛盾するか」を探して消去法で決める。対立遺伝子をもたないと判明した人の情報があると、潜性の常染色体遺伝が否定でき、伴性潜性に特定できる。"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

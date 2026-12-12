@@ -78,7 +78,10 @@
   "tex": "気孔を閉じずに蒸散を続ける半寄生植物は，水を引く力を宿主より強く保つことで吸器を通して宿主の道管から水と溶けた無機養分を引きこむ．宿主が乾燥で気孔を閉じても蒸散を続けるので資源の取り分が増え，水の利用効率の低さは不利になりにくい．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "water-transport",
+  "abscisic-acid",
+  "interspecific"
  ],
  "laws": [],
  "misconceptions": [],

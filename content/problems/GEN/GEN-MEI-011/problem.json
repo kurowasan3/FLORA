@@ -78,8 +78,8 @@
   "tex": "雌雄の染色体数の差から，どちらの性の性染色体が1本だけかを推定して性決定様式を決める。性染色体がヘテロ（または1本）の側の配偶子が子の性を決める。"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "sex-linked"
  ],
  "laws": [],
  "misconceptions": [],

@@ -1,0 +1,521 @@
+{
+ "schema": "flora.knowledge/1",
+ "field": "EVO",
+ "concepts": [
+  {
+   "id": "history-of-life",
+   "name": "生命の起源と生物の変遷（地質時代）",
+   "aliases": [
+    "生命の起源",
+    "地質時代"
+   ],
+   "unit": "EVO-01",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "化学進化から最初の生命の誕生、光合成生物の出現、真核生物・多細胞生物の出現、陸上への進出、人類の出現までの生物の変遷。",
+   "relations": [],
+   "learn": [
+    "tree/eras"
+   ]
+  },
+  {
+   "id": "origin-of-life",
+   "name": "化学進化と生命の起源",
+   "aliases": [
+    "化学進化",
+    "ミラーの実験",
+    "RNAワールド",
+    "熱水噴出孔",
+    "原始大気"
+   ],
+   "unit": "EVO-01",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 2,
+   "def": "原始の地球で、無機物から有機物が生じ、それが集まって自己複製と代謝を行う最初の生命が生じたとする考え。",
+   "detail": "ミラーは原始大気を模した気体に放電してアミノ酸を合成した。初期の生命は RNA が遺伝情報と触媒の両方を担っていた（RNA ワールド）と考えられている。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "history-of-life"
+    }
+   ]
+  },
+  {
+   "id": "oxygen-history",
+   "name": "酸素の増加と生物の変化",
+   "aliases": [
+    "シアノバクテリア",
+    "ストロマトライト",
+    "縞状鉄鉱層",
+    "オゾン層",
+    "真核生物の出現"
+   ],
+   "unit": "EVO-01",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "シアノバクテリアの光合成で海中・大気中の O₂ が増え、好気性生物・真核生物が出現し、オゾン層の形成で陸上への進出が可能になった。",
+   "detail": "海中の鉄が酸化・沈殿して縞状鉄鉱層ができた。ストロマトライトはシアノバクテリアがつくる層状の岩石。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "history-of-life"
+    },
+    {
+     "type": "related_to",
+     "to": "endosymbiosis"
+    }
+   ],
+   "learn": [
+    "tree/eras"
+   ]
+  },
+  {
+   "id": "geologic-eras",
+   "name": "地質時代と生物の変遷",
+   "aliases": [
+    "先カンブリア時代",
+    "古生代",
+    "中生代",
+    "新生代",
+    "カンブリア紀",
+    "大量絶滅",
+    "示準化石",
+    "エディアカラ生物群",
+    "バージェス動物群"
+   ],
+   "unit": "EVO-01",
+   "kind": "structure",
+   "stage": "bio",
+   "importance": 3,
+   "def": "先カンブリア時代・古生代・中生代・新生代と、それぞれの時代に繁栄した生物、大量絶滅のできごと。",
+   "detail": "カンブリア紀に多様な動物が出現した。古生代に植物・脊椎動物が陸上に進出し、中生代は裸子植物と恐竜、新生代は被子植物と哺乳類が繁栄した。",
+   "exam": "時代と生物のできごとの順序を並べる問題が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "history-of-life"
+    }
+   ],
+   "learn": [
+    "tree/eras"
+   ]
+  },
+  {
+   "id": "human-evolution",
+   "name": "人類の進化",
+   "aliases": [
+    "霊長類",
+    "直立二足歩行",
+    "猿人",
+    "原人",
+    "旧人",
+    "新人",
+    "ホモ・サピエンス"
+   ],
+   "unit": "EVO-01",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 2,
+   "def": "霊長類の中から直立二足歩行をする人類が現れ、猿人・原人・旧人・新人（ホモ・サピエンス）が出現した。",
+   "detail": "霊長類の特徴は、拇指対向性・立体視・大きな脳など。ホモ・サピエンスは約20〜30万年前にアフリカで誕生したと考えられている。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "history-of-life"
+    }
+   ]
+  },
+  {
+   "id": "evolution-mechanism",
+   "name": "進化のしくみ（突然変異・選択・遺伝的浮動）",
+   "aliases": [
+    "進化"
+   ],
+   "unit": "EVO-02",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "集団の遺伝子頻度が世代とともに変化すること（進化）と、それを起こす突然変異・自然選択・遺伝的浮動・遺伝子流動などの要因。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "mendel"
+    }
+   ],
+   "learn": [
+    "tree/popgen",
+    "causal/selection"
+   ]
+  },
+  {
+   "id": "genetic-variation",
+   "name": "遺伝的変異",
+   "aliases": [
+    "環境変異",
+    "突然変異と多様性"
+   ],
+   "unit": "EVO-02",
+   "kind": "principle",
+   "stage": "bio",
+   "importance": 3,
+   "def": "同種の個体間の違いのうち、遺伝子の違いによるもの。突然変異と、減数分裂・受精による遺伝子の組み合わせの変化で生じる。",
+   "detail": "環境の違いによる変異（環境変異）は子に伝わらず、進化の材料にならない。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "evolution-mechanism"
+    },
+    {
+     "type": "prerequisite",
+     "to": "mutation"
+    },
+    {
+     "type": "prerequisite",
+     "to": "meiosis-process"
+    }
+   ]
+  },
+  {
+   "id": "hardy-weinberg",
+   "name": "ハーディ・ワインベルグの法則",
+   "aliases": [
+    "ハーディ・ワインベルグ",
+    "遺伝子頻度",
+    "遺伝子プール",
+    "遺伝子型頻度"
+   ],
+   "unit": "EVO-02",
+   "kind": "principle",
+   "stage": "bio",
+   "importance": 3,
+   "def": "大きな集団で、突然変異・選択・移出入がなく、自由に交配するとき、遺伝子頻度は世代を経ても変わらず、遺伝子型頻度は p²:2pq:q² になる。",
+   "detail": "劣性形質の個体の割合 q² から q を求め、ヘテロ接合体（保因者）の割合 2pq を推定できる。条件が成り立たないときに進化が起こる。",
+   "exam": "遺伝子頻度・保因者の割合の計算が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "evolution-mechanism"
+    },
+    {
+     "type": "prerequisite",
+     "to": "segregation-dominance"
+    }
+   ],
+   "learn": [
+    "tree/popgen"
+   ]
+  },
+  {
+   "id": "natural-selection",
+   "name": "自然選択と適応",
+   "aliases": [
+    "自然選択",
+    "適応",
+    "工業暗化",
+    "性選択",
+    "共進化",
+    "擬態"
+   ],
+   "unit": "EVO-02",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "生存や繁殖に有利な遺伝的変異をもつ個体がより多くの子を残すことで、その遺伝子の頻度が増すこと。",
+   "detail": "オオシモフリエダシャクの工業暗化はその例。配偶者をめぐる性選択、生物どうしが影響し合う共進化、擬態なども自然選択で説明される。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "evolution-mechanism"
+    },
+    {
+     "type": "prerequisite",
+     "to": "genetic-variation"
+    }
+   ],
+   "learn": [
+    "causal/selection",
+    "tree/popgen"
+   ]
+  },
+  {
+   "id": "genetic-drift",
+   "name": "遺伝的浮動と中立進化",
+   "aliases": [
+    "遺伝的浮動",
+    "びん首効果",
+    "創始者効果",
+    "中立説",
+    "分子時計"
+   ],
+   "unit": "EVO-02",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "偶然によって遺伝子頻度が変化すること。集団が小さいほど影響が大きい。",
+   "detail": "集団が急に小さくなる（びん首効果）や、少数の個体が新天地に移る（創始者効果）ときに大きく働く。生存に有利でも不利でもない変異は遺伝的浮動で広まる（中立説、木村資生）。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "evolution-mechanism"
+    },
+    {
+     "type": "contrasts_with",
+     "to": "natural-selection"
+    }
+   ],
+   "learn": [
+    "tree/popgen"
+   ]
+  },
+  {
+   "id": "speciation",
+   "name": "種分化と隔離",
+   "aliases": [
+    "種分化",
+    "地理的隔離",
+    "生殖的隔離",
+    "異所的種分化",
+    "同所的種分化",
+    "倍数化"
+   ],
+   "unit": "EVO-02",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "1つの種から新しい種ができること。地理的隔離で集団が分かれ、それぞれ別に進化して生殖的隔離が生じると別種になる。",
+   "detail": "倍数化（パンコムギなど）では地理的隔離なしに生殖的隔離が生じる（同所的種分化）。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "evolution-mechanism"
+    },
+    {
+     "type": "prerequisite",
+     "to": "natural-selection"
+    },
+    {
+     "type": "prerequisite",
+     "to": "genetic-drift"
+    }
+   ]
+  },
+  {
+   "id": "evidence-of-evolution",
+   "name": "進化の証拠",
+   "aliases": [
+    "相同器官",
+    "相似器官",
+    "痕跡器官",
+    "収束進化",
+    "適応放散",
+    "化石",
+    "分子進化"
+   ],
+   "unit": "EVO-02",
+   "kind": "principle",
+   "stage": "bio",
+   "importance": 2,
+   "def": "化石・相同器官・痕跡器官・発生の共通性・分子の比較など、生物が共通の祖先から進化してきたことを示す証拠。",
+   "detail": "相同器官は起源が同じで働きが異なる器官（ヒトの腕とクジラの胸びれ）、相似器官は働きが同じで起源が異なる器官（鳥の翼と昆虫の翅）。似た環境で別の系統が似た形になることを収束進化という。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "evolution-mechanism"
+    },
+    {
+     "type": "related_to",
+     "to": "phylogeny"
+    }
+   ]
+  },
+  {
+   "id": "phylogeny",
+   "name": "系統と分類（3ドメイン・分子系統）",
+   "aliases": [
+    "系統",
+    "分類"
+   ],
+   "unit": "EVO-03",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "生物が進化してきた道筋（系統）と、それに基づいて生物をまとめる分類のしくみ。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "evolution-mechanism"
+    }
+   ],
+   "learn": [
+    "tree/domains",
+    "tree/animals",
+    "tree/plants",
+    "tree/vertebrates"
+   ]
+  },
+  {
+   "id": "classification",
+   "name": "分類の階級と学名",
+   "aliases": [
+    "ドメイン",
+    "界",
+    "門",
+    "綱",
+    "目",
+    "科",
+    "属",
+    "種",
+    "二名法",
+    "学名",
+    "リンネ"
+   ],
+   "unit": "EVO-03",
+   "kind": "principle",
+   "stage": "bio",
+   "importance": 2,
+   "def": "生物を、種を基本単位として属・科・目・綱・門・界・ドメインの階級にまとめる体系。学名は属名と種小名で表す（二名法）。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "phylogeny"
+    }
+   ],
+   "learn": [
+    "tree/ranks"
+   ]
+  },
+  {
+   "id": "three-domains",
+   "name": "3ドメイン説",
+   "aliases": [
+    "3ドメイン",
+    "細菌",
+    "アーキア",
+    "古細菌",
+    "五界説"
+   ],
+   "unit": "EVO-03",
+   "kind": "principle",
+   "stage": "bio",
+   "importance": 3,
+   "def": "rRNA の塩基配列の比較から、生物を細菌（バクテリア）・アーキア（古細菌）・真核生物の3つのドメインに分ける考え（ウーズ）。",
+   "detail": "アーキアは細菌より真核生物に近縁である。以前はホイッタカーの五界説（原核生物界・原生生物界・植物界・菌界・動物界）が使われた。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "phylogeny"
+    },
+    {
+     "type": "related_to",
+     "to": "prokaryote"
+    }
+   ],
+   "learn": [
+    "tree/domains"
+   ]
+  },
+  {
+   "id": "molecular-phylogeny",
+   "name": "分子系統樹の作成と読み取り",
+   "aliases": [
+    "分子系統樹",
+    "アミノ酸の違い",
+    "塩基配列の比較",
+    "共通祖先",
+    "分岐"
+   ],
+   "unit": "EVO-03",
+   "kind": "method",
+   "stage": "bio",
+   "importance": 3,
+   "def": "DNA の塩基配列やタンパク質のアミノ酸配列の違いの数から、生物の類縁関係と分岐の順序・時期を推定して描いた系統樹。",
+   "detail": "違いの数が少ないものどうしを先にまとめる。分子の変化の速さがほぼ一定であると仮定すると（分子時計）、違いの数から分岐年代を推定できる。",
+   "exam": "アミノ酸の違いの表から系統樹を描き、分岐年代を求める問題が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "phylogeny"
+    },
+    {
+     "type": "prerequisite",
+     "to": "genetic-drift"
+    }
+   ],
+   "learn": [
+    "tree/vertebrates"
+   ]
+  },
+  {
+   "id": "animal-phylogeny",
+   "name": "動物の系統",
+   "aliases": [
+    "旧口動物",
+    "新口動物",
+    "脱皮動物",
+    "冠輪動物",
+    "脊索動物",
+    "棘皮動物",
+    "節足動物",
+    "軟体動物",
+    "刺胞動物",
+    "海綿動物"
+   ],
+   "unit": "EVO-03",
+   "kind": "structure",
+   "stage": "bio",
+   "importance": 3,
+   "def": "胚葉の数、原口の運命（旧口・新口）、脱皮の有無、脊索の有無などに基づく動物の系統。",
+   "detail": "新口動物には棘皮動物と脊索動物（脊椎動物を含む）が、旧口動物には脱皮動物（節足動物・線形動物）と冠輪動物（軟体動物・環形動物・扁形動物）が含まれる。",
+   "exam": "各動物門の特徴と系統樹上の位置を対応させる問題が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "phylogeny"
+    },
+    {
+     "type": "prerequisite",
+     "to": "gastrulation"
+    }
+   ],
+   "learn": [
+    "tree/animals",
+    "tree/vertebrates"
+   ]
+  },
+  {
+   "id": "plant-phylogeny",
+   "name": "植物の系統",
+   "aliases": [
+    "コケ植物",
+    "シダ植物",
+    "裸子植物",
+    "被子植物",
+    "世代交代",
+    "緑藻類",
+    "シャジクモ類"
+   ],
+   "unit": "EVO-03",
+   "kind": "structure",
+   "stage": "bio",
+   "importance": 3,
+   "def": "緑藻類（シャジクモ類）から陸上植物が生じ、コケ植物・シダ植物（維管束の獲得）・種子植物（裸子植物・被子植物）へ分かれた系統。",
+   "detail": "コケ植物は配偶体（n）が、シダ植物と種子植物は胞子体（2n）が生活の中心。被子植物は胚珠が子房に包まれ、重複受精を行う。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "phylogeny"
+    },
+    {
+     "type": "related_to",
+     "to": "double-fertilization"
+    }
+   ],
+   "learn": [
+    "tree/plants"
+   ]
+  }
+ ]
+}

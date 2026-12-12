@@ -70,7 +70,8 @@
   "tex": "日常の場面（喫煙・胃酸の抑制・涙の減少・やけど）でどの防御が失われるかを，物理的防御と化学的防御に分けて判断し，突破されたあとに自然免疫の食作用がはたらくことを確認する．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "innate-immunity"
  ],
  "laws": [],
  "misconceptions": [],

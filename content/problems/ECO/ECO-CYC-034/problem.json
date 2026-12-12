@@ -78,9 +78,7 @@
   "tex": "植物プランクトンが多い富栄養湖では有光層が浅く、表層では昼の光合成と夜の呼吸で溶存酸素が大きく日変化し、成層した夏の深い層では沈んだ有機物の分解で酸素が使い尽くされる。秋の循環で深層に酸素が補給される。"
  },
  "concepts": [
-  "ecosystem",
-  "respiration",
-  "photosynthesis"
+  "ecosystem"
  ],
  "laws": [],
  "misconceptions": [],

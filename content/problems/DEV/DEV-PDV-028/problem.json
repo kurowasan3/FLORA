@@ -79,8 +79,9 @@
  },
  "concepts": [
   "plant-development",
-  "enzyme",
-  "hormone"
+  "abc-model",
+  "other-plant-hormones",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

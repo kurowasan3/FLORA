@@ -70,7 +70,8 @@
   "tex": "すみわけ・食いわけは生態的地位の近い種が競争を避けて共存するしくみで，一方の種を除去する実験により，分布の限界が種間競争によるのか環境条件によるのかを区別できる。"
  },
  "concepts": [
-  "population"
+  "population",
+  "interspecific"
  ],
  "laws": [],
  "misconceptions": [],

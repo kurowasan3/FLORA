@@ -79,8 +79,9 @@
  },
  "concepts": [
   "gene-regulation",
-  "dna-structure",
-  "induction"
+  "lac-operon",
+  "transcription",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

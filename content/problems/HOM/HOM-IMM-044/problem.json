@@ -87,7 +87,10 @@
  },
  "concepts": [
   "immunity",
-  "body-fluid"
+  "acquired-immunity",
+  "antigen-antibody",
+  "immune-memory",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

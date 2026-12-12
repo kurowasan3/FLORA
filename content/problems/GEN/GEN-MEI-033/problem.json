@@ -78,9 +78,11 @@
   "tex": "矮性突然変異体から得た復帰系統を野生型と交配すると，抑制遺伝子が潜性なら 13:3，顕性なら 15:1 で矮性が再び現れ，連鎖した抑制遺伝子では矮性が $(r/2)^2$ に減る．矮性系統との $\\mathrm{F_1}$ で抑制遺伝子の顕性・潜性を判定し，矮性が現れないことから否定できる組換え価の範囲（必要な個体数）を求めて，真の復帰突然変異との区別を論じる．"
  },
  "concepts": [
-  "mendel",
-  "linkage",
-  "phylogeny"
+  "meiosis",
+  "gene-interaction",
+  "recombination-value",
+  "mutation",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

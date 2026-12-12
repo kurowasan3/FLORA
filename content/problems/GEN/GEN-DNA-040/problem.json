@@ -78,7 +78,9 @@
   "tex": "ファージでは親から子へ伝わるのは DNA の鎖だけで，新しい鎖と殻は宿主内の材料でつくられる。そのため親を標識すると半保存的複製では親 DNA 1 分子あたり 2 個の子だけが標識をもち（保存的なら 1 個），宿主の材料を標識するとすべての子が標識をもつ。"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "replication",
+  "dna-is-genetic-material"
  ],
  "laws": [],
  "misconceptions": [],

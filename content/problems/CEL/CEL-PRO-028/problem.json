@@ -79,8 +79,9 @@
  },
  "concepts": [
   "protein-structure",
-  "enzyme",
-  "biotech"
+  "protein-levels",
+  "segregation-dominance",
+  "electrophoresis"
  ],
  "laws": [],
  "misconceptions": [],

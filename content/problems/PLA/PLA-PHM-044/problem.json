@@ -70,7 +70,9 @@
   "tex": "成長が吸水だけによるとき，重さの増加は体積の増加を，体積÷長さは断面積を表すので，長さと重さの増加率を比べて伸長成長と肥大成長を分けられる．ジベレリンは吸水量よりも成長の方向を縦にかたよらせる．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "gibberellin",
+  "auxin"
  ],
  "laws": [],
  "misconceptions": [],

@@ -70,7 +70,9 @@
   "tex": "酵素量や基質との接触面積は反応速度を変えるが、生成物の最終量は基質の量で決まる（酵素は反応の前後で変化しない）。過酸化水素の量から発生する酸素の体積を反応式で計算する。"
  },
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "enzyme-kinetics",
+  "substrate-specificity"
  ],
  "laws": [],
  "misconceptions": [],

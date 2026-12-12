@@ -78,7 +78,11 @@
   "tex": "片方の染色体の一部が欠失したヘテロ接合体では，欠失部分にある潜性の対立遺伝子が 1 つでも形質に現れるので，形質が現れる欠失と現れない欠失の重なりから，遺伝子の位置をだ腺染色体の帯の範囲として絞り込める．欠失部分では相同染色体が対合できず輪として見える．"
  },
  "concepts": [
-  "linkage"
+  "linkage",
+  "differentiation",
+  "chromosome-map",
+  "segregation-dominance",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,8 @@
   "tex": "¹⁴CO₂ を短時間だけ与えると最初の固定産物（PGA）がわかる．CO₂ を急に減らすと RuBP が増え PGA が減ることから CO₂ の受容体が RuBP だとわかり，光を消したときとは逆の変化になる．"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "calvin-cycle"
  ],
  "laws": [],
  "misconceptions": [],

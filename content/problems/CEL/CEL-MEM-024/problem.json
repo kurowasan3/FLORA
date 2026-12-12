@@ -78,7 +78,10 @@
   "tex": "1か所をくり返し退色させると，その場所と膜がつながり分子が拡散で行き来できる場所だけが暗くなる．暗くならない理由（分子が動けない・膜が別・障壁がある）を FRAP と対照の測定で切り分け，密着結合が頂端側と基底側の間の拡散の障壁であることを導く．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "cell-junction",
+  "fluid-mosaic",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

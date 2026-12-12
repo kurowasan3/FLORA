@@ -42,7 +42,8 @@
   }
  ],
  "concepts": [
-  "induction"
+  "induction",
+  "positional-info"
  ],
  "laws": [],
  "misconceptions": [],

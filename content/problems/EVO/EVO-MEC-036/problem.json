@@ -86,7 +86,8 @@
   "tex": "体表面積は長さの 2 乗，体重は 3 乗に比例するので，体重あたりの熱の放散は体の大きさに反比例し，寒冷地では大きな体が自然選択で有利になる．ただし食物量など他の要因が逆向きにはたらくこともある．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection"
  ],
  "laws": [],
  "misconceptions": [],

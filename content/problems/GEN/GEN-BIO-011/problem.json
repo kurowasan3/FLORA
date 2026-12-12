@@ -79,7 +79,9 @@
  },
  "concepts": [
   "biotech",
-  "dna-structure"
+  "replication",
+  "dna-structure",
+  "pcr"
  ],
  "laws": [],
  "misconceptions": [],

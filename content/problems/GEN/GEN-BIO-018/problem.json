@@ -70,7 +70,11 @@
   "tex": "相同組換え体だけを PCR で検出するには，一方のプライマーを挿入した遺伝子内に，もう一方をベクターに含まれない周辺ゲノムに置く必要がある。あわせて，逆側のプライマーは逆相補配列になること，GC 含量が高いほどアニーリング温度を高くする必要があることを問う。"
  },
  "concepts": [
-  "biotech"
+  "biotech",
+  "replication",
+  "recombination-value",
+  "recombinant-dna",
+  "genome-gene"
  ],
  "laws": [],
  "misconceptions": [],

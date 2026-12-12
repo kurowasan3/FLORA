@@ -86,7 +86,10 @@
   "tex": "免疫した動物の血清中の抗体が抗原に結合すると，その抗原は食細胞に取りこまれやすくなる。関係のない細菌では効果がないこと（特異性）と，抗原であらかじめ吸収した血清では効果が消えること（成分の同定）から，その作用が抗体によるものと結論できる。"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "antibody",
+  "innate-immunity",
+  "immune-memory"
  ],
  "laws": [],
  "misconceptions": [],

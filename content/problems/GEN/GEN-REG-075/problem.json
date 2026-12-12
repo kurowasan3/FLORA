@@ -79,8 +79,9 @@
  },
  "concepts": [
   "gene-regulation",
-  "gene-expression",
-  "induction"
+  "transcription-factor",
+  "transcription",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,9 @@
   "tex": "発生気体の体積を測る装置では、呼吸（呼吸商 1）は体積を変えず、乳酸発酵も気体を出さないため、測れるのはアルコール発酵の CO₂ だけである。この性質を使って発酵量・残りのグルコース・エタノール量を求め、空気ありとなしの差から呼吸に使われたグルコースと O₂ 吸収量を逆算する。"
  },
  "concepts": [
-  "respiration"
+  "respiration",
+  "fermentation",
+  "respiratory-quotient"
  ],
  "laws": [],
  "misconceptions": [],

@@ -70,7 +70,9 @@
   "tex": "リン脂質二重層だけの膜は小さな非極性分子しか通さず，イオンや糖は膜タンパク質がないと通れない．輸送体を組み込んでも受動輸送なので濃度は内外で等しくなるまでしか進まない．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "passive-transport",
+  "fluid-mosaic"
  ],
  "laws": [],
  "misconceptions": [],

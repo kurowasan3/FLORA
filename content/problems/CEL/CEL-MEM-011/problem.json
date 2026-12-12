@@ -78,7 +78,9 @@
   "tex": "細胞液の浸透圧は原形質の体積に反比例し，吸水力＝浸透圧−膨圧が外液の浸透圧とつり合うところで平衡になる．外液の濃さを変えたときの3つの量の変化と，原形質分離時に膨圧が0になることを数値で追う．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "plasmolysis",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

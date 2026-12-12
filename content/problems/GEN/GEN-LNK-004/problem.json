@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "linkage"
+  "linkage",
+  "chromosome-map",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

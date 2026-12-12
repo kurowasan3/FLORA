@@ -79,7 +79,10 @@
  },
  "concepts": [
   "protein-structure",
-  "gene-expression"
+  "mutation",
+  "amino-acid",
+  "translation",
+  "splicing"
  ],
  "laws": [],
  "misconceptions": [],

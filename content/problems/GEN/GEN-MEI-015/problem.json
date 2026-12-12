@@ -78,8 +78,9 @@
   "tex": "同じ観察結果（大きさの異なる性染色体の対合）でも，XY 型なら雄，ZW 型なら雌と判断が逆になる。性染色体がヘテロの個体だけが2種類の配偶子をつくる。"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "sex-linked",
+  "meiosis-process"
  ],
  "laws": [],
  "misconceptions": [],

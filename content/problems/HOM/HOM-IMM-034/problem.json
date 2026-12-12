@@ -86,7 +86,10 @@
   "tex": "自己の細胞にある抗原に反応する T 細胞が増えても，それだけでは組織は破壊されず，微生物の成分を自然免疫の受容体が認識して起こる炎症のシグナル（サイトカイン）がそろったときに攻撃が起こる．微生物の分子が自己の成分に似ていると，感染が自己免疫疾患のきっかけになる．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "innate-immunity",
+  "immune-disorders",
+  "acquired-immunity"
  ],
  "laws": [],
  "misconceptions": [],

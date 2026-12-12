@@ -78,7 +78,10 @@
   "tex": "X 染色体上の潜性致死遺伝子をヘテロにもつ雌の子では、雄の半数だけが死ぬので雌：雄が 2:1 になる。保因者は娘の半数に限られ、生き残った息子は致死遺伝子を伝えないので、次の世代の性比で仮説を確かめられる。"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "gene-interaction",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

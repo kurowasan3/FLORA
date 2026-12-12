@@ -78,7 +78,8 @@
   "tex": "肢芽の後方の極性化域から分泌される Shh の濃度勾配が前後軸の位置情報となり，細胞は受け取る濃度に応じて異なる指に分化する．前方に置いた Shh ビーズの濃度と生じる指の並びの関係から，濃度依存性を推論する．"
  },
  "concepts": [
-  "induction"
+  "induction",
+  "positional-info"
  ],
  "laws": [],
  "misconceptions": [],

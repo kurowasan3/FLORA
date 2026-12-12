@@ -78,7 +78,10 @@
   "tex": "膜を透過できるのが電荷をもたない形だけのとき，平衡ではその形の濃度が各区画で等しくなり，合計濃度は電離の割合で決まる．弱酸は pH の高い区画に，弱塩基は pH の低い区画（液胞）に濃縮され，物質量の分配は区画の体積との積で決まる．pH 差をつくる H⁺ ポンプが濃縮の駆動力になる．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "active-transport",
+  "lysosome-vacuole",
+  "passive-transport"
  ],
  "laws": [],
  "misconceptions": [],

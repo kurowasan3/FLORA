@@ -78,7 +78,9 @@
   "tex": "酸素と結合しやすいヘモグロビンは酸素濃度の低い肺胞での受け取りに有利だが組織での受け渡しに不利で，肺胞と組織の酸素濃度によって，どちらの性質が多くの酸素を運べるかが逆転する．"
  },
  "concepts": [
-  "body-fluid"
+  "body-fluid",
+  "blood-components",
+  "oxygen-dissociation"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,8 +78,8 @@
   "tex": "異なる型の花の間でしか受精しない異型花柱性では，顕性の型はつねにヘテロ接合体で，交配はヘテロ×潜性ホモに限られるため 2 型の比が 1:1 に保たれる．受粉の制限が外れると 3:1 に分離する．"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

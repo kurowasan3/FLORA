@@ -78,7 +78,8 @@
   "tex": "多様度指数は種数だけでなく各種の個体数の均等さにも左右される。種数が同じでも偏りがあれば低く，外来種の侵入で種数が増えても1種が優占すれば下がることを計算で確かめる。"
  },
  "concepts": [
-  "biodiversity"
+  "biodiversity",
+  "diversity-threats"
  ],
  "laws": [],
  "misconceptions": [],

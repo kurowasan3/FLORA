@@ -78,7 +78,8 @@
   "tex": "世代が重ならない個体群では密度効果が 1 世代遅れて効くので，増加率が大きいと環境収容力を行き過ぎて振動する．平衡点のまわりでずれが毎年 (1−r) 倍になることから，単調な接近・減衰振動・振動の持続が r の値で分かれる．"
  },
  "concepts": [
-  "population"
+  "population",
+  "population-growth"
  ],
  "laws": [],
  "misconceptions": [],

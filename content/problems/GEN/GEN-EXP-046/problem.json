@@ -87,8 +87,10 @@
  },
  "concepts": [
   "gene-expression",
-  "protein-structure",
-  "linkage"
+  "translation",
+  "recombination-value",
+  "mutation",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

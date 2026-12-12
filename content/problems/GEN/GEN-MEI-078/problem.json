@@ -94,8 +94,9 @@
   "tex": "遺伝子型が見かけでは区別できない雌が混ざった集団の自由交配では，子の潜性形質の割合は「ヘテロの母の割合×1/2」で決まるので，観察された割合から母親の遺伝子型の比を逆算できる．父親が潜性形質のときは娘と息子で潜性形質の割合が等しくなる．"
  },
  "concepts": [
-  "mendel",
-  "receptor"
+  "meiosis",
+  "segregation-dominance",
+  "sex-linked"
  ],
  "laws": [],
  "misconceptions": [],

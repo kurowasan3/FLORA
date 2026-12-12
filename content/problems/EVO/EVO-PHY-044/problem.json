@@ -78,7 +78,10 @@
   "tex": "寄生や固着によって成体の形が大きく変わった動物では，器官の退化・変形は類縁を示さず，自由生活をする幼生に共通祖先の形質が保たれやすい。ノープリウス幼生から寄生性の甲殻類を，脊索と神経管をもつ幼生から固着性の原索動物を判定し，形の単純さを原始的とみなす誤りを退ける。"
  },
  "concepts": [
-  "phylogeny"
+  "phylogeny",
+  "animal-phylogeny",
+  "molecular-phylogeny",
+  "germ-layer-fate"
  ],
  "laws": [],
  "misconceptions": [],

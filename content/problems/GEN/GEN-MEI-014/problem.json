@@ -70,9 +70,8 @@
   "tex": "分裂像で，対合の有無・各極に移動する染色体が染色分体2本をもつか・各極に相同染色体の両方がそろうかを見ると，体細胞分裂と減数第一・第二分裂を区別できる。"
  },
  "concepts": [
-  "mendel",
-  "dna-structure",
-  "cell-cycle"
+  "meiosis",
+  "meiosis-process"
  ],
  "laws": [],
  "misconceptions": [],

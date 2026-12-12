@@ -78,7 +78,10 @@
   "tex": "X と Y の両方にある遺伝子では，雄親の X 上の遺伝子は娘だけに，Y 上の遺伝子は息子だけに伝わる．顕性形質の雄を潜性ホモの雌と交配したとき，子の性による表現型の分かれ方（娘だけ・息子だけ・性に無関係に 1:1）から，遺伝子が常染色体・X だけ・X と Y の両方のどこにあるかを区別でき，息子にだけ父の形質が伝わる結果は Y にも遺伝子があることを示す．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "sex-linked",
+  "segregation-dominance",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

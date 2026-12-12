@@ -77,7 +77,8 @@
   "tex": "複数のパラメーターを変えた人工刺激への反応を比べ，「反応した刺激に共通し，反応しなかった刺激で異なる量」を論理的に絞り込んで，種の識別の手がかり（パルス周期）を特定する．"
  },
  "concepts": [
-  "behavior"
+  "behavior",
+  "innate-behavior"
  ],
  "laws": [],
  "misconceptions": [],

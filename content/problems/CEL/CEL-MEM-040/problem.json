@@ -87,8 +87,10 @@
  },
  "concepts": [
   "membrane-transport",
-  "cell-structure",
-  "enzyme"
+  "passive-transport",
+  "active-transport",
+  "enzyme-inhibition",
+  "cytosol-site"
  ],
  "laws": [],
  "misconceptions": [],

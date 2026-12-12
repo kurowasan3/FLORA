@@ -78,7 +78,10 @@
   "tex": "遠心分離した血液は血しょう・白血球と血小板の層・赤血球に分かれる．抗凝固剤（Ca²⁺ の除去）で得た血しょうはフィブリノーゲンを含むが，凝固後の血清は含まない．赤血球内外の K⁺・Na⁺ の濃度差はナトリウムポンプで保たれているので，低温でポンプが止まると K⁺ が血しょう中にもれ出す．"
  },
  "concepts": [
-  "body-fluid"
+  "body-fluid",
+  "blood-components",
+  "blood-clotting",
+  "active-transport"
  ],
  "laws": [],
  "misconceptions": [],

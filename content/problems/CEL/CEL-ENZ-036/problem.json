@@ -87,7 +87,9 @@
  },
  "concepts": [
   "enzyme",
-  "atp"
+  "enzyme-kinetics",
+  "substrate-specificity",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

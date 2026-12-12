@@ -78,9 +78,8 @@
   "tex": "ゾウリムシでは減数分裂で残った 1 個の核の体細胞分裂で 2 個の同じ生殖核ができるので、自家生殖ではすべての遺伝子座がホモ接合になり、接合では交換の結果 2 個体がつねに同じ遺伝子型になる。"
  },
  "concepts": [
-  "mendel",
-  "cell-cycle",
-  "meiosis"
+  "meiosis",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

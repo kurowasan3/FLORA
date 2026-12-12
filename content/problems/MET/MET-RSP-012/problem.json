@@ -79,8 +79,9 @@
  },
  "concepts": [
   "respiration",
-  "enzyme",
-  "atp"
+  "electron-transport",
+  "atp",
+  "mitochondria"
  ],
  "laws": [],
  "misconceptions": [],

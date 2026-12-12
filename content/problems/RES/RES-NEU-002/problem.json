@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "neuron"
+  "neuron",
+  "action-potential",
+  "resting-potential"
  ],
  "laws": [],
  "misconceptions": [],

@@ -69,7 +69,8 @@
   "tex": "シナプスでは興奮が一方向にしか伝わらず，シナプスを経るごとに遅れが生じる．各部位の記録の有無と時刻から，刺激された神経細胞を逆に推定する．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "synaptic-transmission"
  ],
  "laws": [],
  "misconceptions": [],

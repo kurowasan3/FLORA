@@ -78,7 +78,9 @@
   "tex": "退色させた領域の蛍光が周囲からの拡散で回復することは膜の流動性を示す．回復の割合から動ける膜タンパク質の割合を求め，細胞骨格による固定や温度による流動性の変化を比較実験から読み取る．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "protein-structure",
+  "cytoskeleton"
  ],
  "laws": [],
  "misconceptions": [],

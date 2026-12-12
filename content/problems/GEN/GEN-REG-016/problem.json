@@ -78,7 +78,11 @@
   "tex": "除核した卵に分化した細胞の核を移植しても個体が生じることから，分化した細胞にもすべての遺伝子が残っていること（分化は選択的な遺伝子発現による）を推論する．標識（体色）により個体が移植核に由来することを確かめ，分化が進むほど初期化されにくいことも読み取る．"
  },
  "concepts": [
-  "gene-regulation"
+  "gene-regulation",
+  "differentiation",
+  "genome-gene",
+  "stem-cell",
+  "gene-expression"
  ],
  "laws": [],
  "misconceptions": [],

@@ -79,8 +79,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "enzyme",
-  "gene-expression"
+  "lac-operon",
+  "transcription-factor",
+  "mutation",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

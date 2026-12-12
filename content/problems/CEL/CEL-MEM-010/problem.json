@@ -70,7 +70,8 @@
   "tex": "淡水生の単細胞生物では浸透で水が入り続け、収縮胞がエネルギーを使って排出している。外液を濃くすると流入と排出がともに減り、収縮胞が止まると細胞壁のない細胞は膨らむ。"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

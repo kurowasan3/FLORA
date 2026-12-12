@@ -70,7 +70,8 @@
   "tex": "単独・混合・3種の飼育結果を比べて競争と捕食の関係を推定する。捕食者が競争に強い被食者を抑えると，競争に弱い種が共存できる（間接効果）。"
  },
  "concepts": [
-  "population"
+  "population",
+  "interspecific"
  ],
  "laws": [],
  "misconceptions": [],

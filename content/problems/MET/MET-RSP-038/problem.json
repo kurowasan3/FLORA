@@ -71,7 +71,10 @@
  },
  "concepts": [
   "respiration",
-  "homeostasis"
+  "electron-transport",
+  "citric-acid-cycle",
+  "thermoregulation",
+  "autonomic"
  ],
  "laws": [],
  "misconceptions": [],

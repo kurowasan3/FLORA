@@ -78,7 +78,9 @@
   "tex": "体外での培養で反応が遅れたという結果は「体内にあって培地にない物質が必要」という解釈と「培養条件が最適でないだけ」という解釈の両方を許す。培地という条件をそろえたまま，その物質（組織の抽出物）の有無だけを変えて比べることで，はじめて前者を支持し後者を否定できる。"
  },
  "concepts": [
-  "plant-development"
+  "plant-development",
+  "double-fertilization",
+  "abc-model"
  ],
  "laws": [],
  "misconceptions": [],

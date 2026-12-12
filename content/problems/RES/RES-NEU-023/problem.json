@@ -78,7 +78,10 @@
   "tex": "シナプス後電位は空間的・時間的に加重され，閾値に達したときだけ活動電位が生じる．発火した・しなかった刺激の組合せから閾値の範囲を不等式で絞り込み，その範囲で結果が確定する組合せを判定する．一定間隔の刺激のくり返しでは変化の大きさが等比級数の和で頭打ちになる．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "synaptic-transmission",
+  "action-potential",
+  "resting-potential"
  ],
  "laws": [],
  "misconceptions": [],

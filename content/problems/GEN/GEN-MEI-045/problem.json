@@ -70,8 +70,9 @@
   "tex": "ホモ接合で種子をつくれない潜性の突然変異は，正常に見えるきょうだい（その 2/3 がヘテロ接合体）を自家受粉させ，次代に変異体が分離した系統を選ぶことで維持する。何個体選べばヘテロ接合体を含むかを確率で見積もる。"
  },
  "concepts": [
-  "mendel",
-  "phylogeny"
+  "meiosis",
+  "segregation-dominance",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

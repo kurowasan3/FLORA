@@ -78,7 +78,9 @@
   "tex": "発生の速さ（所要時間の逆数）が温度の 1 次式になることから発生零点と有効積算温度を求め，温度を途中で変えたときの所要時間を積算で予測する。各段階の所要時間の温度による比が段階によらず一定であることから，特定の段階だけが温度で遅れるという仮説を否定する。"
  },
  "concepts": [
-  "animal-development"
+  "animal-development",
+  "cleavage",
+  "gastrulation"
  ],
  "laws": [],
  "misconceptions": [],

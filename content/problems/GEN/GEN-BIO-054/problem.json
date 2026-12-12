@@ -95,7 +95,10 @@
  },
  "concepts": [
   "biotech",
-  "gene-expression"
+  "genome-gene",
+  "transcription",
+  "mutation",
+  "translation"
  ],
  "laws": [],
  "misconceptions": [],

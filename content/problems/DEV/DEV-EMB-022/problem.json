@@ -71,8 +71,10 @@
  },
  "concepts": [
   "animal-development",
-  "enzyme",
-  "gene-expression"
+  "cleavage",
+  "transcription",
+  "enzyme-inhibition",
+  "mitosis-process"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,9 @@
   "tex": "救済実験（ある段階を止めた胚に別の因子を与えて回復するかどうか）を組み合わせると，背側決定にはたらく段階の上流・下流の順序が決まる．UV・LiCl・mRNA 注入がそれぞれどの段階に作用するかを特定し，必要条件と十分条件を区別して組合せ処理の結果を予想する．"
  },
  "concepts": [
-  "induction"
+  "induction",
+  "mesoderm-induction",
+  "organizer"
  ],
  "laws": [],
  "misconceptions": [],

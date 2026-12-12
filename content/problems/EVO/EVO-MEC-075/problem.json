@@ -86,7 +86,11 @@
   "tex": "有害な遺伝子の頻度は突然変異による増加と選択による除去のつり合いで決まる．完全潜性の致死遺伝子では除去量が q² なので平衡頻度は √u と高くなるが，ヘテロ接合体にわずかな不利 h があると，遺伝子の大部分を含むヘテロ接合体から hq ずつ除かれて平衡頻度は u/h に下がる．選択が緩むと頻度は毎世代 u ずつしか増えない．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "natural-selection",
+  "mutation",
+  "gene-interaction"
  ],
  "laws": [],
  "misconceptions": [],

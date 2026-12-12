@@ -86,7 +86,10 @@
   "tex": "CAM 植物は夜に気孔を開いて CO₂ をリンゴ酸として液胞に蓄え、昼は気孔を閉じてそれをカルビン回路に使う。この時間的な分業から、リンゴ酸量・pH の日変化と、夜に CO₂ を断ったときの翌日の光合成への影響を因果でたどる。"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "c4-cam",
+  "calvin-cycle",
+  "water-transport"
  ],
  "laws": [],
  "misconceptions": [],

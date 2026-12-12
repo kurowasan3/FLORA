@@ -79,8 +79,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "enzyme",
-  "dna-structure"
+  "dna-structure",
+  "transcription-factor",
+  "transcription",
+  "antibody"
  ],
  "laws": [],
  "misconceptions": [],

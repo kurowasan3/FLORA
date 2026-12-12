@@ -79,8 +79,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "protein-structure",
-  "enzyme"
+  "transcription",
+  "lac-operon",
+  "transcription-factor",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

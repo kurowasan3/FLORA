@@ -86,9 +86,9 @@
   "tex": "はたらきを失った対立遺伝子は潜性になることが多いので，色素がない形質が顕性なら，その系統には色素をつくらせない（分解する）はたらきをもつ遺伝子があると推定できる．合成酵素の発現の確認と抽出液による分解の実験で，合成の欠損か分解の獲得かを区別できる．"
  },
  "concepts": [
-  "mendel",
-  "enzyme",
-  "phylogeny"
+  "meiosis",
+  "segregation-dominance",
+  "photosynthetic-pigments"
  ],
  "laws": [],
  "misconceptions": [],

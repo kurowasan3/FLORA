@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "hormone"
+  "hormone",
+  "hormone-feedback",
+  "negative-feedback"
  ],
  "laws": [],
  "misconceptions": [],

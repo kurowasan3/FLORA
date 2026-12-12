@@ -86,8 +86,10 @@
   "tex": "生殖核の由来についての仮説（1 個の核のコピー・無作為な 2 個・姉妹の核）は、子がヘテロ接合になる確率の予想で区別できる。セントロメアに近い遺伝子座では姉妹の核も同じ遺伝子をもつため一部の仮説を区別できず、セントロメアとの間で乗換えが起こる遺伝子座を調べることで初めて判定できる。"
  },
  "concepts": [
-  "mendel",
-  "meiosis"
+  "meiosis",
+  "segregation-dominance",
+  "recombination-value",
+  "meiosis-process"
  ],
  "laws": [],
  "misconceptions": [],

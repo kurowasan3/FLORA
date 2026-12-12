@@ -70,7 +70,10 @@
   "tex": "分解者の活動は温度で大きく変わり，熱帯では分解が速く栄養塩類は土壌より植物体に蓄えられて速く循環するため土壌は薄くやせ，寒冷地では分解が遅く有機物が土壌に厚く蓄積する．"
  },
  "concepts": [
-  "ecosystem"
+  "ecosystem",
+  "trophic-structure",
+  "forest-structure",
+  "biome"
  ],
  "laws": [],
  "misconceptions": [],

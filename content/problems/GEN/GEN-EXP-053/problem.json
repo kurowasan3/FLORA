@@ -95,8 +95,10 @@
  },
  "concepts": [
   "gene-expression",
-  "protein-structure",
-  "enzyme"
+  "mutation",
+  "translation",
+  "transcription",
+  "splicing"
  ],
  "laws": [],
  "misconceptions": [],

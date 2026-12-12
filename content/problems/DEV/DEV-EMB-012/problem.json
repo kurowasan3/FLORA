@@ -70,7 +70,9 @@
   "tex": "神経胚の横断面で，外胚葉（表皮・神経管），中胚葉（脊索・体節・腎節・側板），内胚葉の位置関係を読み取り，中胚葉の各部分からできる器官を区別する。"
  },
  "concepts": [
-  "animal-development"
+  "animal-development",
+  "germ-layer-fate",
+  "gastrulation"
  ],
  "laws": [],
  "misconceptions": [],

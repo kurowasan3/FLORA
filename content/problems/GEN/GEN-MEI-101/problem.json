@@ -78,7 +78,10 @@
   "tex": "花の性を決める遺伝子の抑制関係から各遺伝子型の性を求め，機能喪失の対立遺伝子の組合せで「雌株 $yy\\,zz$ × 雄株 $Yy\\,zz$」という雄ヘテロ型の安定な性決定系を設計する．別の座の対立遺伝子がまぎれ込んだときの分離比を独立の法則で求め，両性株の出現が系を崩す理由を考える．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "independent-assortment",
+  "segregation-dominance",
+  "other-plant-hormones"
  ],
  "laws": [],
  "misconceptions": [],

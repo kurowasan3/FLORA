@@ -86,7 +86,9 @@
   "tex": "傷あとのような集団全体のデータは型の割合で割って 1 個体あたりに直してはじめて型ごとの成功を比べられ，少数派ほど有利な負の頻度依存選択が読み取れる．選択は表現型にはたらくので，型の割合が 1:1 で安定しても潜性の対立遺伝子の頻度は √0.5 になり，選択が効くまでの時間の遅れが振動を生む．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

@@ -87,8 +87,9 @@
  },
  "concepts": [
   "gene-regulation",
-  "gene-expression",
-  "body-fluid"
+  "transcription",
+  "transcription-factor",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

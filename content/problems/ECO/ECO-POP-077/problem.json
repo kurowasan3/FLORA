@@ -78,7 +78,9 @@
   "tex": "拡散しながら分解される物質の濃度は，拡散係数と分解速度で決まる長さ $\\lambda=\\sqrt{D/k}$ で指数的に減るので，到達距離は分解されやすいほど短く，分泌量を増やしても対数的にしか伸びない．寄生植物はこの短い到達距離を宿主の根の近さの目印に使っており，発芽のしきい値の最適値は根に届く距離から定量的に決まる．"
  },
  "concepts": [
-  "population"
+  "population",
+  "interspecific",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

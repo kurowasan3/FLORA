@@ -42,7 +42,10 @@
   }
  ],
  "concepts": [
-  "gene-regulation"
+  "gene-regulation",
+  "transcription-factor",
+  "transcription",
+  "eukaryote"
  ],
  "laws": [],
  "misconceptions": [],

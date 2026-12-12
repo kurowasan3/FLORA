@@ -78,7 +78,9 @@
   "tex": "塩基対数×0.34 nm で DNA の長さを求め，細胞・核の大きさと比べて，DNA が折りたたまれて収納されていることを量的に理解する。"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "genome-gene",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

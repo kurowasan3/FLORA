@@ -42,7 +42,8 @@
   }
  ],
  "concepts": [
-  "linkage"
+  "linkage",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

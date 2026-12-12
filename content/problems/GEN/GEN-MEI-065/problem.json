@@ -78,8 +78,10 @@
   "tex": "花粉（葯）培養で得た個体は半数体で，相同染色体が対合できないため正常な配偶子をほとんどつくれない．染色体を倍加させると全遺伝子座がホモ接合の純系が得られ，潜性ホモの個体が花粉の遺伝子型の割合（1/4）で得られるので，自家受粉（1/16）より効率よく純系をつくれる．"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "segregation-dominance",
+  "meiosis-process",
+  "independent-assortment"
  ],
  "laws": [],
  "misconceptions": [],

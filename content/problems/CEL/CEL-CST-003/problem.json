@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "cell-structure"
+  "cell-structure",
+  "prokaryote",
+  "eukaryote"
  ],
  "laws": [],
  "misconceptions": [],

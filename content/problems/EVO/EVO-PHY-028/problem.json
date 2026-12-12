@@ -79,7 +79,9 @@
  },
  "concepts": [
   "phylogeny",
-  "protein-structure"
+  "molecular-phylogeny",
+  "amino-acid",
+  "genetic-drift"
  ],
  "laws": [],
  "misconceptions": [],

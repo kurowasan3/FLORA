@@ -77,7 +77,9 @@
   "tex": "寒天ゲル内で抗原と抗体が出会うところに沈降線ができ，となりの穴の抗原が同じなら線がつながり，異なる抗原なら交差することから，未知試料に含まれる抗原を同定する．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "antigen-antibody",
+  "antibody"
  ],
  "laws": [],
  "misconceptions": [],

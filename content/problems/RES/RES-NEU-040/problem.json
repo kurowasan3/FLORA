@@ -78,7 +78,9 @@
   "tex": "ネルンストの式で K⁺・Na⁺ の平衡電位を計算し，静止電位は K⁺，活動電位の頂点は Na⁺ の平衡電位に近いことから，外液の K⁺ を増やすと静止電位が，Na⁺ を減らすと活動電位の頂点が変わることを定量的に説明する．実測値が平衡電位に届かない理由も考える．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "resting-potential",
+  "action-potential"
  ],
  "laws": [],
  "misconceptions": [],

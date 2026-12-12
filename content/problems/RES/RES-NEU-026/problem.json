@@ -78,7 +78,10 @@
   "tex": "EPSP の大きさを「終末への興奮の到達」「放出される小胞の数」「小胞 1 個分への反応」に分解し，終末の活動電位の記録・伝達物質の直接投与・最小単位（量子）の解析で仮説を 1 つずつ否定して，慣れと鋭敏化がシナプス前の放出量の変化であることを特定する．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "synaptic-transmission",
+  "learning",
+  "action-potential"
  ],
  "laws": [],
  "misconceptions": [],

@@ -60,7 +60,9 @@
   }
  ],
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "diffusion-osmosis",
+  "plasmolysis"
  ],
  "laws": [],
  "misconceptions": [],

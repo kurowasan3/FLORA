@@ -70,7 +70,8 @@
   "tex": "暗所や側線の処理など感覚を1つずつ取り除いた実験から，行動を引き起こす感覚器を特定する．メダカは景色の動く向きに泳ぐことで，水流の中で位置を保つ．"
  },
  "concepts": [
-  "behavior"
+  "behavior",
+  "innate-behavior"
  ],
  "laws": [],
  "misconceptions": [],

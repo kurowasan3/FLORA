@@ -1,0 +1,46 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "flora.knowledge/1",
+ "title": "知識の地図の概念（content/knowledge/concepts/<分野>.json）",
+ "type": "object",
+ "required": ["schema", "field", "concepts"],
+ "additionalProperties": false,
+ "properties": {
+  "schema": {"const": "flora.knowledge/1"},
+  "field": {"type": "string", "pattern": "^[A-Z]{3}$"},
+  "concepts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": ["id", "name", "aliases", "unit", "kind", "stage", "importance", "def", "relations"],
+    "additionalProperties": false,
+    "properties": {
+     "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "共通の概念 ID（変えない）"},
+     "name": {"type": "string", "minLength": 1},
+     "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}, "description": "別名・関連語（用語カード・問題との対応づけに使う）"},
+     "unit": {"type": "string", "pattern": "^[A-Z]{3}-\\d{2}$", "description": "所属単元（taxonomy.json）"},
+     "kind": {"enum": ["topic", "structure", "molecule", "process", "function", "principle", "method", "phenomenon", "organism"], "description": "topic は単元の要の概念"},
+     "stage": {"enum": ["basic", "bio", "adv"], "description": "学習段階：basic 生物基礎・bio 生物・adv 発展"},
+     "importance": {"type": "integer", "minimum": 1, "maximum": 3, "description": "入試での重要度"},
+     "def": {"type": "string", "minLength": 1, "description": "定義（1〜2文）"},
+     "detail": {"type": "string", "description": "詳細な説明"},
+     "exam": {"type": "string", "description": "入試での問われ方"},
+     "relations": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": ["type", "to"],
+       "additionalProperties": false,
+       "properties": {
+        "type": {"enum": ["prerequisite", "part_of", "located_in", "performs", "causes", "regulates", "transports", "produces", "inhibits", "activates", "contrasts_with", "related_to", "is_a"]},
+        "to": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+        "note": {"type": "string"}
+       }
+      }
+     },
+     "learn": {"type": "array", "items": {"type": "string", "pattern": "^(labels|anim|causal|tree)/[a-z0-9-]+$"}, "description": "学ぶのページ（図・アニメーション・因果・系統樹）"}
+    }
+   }
+  }
+ }
+}

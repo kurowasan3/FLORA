@@ -70,7 +70,10 @@
   "tex": "細胞はセルロース繊維と垂直な方向に伸びるので，表層微小管に沿った繊維の配向をジベレリン（横向き→伸長）やエチレン（縦向き→肥大）が変えることで，茎の形が決まる．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "gibberellin",
+  "other-plant-hormones",
+  "cytoskeleton"
  ],
  "laws": [],
  "misconceptions": [],

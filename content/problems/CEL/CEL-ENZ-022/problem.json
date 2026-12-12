@@ -87,7 +87,9 @@
  },
  "concepts": [
   "enzyme",
-  "homeostasis"
+  "enzyme-kinetics",
+  "substrate-specificity",
+  "blood-glucose"
  ],
  "laws": [],
  "misconceptions": [],

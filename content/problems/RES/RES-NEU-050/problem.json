@@ -79,8 +79,10 @@
  },
  "concepts": [
   "neuron",
-  "membrane-transport",
-  "enzyme"
+  "action-potential",
+  "resting-potential",
+  "enzyme-inhibition",
+  "passive-transport"
  ],
  "laws": [],
  "misconceptions": [],

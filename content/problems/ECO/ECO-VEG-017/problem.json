@@ -70,7 +70,8 @@
   "tex": "生産構造図の葉の分布と相対照度の減り方から広葉型とイネ科型を判定し，群落内の光が光補償点を下回る高さと葉の分布の下限を結びつけて説明する．"
  },
  "concepts": [
-  "vegetation"
+  "vegetation",
+  "limiting-factors"
  ],
  "laws": [],
  "misconceptions": [],

@@ -86,8 +86,10 @@
   "tex": "ホモ接合で死ぬ遺伝子の「2:1」は，受精卵の 1/4 が胚の段階で死ぬことで生じる．ふ化した子の比，ふ化前に死ぬ胚の数（もともとの死亡率を差し引く），生き残った顕性個体の検定交雑でホモ接合体がいないこと，の 3 つの予想を対立仮説と比べて致死を確かめる．"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "segregation-dominance",
+  "test-cross",
+  "gene-interaction"
  ],
  "laws": [],
  "misconceptions": [],

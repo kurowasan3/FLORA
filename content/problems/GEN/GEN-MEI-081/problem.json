@@ -78,9 +78,10 @@
   "tex": "酵素活性が 2 つの対立遺伝子の産物の和で決まり，症状がしきい値で決まるとき，変異の種類（活性ゼロ・発現量低下・活性低下）ごとの寄与を足し合わせて遺伝子型ごとの症状を予測し，DNA 断片・mRNA の長さと量から遺伝子型を決める．潜性かどうかは対立遺伝子単独ではなく組み合わさる相手との合計量で決まる．"
  },
  "concepts": [
-  "mendel",
-  "enzyme",
-  "dna-structure"
+  "meiosis",
+  "segregation-dominance",
+  "recombinant-dna",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

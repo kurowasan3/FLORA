@@ -77,7 +77,8 @@
   "tex": "F₂ の顕性個体は RR：Rr＝1：2 で含まれることを使い，組ごとの交配で潜性が現れる組の割合（両方が Rr）と，自由交配（遺伝子頻度の 2 乗）・自家受粉（Rr の 1/4）で次代に潜性が現れる割合を求め分ける．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

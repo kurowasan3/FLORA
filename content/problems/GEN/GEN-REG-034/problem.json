@@ -70,7 +70,9 @@
   "tex": "候補遺伝子の変異を病気の原因と言うには，健康な人での発現（対照），家系での遺伝のしかた，変異が多型でなく産物の合成を失わせること，そして産物の欠如が病気に先立つ原因であること（因果の向き）を別々の証拠で示す必要がある．各知見がどの疑問に答えるかを対応させ，相関と因果を区別する．"
  },
  "concepts": [
-  "gene-regulation"
+  "gene-regulation",
+  "segregation-dominance",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

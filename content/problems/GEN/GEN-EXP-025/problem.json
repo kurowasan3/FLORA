@@ -77,7 +77,10 @@
   "tex": "独立に起こる複数の選択的スプライシングでは，mRNA の種類は各選択の場合の数の積，ある mRNA の割合は各選択の確率の積になる．3 の倍数でない長さのエキソンを含むと後ろの読み枠がずれるので，正常な読み枠を保つ mRNA の割合はそのエキソンが除かれる確率で決まる．"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "splicing",
+  "transcription",
+  "translation"
  ],
  "laws": [],
  "misconceptions": [],

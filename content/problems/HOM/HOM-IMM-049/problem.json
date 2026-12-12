@@ -71,7 +71,10 @@
  },
  "concepts": [
   "immunity",
-  "gene-expression"
+  "immune-memory",
+  "acquired-immunity",
+  "transcription",
+  "translation"
  ],
  "laws": [],
  "misconceptions": [],

@@ -87,8 +87,9 @@
  },
  "concepts": [
   "membrane-transport",
-  "atp",
-  "respiration"
+  "diffusion-osmosis",
+  "active-transport",
+  "water-transport"
  ],
  "laws": [],
  "misconceptions": [],

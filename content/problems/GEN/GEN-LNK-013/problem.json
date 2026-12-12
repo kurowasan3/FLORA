@@ -79,7 +79,9 @@
  },
  "concepts": [
   "linkage",
-  "mendel"
+  "recombination-value",
+  "chromosome-map",
+  "test-cross"
  ],
  "laws": [],
  "misconceptions": [],

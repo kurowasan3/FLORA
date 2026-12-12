@@ -78,7 +78,9 @@
   "tex": "表現型が野生型の個体のうちヘテロ接合体の割合は 2q/(1+q) なので，野生型どうしの無作為なペアで潜性の子が出るペアの割合（その 2 乗）から潜性の遺伝子頻度を逆算でき，まれな潜性の遺伝子の大部分はヘテロ接合体に隠れていることがわかる。子の数が少ないとヘテロ接合体どうしのペアを見落とす確率 (3/4)^n があり，補正しないと遺伝子頻度を過小評価する。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

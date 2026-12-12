@@ -78,7 +78,10 @@
   "tex": "細胞接着は構造ごとに役割が異なり，小分子の細胞間移動はギャップ結合，細胞間すき間の封鎖は密着結合，Ca²⁺ 依存の接着はカドヘリンによる接着結合・デスモソームが担う．実験結果からどの構造のはたらきかを判断する．"
  },
  "concepts": [
-  "cell-structure"
+  "cell-structure",
+  "cell-junction",
+  "cytoskeleton",
+  "succession"
  ],
  "laws": [],
  "misconceptions": [],

@@ -70,7 +70,8 @@
   "tex": "細胞を 1 つずつ・組合せで破壊したときの誘引頻度から，誘引に必要な細胞（助細胞）を特定する。物質を与えて誘引が起こる実験は十分性を，物質をなくす実験は必要性を示すという区別と，誘引物質の種特異性の意義を問う。"
  },
  "concepts": [
-  "plant-development"
+  "plant-development",
+  "double-fertilization"
  ],
  "laws": [],
  "misconceptions": [],

@@ -86,9 +86,10 @@
   "tex": "唾液での ABO 式血液型の判定には，別の染色体にある分泌型の遺伝子が関わり，非分泌型（潜性ホモ）ではどの血液型でも抗原が現れない．家系から両方の遺伝子型を決め，2 つの独立な遺伝子の確率の積で子の判定結果の確率を求める．唾液の判定と赤血球の判定の確率は一致しない．"
  },
  "concepts": [
-  "mendel",
-  "body-fluid",
-  "immunity"
+  "meiosis",
+  "segregation-dominance",
+  "independent-assortment",
+  "gene-interaction"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,9 +78,11 @@
   "tex": "DNA 量が 2→4→2→1 と変化するのが減数分裂で，第一分裂で相同染色体，第二分裂で染色分体が分かれる．乗換えがなければ 1 個の母細胞からできる配偶子は 2 種類だけで，4 種類が等しく生じるのは多数の母細胞を合わせたときである．"
  },
  "concepts": [
-  "mendel",
+  "meiosis",
+  "meiosis-process",
   "dna-structure",
-  "cell-cycle"
+  "independent-assortment",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

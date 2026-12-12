@@ -70,7 +70,8 @@
   "tex": "Y字水路の選択実験では，両側に水を流す対照で装置の左右差を除いたうえで，反応する個体の性・生理状態の違いから物質の役割（性フェロモン）を推定する．"
  },
  "concepts": [
-  "behavior"
+  "behavior",
+  "innate-behavior"
  ],
  "laws": [],
  "misconceptions": [],

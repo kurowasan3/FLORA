@@ -78,7 +78,9 @@
   "tex": "細胞液の浸透圧は原形質の体積に反比例し，膨圧は細胞壁の弾性で体積とともに増えるので，吸水力＝浸透圧−膨圧が外液の浸透圧と等しくなる体積を方程式で求める．膜を通る溶質の溶液では原形質分離のあと復帰が起こり，最終的な体積は膜を通らない溶質だけで決まる．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "plasmolysis",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

@@ -86,7 +86,10 @@
   "tex": "移植した生殖細胞は宿主の生殖巣で配偶子になるが，その遺伝子と性染色体は提供個体のままであり，卵になるか精子になるかは宿主の生殖巣で決まる．不妊の三倍体（第二極体を残してできる）を宿主にすると子はすべて提供個体由来になり，雌の生殖細胞からつくられた精子は X しかもたないので子はすべて雌になる．"
  },
  "concepts": [
-  "fertilization"
+  "fertilization",
+  "gametogenesis",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

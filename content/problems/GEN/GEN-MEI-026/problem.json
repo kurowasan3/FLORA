@@ -78,9 +78,9 @@
   "tex": "単為生殖は接合を経ないが，減数分裂でできた卵から発生するので子ごとに遺伝子構成が異なる．体細胞分裂による無性生殖（出芽など）では子は親と同一になる．違いを生むのは減数分裂の有無である．"
  },
  "concepts": [
-  "mendel",
-  "cell-cycle",
-  "meiosis"
+  "meiosis",
+  "stem-cell",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,9 @@
   "tex": "ZW 型の伴性遺伝では，雌は Z を父からだけ受け取る。そのため正逆交雑で子の表現型が異なり，顕性形質の雌と潜性形質の雄の交配では子の雌雄で表現型が分かれる（ひなの雌雄判別に利用できる）。"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

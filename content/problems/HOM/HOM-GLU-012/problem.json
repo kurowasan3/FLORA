@@ -87,8 +87,10 @@
  },
  "concepts": [
   "homeostasis",
-  "body-fluid",
-  "kidney-liver"
+  "blood-glucose",
+  "endocrine-glands",
+  "hormone-feedback",
+  "negative-feedback"
  ],
  "laws": [],
  "misconceptions": [],

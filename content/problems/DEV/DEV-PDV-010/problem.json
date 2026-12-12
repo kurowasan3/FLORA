@@ -79,7 +79,9 @@
  },
  "concepts": [
   "plant-development",
-  "mendel"
+  "abc-model",
+  "segregation-dominance",
+  "independent-assortment"
  ],
  "laws": [],
  "misconceptions": [],

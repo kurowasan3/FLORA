@@ -77,8 +77,9 @@
   "tex": "きょうだいが潜性形質を示すと両親はともにヘテロ接合と決まり、形質を示さない本人がヘテロ接合である確率は条件付きで 2/3 になる。配偶者の保因確率も「形質を示さない」という条件で 2q/(1+q) と補正して子の発症確率を求める。"
  },
  "concepts": [
-  "mendel",
-  "evolution-mechanism"
+  "meiosis",
+  "segregation-dominance",
+  "hardy-weinberg"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,9 @@
   "tex": "刷込みはふ化後の限られた時期にだけ成立し（臨界期），その後は成立しにくい．これにより最初に見た親を確実に覚え，ほかの動物を親と誤認することが防がれる．対象は学習で決まるが，時期と傾向は生得的である．"
  },
  "concepts": [
-  "behavior"
+  "behavior",
+  "learning",
+  "innate-behavior"
  ],
  "laws": [],
  "misconceptions": [],

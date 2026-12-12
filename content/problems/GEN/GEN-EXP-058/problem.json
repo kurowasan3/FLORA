@@ -79,8 +79,10 @@
  },
  "concepts": [
   "gene-expression",
-  "protein-structure",
-  "photosynthesis"
+  "translation",
+  "transcription",
+  "amino-acid",
+  "chloroplast"
  ],
  "laws": [],
  "misconceptions": [],

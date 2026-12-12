@@ -78,8 +78,10 @@
  },
  "concepts": [
   "respiration",
-  "enzyme",
-  "atp"
+  "electron-transport",
+  "atp",
+  "cytosol-site",
+  "citric-acid-cycle"
  ],
  "laws": [],
  "misconceptions": [],

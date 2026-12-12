@@ -86,9 +86,11 @@
   "tex": "戻し交雑で抵抗性が 1/4 になることから，2 つの遺伝子座の顕性の対立遺伝子が両方そろうと抵抗性になる（補足的な作用）と判断し，1 遺伝子座・どちらか一方・相加的の仮説を否定する．割合だけでは独立とゆるい連鎖を区別できないので，感受性個体でのマーカーの保有率（1/3）から遺伝子座の位置と独立性を確かめる．"
  },
  "concepts": [
-  "mendel",
+  "meiosis",
+  "segregation-dominance",
   "dna-structure",
-  "linkage"
+  "gene-interaction",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

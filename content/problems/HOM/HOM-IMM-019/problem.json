@@ -70,7 +70,9 @@
   "tex": "免疫系が未熟な新生仔期に体内に入った抗原は自己とみなされ，その抗原に特異的な免疫寛容が成立する．同じ抗原でも成熟後に入れば非自己として記憶され，二次応答を起こす．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "immune-disorders",
+  "immune-memory"
  ],
  "laws": [],
  "misconceptions": [],

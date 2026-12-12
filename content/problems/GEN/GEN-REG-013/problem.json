@@ -75,7 +75,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "gene-expression"
+  "transcription-factor",
+  "transcription",
+  "recombination-value",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

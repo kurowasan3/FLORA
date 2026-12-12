@@ -78,8 +78,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "enzyme",
-  "dna-structure"
+  "recombinant-dna",
+  "dna-structure",
+  "electrophoresis",
+  "sex-linked"
  ],
  "laws": [],
  "misconceptions": [],

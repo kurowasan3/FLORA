@@ -79,8 +79,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "enzyme",
-  "gene-expression"
+  "lac-operon",
+  "hormone-feedback",
+  "transcription",
+  "allosteric-feedback"
  ],
  "laws": [],
  "misconceptions": [],

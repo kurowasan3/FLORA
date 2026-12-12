@@ -71,8 +71,9 @@
  },
  "concepts": [
   "enzyme",
-  "atp",
-  "hormone"
+  "allosteric-feedback",
+  "hormone-feedback",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

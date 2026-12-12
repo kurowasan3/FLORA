@@ -79,8 +79,10 @@
  },
  "concepts": [
   "enzyme",
-  "protein-structure",
-  "homeostasis"
+  "substrate-specificity",
+  "denaturation",
+  "segregation-dominance",
+  "activation-energy"
  ],
  "laws": [],
  "misconceptions": [],

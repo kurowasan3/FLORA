@@ -79,7 +79,9 @@
  },
  "concepts": [
   "induction",
-  "hormone"
+  "positional-info",
+  "hormone-feedback",
+  "negative-feedback"
  ],
  "laws": [],
  "misconceptions": [],

@@ -94,7 +94,9 @@
   "tex": "家系から共通祖先を通る経路を数えて近交係数を求め，劣性ホモの確率 Fq+(1−F)q² を血縁のない場合と比べる。近親婚による増加分は q に比例し基準の q² より緩やかにしか減らないので，まれな劣性遺伝病ほど患者に占める近親婚由来の割合が大きくなる。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

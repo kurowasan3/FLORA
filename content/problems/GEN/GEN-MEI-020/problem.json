@@ -77,8 +77,9 @@
   "tex": "家系図では，O 型の子の存在から両親がともに O をもつこと，片方の親がもたない遺伝子をもつ子からもう一方の親の遺伝子を推定でき，不明な人の遺伝子型が一通りに決まる．"
  },
  "concepts": [
-  "mendel",
-  "body-fluid"
+  "meiosis",
+  "segregation-dominance",
+  "gene-interaction"
  ],
  "laws": [],
  "misconceptions": [],

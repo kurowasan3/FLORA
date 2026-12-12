@@ -78,7 +78,9 @@
   "tex": "反応が止まったとき、生成物の総量が基質の量でなく酵素の量に比例するなら、酵素が一定回数の反応ごとに失活していると判断でき、1分子あたりの反応回数が求まる。基質なしで同じ時間おく対照で、時間による自然な失活と区別する。"
  },
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "denaturation",
+  "substrate-specificity"
  ],
  "laws": [],
  "misconceptions": [],

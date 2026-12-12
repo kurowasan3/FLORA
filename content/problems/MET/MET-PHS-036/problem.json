@@ -103,7 +103,10 @@
  },
  "concepts": [
   "photosynthesis",
-  "respiration"
+  "calvin-cycle",
+  "c4-cam",
+  "atp",
+  "electron-transport"
  ],
  "laws": [],
  "misconceptions": [],

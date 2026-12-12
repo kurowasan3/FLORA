@@ -87,8 +87,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "gene-expression",
-  "immunity"
+  "transcription-factor",
+  "mutation",
+  "transcription",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

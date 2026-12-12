@@ -1,0 +1,289 @@
+{
+ "schema": "flora.knowledge/1",
+ "field": "PLA",
+ "concepts": [
+  {
+   "id": "plant-hormone",
+   "name": "植物ホルモンと成長・屈性",
+   "aliases": [
+    "植物ホルモン"
+   ],
+   "unit": "PLA-01",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "植物の成長・発芽・環境への応答を調節する低分子の物質（植物ホルモン）と、その働き。",
+   "detail": "主な植物ホルモンはオーキシン・ジベレリン・サイトカイニン・アブシシン酸・エチレン・ブラシノステロイド・ジャスモン酸・フロリゲンなど。",
+   "relations": [],
+   "learn": [
+    "causal/germination",
+    "causal/apical"
+   ]
+  },
+  {
+   "id": "auxin",
+   "name": "オーキシンと屈性",
+   "aliases": [
+    "オーキシン",
+    "インドール酢酸",
+    "極性移動",
+    "PINタンパク質",
+    "光屈性",
+    "重力屈性",
+    "頂芽優勢"
+   ],
+   "unit": "PLA-01",
+   "kind": "molecule",
+   "stage": "bio",
+   "importance": 3,
+   "def": "茎の先端でつくられ、基部側へ一方向に輸送され（極性移動）、細胞の伸長を促す植物ホルモン。",
+   "detail": "光が当たると陰側にオーキシンが移動して陰側がよく伸び、光の方向へ曲がる（光屈性）。最適濃度は器官ごとに異なり、根は茎より低い濃度で成長が促進され、高濃度では抑制される。頂芽のオーキシンは側芽の成長を抑える（頂芽優勢）。",
+   "exam": "幼葉鞘の実験（ダーウィン・ボイセン-イェンセン・ウェント）の結果の解釈、濃度と成長のグラフが頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "plant-hormone"
+    },
+    {
+     "type": "causes",
+     "to": "tropism"
+    }
+   ],
+   "learn": [
+    "causal/apical"
+   ]
+  },
+  {
+   "id": "tropism",
+   "name": "屈性と傾性",
+   "aliases": [
+    "屈性",
+    "傾性",
+    "膨圧運動",
+    "気孔の開閉"
+   ],
+   "unit": "PLA-01",
+   "kind": "phenomenon",
+   "stage": "bio",
+   "importance": 2,
+   "def": "刺激の方向に対して一定の向きに曲がる屈性（光屈性・重力屈性）と、刺激の方向に関係なく起こる傾性（花の開閉など）。",
+   "detail": "重力屈性では、根の根冠にあるアミロプラストが重力の方向を感知し、オーキシンの分布が偏る。オジギソウの運動や気孔の開閉は細胞の膨圧の変化による。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "plant-hormone"
+    },
+    {
+     "type": "prerequisite",
+     "to": "auxin"
+    }
+   ]
+  },
+  {
+   "id": "gibberellin",
+   "name": "ジベレリンと発芽",
+   "aliases": [
+    "ジベレリン",
+    "アミラーゼ",
+    "糊粉層",
+    "発芽",
+    "種なしブドウ",
+    "DELLAタンパク質"
+   ],
+   "unit": "PLA-01",
+   "kind": "molecule",
+   "stage": "bio",
+   "importance": 3,
+   "def": "茎の伸長・種子の発芽・単為結実を促す植物ホルモン。",
+   "detail": "オオムギの種子では、胚のジベレリンが糊粉層に働いてアミラーゼを合成させ、胚乳のデンプンを糖に分解する。",
+   "exam": "胚や糊粉層を除いた種子の実験の結果の解釈が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "plant-hormone"
+    },
+    {
+     "type": "contrasts_with",
+     "to": "abscisic-acid"
+    }
+   ],
+   "learn": [
+    "causal/germination"
+   ]
+  },
+  {
+   "id": "abscisic-acid",
+   "name": "アブシシン酸と休眠・気孔",
+   "aliases": [
+    "アブシシン酸",
+    "休眠",
+    "気孔の閉鎖",
+    "乾燥ストレス"
+   ],
+   "unit": "PLA-01",
+   "kind": "molecule",
+   "stage": "bio",
+   "importance": 3,
+   "def": "種子の休眠の維持や、乾燥時に気孔を閉じさせる植物ホルモン。",
+   "detail": "乾燥すると葉でアブシシン酸が増え、孔辺細胞から K⁺ が流出して膨圧が下がり気孔が閉じる。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "plant-hormone"
+    },
+    {
+     "type": "inhibits",
+     "to": "gibberellin"
+    }
+   ],
+   "learn": [
+    "causal/germination"
+   ]
+  },
+  {
+   "id": "other-plant-hormones",
+   "name": "エチレン・サイトカイニンなど",
+   "aliases": [
+    "エチレン",
+    "サイトカイニン",
+    "ブラシノステロイド",
+    "ジャスモン酸",
+    "離層",
+    "果実の成熟"
+   ],
+   "unit": "PLA-01",
+   "kind": "molecule",
+   "stage": "bio",
+   "importance": 2,
+   "def": "エチレンは果実の成熟と落葉（離層の形成）を促し、サイトカイニンは細胞分裂と側芽の成長を促す。ジャスモン酸は食害に対する防御に働く。",
+   "detail": "組織培養ではオーキシンとサイトカイニンの濃度比で、根と芽のどちらが分化するかが変わる。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "plant-hormone"
+    },
+    {
+     "type": "contrasts_with",
+     "to": "auxin"
+    }
+   ],
+   "learn": [
+    "causal/apical"
+   ]
+  },
+  {
+   "id": "water-transport",
+   "name": "水の吸収と蒸散",
+   "aliases": [
+    "蒸散",
+    "根圧",
+    "凝集力",
+    "気孔",
+    "孔辺細胞"
+   ],
+   "unit": "PLA-01",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 2,
+   "def": "根から吸収された水は道管を通り、葉の気孔から蒸散する。水の上昇は蒸散による引っ張りと水分子の凝集力、根圧による。",
+   "detail": "気孔は孔辺細胞の膨圧の変化で開閉する。青色光（フォトトロピン）で開き、アブシシン酸で閉じる。",
+   "relations": [
+    {
+     "type": "related_to",
+     "to": "plant-hormone"
+    },
+    {
+     "type": "related_to",
+     "to": "abscisic-acid"
+    },
+    {
+     "type": "related_to",
+     "to": "meristem"
+    }
+   ],
+   "learn": [
+    "labels/leaf"
+   ]
+  },
+  {
+   "id": "photoperiodism",
+   "name": "光受容体と花芽形成（光周性）",
+   "aliases": [
+    "光周性"
+   ],
+   "unit": "PLA-02",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "植物が光受容体で光を感じ、日長（連続した暗期の長さ）によって花芽をつくる時期を決めるしくみ。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "plant-hormone"
+    }
+   ],
+   "learn": [
+    "causal/photoperiod"
+   ]
+  },
+  {
+   "id": "photoreceptors",
+   "name": "植物の光受容体",
+   "aliases": [
+    "フィトクロム",
+    "フォトトロピン",
+    "クリプトクロム",
+    "赤色光",
+    "遠赤色光",
+    "光発芽種子"
+   ],
+   "unit": "PLA-02",
+   "kind": "molecule",
+   "stage": "bio",
+   "importance": 3,
+   "def": "赤色光と遠赤色光を受容するフィトクロム、青色光を受容するフォトトロピン・クリプトクロムなど。",
+   "detail": "フィトクロムは赤色光で Pfr 型、遠赤色光で Pr 型に変わる。レタスなど光発芽種子は、最後に当てた光が赤色光なら発芽する。フォトトロピンは光屈性・気孔の開口・葉緑体の定位運動に働く。",
+   "exam": "赤色光と遠赤色光を交互に当てた実験の結果を予測する問題が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "photoperiodism"
+    }
+   ]
+  },
+  {
+   "id": "flowering",
+   "name": "花芽形成と光周性",
+   "aliases": [
+    "短日植物",
+    "長日植物",
+    "中性植物",
+    "限界暗期",
+    "光中断",
+    "フロリゲン",
+    "FT",
+    "春化"
+   ],
+   "unit": "PLA-02",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "短日植物は連続した暗期が限界暗期より長いと、長日植物は短いと花芽を形成する。日長は葉で感知され、フロリゲン（FT タンパク質など）が茎頂へ運ばれる。",
+   "detail": "暗期の途中で短時間光を当てる（光中断）と、短日植物は花芽をつくらなくなる。一定期間の低温を経て花芽をつくる性質を春化という。",
+   "exam": "明期・暗期の組み合わせの図から花芽形成の有無を判定する問題、接ぎ木の実験が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "photoperiodism"
+    },
+    {
+     "type": "prerequisite",
+     "to": "photoreceptors"
+    }
+   ],
+   "learn": [
+    "causal/photoperiod"
+   ]
+  }
+ ]
+}

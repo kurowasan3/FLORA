@@ -70,7 +70,8 @@
   "tex": "群れの最適な大きさは，群れが大きいほど減る警戒の時間と増える争いの時間の和が最小になる大きさで決まり，天敵が増えると大きく，食物をめぐる争いが激しくなると小さくなる。"
  },
  "concepts": [
-  "population"
+  "population",
+  "intraspecific"
  ],
  "laws": [],
  "misconceptions": [],

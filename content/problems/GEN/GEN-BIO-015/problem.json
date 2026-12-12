@@ -78,7 +78,9 @@
   "tex": "形質転換効率が低いとベクターをもたない大腸菌が大部分を占めるので，抗生物質で「ベクターをもつ細胞」を選んだうえで，X‐galの発色で「断片が入ったもの（白）」を見分ける。連結効率と形質転換効率からコロニーの比を計算して，2段階の選択の意味を確かめる。"
  },
  "concepts": [
-  "biotech"
+  "biotech",
+  "recombinant-dna",
+  "dna-is-genetic-material"
  ],
  "laws": [],
  "misconceptions": [],

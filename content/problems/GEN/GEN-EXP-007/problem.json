@@ -42,7 +42,8 @@
   }
  ],
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "splicing"
  ],
  "laws": [],
  "misconceptions": [

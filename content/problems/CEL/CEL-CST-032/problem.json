@@ -78,7 +78,8 @@
   "tex": "分解能は R = 0.61λ/NA で決まり，波長が短いほど，開口数が大きいほど小さくなる（細かく見分けられる）．2 点間の距離と R を比べて見分けられるかを判断する．"
  },
  "concepts": [
-  "cell-structure"
+  "cell-structure",
+  "microscopy"
  ],
  "laws": [],
  "misconceptions": [],

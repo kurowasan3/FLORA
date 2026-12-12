@@ -78,8 +78,10 @@
   "tex": "伴性潜性の形質を示す男性の割合はそのまま遺伝子頻度 q に等しく，女性ではその 2 乗 q² になるので，女性ではまれになる．ヘテロ接合の女性（保因者）は 2pq と多い．"
  },
  "concepts": [
-  "mendel",
-  "evolution-mechanism"
+  "meiosis",
+  "sex-linked",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

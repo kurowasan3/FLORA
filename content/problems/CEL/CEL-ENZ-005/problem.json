@@ -60,7 +60,9 @@
   }
  ],
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "enzyme-inhibition",
+  "enzyme-kinetics"
  ],
  "laws": [],
  "misconceptions": [],

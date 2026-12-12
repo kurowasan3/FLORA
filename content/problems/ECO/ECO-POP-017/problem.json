@@ -78,7 +78,8 @@
   "tex": "一方の種を取り除く操作実験の結果（寄生虫数・種数の変化）と対照区との比較から，2 種の間の利益・害を判定して種間関係を決め，食べているものが変われば関係の判断も変わることを確かめる．"
  },
  "concepts": [
-  "population"
+  "population",
+  "interspecific"
  ],
  "laws": [],
  "misconceptions": [],

@@ -29,8 +29,11 @@ def check(v, obj, where, errs):
 def main():
     errs = []
     for name, file in (('taxonomy', 'taxonomy.json'), ('content-meta', 'meta.json'), ('tags', 'tags.json'),
-                       ('concepts', 'concepts.json'), ('laws', 'laws.json'), ('misconceptions', 'misconceptions.json')):
+                       ('laws', 'laws.json'), ('misconceptions', 'misconceptions.json')):
         check(validator(name), read(C / file), file, errs)
+    kv = validator('knowledge')
+    for f in sorted((C / 'knowledge' / 'concepts').glob('*.json')):
+        check(kv, read(f), f'knowledge/concepts/{f.name}', errs)
     pv = validator('problem')
     dirs = problem_dirs()
     for d in dirs:

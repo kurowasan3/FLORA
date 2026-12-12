@@ -86,7 +86,10 @@
   "tex": "長くつながった DNA を頭部の容量（ゲノムより少し長い）だけで切って詰めこむと，粒子ごとに始まりが一定ずつずれた循環順列で，両端が重複した DNA ができる。末端の重複は組換えで DNA をつなぐのりしろになり，循環順列は直鎖の DNA から環状の遺伝子地図や再対合での環状分子を生む。ゲノムの長さが変わると重複の長さが変わり，容量をこえると一部を欠く。"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "chromosome-map",
+  "genome-gene",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

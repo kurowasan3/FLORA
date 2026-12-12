@@ -86,7 +86,10 @@
   "tex": "それぞれの集団内ではハーディ・ワインベルグの法則が成り立っていても，遺伝子頻度の異なる集団をまとめて1つの集団とみなすと，ヘテロ接合体が期待値より少なくホモ接合体が多く見える．不足は集団間の頻度の差が大きいほど大きく，全体で1世代自由に交配すれば消える．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "segregation-dominance",
+  "speciation"
  ],
  "laws": [],
  "misconceptions": [],

@@ -86,7 +86,10 @@
   "tex": "閾値形質を素因（遺伝＋偶然）の正規分布で表すと，環境の刺激は閾値までの距離を縮めて，ふだん表に現れない素因の遺伝的な違いを選択にさらす．選択差と遺伝率から素因の平均の変化を求めると，数世代で刺激なしでも形質が現れる（遺伝的同化）ことが定量でき，遺伝的変異がなければ同じ選択でも何も起こらないことから，刺激の役割が獲得形質の遺伝ではないことが導かれる．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "genetic-variation",
+  "metabolism",
+  "action-potential"
  ],
  "laws": [],
  "misconceptions": [],

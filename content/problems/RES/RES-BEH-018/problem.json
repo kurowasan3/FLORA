@@ -71,7 +71,9 @@
  },
  "concepts": [
   "behavior",
-  "population"
+  "intraspecific",
+  "population",
+  "population-growth"
  ],
  "laws": [],
  "misconceptions": [],

@@ -86,9 +86,11 @@
   "tex": "潜性の突然変異体どうしの $\\mathrm{F_1}$ が野生型の形質にもどるかどうか（相補性）で，突然変異を遺伝子ごとに分類する．別の遺伝子とわかった組の $\\mathrm{F_2}$ で 9:7 からのずれ（相反の連鎖で紫花が $1/2 + r^2/4$）から組換え価を求め，顕性の突然変異では相補性検定が使えないことも扱う．"
  },
  "concepts": [
-  "mendel",
-  "linkage",
-  "phylogeny"
+  "meiosis",
+  "recombination-value",
+  "mutation",
+  "nucleotide",
+  "gene-interaction"
  ],
  "laws": [],
  "misconceptions": [],

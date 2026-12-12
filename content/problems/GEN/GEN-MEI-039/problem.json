@@ -86,8 +86,9 @@
   "tex": "自家受精ではホモ接合体の子はホモ接合体のまま，ヘテロ接合体の子は半分だけがヘテロ接合体になるので，ヘテロ接合体は 1 世代ごとに半減し，独立な複数の座がすべてホモ接合になる割合は各座の積で求まる．固定される組合せは均等に分かれるので，特定の組合せの純系を得るには選抜が必要である．"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "segregation-dominance",
+  "independent-assortment"
  ],
  "laws": [],
  "misconceptions": [],

@@ -79,8 +79,9 @@
  },
  "concepts": [
   "induction",
-  "linkage",
-  "fertilization"
+  "positional-info",
+  "recombination-value",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

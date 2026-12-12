@@ -78,7 +78,9 @@
   "tex": "ミトコンドリアの遺伝子は母親を通じてしか伝わらないので，花粉をつくらない雄性不稔はミトコンドリアの遺伝子にとっては損失にならず，種子が増えれば有利になる（核の遺伝子では花粉経路の子を失うので不利）．また，雄性不稔遺伝子をもつのに両性株である個体の割合から，核の稔性回復遺伝子の存在を推定できる．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection",
+  "mitochondria"
  ],
  "laws": [],
  "misconceptions": [],

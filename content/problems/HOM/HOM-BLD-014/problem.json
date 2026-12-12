@@ -78,7 +78,8 @@
   "tex": "赤血球の数が一定なら「全数＝1日につくられる数×寿命」が成り立つので，血液量と赤血球の濃度から1日の産生数を求められ，寿命が短くなると全数がその分だけ減る．"
  },
  "concepts": [
-  "body-fluid"
+  "body-fluid",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

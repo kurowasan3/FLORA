@@ -87,7 +87,10 @@
  },
  "concepts": [
   "linkage",
-  "mendel"
+  "recombination-value",
+  "nucleotide",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

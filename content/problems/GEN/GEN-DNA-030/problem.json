@@ -87,8 +87,10 @@
  },
  "concepts": [
   "dna-structure",
-  "enzyme",
-  "biotech"
+  "nucleotide",
+  "replication",
+  "electrophoresis",
+  "recombinant-dna"
  ],
  "laws": [],
  "misconceptions": [],

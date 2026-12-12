@@ -70,7 +70,11 @@
   "tex": "機能的制約の強い部位ほど突然変異が自然選択で除かれるため分子進化の速度が小さい（偽遺伝子＞同義的な3番目＞1・2番目＞活性部位）。遠縁の比較には置換が飽和しない変化の遅い分子を使う。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "evidence-of-evolution",
+  "genetic-drift",
+  "natural-selection",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

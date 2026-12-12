@@ -78,7 +78,9 @@
   "tex": "捕食される割合が色ではなく型の頻度で決まる（負の頻度依存選択）ことを餌の割合を変えた実験から判定し，その選択のもとでの遺伝子頻度の変化，平衡（生存率が等しくなる表現型の割合）とその安定性を求めて，自然選択が多型を維持しうることを導く．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "natural-selection"
  ],
  "laws": [],
  "misconceptions": [],

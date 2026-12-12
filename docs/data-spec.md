@@ -87,7 +87,7 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 
 | ファイル | 1件の形 |
 | --- | --- |
-| `concepts.json` | `{id, name, field, requires: [前提の概念], laws: [法則]}`（前提関係の循環は検査でエラー） |
+| `knowledge/concepts/<分野>.json` | 知識の地図。`{id, name, aliases, unit, kind, stage, importance, def, detail?, exam?, relations: [{type, to}], learn?}`。詳しくは [knowledge-map.md](knowledge-map.md)（v0.2 の `concepts.json` は v0.3 で置き換え。ID はそのまま） |
 | `laws.json` | `{id, name, tex, conditions, concepts, origin, basis?, derivation?}`。`origin` は `fundamental`／`empirical`／`derived`／`definition`。`derived` は `derivation`（1段ずつ）が必須、`fundamental`・`empirical` は `basis` が必須 |
 | `misconceptions.json` | `{id, wrong, right, concepts, remedy: [補強問題の ID]}` |
 
@@ -112,7 +112,8 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 | --- | --- |
 | `index.json` | `format` `dataVersion` `levels` `subjects`（分野の並び）`fields`（単元）`problems`（一覧：`id f lv t th tg fm c m ln in ok v ch`。`v` は頻出度（2 は書かない）、`ch` は選択式の選択肢がある印） |
 | `f-<単元ID>.json` | 本文：`q a s k`（HTML）、`figs`（図の情報）、`in`（入力用の答え）、`ln` `choices` `laws` `alt`（別解） |
-| `knowledge.json` | 概念・法則・誤概念 |
+| `knowledge.json` | 概念（ID・名前・単元・分野）・法則・誤概念 |
+| `kmap/index.json` `kmap/<分野>.json` | 知識の地図：全概念の要約（前提・上位・問題数・用語カード）と、分野ごとの詳細（両向きの関係・問題・用語カード・学ぶ・法則・誤概念） |
 | `learn.json` | 学ぶのデータ（content/bio/ をまとめたもの）。図は `data/diagrams/<名前>-<ハッシュ>.svg`、用語には出てくる図（`dg`）・アニメーション（`an`）、因果の予測には答え（`ans`）を足す |
 | `search.json` `collections.json` | 検索の索引（概念名・法則名も入る）、問題セット |
 | `assets/<問題ID>/` | 図のファイル。名前に中身のハッシュ（`q-setup-35755270.svg`）が付くので、図を直すとキャッシュも入れ替わる |

@@ -78,7 +78,11 @@
   "tex": "サンガー法では各位置での停止が確率的に起こるので，k 番目の位置で止まる鎖の割合は p(1−p)^{k−1} となり，特殊ヌクレオチドの割合によってバンドの強さと読める長さが決まる。2 種類の鋳型が混じるとき，1 か所だけバンドが重なるなら置換，ある位置から先がすべて重なるなら挿入・欠失と判別できる。"
  },
  "concepts": [
-  "biotech"
+  "biotech",
+  "electrophoresis",
+  "mutation",
+  "segregation-dominance",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

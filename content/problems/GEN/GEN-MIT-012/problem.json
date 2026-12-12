@@ -86,7 +86,8 @@
   "tex": "パルス標識で S 期の細胞だけがつくる「標識の帯」が周期を進むので，標識分裂期細胞の割合の上昇の遅れが G₂ 期，50％どうしの間隔が S 期，2 つの山の間隔が細胞周期を与える．分裂指数から M 期を決めて全時期を求める．"
  },
  "concepts": [
-  "cell-cycle"
+  "cell-cycle",
+  "cell-cycle-phases"
  ],
  "laws": [],
  "misconceptions": [],

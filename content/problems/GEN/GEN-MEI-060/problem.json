@@ -78,9 +78,9 @@
   "tex": "家族の交配結果（AB 型×O 型から A 型・B 型しか生まれない）と、集団の血液型の割合（A をもつ人と B をもつ人が独立なら予想される AB 型の割合）の両方から、2 遺伝子座説を否定し 3 対立遺伝子説を支持できる。3 対立遺伝子説では別々に求めた遺伝子頻度の和が 1 になることが検証になる。"
  },
  "concepts": [
-  "mendel",
-  "body-fluid",
-  "evolution-mechanism"
+  "meiosis",
+  "hardy-weinberg",
+  "gene-interaction"
  ],
  "laws": [],
  "misconceptions": [],

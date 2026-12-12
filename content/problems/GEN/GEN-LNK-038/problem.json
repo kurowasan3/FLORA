@@ -87,7 +87,9 @@
  },
  "concepts": [
   "linkage",
-  "mendel"
+  "recombination-value",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

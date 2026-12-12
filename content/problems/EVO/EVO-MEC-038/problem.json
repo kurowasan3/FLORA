@@ -78,7 +78,8 @@
   "tex": "形質を操作する実験では，操作そのものの影響を除く対照（切って戻す群）と処理前の基準が必要である．尾羽の長さだけを変えた群の比較から雌の選り好みを示し，生存に不利な形質でも繁殖成功を高めれば性選択で進化しうることを説明する．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection"
  ],
  "laws": [],
  "misconceptions": [],

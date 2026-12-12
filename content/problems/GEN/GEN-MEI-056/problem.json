@@ -70,8 +70,10 @@
   "tex": "付着 X 染色体の雌では付着 X と Y が別々の卵に入り，X が 3 本・0 本の受精卵は死ぬので，雌は母から付着 X を，雄は父から X を受け継ぐ（ふつうの十字遺伝と逆）．このため父親の X 上の潜性突然変異が子の雄にすぐ現れる．"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "sex-linked",
+  "mutation",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

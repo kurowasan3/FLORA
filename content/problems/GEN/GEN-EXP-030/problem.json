@@ -87,7 +87,10 @@
  },
  "concepts": [
   "gene-expression",
-  "protein-structure"
+  "translation",
+  "transcription",
+  "amino-acid",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

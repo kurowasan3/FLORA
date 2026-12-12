@@ -70,7 +70,9 @@
   "tex": "根と茎ではオーキシンの最適濃度が大きく異なるため，水平に置いて下側にオーキシンが集まると，根では下側の伸長が抑制されて下へ，茎では下側が促進されて上へ曲がる（根冠が重力を感知する）．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "auxin",
+  "tropism"
  ],
  "laws": [],
  "misconceptions": [],

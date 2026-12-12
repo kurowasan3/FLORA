@@ -78,9 +78,9 @@
   "tex": "1 つの対立遺伝子で A 型抗原と B 型抗原の両方をつくらせる cisAB は，ほかの対立遺伝子に対して顕性にふるまうので，AB 型と O 型の親から AB 型や O 型の子が生まれる．交配表で分離比を求め，ふつうの遺伝で説明できない家系から遺伝子型を推定する．"
  },
  "concepts": [
-  "mendel",
-  "body-fluid",
-  "immunity"
+  "meiosis",
+  "segregation-dominance",
+  "gene-interaction"
  ],
  "laws": [],
  "misconceptions": [],

@@ -79,7 +79,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "gene-expression"
+  "lac-operon",
+  "transcription",
+  "mutation",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

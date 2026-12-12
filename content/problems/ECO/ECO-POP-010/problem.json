@@ -78,7 +78,8 @@
   "tex": "植物の個体群では，密度が高いほど資源をめぐる競争（密度効果）で1個体の成長が抑えられ，最終的な単位面積あたりの収量は密度によらずほぼ一定になる。競争が起こる前の成長初期には収量は密度に比例する。"
  },
  "concepts": [
-  "population"
+  "population",
+  "population-growth"
  ],
  "laws": [],
  "misconceptions": [],

@@ -95,8 +95,10 @@
  },
  "concepts": [
   "plant-hormone",
-  "enzyme",
-  "gene-expression"
+  "other-plant-hormones",
+  "hormone-feedback",
+  "segregation-dominance",
+  "negative-feedback"
  ],
  "laws": [],
  "misconceptions": [],

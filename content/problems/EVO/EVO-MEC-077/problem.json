@@ -86,7 +86,10 @@
   "tex": "まれな対立遺伝子はほとんどヘテロ接合体の中にあるので，その増え方はヘテロ接合体の適応度で決まり，顕性なら 1/(1−s) 倍ずつ速く，潜性では選択から隠れてほとんど増えない．部分自殖は近交係数 F によってホモ接合体を Fp 程度つくり，潜性の有利な対立遺伝子を選択にさらして広まりを大きく速める．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "allosteric-feedback",
+  "hormone-feedback"
  ],
  "laws": [],
  "misconceptions": [],

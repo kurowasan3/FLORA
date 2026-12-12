@@ -78,7 +78,10 @@
   "tex": "外群との違いを比べると外群自身の枝が打ち消され，2 つの系統の置換速度を直接比べられる（相対速度検定）。系統によって速度が違うときに一律の分子時計を当てはめると分岐年代を大きく誤るので，系統ごとの速度で年代を推定し直す。"
  },
  "concepts": [
-  "phylogeny"
+  "phylogeny",
+  "molecular-phylogeny",
+  "genetic-drift",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

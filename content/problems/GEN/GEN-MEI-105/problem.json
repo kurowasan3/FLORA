@@ -78,7 +78,10 @@
   "tex": "独立な 2 遺伝子の子の比は各形質の比の積なので，形質ごとに分けて 3:1 なら ヘテロ×ヘテロ，1:1 なら ヘテロ×潜性ホモと決め，親の表現型と合わせて遺伝子型を確定する。1:1:1:1 は「二重ヘテロ×二重潜性」と「一方ずつヘテロの親どうし」の 2 通りで生じ，子の比だけでは区別できない。"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "segregation-dominance",
+  "independent-assortment",
+  "test-cross"
  ],
  "laws": [],
  "misconceptions": [],

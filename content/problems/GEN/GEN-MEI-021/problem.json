@@ -77,7 +77,9 @@
   "tex": "2 つの顕性遺伝子がそろったときだけ形質が現れる補足遺伝子では F₂ が 9:7 になり，潜性ホモを 1 つでももつ白花は自家受粉しても紫を生じない．子の分離比から親の遺伝子型を逆に推定できる．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "gene-interaction",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

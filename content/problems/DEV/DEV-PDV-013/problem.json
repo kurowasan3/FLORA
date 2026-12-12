@@ -78,7 +78,8 @@
   "tex": "規則（ABC モデル）を当てはめるのではなく，単独変異体の表現型の表から各遺伝子がはたらく領域を逆に推定する．A と C の相互抑制で変異体では残った遺伝子が全領域に広がることを使い，領域1の花被片が B の領域の拡大によることを示し，対立仮説を否定する．"
  },
  "concepts": [
-  "plant-development"
+  "plant-development",
+  "abc-model"
  ],
  "laws": [],
  "misconceptions": [],

@@ -95,7 +95,9 @@
  },
  "concepts": [
   "immunity",
-  "gene-expression"
+  "translation",
+  "acquired-immunity",
+  "virus"
  ],
  "laws": [],
  "misconceptions": [],

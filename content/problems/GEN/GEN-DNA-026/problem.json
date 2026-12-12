@@ -79,7 +79,9 @@
  },
  "concepts": [
   "dna-structure",
-  "protein-structure"
+  "replication",
+  "genome-gene",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

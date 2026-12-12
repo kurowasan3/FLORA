@@ -78,7 +78,8 @@
   "tex": "興奮の伝導速度は，髄鞘のない繊維では太いほど大きいが，髄鞘のある繊維は跳躍伝導によって細くても速い．髄鞘は細い繊維で速い伝導を実現する．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "conduction"
  ],
  "laws": [],
  "misconceptions": [],

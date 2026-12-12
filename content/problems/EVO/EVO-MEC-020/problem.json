@@ -77,7 +77,9 @@
   "tex": "雄が一倍体で母親の遺伝子だけを受け継ぐ生物では，雄の頻度は前世代の雌の頻度，雌の頻度は前世代の雌雄の平均になる。雌雄の差は世代ごとに符号を変えて半減し，頻度は (2×雌＋雄)/3 という保存量に収束する。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "intraspecific"
  ],
  "laws": [],
  "misconceptions": [],

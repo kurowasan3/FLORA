@@ -78,7 +78,11 @@
   "tex": "突然変異がタンパク質を変えるかどうかは，遺伝子の中の位置（翻訳されない領域・イントロンの内部・スプライシング部位・コード領域）と種類（同義置換・3 の倍数かどうかの欠失挿入・終止コドンの出現）で決まる．イントロンの変異でもスプライシングの目印を壊せば mRNA が大きく変わる．"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "mutation",
+  "splicing",
+  "translation",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

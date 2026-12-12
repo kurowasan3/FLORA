@@ -70,7 +70,10 @@
   "tex": "選択は表現型にはたらくので，優性形質への選択では遺伝子頻度が速く変わるが，低頻度の潜性遺伝子はヘテロ接合体に隠れて選択を受けにくく，潜性形質を強く選択しても頻度はほとんど変わらない。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "natural-selection",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

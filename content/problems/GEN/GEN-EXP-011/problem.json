@@ -87,8 +87,10 @@
  },
  "concepts": [
   "gene-expression",
-  "cell-structure",
-  "dna-structure"
+  "splicing",
+  "transcription",
+  "dna-structure",
+  "prokaryote"
  ],
  "laws": [],
  "misconceptions": [],

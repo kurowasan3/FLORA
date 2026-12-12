@@ -94,7 +94,11 @@
   "tex": "光－光合成曲線の弱光域の傾きは葉が吸収できる光の量で，光飽和での最大値はカルビン回路などの能力で決まるので，光を集める色素だけが少ない変異体では傾きが色素量に比例して下がり光補償点が上がるが，最大値は変わらない．そのため不利になるのは弱光の環境だけである．原因遺伝子は正常な遺伝子の導入による回復で確かめる．"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "photosynthetic-pigments",
+  "limiting-factors",
+  "calvin-cycle",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

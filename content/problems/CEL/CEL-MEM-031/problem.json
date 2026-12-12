@@ -79,8 +79,10 @@
  },
  "concepts": [
   "membrane-transport",
-  "enzyme",
-  "homeostasis"
+  "passive-transport",
+  "diffusion-osmosis",
+  "enzyme-inhibition",
+  "blood-glucose"
  ],
  "laws": [],
  "misconceptions": [],

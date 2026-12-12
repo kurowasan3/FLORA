@@ -78,7 +78,9 @@
   "tex": "クロロフィルの吸収波長から，群落の下層では光量が減るだけでなく赤色光に対する遠赤色光の割合が高まる。植物はこの光質の変化を他個体の存在の手がかりとして節間を伸ばす。光量と光質を分けた対照区でどちらが引き金かを決める。"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "photosynthetic-pigments",
+  "photoreceptors"
  ],
  "laws": [],
  "misconceptions": [],

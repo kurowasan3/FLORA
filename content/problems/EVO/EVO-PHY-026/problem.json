@@ -86,7 +86,10 @@
   "tex": "形態の似た種どうしが近縁とは限らない．分子系統樹に形質をのせると，同じ形質が別々の系統で独立に獲得された収束進化（相似）と，祖先の形態がそれぞれの系統で保たれただけの類似とを区別でき，どちらも近縁さの証拠にならないため形態だけによるまとまりは単系統群にならない．"
  },
  "concepts": [
-  "phylogeny"
+  "phylogeny",
+  "molecular-phylogeny",
+  "evidence-of-evolution",
+  "natural-selection"
  ],
  "laws": [],
  "misconceptions": [],

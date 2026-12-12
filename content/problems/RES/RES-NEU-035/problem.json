@@ -79,7 +79,10 @@
  },
  "concepts": [
   "neuron",
-  "membrane-transport"
+  "action-potential",
+  "photosynthetic-pigments",
+  "resting-potential",
+  "passive-transport"
  ],
  "laws": [],
  "misconceptions": [],

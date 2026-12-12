@@ -87,7 +87,9 @@
  },
  "concepts": [
   "membrane-transport",
-  "hormone"
+  "endo-exocytosis",
+  "lysosome-vacuole",
+  "hormone-feedback"
  ],
  "laws": [],
  "misconceptions": [],

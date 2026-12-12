@@ -78,7 +78,8 @@
   "tex": "細胞系譜のうち，ある組織が別の系譜の細胞からの誘導によって生じる場合，遺伝子の欠損胚にその mRNA をどちらの細胞へ注入すると回復するかで，遺伝子が誘導する側・受け取る側のどちらではたらくかを特定できる．"
  },
  "concepts": [
-  "induction"
+  "induction",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,8 @@
   "tex": "AT 対は水素結合 2 本、GC 対は 3 本という違いから DNA 全体の水素結合数を計算し、GC 含量が高い DNA ほど熱で鎖が分かれにくいことを予想する。プリンとピリミジンの組合せが二重らせんの幅を一定に保つ意味も問う。"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

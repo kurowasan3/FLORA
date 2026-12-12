@@ -78,7 +78,8 @@
   "tex": "捕食者の餌の中で多い種が好まれているとは限らず，好みは餌の中の割合を環境中の割合で割った選択比で判断する。選択比が小さい理由には好み以外に出会う機会の少なさもあり，出会いをそろえた実験で区別できる。"
  },
  "concepts": [
-  "population"
+  "population",
+  "trophic-structure"
  ],
  "laws": [],
  "misconceptions": [],

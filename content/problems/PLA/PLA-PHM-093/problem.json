@@ -87,8 +87,10 @@
  },
  "concepts": [
   "plant-hormone",
-  "gene-expression",
-  "gene-regulation"
+  "gibberellin",
+  "abscisic-acid",
+  "transcription",
+  "transcription-factor"
  ],
  "laws": [],
  "misconceptions": [],

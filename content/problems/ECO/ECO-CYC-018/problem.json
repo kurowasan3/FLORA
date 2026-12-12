@@ -81,7 +81,9 @@
   "tex": "生産者の収支式（純生産量＝成長量＋被食量＋枯死量）と現存量の時間変化を組み合わせて測れない被食量を逆算し，それを摂食量として一次消費者の同化量・生産量へつなげる．"
  },
  "concepts": [
-  "ecosystem"
+  "ecosystem",
+  "production",
+  "trophic-structure"
  ],
  "laws": [],
  "misconceptions": [],

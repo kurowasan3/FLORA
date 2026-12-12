@@ -85,7 +85,9 @@
   "tex": "光合成の反応式から，CO₂ の固定量に対して水の分解で使われる水と反応で生じる水を物質量で求めると，正味に消費される水は蒸散で失われる水の数百分の 1 にすぎない．蒸散量あたりの CO₂ 固定量（水の利用効率）で植物の乾燥への適応を比べる．"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "light-reaction",
+  "water-transport"
  ],
  "laws": [],
  "misconceptions": [],

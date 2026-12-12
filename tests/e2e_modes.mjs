@@ -16,7 +16,7 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
   '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json', '.png': 'image/png' };
 const server = http.createServer((q, r) => {
   let p = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (p.endsWith('/')) p += 'index.html';
-  if (p === '/js/config.js') { r.writeHead(200, { 'Content-Type': 'text/javascript' }); return r.end("export const FILE_VERSION = '0.2.0'; export const SUPABASE_URL = ''; export const SUPABASE_KEY = '';"); }
+  if (p === '/js/config.js') { r.writeHead(200, { 'Content-Type': 'text/javascript' }); return r.end("export const FILE_VERSION = '0.3.0'; export const SUPABASE_URL = ''; export const SUPABASE_KEY = '';"); }
   const f = path.join(root, p); if (!f.startsWith(root) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
 });

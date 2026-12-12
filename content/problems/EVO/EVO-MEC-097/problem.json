@@ -70,7 +70,11 @@
   "tex": "1 人の祖先に由来するゲノムの割合は 1 人の子孫から見ると世代ごとに半分になるが，集団全体に入った配列の割合は任意交配だけでは変わらず，自然選択（や遺伝的浮動）によってのみ増減する．交雑で入った配列の割合が遺伝子領域や X 染色体（男性でヘミ接合）で低く，特定の遺伝子で高いことから，不利な対立遺伝子の除去と有利な対立遺伝子の取り込みを読み取れる．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection",
+  "hardy-weinberg",
+  "genetic-drift",
+  "genome-gene"
  ],
  "laws": [],
  "misconceptions": [],

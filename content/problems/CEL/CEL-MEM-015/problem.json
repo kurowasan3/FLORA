@@ -78,7 +78,10 @@
   "tex": "小胞体・ゴルジ体・小胞の内腔側の膜面は，小胞が細胞膜と融合すると細胞外側の面になる．エキソサイトーシスとエンドサイトーシスの区別と，膜の付加・回収のつり合いも考える．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "endo-exocytosis",
+  "er-golgi",
+  "protein-structure"
  ],
  "laws": [],
  "misconceptions": [],

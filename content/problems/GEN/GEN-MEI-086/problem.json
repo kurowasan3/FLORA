@@ -78,9 +78,10 @@
   "tex": "枝分かれした色素合成経路では，すべての枝に共通の下流の酵素の欠損は潜性の上位（白色）として，ほかの枝の基質まで奪う酵素は顕性の上位として現れる。3遺伝子の F2 の比 36:9:3:16 を経路の構造から導き，交配結果から個体の遺伝子型を逆算する。"
  },
  "concepts": [
-  "mendel",
-  "enzyme",
-  "atp"
+  "meiosis",
+  "segregation-dominance",
+  "test-cross",
+  "gene-interaction"
  ],
  "laws": [],
  "misconceptions": [],

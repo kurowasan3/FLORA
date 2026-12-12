@@ -71,8 +71,10 @@
  },
  "concepts": [
   "hormone",
-  "body-fluid",
-  "kidney-liver"
+  "hormone-feedback",
+  "negative-feedback",
+  "osmoregulation",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,10 @@
   "tex": "伴性の対立遺伝子（茶・黒）は雄は母からだけ受け取り，雌のヘテロ接合では X の不活性化で斑になる．これと独立な常染色体の白斑遺伝子を組み合わせ，交配の子の毛色の比を雌雄別に求め，子の毛色から父親の遺伝子型を逆算する．三毛の雄は X を 2 本もつ場合に限られる．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "sex-linked",
+  "segregation-dominance",
+  "independent-assortment"
  ],
  "laws": [],
  "misconceptions": [],

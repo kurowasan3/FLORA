@@ -87,7 +87,8 @@
  },
  "concepts": [
   "neuron",
-  "behavior"
+  "action-potential",
+  "synaptic-transmission"
  ],
  "laws": [],
  "misconceptions": [],

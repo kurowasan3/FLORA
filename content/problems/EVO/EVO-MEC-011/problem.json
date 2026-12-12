@@ -70,7 +70,8 @@
   "tex": "花の距がガの口器より長いほど花粉が運ばれやすく，距が長いほど口器の長いガが有利になるので，互いに選択をおよぼし合って両方が長くなる方向に進化する（共進化）．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection"
  ],
  "laws": [],
  "misconceptions": [],

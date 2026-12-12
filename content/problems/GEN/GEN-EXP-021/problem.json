@@ -79,7 +79,8 @@
  },
  "concepts": [
   "gene-expression",
-  "enzyme"
+  "mutation",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

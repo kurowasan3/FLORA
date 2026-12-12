@@ -70,7 +70,11 @@
   "tex": "導入遺伝子をもたない突然変異体との交配で F$_1$ の表現型が回復するかどうか（相補性）から，突然変異が導入遺伝子の内部か別の遺伝子かを判定する。別の遺伝子の場合は，導入遺伝子の有無（3/4）と潜性変異（3/4）が独立に分離するので F$_2$ は 9:7 になる。"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "mutation",
+  "segregation-dominance",
+  "independent-assortment",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

@@ -86,7 +86,10 @@
   "tex": "末梢神経を刺激すると，運動繊維を直接下る短い潜時の波と，感覚繊維→脊髄→運動繊維を通る長い潜時の波（反射の波）が現れる．刺激点を動かすと 2 つの波の潜時が逆向きに変わることから経路を見分け，潜時の差から運動繊維・感覚繊維の伝導速度と脊髄内の遅れを分けて求める．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "nervous-system",
+  "synaptic-transmission",
+  "conduction"
  ],
  "laws": [],
  "misconceptions": [],

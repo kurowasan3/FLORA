@@ -78,7 +78,9 @@
   "tex": "CO₂ 濃度—固定速度の曲線の形（低濃度で急に立ち上がり早く飽和するか）から CO₂ 濃縮のしくみをもつ C₄ 植物を見分け、CO₂ 濃度が高くなると C₃ 植物が逆転すること、気孔を狭めたときに CO₂ が限定要因の C₃ 植物の方が大きく低下することを予想させる。"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "c4-cam",
+  "limiting-factors"
  ],
  "laws": [],
  "misconceptions": [],

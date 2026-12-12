@@ -78,7 +78,9 @@
   "tex": "細胞数も細胞の大きさも変わらずに，細胞が左右方向に割りこむと，組織は幅が狭まった分だけ前後に伸びる（収束伸長）．細胞分裂を止めても伸びることから伸長は増殖ではなく並びかえによるとわかり，この運動が起こらないと分化は正常でも体軸の短い幼生になる．"
  },
  "concepts": [
-  "animal-development"
+  "animal-development",
+  "germ-layer-fate",
+  "gastrulation"
  ],
  "laws": [],
  "misconceptions": [],

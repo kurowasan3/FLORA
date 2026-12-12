@@ -86,7 +86,10 @@
   "tex": "感染した菌は獲得免疫がはたらき始めるまで指数関数的に増えるので，菌数のピークは「注射菌数×増殖率の遅れ日数乗」で決まる．記憶細胞による遅れの短縮は，増殖速度を下げるよりも耐えられる菌数を大きく増やす．T 細胞がないと減少の段階がなく，致死量に達する時刻が計算できる．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "immune-memory",
+  "acquired-immunity",
+  "innate-immunity"
  ],
  "laws": [],
  "misconceptions": [],

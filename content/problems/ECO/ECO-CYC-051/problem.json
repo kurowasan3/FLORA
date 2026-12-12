@@ -78,7 +78,11 @@
   "tex": "植物体と土壌の 2 つの貯蔵庫のモデルでは，定常状態の各貯蔵量は純生産量×滞留時間で決まり，純生産量の増加による吸収は一時的で，蓄えの増加は増加分×滞留時間の和になる。同時に分解が速まると，損失は土壌の蓄えに比例するので，土壌の滞留時間が長い森林では純生産量が増えても生態系全体が炭素を放出し，その境目は滞留時間の比で決まる。"
  },
  "concepts": [
-  "ecosystem"
+  "ecosystem",
+  "production",
+  "carbon-cycle",
+  "forest-structure",
+  "trophic-structure"
  ],
  "laws": [],
  "misconceptions": [],

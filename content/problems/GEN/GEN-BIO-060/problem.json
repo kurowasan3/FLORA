@@ -87,8 +87,10 @@
  },
  "concepts": [
   "biotech",
-  "dna-structure",
-  "gene-expression"
+  "splicing",
+  "replication",
+  "electrophoresis",
+  "dna-structure"
  ],
  "laws": [],
  "misconceptions": [],

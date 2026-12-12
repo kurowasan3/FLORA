@@ -70,7 +70,9 @@
   "tex": "抗生物質耐性遺伝子はプラスミドをもつ細胞の選択に，lacZ遺伝子はX‐galでの発色による挿入の有無の判定に使われ，挿入でlacZが分断されると白くなる。表現型（生育と色）から遺伝子の構成を逆に推定し，表現型が同じになる組み合わせは区別できないことも判断する。"
  },
  "concepts": [
-  "biotech"
+  "biotech",
+  "recombinant-dna",
+  "dna-is-genetic-material"
  ],
  "laws": [],
  "misconceptions": [],

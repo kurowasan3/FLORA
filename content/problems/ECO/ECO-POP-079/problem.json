@@ -87,8 +87,8 @@
  },
  "concepts": [
   "population",
-  "hormone",
-  "behavior"
+  "population-growth",
+  "hormone-feedback"
  ],
  "laws": [],
  "misconceptions": [],

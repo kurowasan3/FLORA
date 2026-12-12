@@ -78,7 +78,10 @@
   "tex": "F₂ の二重顕性の表現型の中には遺伝子型が AABB:AABb:AaBB:AaBb=1:2:2:4 で含まれる。検定交雑の子の表現型の比から，個体ごとの遺伝子型を逆に推定できる。"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "segregation-dominance",
+  "test-cross",
+  "independent-assortment"
  ],
  "laws": [],
  "misconceptions": [],

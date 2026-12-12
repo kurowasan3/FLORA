@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "kidney-liver"
+  "kidney-liver",
+  "nephron",
+  "liver-function"
  ],
  "laws": [
   "reabsorption"

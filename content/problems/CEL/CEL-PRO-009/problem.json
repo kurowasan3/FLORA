@@ -70,7 +70,9 @@
   "tex": "Ca²⁺ が結合したカドヘリンは構造が安定してトリプシンに分解されにくく，Ca²⁺ を除いて処理すると分解されて接着能を失う．接着能の回復にタンパク質合成が必要なことから，接着分子の本体がタンパク質であることを推論する．"
  },
  "concepts": [
-  "protein-structure"
+  "protein-structure",
+  "cell-junction",
+  "excitation-contraction"
  ],
  "laws": [],
  "misconceptions": [],

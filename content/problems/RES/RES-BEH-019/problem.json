@@ -77,7 +77,8 @@
   "tex": "流れに逆らって泳ぐ行動が視覚による風景の安定化によるものかを，模様のある回転円筒・無地の円筒（対照）・暗所の水流という条件の比較で確かめる．"
  },
  "concepts": [
-  "behavior"
+  "behavior",
+  "innate-behavior"
  ],
  "laws": [],
  "misconceptions": [],

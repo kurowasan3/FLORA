@@ -86,7 +86,9 @@
   "tex": "信号が受け手に届くかは同じ周波数帯の雑音に隠される（マスキング）かどうかで決まり，雑音と重ならない周波数の成分が雑音の強い環境での伝達をになう．成分を分けた再生実験を，雑音の有無・無音・同じ周波数で特徴の異なる音の対照と比べて手がかりを特定し，高い周波数の届きにくさとのかね合いを考える．"
  },
  "concepts": [
-  "behavior"
+  "behavior",
+  "synaptic-transmission",
+  "apoptosis-regeneration"
  ],
  "laws": [],
  "misconceptions": [],

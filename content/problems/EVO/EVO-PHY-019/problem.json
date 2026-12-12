@@ -78,7 +78,10 @@
   "tex": "違いの割合が大きいと同じ部位の多重置換で違いが過小に数えられるので，ポアソン補正 d=−ln(1−p) で実際の置換数を推定する．外群との違いを比べる相対速度検定で系統ごとの置換速度の違いを見抜き，速さの等しい系統だけで分岐年代を求める．"
  },
  "concepts": [
-  "phylogeny"
+  "phylogeny",
+  "molecular-phylogeny",
+  "genetic-drift",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

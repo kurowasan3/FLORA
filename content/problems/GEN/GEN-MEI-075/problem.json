@@ -78,8 +78,9 @@
   "tex": "ホルモン処理で表現型の性だけを一方にそろえた個体を未処理個体と交配すると，処理個体の半数は遺伝的な性が逆なので，子の性比がペアごとに 2 通りに分かれる．その分かれ方（全員が一方の性になるペアが現れるか，1:1 と 1:3 か）が XY 型と ZW 型で異なり，WW の致死の有無で比も変わる．"
  },
  "concepts": [
-  "mendel",
-  "hormone"
+  "meiosis",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

@@ -69,7 +69,10 @@
   "tex": "2 つの刺激が逆向きにはたらく条件では強いほうの効果しか見えないので，一方を感知できない変異株で弱いほうの刺激の効果（根の負の光屈性）を取り出し，効果の正負と強弱を判定する．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "auxin",
+  "tropism",
+  "photoreceptors"
  ],
  "laws": [],
  "misconceptions": [],

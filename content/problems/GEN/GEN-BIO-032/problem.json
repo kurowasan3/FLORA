@@ -87,7 +87,10 @@
  },
  "concepts": [
   "biotech",
-  "enzyme"
+  "recombinant-dna",
+  "segregation-dominance",
+  "electrophoresis",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

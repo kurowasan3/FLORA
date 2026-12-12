@@ -86,7 +86,10 @@
   "tex": "種皮は母体の組織なのでその色は種子をつけた植物の遺伝子型で決まり，子葉は胚の遺伝子型で決まる．このため 2 つの形質の組合せは 1 世代遅れてしか現れず，F₂ 種子では連鎖がわからないが，F₃ 種子では F₂ 植物の遺伝子型ごとに子の分離を足し合わせて組換え価の関数となり，そこから組換え価を逆算できる．"
  },
  "concepts": [
-  "linkage"
+  "linkage",
+  "recombination-value",
+  "segregation-dominance",
+  "seed-formation"
  ],
  "laws": [],
  "misconceptions": [],

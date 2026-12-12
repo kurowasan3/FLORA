@@ -86,9 +86,9 @@
   "tex": "減数第一分裂で相同染色体の各組は独立に分配されるので，配偶子の染色体の組合せは $2^n$ 通り，両親の配偶子の受精で $2^n\\times2^n$ 通りになる．乗換えが加わると遺伝的に異なる配偶子はさらに増える．"
  },
  "concepts": [
-  "mendel",
-  "dna-structure",
-  "meiosis"
+  "meiosis",
+  "meiosis-process",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,10 @@
   "tex": "X 染色体上の 2 つの対立遺伝子（茶・黒）を両方もつのは X を 2 本もつ個体だけなので三毛はふつう雌に限られ，常染色体上の白斑の遺伝子とは独立に伝わる．交配の子の毛色の確率を伴性と常染色体の確率の積で求め，三毛の雄の染色体構成（XXY）を推定する．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "sex-linked",
+  "independent-assortment",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

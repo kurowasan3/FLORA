@@ -87,7 +87,10 @@
  },
  "concepts": [
   "enzyme",
-  "hormone"
+  "enzyme-kinetics",
+  "allosteric-feedback",
+  "substrate-specificity",
+  "hormone-feedback"
  ],
  "laws": [],
  "misconceptions": [],

@@ -86,9 +86,11 @@
   "tex": "単為生殖で核相をもどす核の融合が「姉妹核どうし（第二極体）」か「第一極体由来の核」かで，ヘテロ接合が保たれる割合が動原体と遺伝子座の間の乗換えの頻度 $y$ に対して $y$ と $1 - y/2$ という逆の依存を示す．値のとりうる範囲と，集団間で地図が共通という条件から方式を判定し，動原体からの組換え価を求める．"
  },
  "concepts": [
-  "mendel",
   "meiosis",
-  "linkage"
+  "segregation-dominance",
+  "recombination-value",
+  "mitosis-process",
+  "gametogenesis"
  ],
  "laws": [],
  "misconceptions": [],

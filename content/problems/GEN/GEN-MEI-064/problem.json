@@ -78,8 +78,9 @@
   "tex": "ショウジョウバエでは X の数と常染色体の組の比で性が決まるので，XX の受精卵の最初の核分裂で一方の核が X を失うと，体の半分が XO の雄になる雌雄モザイクが生じる．雄側では残った 1 本の X の潜性遺伝子がそのまま現れるので，どちらの親由来の X が失われたかを推定できる．"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

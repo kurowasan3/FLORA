@@ -78,7 +78,8 @@
   "tex": "合成できない変異体と受容できない変異体を台木と穂木に入れ替えて接ぎ木し，信号の合成と受容がそれぞれどの器官で必要かを決めることで，離れた葉に運ばれる信号がジャスモン酸そのものか，別の物質かを仮説ごとの予測表で判定する．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "other-plant-hormones"
  ],
  "laws": [],
  "misconceptions": [],

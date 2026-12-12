@@ -94,7 +94,9 @@
   "tex": "遺伝的浮動による 1 世代の頻度のゆらぎ √(p(1−p)/2N) と，自然選択による変化 s·p(1−p) を同じ土俵で比べると，|s| と 1/(2N) の大小が「選択が効くか，ほぼ中立としてふるまうか」の境目になる。同じ変異でも集団が小さければ有利でも失われ，やや有害でも固定しうる。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection",
+  "genetic-drift"
  ],
  "laws": [],
  "misconceptions": [],

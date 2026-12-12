@@ -79,7 +79,9 @@
  },
  "concepts": [
   "biotech",
-  "gene-expression"
+  "splicing",
+  "replication",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

@@ -70,7 +70,8 @@
   "tex": "適応度は残す子の総数で評価するので，効率（結実率）ではなく果実数で比べる．自家不和合性の虫媒花では，花を増やすと送粉者を多く引きつける利点と，同じ個体内の送粉で自家花粉が増え結実率が下がる欠点があり，中間の花数で果実数が最大になる．果実数は雌としての適応度だけを表す．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection"
  ],
  "laws": [],
  "misconceptions": [],

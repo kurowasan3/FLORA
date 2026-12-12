@@ -77,7 +77,10 @@
   "tex": "窒素同化の量的な計算では，化合物の形が変わっても N 原子の量だけを追えばよい．タンパク質の窒素含有率と吸収した窒素の配分から吸収量を求め，イオンや肥料の式量に含まれる N の割合で換算する．"
  },
  "concepts": [
-  "ecosystem"
+  "ecosystem",
+  "nitrogen-cycle",
+  "protein-structure",
+  "metabolism"
  ],
  "laws": [],
  "misconceptions": [],

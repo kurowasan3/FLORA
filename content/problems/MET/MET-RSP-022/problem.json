@@ -79,8 +79,9 @@
  },
  "concepts": [
   "respiration",
-  "enzyme",
-  "ecosystem"
+  "respiratory-quotient",
+  "citric-acid-cycle",
+  "electron-transport"
  ],
  "laws": [],
  "misconceptions": [],

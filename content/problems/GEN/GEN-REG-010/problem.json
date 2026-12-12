@@ -71,7 +71,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "gene-expression"
+  "differentiation",
+  "transcription",
+  "gene-expression",
+  "genome-gene"
  ],
  "laws": [],
  "misconceptions": [],

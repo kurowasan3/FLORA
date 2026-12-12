@@ -86,7 +86,10 @@
   "tex": "軸索の各部位は活動電位の直後に不応期になるので，向かい合って伝導する2つの活動電位はぶつかって両方とも消える．自発的な活動電位とY刺激の時間差から伝導時間と不応期を求め，衝突の有無と潜時のばらつきで，軸索が直接その部位まで伸びているかシナプスを介した応答かを区別する．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "action-potential",
+  "synaptic-transmission",
+  "conduction"
  ],
  "laws": [],
  "misconceptions": [],

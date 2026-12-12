@@ -70,7 +70,10 @@
   "tex": "遺伝的浮動による遺伝子頻度の揺れは集団が小さいほど大きく，固定・消失までの時間も短い。自然選択は頻度を一方向に動かすが，小さな集団では有利な対立遺伝子が偶然に失われることもある。集団が十分大きく選択がなければ頻度は変わらない。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "natural-selection",
+  "genetic-drift"
  ],
  "laws": [],
  "misconceptions": [],

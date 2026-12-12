@@ -70,7 +70,8 @@
   "tex": "RNA の分子内の塩基対は鎖が折り返してできるので必ず逆平行になる．ある区間と対をつくる配列は，その区間を 3′ 側から読んだ相補配列（逆相補配列）であり，同じ向きに相補塩基を並べただけの配列とは対をつくれない．"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

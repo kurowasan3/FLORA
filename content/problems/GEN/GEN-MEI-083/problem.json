@@ -78,8 +78,10 @@
   "tex": "変異原を与えた雄から始める探索では，顕性は G1，常染色体の潜性は G3 で初めて現れ，G2 の雄の半数だけに現れれば X 連鎖潜性と判定できる。保因者である確率を世代ごとにたどると，検出に必要な子の数・交配の組数が (3/4)^n などの式で決まり，確実な保因者（G1）を親に使う戻し交配は兄妹交配より効率が2倍よい。"
  },
  "concepts": [
-  "mendel",
-  "linkage"
+  "meiosis",
+  "segregation-dominance",
+  "mutation",
+  "sex-linked"
  ],
  "laws": [],
  "misconceptions": [],

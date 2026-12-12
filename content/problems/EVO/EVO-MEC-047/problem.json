@@ -85,7 +85,9 @@
   "tex": "遺伝子頻度の異なる 2 つの平衡集団の個体が交配せずに混ざると、混合集団の遺伝子頻度は平均になるが、ヘテロ接合体の割合はその頻度から予想される 2pq より少なくなる。混合の割合は潜性表現型の割合から逆算でき、1 世代のランダム交配で平衡にもどる。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

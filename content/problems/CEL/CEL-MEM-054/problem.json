@@ -87,8 +87,9 @@
  },
  "concepts": [
   "membrane-transport",
-  "enzyme",
-  "body-fluid"
+  "active-transport",
+  "cell-junction",
+  "passive-transport"
  ],
  "laws": [],
  "misconceptions": [],

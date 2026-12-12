@@ -78,7 +78,11 @@
   "tex": "集団の歴史（遺伝的浮動・遺伝子の交流）はすべての中立な遺伝子座に同じように影響するので，ある遺伝子座だけが集団間で大きく異なれば自然選択を疑い，すべての遺伝子座で固定や差が見られれば浮動で説明できる。小さな集団で多くの遺伝子座が固定しているときは，特定の遺伝子の固定を選択の根拠にできない。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "genetic-drift",
+  "natural-selection",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

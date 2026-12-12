@@ -42,7 +42,8 @@
   }
  ],
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "nucleotide"
  ],
  "laws": [
   "chargaff"

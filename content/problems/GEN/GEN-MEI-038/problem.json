@@ -77,7 +77,10 @@
   "tex": "異なるゲノムにある同じはたらきの 3 遺伝子では，すべてが潜性ホモになったときだけ潜性形質が現れる．交配する親の組合せごとに F₁ で固定・分離する遺伝子を数えると F₂ の潜性形質の割合（1/64・1/16・0）が決まり，必要な個体数や F₃ で分離しない個体の割合も求められる．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "segregation-dominance",
+  "genome-gene",
+  "meiosis-process"
  ],
  "laws": [],
  "misconceptions": [],

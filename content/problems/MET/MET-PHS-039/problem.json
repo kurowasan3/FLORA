@@ -70,7 +70,9 @@
   "tex": "作用スペクトルで光合成速度が下がった波長域を色素の吸収波長と照らし合わせると，欠けた補助色素を特定できる．補助色素は吸収した光エネルギーを反応中心のクロロフィル a に渡すだけなので，クロロフィル a がなければ他の色素があっても光合成は起こらない．"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "photosynthetic-pigments",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

@@ -86,7 +86,11 @@
   "tex": "密閉した泥の円筒では，上から光と酸素，下から硫酸還元でできた硫化水素という逆向きの勾配ができ，光合成細菌は必要なもの（光・電子源・無酸素）がそろう高さに層をつくる．材料・光・波長を変えると，どの層がどう変わるかを因果でたどれる．"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "chemosynthesis",
+  "photosynthetic-pigments",
+  "three-domains",
+  "oxygen-history"
  ],
  "laws": [],
  "misconceptions": [],

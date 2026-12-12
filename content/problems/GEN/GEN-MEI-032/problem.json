@@ -78,7 +78,11 @@
   "tex": "表現型が反対（常時型と不感受型）の 2 つの突然変異を組み合わせた二重突然変異体には，経路の下流の遺伝子の表現型が現れる（エピスタシス）．$\\mathrm{F_2}$ の 9:3:4 と 9:4:3 の違いから二重突然変異体の表現型を読み取り，情報伝達経路の順序と各段階の活性化・抑制を決める．同じ表現型どうしでは順序が決まらないことや，常にはたらく顕性突然変異の分離比も扱う．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "segregation-dominance",
+  "gene-interaction",
+  "mutation",
+  "synaptic-transmission"
  ],
  "laws": [],
  "misconceptions": [],

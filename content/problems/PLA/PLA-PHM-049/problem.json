@@ -70,7 +70,9 @@
   "tex": "仮説を検証する実験では，調べたい要因以外の条件（水分・温度・エチレンなど）を対照と同じにそろえる．一方にだけ新たな処理を加える・材料の遺伝的性質を変える・差を残したままにする対策は不適切であり，交絡要因を放置すると結論が特定の方向に偏る．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "other-plant-hormones",
+  "gibberellin"
  ],
  "laws": [],
  "misconceptions": [],

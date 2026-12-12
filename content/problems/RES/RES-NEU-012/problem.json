@@ -70,7 +70,8 @@
  },
  "concepts": [
   "neuron",
-  "membrane-transport"
+  "conduction",
+  "resting-potential"
  ],
  "laws": [],
  "misconceptions": [],

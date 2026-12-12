@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "active-transport",
+  "passive-transport"
  ],
  "laws": [],
  "misconceptions": [],

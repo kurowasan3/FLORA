@@ -86,7 +86,9 @@
   "tex": "W 由来の小さな RNA が Z 上の雄化遺伝子の mRNA を分解する系では，性は W の有無ではなく「Z と W の本数の比」で決まる。性染色体構成の異なる個体の性から，1 本の W が打ち消せる Z の本数の範囲を不等式で絞り込み，上流・下流を別々に操作した結果から因果の順序を決める。"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "sex-linked",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

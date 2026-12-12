@@ -78,7 +78,8 @@
   "tex": "Rf 値（色素の移動距離／展開液の移動距離）を計算して色と合わせて色素を同定し、展開距離を変えても Rf 値は一定なので色素の位置を予測できることを使う。"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "photosynthetic-pigments"
  ],
  "laws": [],
  "misconceptions": [],

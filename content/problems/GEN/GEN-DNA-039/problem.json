@@ -86,7 +86,9 @@
   "tex": "新生鎖は 5′→3′ の向きにしか伸びないので，直線状の DNA では鋳型の 3′ 末端に結合した最後のプライマーの場所を埋められず，ラギング鎖側の新生鎖が複製のたびに短くなる．環状 DNA には末端がないので短くならず，テロメラーゼが短縮を打ち消すかどうかで分裂できる回数が決まる．"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "replication",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

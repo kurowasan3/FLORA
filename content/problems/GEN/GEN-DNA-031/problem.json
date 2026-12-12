@@ -78,7 +78,8 @@
   "tex": "BrdU を 2 回の複製で取り込ませると、半保存的複製のために姉妹染色分体の一方だけが両方の鎖に BrdU をもち、染め分けられる。回数ごとの染色分体の組成は鎖の組合せをたどって予想でき、培地の順序を逆にすると差が現れない。"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "replication"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,9 @@
   "tex": "髄鞘は絶縁性なので活動電位はランビエ絞輪だけで発生し，跳躍伝導で速く伝わる．脱髄や軸索の太さという条件の変化が伝導速度をどう変えるかを考える．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "conduction",
+  "action-potential"
  ],
  "laws": [],
  "misconceptions": [],

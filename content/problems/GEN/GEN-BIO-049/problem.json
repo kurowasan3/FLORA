@@ -78,7 +78,8 @@
   "tex": "RNA-Seq では mRNA をランダムに切断して読むので，リード数は分子数と長さの積に比例する．遺伝子間の比較は長さで割り，試料間の比較は総リード数で割って補正しないと，発現量の大小を取り違える．"
  },
  "concepts": [
-  "biotech"
+  "biotech",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

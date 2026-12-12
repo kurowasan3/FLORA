@@ -70,8 +70,10 @@
   "tex": "X 染色体上の遺伝子では父親は 1 本の X をすべての娘に渡すので，同じ父親をもつ娘たちの父親由来の対立遺伝子が異なれば常染色体上と決まる．娘たちの父親由来が一致するだけでは決められず，男性がヘテロ接合であることが常染色体上の決め手になる．"
  },
  "concepts": [
-  "mendel",
-  "dna-structure"
+  "meiosis",
+  "sex-linked",
+  "dna-structure",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,11 @@
   "tex": "T 細胞は胸腺で成熟して全身に出ていくので，新生仔期に胸腺を除くと細胞性免疫が失われるが，成体で除いてもすでにある T 細胞で応答は保たれる．B 細胞が正常でもヘルパー T 細胞がなければ抗体はつくられず，T 細胞・B 細胞を別々に補う実験でどちらが欠けているかを判定できる．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "antibody",
+  "acquired-immunity",
+  "immune-disorders",
+  "innate-immunity"
  ],
  "laws": [],
  "misconceptions": [],

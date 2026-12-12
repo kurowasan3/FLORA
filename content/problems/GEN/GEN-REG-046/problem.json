@@ -79,8 +79,9 @@
  },
  "concepts": [
   "gene-regulation",
-  "membrane-transport",
-  "enzyme"
+  "transcription-factor",
+  "transcription",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

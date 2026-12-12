@@ -69,7 +69,10 @@
   }
  ],
  "concepts": [
-  "respiration"
+  "respiration",
+  "atp",
+  "citric-acid-cycle",
+  "glycolysis"
  ],
  "laws": [
   "respiration-eq"

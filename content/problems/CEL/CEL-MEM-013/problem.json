@@ -71,8 +71,10 @@
  },
  "concepts": [
   "membrane-transport",
-  "enzyme",
-  "respiration"
+  "passive-transport",
+  "active-transport",
+  "enzyme-inhibition",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

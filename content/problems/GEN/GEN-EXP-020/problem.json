@@ -78,7 +78,9 @@
   "tex": "挿入と欠失は読み枠を逆向きにずらすので，打ち消し合いの有無で変異を2群に分けられ，同じ群の変異が何個そろうと読み枠が戻るかからコドンの塩基数が一意に決まる．ずれた読み枠の区間に終止コドンが現れると打ち消しが起こらない．"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "translation",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

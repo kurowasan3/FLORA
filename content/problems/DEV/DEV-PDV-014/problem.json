@@ -94,7 +94,8 @@
   "tex": "破壊実験の誘引頻度を「残った助細胞がそれぞれ独立に確率 p で誘引する」というモデルの予測値と比べることで，2 個の細胞が独立にはたらくのか協調するのかを定量的に判定する。あわせて，操作そのものの影響を打ち消す対照の設計と，必要性・十分性の区別を問う。"
  },
  "concepts": [
-  "plant-development"
+  "plant-development",
+  "double-fertilization"
  ],
  "laws": [],
  "misconceptions": [],

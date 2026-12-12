@@ -78,7 +78,8 @@
   "tex": "軸索輸送は微小管上をモータータンパク質が移動して行われ，結紮すると順行輸送の荷物とキネシンは細胞体側に，逆行輸送の荷物は神経終末側にたまる．レールを壊すと両方向の蓄積がなくなる．"
  },
  "concepts": [
-  "protein-structure"
+  "protein-structure",
+  "cytoskeleton"
  ],
  "laws": [],
  "misconceptions": [],

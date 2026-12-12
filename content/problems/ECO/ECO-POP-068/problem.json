@@ -86,7 +86,8 @@
   "tex": "平均個体重の逆数が密度の一次式 1/w = ad + b になることから，収量 Y = d/(ad+b) の上限 1/a と孤立個体の重さ 1/b を求め，収量が上限に近づく密度（b/a の何倍か）を計算する．生育が進むと b/a が小さくなり，最終収量一定が成り立つ密度の範囲が低密度側へ広がることを競争の開始と結びつける．"
  },
  "concepts": [
-  "population"
+  "population",
+  "population-growth"
  ],
  "laws": [],
  "misconceptions": [],

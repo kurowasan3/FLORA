@@ -42,7 +42,8 @@
   }
  ],
  "concepts": [
-  "protein-structure"
+  "protein-structure",
+  "denaturation"
  ],
  "laws": [],
  "misconceptions": [],

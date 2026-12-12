@@ -86,7 +86,9 @@
   "tex": "ヘテロ接合度は遺伝的浮動で毎世代 $1/(2N)$ の割合で減り，その $N$ には性比のかたよりや世代ごとの個体数の変動（調和平均）を考えた有効な集団の大きさ $N_e$ を使う．少ない方の性やびん首の世代が $N_e$ を支配することを計算で示し，ヘテロ接合度の減少から $N_e$ を逆算して個体数との差の原因を考える．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "genetic-drift",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

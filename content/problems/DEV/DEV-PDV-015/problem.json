@@ -78,7 +78,9 @@
   "tex": "めしべと花粉を入れかえた正逆の受粉で，結実の異常が花粉側とめしべ側のどちらにあるかを決められる．花粉のデンプンの蓄積・花粉管の伸長・結実率の一致は原因を示唆するが，相関だけでは因果は結論できない．"
  },
  "concepts": [
-  "plant-development"
+  "plant-development",
+  "abc-model",
+  "double-fertilization"
  ],
  "laws": [],
  "misconceptions": [],

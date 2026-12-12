@@ -70,7 +70,9 @@
   "tex": "林の高木層と下層の種組成のずれから遷移の段階と向きが読み取れる．陽樹は自分の林冠の下で幼木が育たないが，陰樹の幼木は暗い林床でも育つので，下層にある木が次の高木層になる．"
  },
  "concepts": [
-  "vegetation"
+  "vegetation",
+  "succession",
+  "forest-structure"
  ],
  "laws": [],
  "misconceptions": [],

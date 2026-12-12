@@ -79,8 +79,9 @@
  },
  "concepts": [
   "gene-regulation",
-  "cell-structure",
-  "enzyme"
+  "transcription",
+  "transcription-factor",
+  "enzyme-inhibition"
  ],
  "laws": [],
  "misconceptions": [],

@@ -71,7 +71,9 @@
  },
  "concepts": [
   "neuron",
-  "enzyme"
+  "synaptic-transmission",
+  "excitation-contraction",
+  "action-potential"
  ],
  "laws": [],
  "misconceptions": [],

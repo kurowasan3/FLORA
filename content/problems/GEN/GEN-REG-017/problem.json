@@ -71,8 +71,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "enzyme",
-  "gene-expression"
+  "transcription-factor",
+  "transcription",
+  "gene-expression",
+  "enzyme-inhibition"
  ],
  "laws": [],
  "misconceptions": [],

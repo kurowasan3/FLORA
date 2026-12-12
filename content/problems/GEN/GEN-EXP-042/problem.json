@@ -78,7 +78,9 @@
   "tex": "タンパク質は 1 本の mRNA が何度も翻訳されるため転写と翻訳の 2 段階で増幅されるが，rRNA は転写産物そのものが最終産物で増幅は転写だけである．転写速度に上限があるので，大量に必要な rRNA は遺伝子の数を増やしてまかなう．"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "translation",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

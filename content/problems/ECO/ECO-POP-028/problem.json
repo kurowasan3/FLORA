@@ -78,7 +78,9 @@
   "tex": "マメ科植物と根粒菌の共生は，根の分泌物を受けとった根粒菌が根毛を変形させる物質をつくるという信号のやりとりで始まる．根粒菌は宿主の分泌物だけに，植物は共生相手の根粒菌の物質だけに応答するという二重の見分けが，組合せの特異性を生む．"
  },
  "concepts": [
-  "population"
+  "population",
+  "nitrogen-cycle",
+  "interspecific"
  ],
  "laws": [],
  "misconceptions": [],

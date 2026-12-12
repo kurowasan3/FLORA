@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "genome-gene",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [

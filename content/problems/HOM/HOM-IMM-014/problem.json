@@ -70,7 +70,11 @@
   "tex": "獲得免疫では，樹状細胞の抗原提示→ヘルパー T 細胞→B 細胞（形質細胞）とキラー T 細胞の活性化という流れがあり，記憶細胞として残るのは T 細胞と B 細胞で，形質細胞は残らない．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "acquired-immunity",
+  "innate-immunity",
+  "immune-memory",
+  "antibody"
  ],
  "laws": [],
  "misconceptions": [],

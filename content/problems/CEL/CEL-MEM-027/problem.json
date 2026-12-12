@@ -79,7 +79,9 @@
  },
  "concepts": [
   "membrane-transport",
-  "enzyme"
+  "active-transport",
+  "passive-transport",
+  "enzyme-inhibition"
  ],
  "laws": [],
  "misconceptions": [],

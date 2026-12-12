@@ -79,7 +79,10 @@
  },
  "concepts": [
   "linkage",
-  "mendel"
+  "recombination-value",
+  "chromosome-map",
+  "test-cross",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

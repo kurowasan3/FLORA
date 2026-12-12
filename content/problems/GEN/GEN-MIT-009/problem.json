@@ -78,7 +78,8 @@
   "tex": "細胞数が何倍になったかから分裂回数と細胞周期の長さを求め，各時期の細胞数の割合をその時期の時間の割合とみなして長さを求める．薬剤で特定の時期に細胞がたまると，この前提がくずれる．"
  },
  "concepts": [
-  "cell-cycle"
+  "cell-cycle",
+  "mitosis-process"
  ],
  "laws": [],
  "misconceptions": [],

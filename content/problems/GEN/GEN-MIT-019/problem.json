@@ -78,7 +78,8 @@
   "tex": "各時期の細胞の割合はその時期の長さに比例するので、分裂期で止める薬剤を加えると分裂期の細胞の割合は時間 t に対して t/T ずつ増える。増え方から逆に細胞周期の長さ T と分裂期の長さを求められる。"
  },
  "concepts": [
-  "cell-cycle"
+  "cell-cycle",
+  "cytoskeleton"
  ],
  "laws": [],
  "misconceptions": [],

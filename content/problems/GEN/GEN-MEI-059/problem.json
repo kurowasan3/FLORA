@@ -77,8 +77,10 @@
   "tex": "同質四倍体では 4 本の相同染色体から 2 本を選ぶ組合せで配偶子の比が決まり、PPpp では PP:Pp:pp=1:4:1 となる。そのため検定交雑で 5:1、自家受精で 35:1 となり、逆に分離比から四倍体の遺伝子型を推定できる。"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "test-cross",
+  "segregation-dominance",
+  "meiosis-process"
  ],
  "laws": [],
  "misconceptions": [],

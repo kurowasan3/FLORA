@@ -86,7 +86,8 @@
   "tex": "キラー T 細胞は抗原そのものではなく，自己の MHC 分子にのった抗原の断片を同じ細胞の上で認識する（MHC 拘束）．どの型の MHC と組み合わせて認識するかは T 細胞自身の遺伝子型ではなく，成熟した胸腺の細胞の MHC で決まる．複数の仮説の予測を表にして，否定する結果を判定する．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "acquired-immunity"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,8 @@
   "tex": "同位体で標識した水と CO₂ を別々に与えると，発生する O₂ の同位体の割合は水と一致する．光合成の反応式で左辺の水を 12 分子とするのは，O₂ の酸素原子がすべて水に由来することを表すためである．"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "light-reaction"
  ],
  "laws": [],
  "misconceptions": [],

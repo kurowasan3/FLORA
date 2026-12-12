@@ -70,7 +70,9 @@
   "tex": "サンガー法では合成が止まった位置ごとに長さの違う鎖ができ，短いものほど遠くへ泳動されるので，下のバンドから読むと新生鎖の5′→3′の配列になる。鋳型鎖はその相補的・逆平行な配列として求める。"
  },
  "concepts": [
-  "biotech"
+  "biotech",
+  "electrophoresis",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

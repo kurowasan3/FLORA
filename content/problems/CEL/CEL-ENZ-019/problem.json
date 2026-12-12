@@ -79,8 +79,9 @@
  },
  "concepts": [
   "enzyme",
-  "protein-structure",
-  "atp"
+  "allosteric-feedback",
+  "amino-acid",
+  "hormone-feedback"
  ],
  "laws": [],
  "misconceptions": [],

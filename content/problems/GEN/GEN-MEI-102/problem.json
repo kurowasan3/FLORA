@@ -86,9 +86,9 @@
   "tex": "相同染色体の各組は独立に分配されるので，配偶子に入る一方の親（祖父母）由来の染色体の本数は二項分布にしたがい，中間の本数ほど組合せの数が多く生じやすい．一方の祖父母の染色体だけをもつ配偶子は 2×(1/2)^n とまれであり，本数は乗換えや染色体の大きさの違いのため DNA の割合とは一致しない．"
  },
  "concepts": [
-  "mendel",
-  "dna-structure",
-  "meiosis"
+  "meiosis",
+  "meiosis-process",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

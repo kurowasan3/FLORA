@@ -79,8 +79,10 @@
  },
  "concepts": [
   "body-fluid",
-  "membrane-transport",
-  "kidney-liver"
+  "diffusion-osmosis",
+  "osmoregulation",
+  "liver-function",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

@@ -86,7 +86,11 @@
   "tex": "同義座位あたりと非同義座位あたりの置換数の比（dN/dS）を，中立な偽遺伝子を基準にして比べると，不利な変化を除く選択（比が1未満）と有利な変化を広める選択（比が1より大）を区別できる。同義置換の速さが同じことから「突然変異率が高いだけ」という仮説を否定できる。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection",
+  "genetic-drift",
+  "evidence-of-evolution",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

@@ -79,8 +79,9 @@
  },
  "concepts": [
   "induction",
-  "gene-expression",
-  "gene-regulation"
+  "mesoderm-induction",
+  "transcription-factor",
+  "gastrulation"
  ],
  "laws": [],
  "misconceptions": [],

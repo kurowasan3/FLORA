@@ -5,7 +5,7 @@
 // キャッシュ名は必ず flora- で始める。同じドメイン（github.io）の Lemma・ぶつりば・CELESTIA・ALCHEMIA と
 // キャッシュ置き場を共有しているので、消すときは自分の接頭辞のものだけを消す。
 const PREFIX = 'flora-';
-const VERSION = PREFIX + 'v0.2.0';
+const VERSION = PREFIX + 'v0.3.0';
 const FILES = [
   "./",
   "index.html",
@@ -22,6 +22,8 @@ const FILES = [
   "js/problem/figures.js",
   "js/learn.js",
   "js/anim.js",
+  "js/kmap.js",
+  "js/kmap_model.js",
   "js/config.js",
   "privacy.html",
   "terms.html",

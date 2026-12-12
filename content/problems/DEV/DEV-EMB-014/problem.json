@@ -78,7 +78,9 @@
   "tex": "ウニの16細胞期では，中割球は外胚葉，大割球は内胚葉（消化管）と二次間充織（筋肉など），小割球は陥入前に胞胚腔に入る一次間充織（骨片）になり，割球の位置で予定運命が決まっている。"
  },
  "concepts": [
-  "animal-development"
+  "animal-development",
+  "gastrulation",
+  "cleavage"
  ],
  "laws": [],
  "misconceptions": [],

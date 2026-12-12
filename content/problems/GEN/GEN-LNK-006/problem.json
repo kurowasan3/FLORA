@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "linkage"
+  "linkage",
+  "recombination-value",
+  "test-cross"
  ],
  "laws": [
   "recombination-value"

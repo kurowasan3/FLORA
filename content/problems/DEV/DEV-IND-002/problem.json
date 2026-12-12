@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "induction"
+  "induction",
+  "mesoderm-induction",
+  "gastrulation"
  ],
  "laws": [],
  "misconceptions": [],

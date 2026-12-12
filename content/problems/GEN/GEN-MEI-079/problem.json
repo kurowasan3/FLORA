@@ -86,8 +86,9 @@
   "tex": "純系の混合集団の選抜では，選んだ種子の優れた分のうち系統（遺伝子型）による部分だけが子に伝わるので，応答は選んだ差より小さく，選ばれた系統の割合の加重平均として計算できる．選抜を続けると最もよい純系の値に近づき，純系だけになると応答は止まる．"
  },
  "concepts": [
-  "mendel",
-  "phylogeny"
+  "meiosis",
+  "segregation-dominance",
+  "genetic-variation"
  ],
  "laws": [],
  "misconceptions": [],

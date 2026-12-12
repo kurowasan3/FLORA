@@ -78,9 +78,9 @@
   "tex": "配偶体である花粉（核相 n）では遺伝子が 1 つなので，ヘテロ接合体の花粉の表現型は減数分裂での分離をそのまま 1：1 で示す。胚乳（3n）は極核 2 個と精細胞からなるので，花粉の遺伝子が母親の株に実る米の形質に現れる。"
  },
  "concepts": [
-  "mendel",
   "meiosis",
-  "fertilization"
+  "segregation-dominance",
+  "double-fertilization"
  ],
  "laws": [],
  "misconceptions": [],

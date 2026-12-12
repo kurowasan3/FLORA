@@ -87,8 +87,10 @@
  },
  "concepts": [
   "respiration",
-  "enzyme",
-  "atp"
+  "fermentation",
+  "glycolysis",
+  "atp",
+  "citric-acid-cycle"
  ],
  "laws": [],
  "misconceptions": [],

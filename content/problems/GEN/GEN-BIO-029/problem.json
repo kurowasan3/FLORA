@@ -87,8 +87,9 @@
  },
  "concepts": [
   "biotech",
-  "gene-expression",
-  "phylogeny"
+  "transcription",
+  "mutation",
+  "genome-gene"
  ],
  "laws": [],
  "misconceptions": [],

@@ -79,7 +79,10 @@
  },
  "concepts": [
   "protein-structure",
-  "biotech"
+  "amino-acid",
+  "segregation-dominance",
+  "electrophoresis",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

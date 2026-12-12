@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "enzyme-conditions",
+  "enzyme-kinetics"
  ],
  "laws": [],
  "misconceptions": [

@@ -70,7 +70,10 @@
   "tex": "組換え遺伝子が周辺の生物に影響する経路は、花粉の飛散（発現部位に花粉が含まれ、花粉が飛ぶとき）と近縁野生種との交雑（交雑相手があるとき）に分けて考え、どの組織で発現するかで影響を受ける生物が決まる。交雑で耐性を得た野生植物は食害を逃れて増える可能性がある。"
  },
  "concepts": [
-  "biotech"
+  "biotech",
+  "recombinant-dna",
+  "recombination-value",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

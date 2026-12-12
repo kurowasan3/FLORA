@@ -69,7 +69,9 @@
   "tex": "同じはたらきの顕性遺伝子が 2 組ある（同義遺伝子）と F₂ は 15:1 になり，検定交雑では 3:1 になる．自家受粉で分離しない個体は，少なくとも一方の遺伝子座が顕性ホモのものである．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "test-cross",
+  "gene-interaction"
  ],
  "laws": [],
  "misconceptions": [],

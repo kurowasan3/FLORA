@@ -42,7 +42,8 @@
   }
  ],
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "enzyme-conditions"
  ],
  "laws": [],
  "misconceptions": [],

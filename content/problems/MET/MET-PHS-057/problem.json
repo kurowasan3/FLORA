@@ -78,8 +78,7 @@
   "tex": "厚い陽葉は面積あたりの最大光合成速度が大きいが、呼吸と形成コストも大きいので、どちらの葉が有利かは光-光合成曲線の交点ではなく、形成コストあたりの1日の正味吸収量で決まり、その境目の光強度は明暗の時間配分でも変わる。"
  },
  "concepts": [
-  "photosynthesis",
-  "respiration"
+  "photosynthesis"
  ],
  "laws": [],
  "misconceptions": [],

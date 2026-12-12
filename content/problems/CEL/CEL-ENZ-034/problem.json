@@ -95,7 +95,8 @@
  },
  "concepts": [
   "enzyme",
-  "gene-expression"
+  "enzyme-kinetics",
+  "enzyme-inhibition"
  ],
  "laws": [],
  "misconceptions": [],

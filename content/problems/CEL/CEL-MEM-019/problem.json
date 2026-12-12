@@ -70,7 +70,8 @@
   "tex": "体積一定の定常状態では排水速度＝流入速度なので、外液濃度に対する排水速度の直線を 0 まで延ばすと細胞内の浸透濃度が求まる。膜を透過する溶質は浸透の差を一時的にしか作らない。"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

@@ -87,8 +87,10 @@
  },
  "concepts": [
   "gene-regulation",
+  "transcription-factor",
   "dna-structure",
-  "gene-expression"
+  "transcription",
+  "differentiation"
  ],
  "laws": [],
  "misconceptions": [],

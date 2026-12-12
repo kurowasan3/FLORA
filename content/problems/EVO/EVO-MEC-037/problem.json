@@ -78,7 +78,11 @@
   "tex": "少数の個体がつくる新しい集団では，持ちこまれる遺伝子が偶然に左右されるので，まれな遺伝子が失われる確率や頻度のずれが大きい（創始者効果）．また，種分化には遺伝子流動の遮断が必要なので，移動能力の小さい生物ほど狭い範囲（小さな島）の中でも集団が分かれて種分化しやすい．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "genetic-drift",
+  "speciation",
+  "hardy-weinberg",
+  "differentiation"
  ],
  "laws": [],
  "misconceptions": [],

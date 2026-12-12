@@ -77,8 +77,10 @@
   "tex": "同質 4 倍体の配偶子は相同染色体 4 本から 2 本を選ぶ ${}_4\\mathrm{C}_2=6$ 通りで決まるので，AAaa の配偶子は 1:4:1 となり，潜性の表現型は自家受精で 1/36，検定交雑で 1/6 しか現れない．"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "segregation-dominance",
+  "meiosis-process",
+  "test-cross"
  ],
  "laws": [],
  "misconceptions": [],

@@ -71,7 +71,9 @@
  },
  "concepts": [
   "gene-regulation",
-  "gene-expression"
+  "transcription-factor",
+  "mutation",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

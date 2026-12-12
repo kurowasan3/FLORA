@@ -70,7 +70,9 @@
   "tex": "単独区と混合区の生物量の比較から，均一環境では競争的排除で混合の効果が生じず，不均一な環境と攪乱のもとで多種が共存すると資源の相補的利用により生態系の生産（はたらき）が高まることを読み取る．"
  },
  "concepts": [
-  "biodiversity"
+  "biodiversity",
+  "ecosystem",
+  "interspecific"
  ],
  "laws": [],
  "misconceptions": [],

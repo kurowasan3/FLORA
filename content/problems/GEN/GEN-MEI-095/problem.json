@@ -86,7 +86,10 @@
   "tex": "付着 X 染色体の雌との交配では，雄は X を父から・Y を母から受け取るので，父の X 上の潜性致死遺伝子が息子に直接現れる．Y をもたない付着 X 雌を使えば父の Y を娘に移せるので，抑制因子が Y 上にあるか常染色体上にあるかを，次の交配の性比（1:1 か 2:1 か）で区別できる．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "sex-linked",
+  "gene-interaction",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

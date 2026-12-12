@@ -87,7 +87,9 @@
  },
  "concepts": [
   "induction",
-  "animal-development"
+  "mesoderm-induction",
+  "gastrulation",
+  "differentiation"
  ],
  "laws": [],
  "misconceptions": [],

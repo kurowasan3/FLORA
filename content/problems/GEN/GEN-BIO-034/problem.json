@@ -79,7 +79,10 @@
  },
  "concepts": [
   "biotech",
-  "gene-expression"
+  "translation",
+  "genome-gene",
+  "stem-cell",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

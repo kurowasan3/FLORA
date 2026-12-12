@@ -78,7 +78,11 @@
   "tex": "同じ条件の反復集団で変化の向きがばらばらなら遺伝的浮動，そろっていれば自然選択と判断できる．異なる出発頻度から同じ中間の頻度に収束することは，一方向の選択ではなく平衡選択を示すが，超優性か頻度依存選択かは適応度を直接測らないと区別できない．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "genetic-drift",
+  "hardy-weinberg",
+  "natural-selection",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

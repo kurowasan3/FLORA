@@ -78,7 +78,11 @@
   "tex": "赤血球の溶血の有無と最終体積は膜を通らない溶質の濃度だけで決まる（浸透圧が等しくても等張とは限らない）ので，溶血の限界体積から必要な非透過性溶質の濃度を逆算できる。さらに溶血までの時間の順が脂質への溶けやすさの順と食いちがうことから，膜に特定の溶質の輸送体があると推論し，それを確かめる実験を設計する。"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "diffusion-osmosis",
+  "passive-transport",
+  "plasmolysis",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

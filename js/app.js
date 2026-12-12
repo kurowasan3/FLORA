@@ -14,9 +14,10 @@ import { review, retrievability, dayKey } from './scheduler.js';
 import {
   LEVELS, SUBJECT_ORDER, FIELDS, ENTRIES, META, FORMATS, fieldByKey, entryById, loadCatalog, ensureBodies, getBody,
   subjectsWithFields, pool, pickPractice, pickReview, dueEntries, nextReviewTime, loadKnowledge, loadLearn, pickToday, similarTo, VALUES,
+  loadKmapIndex, loadKmapField, normText,
 } from './catalog.js';
 
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 const KEY = M_STORE.KEY;   // 'flora.v1'：同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -280,7 +281,7 @@ function route() {
     if (tab === 'set') openCollection(arg); else openIds(arg.split(',').map(x => x.trim()).filter(Boolean));
     return;
   }
-  const tabOf = { practice: 'today', search: 'today', concept: 'learn', law: 'learn', concepts: 'learn' };
+  const tabOf = { practice: 'today', search: 'today', concept: 'learn', law: 'learn', concepts: 'learn', kmap: 'learn' };
   $$('.tabbar a').forEach(a => a.classList.toggle('on', a.dataset.tab === (tabOf[tab] || tab)));
   document.body.dataset.tab = tab;
   clearGraphs();
@@ -289,7 +290,9 @@ function route() {
   $('#mascot')?.classList.remove('talk'); // 画面を移ったら吹き出しは閉じる
   if (tab === 'learn') return renderLearnTab(arg);
   if (tab === 'cards') return renderLearnTab('cards' + (arg ? '/' + arg : ''));
-  if (tab === 'concepts' || tab === 'concept') { if (tab === 'concept') history.replaceState(null, '', '#concepts'); return renderConcepts(); }
+  if (tab === 'concepts') return renderConcepts();
+  if (tab === 'kmap') return renderKmapTab(arg ? ['unit', arg] : []);
+  if (tab === 'concept') return arg ? renderKmapTab(['concept', arg]) : (location.hash = '#kmap');
   if (tab === 'law') return renderLaw(arg);
   if (tab === 'map') return renderMap();
   if (tab === 'settings') return renderSettings();
@@ -809,7 +812,7 @@ function conceptBlock(e) {
   const ms = (e.m || []).map(id => K.misconception[id]).filter(Boolean);
   return `<div class="concept-box">
     ${(getBody(e.id) || {}).laws ? `<div class="methods"><b class="cb-label">使う法則（導出つき）</b>${getBody(e.id).laws.map(id => K.law[id]).filter(Boolean).map(l => `<a class="chip plain" href="#law=${esc(l.id)}">${esc(l.name)}</a>`).join('')}</div>` : ''}
-    ${cs.length ? `<div class="methods"><b class="cb-label">確かめる概念</b>${cs.map(c => `<span class="chip plain">${esc(c.name)}</span>`).join('')}</div>` : ''}
+    ${cs.length ? `<div class="methods"><b class="cb-label">確かめる概念</b>${cs.map(c => `<a class="chip plain link" href="#concept=${esc(c.id)}" title="知識の地図で見る">${esc(c.name)}</a>`).join('')}</div>` : ''}
     ${ms.length ? `<div class="misc-list"><b class="cb-label">よくある誤解</b>${ms.map(m => `<div class="misc"><span class="wrong">✗ ${esc(m.wrong)}</span><span class="right">→ ${esc(m.right)}</span></div>`).join('')}</div>` : ''}
   </div>`;
 }
@@ -1374,6 +1377,23 @@ async function renderLearnTab(arg) {
     });
     if (g) activeGraphs.push(g);
   } catch (e) { view.innerHTML = `<p class="muted">学ぶのデータを読めませんでした（${esc(e.message)}）。</p>`; }
+}
+
+// ---------- 知識の地図（js/kmap.js。計算は js/kmap_model.js） ----------
+async function renderKmapTab(arg) {
+  view.innerHTML = '<p class="muted" style="padding:40px 4px">読み込んでいます…</p>';
+  try {
+    const M = await import('./kmap.js');
+    if (M.FILE_VERSION !== VERSION) showBanner(`<b>古いファイルが混ざっています（v${VERSION}）</b>js/kmap.js が更新されていません。`);
+    await M.renderKmap(view, arg, {
+      esc, math, FIELDS, prefs: state.learnPrefs || (state.learnPrefs = {}), save, state: () => state,
+      entries: () => ENTRIES, entryById, retrievability, normText, shuffle, openIds,
+      unitName: (k) => (fieldByKey[k] || {}).name || '',
+      practiceUnit: (k) => openIds(shuffle(ENTRIES.filter(e => e.f === k).map(e => e.id)).slice(0, 10)),
+      loadKmapIndex, loadKmapField, loadLearn, loadKnowledge,
+    });
+    dataWarn();
+  } catch (e) { view.innerHTML = `<p class="muted">知識の地図を読めませんでした（${esc(e.message)}）。</p>`; }
 }
 
 // ---------- 法則の一覧（「概念」タブ）：分野ごとに法則だけを並べる ----------

@@ -78,7 +78,9 @@
   "tex": "膜を透過する溶質の溶液では，水の浸透平衡を保ちながら溶質が流入するので，原形質の体積の2乗が時間に比例して回復し，回復時間は透過係数に反比例する．これを使って回復時間から透過係数の比を求め，濃度を変えたときの回復時間を予測でき，溶質の透過が水より速いとモデルの前提が崩れて原形質分離自体が見えなくなる．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "plasmolysis",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,8 +78,11 @@
   "tex": "異質六倍体では同じはたらきの遺伝子が3つのゲノムにあるので，1つの遺伝子座の潜性の機能欠損は他の遺伝子に補われて効果が小さく，3遺伝子座の変異を集める確率は (1/2)^6 のように小さい．他の遺伝子に打ち消されない顕性の変異なら1つで表現型が現れる．ジベレリンを与えたときの反応で，合成の欠損と情報伝達の異常を区別できる．"
  },
  "concepts": [
-  "mendel",
-  "plant-hormone"
+  "meiosis",
+  "segregation-dominance",
+  "gibberellin",
+  "genome-gene",
+  "meiosis-process"
  ],
  "laws": [],
  "misconceptions": [],

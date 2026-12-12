@@ -77,8 +77,9 @@
   "tex": "X 連鎖の遺伝では，男子は X を母親からだけ受け取り，女子は父親の X を必ず受け取る。そのため，発症しているのが父親か母親かによって息子と娘の発症確率が大きく異なる（潜性なら発症した母の息子は全員発症，発症した父の娘は全員保因者）。"
  },
  "concepts": [
-  "mendel",
-  "linkage"
+  "meiosis",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

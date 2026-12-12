@@ -70,7 +70,8 @@
   "tex": "成分を組み合わせた培地の比較では，調べたい成分だけが異なる 2 つの組を選んで結論を出す．指標が測定できない条件（発芽しないので花粉管を測れない）では効果の有無は判断できず，塩として加えた成分の効果は対になるイオンを変えた対照で確かめる．"
  },
  "concepts": [
-  "plant-development"
+  "plant-development",
+  "double-fertilization"
  ],
  "laws": [],
  "misconceptions": [],

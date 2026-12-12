@@ -87,7 +87,9 @@
  },
  "concepts": [
   "neuron",
-  "membrane-transport"
+  "action-potential",
+  "conduction",
+  "resting-potential"
  ],
  "laws": [],
  "misconceptions": [],

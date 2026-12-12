@@ -60,7 +60,9 @@
   }
  ],
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "enzyme-kinetics",
+  "substrate-specificity"
  ],
  "laws": [],
  "misconceptions": [],

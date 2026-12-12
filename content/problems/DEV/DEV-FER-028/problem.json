@@ -78,9 +78,7 @@
   "tex": "薬剤やホルモンの作用点が卵自身か周囲の体細胞かは，周囲の細胞を取り除いた材料と取り除かない材料を同じ条件で比べれば決まる。周囲の細胞を除くと抑制が消えることは，停止が卵の性質ではなく外からの抑制によることを示す。"
  },
  "concepts": [
-  "fertilization",
-  "meiosis",
-  "hormone"
+  "fertilization"
  ],
  "laws": [],
  "misconceptions": [],

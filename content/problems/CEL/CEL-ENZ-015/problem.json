@@ -78,7 +78,10 @@
   "tex": "二重逆数プロットの縦軸切片から最大反応速度，傾きからミカエリス定数を求め，阻害剤で変わるのが傾きだけか切片もかによって競争的阻害と非競争的阻害を区別し，高基質濃度での阻害の残り方を予測する．"
  },
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "enzyme-inhibition",
+  "enzyme-kinetics",
+  "substrate-specificity"
  ],
  "laws": [],
  "misconceptions": [],

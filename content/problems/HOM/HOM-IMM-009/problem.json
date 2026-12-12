@@ -70,7 +70,10 @@
   "tex": "炎症では毛細血管の拡張（発赤・熱）と血管壁のすき間の広がり（はれ・白血球の移動）が起こることを因果でたどり，それを抑えると症状は軽くなるが白血球が集まりにくく排除が遅れることを予測する．リンパ節がはれる理由も獲得免疫と結びつける．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "innate-immunity",
+  "acquired-immunity",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

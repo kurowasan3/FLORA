@@ -70,7 +70,8 @@
   "tex": "個体数や現存量のピラミッドは個体の大きさや入れかわりの速さによって逆転しうるが，一定期間のエネルギー量で積む生産力ピラミッドは，エネルギーが段階ごとに失われるので逆転しない。"
  },
  "concepts": [
-  "ecosystem"
+  "ecosystem",
+  "trophic-structure"
  ],
  "laws": [],
  "misconceptions": [],

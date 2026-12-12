@@ -87,7 +87,9 @@
  },
  "concepts": [
   "cell-structure",
-  "membrane-transport",
+  "prokaryote",
+  "mitochondria",
+  "eukaryote",
   "atp"
  ],
  "laws": [],

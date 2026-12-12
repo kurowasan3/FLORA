@@ -78,9 +78,9 @@
   "tex": "体細胞分裂では姉妹動原体が反対の極を向き姉妹染色分体の接着が，減数第一分裂では姉妹動原体が同じ極を向きキアズマが張力を生むつなぎとなる．つなぎを失った染色体は無作為に分配されるので，キアズマの欠如や接着の消失から配偶子の染色体数の異常の割合や年齢による増加を予測できる．"
  },
  "concepts": [
-  "mendel",
-  "cell-cycle",
-  "meiosis"
+  "meiosis",
+  "meiosis-process",
+  "mitosis-process"
  ],
  "laws": [],
  "misconceptions": [],

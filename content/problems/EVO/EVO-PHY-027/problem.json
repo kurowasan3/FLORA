@@ -70,7 +70,9 @@
   "tex": "違いの数の表から，最も近い2つをまとめ，グループとの違いを平均で求め直す操作をくり返すと系統樹ができ，まとめた順の逆が分岐の順になる。分岐の深さを違いの数の半分に比例させて分岐年代を推定する。"
  },
  "concepts": [
-  "phylogeny"
+  "phylogeny",
+  "molecular-phylogeny",
+  "genetic-drift"
  ],
  "laws": [],
  "misconceptions": [],

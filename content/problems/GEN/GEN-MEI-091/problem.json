@@ -86,9 +86,11 @@
   "tex": "減数分裂の突然変異体の表現型（二価・一価染色体、姉妹染色分体の早期分離、第二分裂の欠如）と配偶子の遺伝子型を組み合わせると各遺伝子のはたらきを推定できる。第二分裂を欠く変異ではセントロメア近くの遺伝子座がホモ接合になり、遠い遺伝子座のヘテロ接合の割合が乗換えの割合を示す。対合を欠くと一価染色体の無作為な分配で正常な配偶子は (1/2)^対の数 になり、3 つの変異を合わせると親と同じ 2n の配偶子ができる。"
  },
  "concepts": [
-  "mendel",
   "meiosis",
-  "fertilization"
+  "segregation-dominance",
+  "meiosis-process",
+  "mutation",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

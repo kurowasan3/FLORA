@@ -78,9 +78,9 @@
   "tex": "選抜の効果は集団のばらつきのうち遺伝子型の違いによる部分があるときだけ現れ，自家受精の混合集団では系統が選ばれて効くが，純系の中では環境変異しかないので効かない．交配で遺伝的な変異をつくり直すと選抜は再び効く．"
  },
  "concepts": [
-  "mendel",
-  "fertilization",
-  "phylogeny"
+  "meiosis",
+  "segregation-dominance",
+  "genetic-variation"
  ],
  "laws": [],
  "misconceptions": [],

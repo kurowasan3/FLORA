@@ -42,7 +42,10 @@
   }
  ],
  "concepts": [
-  "neuron"
+  "neuron",
+  "conduction",
+  "action-potential",
+  "synaptic-transmission"
  ],
  "laws": [],
  "misconceptions": [],

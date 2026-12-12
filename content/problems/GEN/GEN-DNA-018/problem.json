@@ -78,7 +78,9 @@
   "tex": "新生鎖は鋳型と逆平行に5′→3′方向にしか伸びないので，鋳型鎖の向きとフォークの進む向きの関係からリーディング鎖・ラギング鎖が決まる。1本の鋳型鎖でも複製起点の左右で連続合成と不連続合成が入れ替わる。"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "replication",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

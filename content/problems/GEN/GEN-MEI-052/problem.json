@@ -77,8 +77,9 @@
   "tex": "性染色体の構成は性決定遺伝子のはたらきを介して性を決めるので、性決定遺伝子の劣性変異があると、交配の性比は性染色体の分配と常染色体上の遺伝子の分離の組合せで決まる。雌雄同体の自家受精では XX しか生じないので性比が変わらない。"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "sex-linked",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

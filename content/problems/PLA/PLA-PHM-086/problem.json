@@ -79,8 +79,9 @@
  },
  "concepts": [
   "plant-hormone",
-  "enzyme",
-  "induction"
+  "auxin",
+  "other-plant-hormones",
+  "enzyme-inhibition"
  ],
  "laws": [],
  "misconceptions": [],

@@ -87,8 +87,10 @@
  },
  "concepts": [
   "respiration",
-  "membrane-transport",
-  "enzyme"
+  "atp",
+  "electron-transport",
+  "resting-potential",
+  "active-transport"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,9 +78,10 @@
   "tex": "葉緑体の DNA は卵細胞の細胞質を通して母親からだけ伝わるので，正逆交雑で子が母親と同じになり分離しない．花粉と種子の両方で運ばれる核の遺伝子と違い，母性遺伝する DNA は種子の散布範囲でしか広がらない．"
  },
  "concepts": [
-  "mendel",
-  "photosynthesis",
-  "dna-structure"
+  "meiosis",
+  "dna-structure",
+  "chloroplast",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

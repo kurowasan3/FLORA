@@ -86,7 +86,9 @@
   "tex": "酸性で消える GFP と酸性でも光る RFP を同じタンパク質につなぐと，オートファゴソーム（黄）とリソソームとの融合後の小胞（赤）を区別できる。形成・融合・酸性化の各段階を止めたときの点の色と数の変化から，どの段階が変わったかを判断する。"
  },
  "concepts": [
-  "cell-structure"
+  "cell-structure",
+  "lysosome-vacuole",
+  "protein-structure"
  ],
  "laws": [],
  "misconceptions": [],

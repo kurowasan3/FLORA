@@ -70,7 +70,10 @@
   "tex": "TRH→TSH→チロキシンの階層と負のフィードバックを使い，チロキシンが低い患者の TSH の高低と TRH 注射への反応から，病変が視床下部・脳下垂体前葉・甲状腺のどこにあるかを推定する．"
  },
  "concepts": [
-  "hormone"
+  "hormone",
+  "endocrine-glands",
+  "hormone-feedback",
+  "negative-feedback"
  ],
  "laws": [],
  "misconceptions": [],

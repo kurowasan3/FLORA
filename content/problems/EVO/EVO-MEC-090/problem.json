@@ -78,7 +78,8 @@
   "tex": "形質が繁殖前の生存に不利でも配偶者の獲得に有利なら性選択で広まり，両方に有利な場合はどちらによるか区別できない。選択は残す子の数を通じてはたらくので，繁殖をやめた後の死亡率の違いは形質の進化にほとんど影響しない。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection"
  ],
  "laws": [],
  "misconceptions": [],

@@ -87,7 +87,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "dna-structure"
+  "dna-structure",
+  "genome-gene",
+  "segregation-dominance",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

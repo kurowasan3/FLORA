@@ -77,7 +77,9 @@
   "tex": "張力はミオシン頭部とアクチンフィラメントの重なりに比例するので，フィラメントの長さと頭部のない部分の長さから，張力が最大で一定になる範囲・0になる長さ・途中の張力の割合が決まる．"
  },
  "concepts": [
-  "muscle"
+  "muscle",
+  "sliding-filament",
+  "cytoskeleton"
  ],
  "laws": [],
  "misconceptions": [],

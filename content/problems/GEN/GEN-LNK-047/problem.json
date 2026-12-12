@@ -79,8 +79,9 @@
  },
  "concepts": [
   "linkage",
-  "atp",
-  "mendel"
+  "recombination-value",
+  "segregation-dominance",
+  "plant-phylogeny"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,9 @@
   "tex": "注入する因子を組み合わせ，どれがどれに打ち消されるか，抑制を受けない改変型がどうなるかを比べると，背側化の因子の経路（W が B を抑え，B が A を抑える）が決まる．一様に分布する A と B のうち，表層回転で偏る W が B を局所的に抑えることで，背側でだけ A が蓄積する．"
  },
  "concepts": [
-  "induction"
+  "induction",
+  "mesoderm-induction",
+  "organizer"
  ],
  "laws": [],
  "misconceptions": [],

@@ -142,7 +142,7 @@ try {
   {
     const page = await newPage();
     await page.goto(U + '#learn'); await page.waitForTimeout(1200);
-    ok(await page.locator('.zk-card').count() === 6, '学ぶのトップに5つの機能＋法則');
+    ok(await page.locator('.zk-card').count() === 7, '学ぶのトップに知識の地図＋5つの機能＋法則');
     const L = await page.evaluate(async () => (await fetch('data/learn.json')).json());
     // 図へのラベル付け
     await page.goto(U + '#learn=labels'); await page.waitForTimeout(1500);

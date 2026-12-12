@@ -78,7 +78,10 @@
   "tex": "分子系統樹の上で形質の獲得・消失の回数を数えると，体節のように形態が似ていても系統的に離れた群で独立に生じた収束の結果と判断できる。幼生の形態は成体の二次的な形質の判断材料になる。"
  },
  "concepts": [
-  "phylogeny"
+  "phylogeny",
+  "molecular-phylogeny",
+  "animal-phylogeny",
+  "evidence-of-evolution"
  ],
  "laws": [],
  "misconceptions": [],

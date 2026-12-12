@@ -70,7 +70,10 @@
   "tex": "進化は集団の遺伝子頻度の世代間の変化であり，獲得形質や環境に応じた表現型の変化・季節変化は進化ではなく，自然選択・人為選択・遺伝的浮動による遺伝子頻度の変化が進化である．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection",
+  "hardy-weinberg",
+  "genetic-drift"
  ],
  "laws": [],
  "misconceptions": [],

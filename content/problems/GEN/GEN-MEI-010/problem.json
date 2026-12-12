@@ -86,8 +86,10 @@
   "tex": "分裂中期の染色体を長さと動原体の位置で対にして相同染色体を見つけ，対にならない染色体から性染色体を，同じ形の染色体の本数の過不足から染色体の数の異常（トリソミー）を読み取る．"
  },
  "concepts": [
-  "mendel",
-  "fertilization"
+  "meiosis",
+  "meiosis-process",
+  "sex-linked",
+  "mitosis-process"
  ],
  "laws": [],
  "misconceptions": [],

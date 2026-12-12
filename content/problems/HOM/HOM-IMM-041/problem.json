@@ -86,7 +86,10 @@
   "tex": "沈降線は両側から拡散した抗原と抗体が最適な濃度比になる場所にできるので，一方の濃度を上げる（または相手を下げる）と線は相対的に濃度の低い側の穴に近づき，濃度比が同じなら位置は変わらない．拡散の遅い大きな分子の側にも線は寄る．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "antibody",
+  "antigen-antibody",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,10 @@
   "tex": "ウイルス感染細胞では，タンパク質の合成の総量とリボソームに結合した mRNA の割合をかけて，宿主とウイルスそれぞれの合成量を求める．割合の増加は相手の減少でも起こるので量に直して判断する．結合量が合成量を表すという仮定と，mRNA の分解か翻訳の妨害かを区別する測定を考える．"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "transcription",
+  "translation",
+  "virus"
  ],
  "laws": [],
  "misconceptions": [],

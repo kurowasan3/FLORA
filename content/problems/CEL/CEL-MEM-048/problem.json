@@ -78,7 +78,9 @@
   "tex": "分泌経路の各段階で分子量が決まった量だけ変わる（シグナル配列の切断・コア糖鎖・外糖鎖・液胞でのプロセシング）ことを使い，変異株の細胞内にたまる形の分子量から，止まった段階・タンパク質の行き先・糖鎖の数を連立して決める。糖鎖のないタンパク質では区別できない段階があることにも注意する。"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "protein-structure",
+  "er-golgi"
  ],
  "laws": [],
  "misconceptions": [],

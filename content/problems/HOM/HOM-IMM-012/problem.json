@@ -70,7 +70,10 @@
   "tex": "抗体は細胞内に入れないので，細胞内で増える病原体には感染細胞表面の MHC 分子上の抗原を認識するキラー T 細胞（細胞性免疫）が必要であり，MHC 提示が減ると排除が弱まる．細胞外に出た病原体は抗体と食作用で処理される．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "acquired-immunity",
+  "antibody",
+  "innate-immunity"
  ],
  "laws": [],
  "misconceptions": [],

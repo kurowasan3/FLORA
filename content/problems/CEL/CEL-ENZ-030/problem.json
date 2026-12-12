@@ -79,7 +79,10 @@
  },
  "concepts": [
   "enzyme",
-  "protein-structure"
+  "enzyme-conditions",
+  "amino-acid",
+  "substrate-specificity",
+  "denaturation"
  ],
  "laws": [],
  "misconceptions": [],

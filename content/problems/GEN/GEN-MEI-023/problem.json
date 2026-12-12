@@ -69,7 +69,9 @@
   "tex": "一方の顕性遺伝子が他方の遺伝子の表現型を覆い隠す（被覆遺伝子）と F₂ は 12:3:1 になる．覆い隠された遺伝子型は表現型に現れないので，分離比から親を推定すると複数の組合せが残ることがある．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "gene-interaction",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

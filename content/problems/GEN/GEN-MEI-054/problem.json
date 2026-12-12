@@ -70,9 +70,11 @@
   "tex": "第一分裂の不分離では相同染色体の両方（親の 2 つの対立遺伝子），第二分裂の不分離では姉妹染色分体（同じ対立遺伝子 2 つ）が配偶子に入るので，動原体近くのマーカーの組合せから不分離の起こった親と分裂の時期を判定できる．両親が対立遺伝子を共有すると判定できない場合があり，乗換えの起こる遠いマーカーでは判定を誤る．"
  },
  "concepts": [
-  "mendel",
+  "meiosis",
+  "meiosis-process",
   "dna-structure",
-  "meiosis"
+  "recombination-value",
+  "mitosis-process"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,10 @@
   "tex": "月経周期の 4 つのホルモンを濃度変化の時期と形から同定し，高濃度のエストロゲンによる正のフィードバック（LH サージ）と，卵巣ホルモンによる負のフィードバックが外れたときの FSH・LH の変化を因果としてたどる．"
  },
  "concepts": [
-  "hormone"
+  "hormone",
+  "hormone-feedback",
+  "negative-feedback",
+  "endocrine-glands"
  ],
  "laws": [],
  "misconceptions": [],

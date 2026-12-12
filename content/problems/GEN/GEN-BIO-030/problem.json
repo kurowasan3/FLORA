@@ -79,7 +79,10 @@
  },
  "concepts": [
   "biotech",
-  "enzyme"
+  "recombinant-dna",
+  "electrophoresis",
+  "recombination-value",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

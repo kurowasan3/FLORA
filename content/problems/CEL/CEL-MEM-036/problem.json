@@ -78,7 +78,9 @@
   "tex": "膜を通らない色素を傷をつけた後のいろいろな時期に加える実験で，傷が開いている時間を読み取る．細胞外 Ca²⁺ の有無で傷のふさがり方と細胞の生死が変わることから，修復に Ca²⁺ が必要であることと，結果から言えること・言えないことを区別する．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "endo-exocytosis",
+  "excitation-contraction"
  ],
  "laws": [],
  "misconceptions": [],

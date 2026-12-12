@@ -79,8 +79,9 @@
  },
  "concepts": [
   "membrane-transport",
-  "atp",
-  "kidney-liver"
+  "active-transport",
+  "resting-potential",
+  "passive-transport"
  ],
  "laws": [],
  "misconceptions": [],

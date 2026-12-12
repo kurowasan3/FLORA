@@ -74,7 +74,10 @@
   }
  ],
  "concepts": [
-  "respiration"
+  "respiration",
+  "citric-acid-cycle",
+  "mitochondria",
+  "electron-transport"
  ],
  "laws": [],
  "misconceptions": [],

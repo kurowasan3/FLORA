@@ -78,7 +78,9 @@
   "tex": "配偶体型の自家不和合性で，自家受粉できるようになった変異体の子の遺伝子型の偏りと，正常個体との相互交配の結果から，S 遺伝子のどの番号の，めしべ側・花粉側のどちらの産物が失われたかを推定する．"
  },
  "concepts": [
-  "fertilization"
+  "fertilization",
+  "mutation",
+  "abc-model"
  ],
  "laws": [],
  "misconceptions": [],

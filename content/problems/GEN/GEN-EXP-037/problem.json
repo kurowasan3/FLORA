@@ -78,8 +78,10 @@
  },
  "concepts": [
   "gene-expression",
-  "cell-structure",
-  "protein-structure"
+  "translation",
+  "splicing",
+  "dna-structure",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

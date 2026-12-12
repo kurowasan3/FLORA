@@ -70,7 +70,8 @@
   "tex": "ATP はアデニン・リボース・リン酸3個からなり、リン酸2個を失ったもの（AMP）は RNA のヌクレオチドと同じ。高エネルギーリン酸結合の数（ATP 2・ADP 1）。"
  },
  "concepts": [
-  "atp"
+  "atp",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

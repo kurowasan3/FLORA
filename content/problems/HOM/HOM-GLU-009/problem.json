@@ -70,7 +70,9 @@
   "tex": "体温調節は体温と目標値の差で向きが決まると考え，発熱の上昇期（寒冷反応）と解熱期（暑熱反応）で皮膚の血管・ふるえ・発汗が逆になることを予測する．"
  },
  "concepts": [
-  "homeostasis"
+  "homeostasis",
+  "thermoregulation",
+  "endocrine-glands"
  ],
  "laws": [],
  "misconceptions": [],

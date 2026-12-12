@@ -78,8 +78,10 @@
   "tex": "種子の形質が胚の遺伝子型で決まるか，母親の体細胞（種皮）の遺伝子型で決まるか，細胞質の遺伝情報で決まるかは，正逆交雑の F1 だけでは区別できず，分離がどの世代のどの単位（さや内か植物ごとか）で現れるかで見分けられる．母親の遺伝子型で決まる形質は表現型が 1 世代遅れて現れ，連鎖と組み合わせると選抜の効果も計算できる．"
  },
  "concepts": [
-  "mendel",
-  "linkage"
+  "meiosis",
+  "segregation-dominance",
+  "recombination-value",
+  "seed-formation"
  ],
  "laws": [],
  "misconceptions": [],

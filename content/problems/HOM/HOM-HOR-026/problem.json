@@ -78,7 +78,10 @@
  },
  "concepts": [
   "hormone",
-  "body-fluid"
+  "hormone-feedback",
+  "negative-feedback",
+  "blood-components",
+  "endocrine-glands"
  ],
  "laws": [],
  "misconceptions": [],

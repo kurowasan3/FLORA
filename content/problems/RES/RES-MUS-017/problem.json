@@ -78,7 +78,9 @@
   "tex": "神経の刺激から収縮までの一連の段階のうち，どこから先を刺激すると収縮が回復するかを比べれば，薬物が止めている段階を決められる．下流で止まると上流の異常の有無は判定できない．"
  },
  "concepts": [
-  "muscle"
+  "muscle",
+  "excitation-contraction",
+  "sliding-filament"
  ],
  "laws": [],
  "misconceptions": [],

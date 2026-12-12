@@ -78,7 +78,9 @@
   "tex": "カドヘリンは同じ種類どうしで Ca²⁺ 依存的に接着するので，種類の異なる細胞は選別されて分かれ，同じ種類でも量（接着の強さ）の差で内外の配置が決まる．発生でのカドヘリンの切りかえと組織の分離に結びつける．"
  },
  "concepts": [
-  "animal-development"
+  "animal-development",
+  "germ-layer-fate",
+  "cell-junction"
  ],
  "laws": [],
  "misconceptions": [],

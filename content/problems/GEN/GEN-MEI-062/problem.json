@@ -78,9 +78,10 @@
   "tex": "減数分裂を体細胞分裂のように変えるには、相同染色体の対合と乗換えを止め、第一分裂で姉妹染色分体を分け、第二分裂を省く必要があり、こうしてできた 2n の配偶子は親と同じ遺伝子型になる。どれか一つが欠けると染色体の分配異常や組換えによる遺伝子型の変化が起こり、受精を避けるには単為生殖が必要である。"
  },
  "concepts": [
-  "mendel",
-  "cell-cycle",
-  "meiosis"
+  "meiosis",
+  "meiosis-process",
+  "segregation-dominance",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

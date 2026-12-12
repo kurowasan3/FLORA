@@ -87,8 +87,9 @@
  },
  "concepts": [
   "gene-regulation",
-  "enzyme",
-  "gene-expression"
+  "lac-operon",
+  "transcription",
+  "recombinant-dna"
  ],
  "laws": [],
  "misconceptions": [],

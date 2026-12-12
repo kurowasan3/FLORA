@@ -87,8 +87,10 @@
  },
  "concepts": [
   "photosynthesis",
-  "enzyme",
-  "atp"
+  "calvin-cycle",
+  "light-reaction",
+  "atp",
+  "enzyme-inhibition"
  ],
  "laws": [],
  "misconceptions": [],

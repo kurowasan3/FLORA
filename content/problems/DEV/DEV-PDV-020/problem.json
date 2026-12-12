@@ -78,7 +78,9 @@
   "tex": "ヘテロ接合の細胞で 1 つの対立遺伝子を失うと潜性形質の細胞系譜（セクター）が生じ，その大きさは変異が起きた後の分裂回数と，器官をつくるもとの細胞数で決まる．"
  },
  "concepts": [
-  "plant-development"
+  "plant-development",
+  "meristem",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

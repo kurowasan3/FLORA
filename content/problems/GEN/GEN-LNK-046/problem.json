@@ -79,8 +79,10 @@
  },
  "concepts": [
   "linkage",
-  "mendel",
-  "fertilization"
+  "recombination-value",
+  "chromosome-map",
+  "segregation-dominance",
+  "sex-linked"
  ],
  "laws": [],
  "misconceptions": [],

@@ -78,7 +78,8 @@
   "tex": "好気性細菌の集まり方を光合成による O₂ 発生の指標とみなし、波長ごとの光合成効率（作用スペクトル）を読み取る。もつ色素が異なる藻類（緑色光を吸収する紅藻）では結果がどう変わるかを予想させ、作用スペクトルと色素の吸収スペクトルの対応を確かめる。"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "photosynthetic-pigments"
  ],
  "laws": [],
  "misconceptions": [],

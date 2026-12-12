@@ -69,7 +69,9 @@
   "tex": "同じ軸索上の2点の時刻差から伝導速度を求め，全体の所要時間から伝導にかかる時間を引いてシナプスでの遅れを求める．シナプスの数が増えると反応が遅れる．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "synaptic-transmission",
+  "conduction"
  ],
  "laws": [],
  "misconceptions": [],

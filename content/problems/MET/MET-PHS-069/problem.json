@@ -86,7 +86,9 @@
   "tex": "カルビン・ベンソン回路を固定（CO₂ 濃度に比例）と PGA の還元（光で決まる）の 2 段階のつり合いとみると，定常状態の RuBP と PGA の比は 2 つの能力の比だけで決まり，糖の流出が固定とつり合う限り 2R+P が保存される。この保存量で中間体を同定し，CO₂ を下げると RuBP がたまって固定速度の低下を和らげること，光を下げると逆になること，量が同じでも流れ（固定速度）は異なりうることを導く。"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "calvin-cycle",
+  "limiting-factors"
  ],
  "laws": [],
  "misconceptions": [],

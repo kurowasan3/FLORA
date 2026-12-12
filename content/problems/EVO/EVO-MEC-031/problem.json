@@ -79,8 +79,10 @@
  },
  "concepts": [
   "evolution-mechanism",
-  "protein-structure",
-  "gene-expression"
+  "translation",
+  "molecular-phylogeny",
+  "evidence-of-evolution",
+  "natural-selection"
  ],
  "laws": [],
  "misconceptions": [],

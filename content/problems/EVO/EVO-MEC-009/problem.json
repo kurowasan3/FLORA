@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "genetic-drift",
+  "hardy-weinberg"
  ],
  "laws": [],
  "misconceptions": [],

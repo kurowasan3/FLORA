@@ -70,7 +70,8 @@
   "tex": "卵黄は卵割を妨げるので，卵黄の量と分布（等黄卵・端黄卵・強端黄卵・心黄卵）によって卵割の様式（等割・不等割・盤割・表割）が決まり，卵黄が多い側ほど割球が大きくなる。"
  },
  "concepts": [
-  "animal-development"
+  "animal-development",
+  "cleavage"
  ],
  "laws": [],
  "misconceptions": [],

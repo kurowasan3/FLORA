@@ -79,8 +79,9 @@
  },
  "concepts": [
   "protein-structure",
-  "biotech",
-  "hormone"
+  "protein-levels",
+  "amino-acid",
+  "electrophoresis"
  ],
  "laws": [],
  "misconceptions": [],

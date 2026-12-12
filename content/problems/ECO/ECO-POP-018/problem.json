@@ -78,7 +78,8 @@
   "tex": "S 字状の成長曲線では，個体数が環境収容力の約半分のときに増加速度が最大になり，それ以降は密度効果（出生率の低下・死亡率の上昇）で増加が鈍って環境収容力で頭打ちになる．環境収容力は資源量で決まる．"
  },
  "concepts": [
-  "population"
+  "population",
+  "population-growth"
  ],
  "laws": [],
  "misconceptions": [],

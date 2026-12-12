@@ -86,8 +86,9 @@
   "tex": "遺伝子を完全に失った欠失では形質が現れないのに，アミノ酸置換の変異では量に応じた（半顕性の）形質が現れるなら，その変異ははたらきの喪失ではなく新しい害のある作用をもつ．欠失との組合せ・変異型遺伝子の導入・正常型の追加という遺伝的な操作で，仮説を 1 つずつ否定・修正していく．"
  },
  "concepts": [
-  "mendel",
-  "protein-structure"
+  "meiosis",
+  "segregation-dominance",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

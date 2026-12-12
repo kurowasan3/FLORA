@@ -70,7 +70,8 @@
   "tex": "前庭は重力による耳石のずれで傾きを，半規管はリンパ液の流れで回転（回転の変化）を受容する．慣性や重力の有無という条件を変えたときの受容の変化を因果でたどる．"
  },
  "concepts": [
-  "receptor"
+  "receptor",
+  "ear-structure"
  ],
  "laws": [],
  "misconceptions": [],

@@ -42,7 +42,8 @@
   }
  ],
  "concepts": [
-  "neuron"
+  "neuron",
+  "action-potential"
  ],
  "laws": [
   "all-or-none"

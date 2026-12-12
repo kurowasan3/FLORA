@@ -70,7 +70,8 @@
   "tex": "光中断で暗期が 2 つに分かれたときの長いほうの暗期と花芽形成の有無を対応させて限界暗期の範囲をしぼり込み，判定できない条件を見抜いて追加実験を設計する．"
  },
  "concepts": [
-  "photoperiodism"
+  "photoperiodism",
+  "flowering"
  ],
  "laws": [],
  "misconceptions": [],

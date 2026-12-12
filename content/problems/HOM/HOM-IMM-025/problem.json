@@ -79,7 +79,10 @@
  },
  "concepts": [
   "immunity",
-  "body-fluid"
+  "antigen-antibody",
+  "gene-interaction",
+  "antibody",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

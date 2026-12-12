@@ -77,7 +77,8 @@
   "tex": "生物が特定の場所に集まる原因として考えられる複数の仮説を，条件を1つずつ変えた実験で順に否定し，走性の種類をしぼり込む．"
  },
  "concepts": [
-  "behavior"
+  "behavior",
+  "innate-behavior"
  ],
  "laws": [],
  "misconceptions": [],

@@ -2,8 +2,8 @@
 
 <img src="icons/icon-192.png" width="96" alt="FLORA のアイコン：葉の葉脈が DNA の二重らせんになっている">
 
-図のラベル・用語カード・アニメーション・因果関係・系統樹と問題演習で、しくみから理解する高校生物アプリ（試作版 v0.2）。
-**v0.2 で、記録の保存・同期・ホーム・演習の流れを [Lemma](https://github.com/kurowasan3/lemma)（v0.27）と同じ仕組みにしました。**
+図のラベル・用語カード・アニメーション・因果関係・系統樹と問題演習で、しくみから理解する高校生物アプリ（試作版 v0.3）。
+**v0.3 で、概念どうしのつながりを表す「知識の地図」を中心に、問題・用語カード・図・アニメーションを概念で結びました（[docs/knowledge-map.md](docs/knowledge-map.md)）。** v0.2 で記録の保存・同期・ホーム・演習の流れを [Lemma](https://github.com/kurowasan3/lemma)（v0.27）と同じ仕組みにしています。
 [CELESTIA](https://github.com/kurowasan3/CELESTIA)（高校物理）・[ALCHEMIA](https://github.com/kurowasan3/ALCHEMIA)（高校化学）と同じ仕組み（復習・自動採点・同期・オフライン・問題管理表からの取り込み）で、シミュレーションの代わりに「学ぶ」の5つの機能を持っています。
 iPhone・iPad・PC のブラウザで動き、ホーム画面に追加するとアプリとして使えます（PWA）。
 
@@ -16,6 +16,7 @@ iPhone・iPad・PC のブラウザで動き、ホーム画面に追加すると�
 - **定着度**：得意・苦手は1つの単元で5問から（10問までは暫定）。直近2週間の完答率の伸び
 - **学習記録を失わない仕組み（Lemma v0.23〜v0.27 と同じ）**：読めない記録は退避・保存に失敗したら前の記録のまま・別のタブとは合わせてから保存・移行や消去の前に自動の控え・バックアップの検証（確認用の値）・記録の点検。ログイン時に端末とアカウントの両方に記録があれば合わせるかを聞く、ログアウト時に端末の記録を消せる、「記録をすべて消す」がログイン中も効く（消した印 `resetAt`）。サーバー側でも記録が減る書き込みを断る（`supabase/guard.sql`）。詳しくは [docs/data-integrity.md](docs/data-integrity.md)
 
+- **知識の地図（v0.3）**：高校生物の概念 189個と、その関係 348本（前提・一部である・ある場所・はたらき・引き起こす・調節・比べる など）。単元ごとの図（前提の順）、概念を中心にした図、前提を遡る・発展へ進む、関連する問題（単元をまたぐ）・用語カード・図・アニメーション・法則・誤概念へのリンク。問題と用語カードの記録から概念ごとに「未学習 ○・学習中 △・要復習 !・習得 ✓」を出す（判定の規則と限界は [docs/knowledge-map.md](docs/knowledge-map.md)）。問題の解説の「確かめる概念」、用語カードからも開ける
 - **学ぶ（5つの機能）**：解いた問題の「学ぶで確かめる」から、その内容のページが開く
   - **図へのラベル付け（17枚・123か所）**：動物細胞・植物細胞・ミトコンドリア・葉緑体・心臓・ネフロン・ニューロン・眼・耳・サルコメア・胚のう・葉の断面・DNA・脳・原腸胚・生体膜・花。「見る」「名前を答える」「位置を答える」の3通り。図はテーマ（ライト・ダーク）に合わせて塗り分ける
   - **用語・概念カード（1910語・36単元）**：用語 → 意味、意味 → 用語の両方向。「もう一度・あいまい・覚えた・かんたん」で、次に出す日を間隔反復（問題の復習と同じモデル）で決める。用語が出てくる図・アニメーションへのリンクつき。下のタブの「カード」からも開ける
@@ -45,7 +46,8 @@ iPhone・iPad・PC のブラウザで動き、ホーム画面に追加すると�
 ```
 content/                 正規データ（マスター。ここを編集する）
   taxonomy.json          分野 9（細胞と分子・代謝・遺伝情報・発生・体内環境・動物の反応と行動・植物の環境応答・生態と環境・進化と系統）・単元 36
-  concepts.json  laws.json  misconceptions.json  tags.json  collections/
+  knowledge/concepts/<分野>.json  知識の地図（概念・関係。docs/knowledge-map.md）
+  laws.json  misconceptions.json  tags.json  collections/
   bio/                   学ぶのデータ
     terms.json           用語カード（ID・用語・単元・意味）
     diagrams.json        図へのラベル付け（ピンの位置・名前・説明）。図は diagrams/*.svg
@@ -54,10 +56,12 @@ content/                 正規データ（マスター。ここを編集する�
     tree.json            系統樹・地質時代・分類の階級
   problems/<分野>/<問題ID>/problem.json
 data/                    アプリ用（生成物。tools/build_data.py が作る。手で編集しない）
-js/                      アプリ（app.js・learn.js（学ぶ）・anim.js（アニメーション）・catalog.js・answer.js（採点）・parser.js・sync.js …）
-tools/                   変換・検査（biolib.py：因果の計算・系統樹／chemlib.py：反応式／import_items.py：問題管理表の取り込み）
+js/                      アプリ（app.js・kmap.js（知識の地図）・kmap_model.js（その計算）・learn.js（学ぶ）・anim.js（アニメーション）・catalog.js・answer.js（採点）・parser.js・sync.js …）
+tools/                   変換・検査（link_concepts.py：問題と概念の結びつけ／kmap_lib.py：知識の地図の組み立て／biolib.py：因果の計算・系統樹／chemlib.py：反応式／import_items.py：問題管理表の取り込み）
 tests/                   検査（node tests/run.mjs）
 docs/data-spec.md        データ仕様
+docs/knowledge-map.md    知識の地図の設計・習得状況の規則
+docs/audit-2026-12.md    現状監査（v0.3 の前）
 supabase/schema.sql      同期用の表（Supabase の SQL Editor で1回実行）
 ```
 

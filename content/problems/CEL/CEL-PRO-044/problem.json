@@ -87,7 +87,8 @@
  },
  "concepts": [
   "protein-structure",
-  "enzyme"
+  "protein-levels",
+  "amino-acid"
  ],
  "laws": [],
  "misconceptions": [],

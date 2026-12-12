@@ -87,7 +87,10 @@
  },
  "concepts": [
   "neuron",
-  "membrane-transport"
+  "resting-potential",
+  "action-potential",
+  "active-transport",
+  "passive-transport"
  ],
  "laws": [],
  "misconceptions": [],

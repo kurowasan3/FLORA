@@ -78,7 +78,10 @@
   "tex": "選択的スプライシングではエキソンの組み合わせの数だけmRNAができ，mRNAの長さからどのエキソンが残ったかを推定できる。使われないエキソンの変異はその組織のタンパク質に影響せず，読み枠を保つにはエキソンの長さが3の倍数である必要がある。"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "splicing",
+  "transcription",
+  "translation"
  ],
  "laws": [],
  "misconceptions": [],

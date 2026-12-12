@@ -87,7 +87,9 @@
  },
  "concepts": [
   "neuron",
-  "enzyme"
+  "synaptic-transmission",
+  "action-potential",
+  "resting-potential"
  ],
  "laws": [],
  "misconceptions": [],

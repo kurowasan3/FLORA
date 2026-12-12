@@ -42,7 +42,8 @@
   }
  ],
  "concepts": [
-  "linkage"
+  "linkage",
+  "recombination-value"
  ],
  "laws": [
   "recombination-value"

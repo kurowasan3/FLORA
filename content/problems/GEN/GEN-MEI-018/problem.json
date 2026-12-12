@@ -78,8 +78,9 @@
   "tex": "電気泳動のバンドから各個体の遺伝子型を読み取り，親の対立遺伝子の組合せから有性生殖の子と単為生殖（染色体倍加）の子を区別し，交配の組合せで子の遺伝子型とホモ接合体の割合がどう変わるかを推定する．"
  },
  "concepts": [
-  "mendel",
-  "biotech"
+  "meiosis",
+  "segregation-dominance",
+  "electrophoresis"
  ],
  "laws": [],
  "misconceptions": [],

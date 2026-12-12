@@ -86,7 +86,9 @@
   "tex": "生態系に蓄えられる有機物の量は，生産（供給）と分解の速さの差で決まる。酸素や水分の条件で分解の速さが変わると，土壌の炭素は蓄積にも放出にも傾く。"
  },
  "concepts": [
-  "ecosystem"
+  "ecosystem",
+  "carbon-cycle",
+  "trophic-structure"
  ],
  "laws": [],
  "misconceptions": [],

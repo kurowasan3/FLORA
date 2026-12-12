@@ -78,7 +78,8 @@
   "tex": "最節約法では部位ごとに必要な置換の最少回数を数えて合計が最小の系統樹を選ぶ。全種共通や1種だけの変化は系統の判別に役立たず，複数種が共有する派生的な変化が手がかりになる。"
  },
  "concepts": [
-  "phylogeny"
+  "phylogeny",
+  "molecular-phylogeny"
  ],
  "laws": [],
  "misconceptions": [],

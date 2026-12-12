@@ -78,8 +78,9 @@
  },
  "concepts": [
   "linkage",
-  "mendel",
-  "fertilization"
+  "recombination-value",
+  "test-cross",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

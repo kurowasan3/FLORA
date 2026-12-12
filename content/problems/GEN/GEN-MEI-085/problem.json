@@ -78,7 +78,9 @@
   "tex": "多細胞の胚を突然変異処理すると突然変異は一部の細胞にだけ生じ，M1 個体は Aa と AA の部分からなるキメラになる。生殖細胞のもとになる細胞の数 k に応じて M2 の潜性形質の割合は 1/(4k) に下がり，花序ごとの分離の有無と割合から k を推定でき，必要な調査数も変わる。"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "mutation",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

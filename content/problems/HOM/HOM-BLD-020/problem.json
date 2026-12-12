@@ -79,8 +79,10 @@
  },
  "concepts": [
   "body-fluid",
-  "membrane-transport",
-  "hormone"
+  "active-transport",
+  "hormone",
+  "endocrine-glands",
+  "osmoregulation"
  ],
  "laws": [],
  "misconceptions": [],

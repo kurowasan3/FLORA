@@ -87,8 +87,10 @@
  },
  "concepts": [
   "biotech",
-  "enzyme",
-  "dna-structure"
+  "recombinant-dna",
+  "dna-structure",
+  "replication",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

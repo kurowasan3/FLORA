@@ -87,7 +87,9 @@
  },
  "concepts": [
   "body-fluid",
-  "membrane-transport"
+  "diffusion-osmosis",
+  "circulation",
+  "nephron"
  ],
  "laws": [],
  "misconceptions": [],

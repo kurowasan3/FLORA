@@ -78,7 +78,9 @@
   "tex": "乾燥時の蒸散の減り方，アブシシン酸を与えたときの応答，葉のアブシシン酸量，気孔が閉じた状態での蒸散を組み合わせると，アブシシン酸の合成の異常・応答の異常・気孔以外（クチクラ）からの水の損失を見分けられる．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "abscisic-acid",
+  "water-transport"
  ],
  "laws": [],
  "misconceptions": [],

@@ -79,7 +79,9 @@
  },
  "concepts": [
   "gene-regulation",
-  "gene-expression"
+  "transcription",
+  "protein-structure",
+  "translation"
  ],
  "laws": [],
  "misconceptions": [],

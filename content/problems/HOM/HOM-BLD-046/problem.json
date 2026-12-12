@@ -86,7 +86,8 @@
   "tex": "収縮末期の点を「心筋の収縮力の直線」と「動脈側の直線」の交点として与えると，1 回拍出量は $\\mathrm{SV}=\\frac{E_{\\mathrm{es}}}{E_{\\mathrm{es}}+E_{\\mathrm{a}}}(\\mathrm{EDV}-V_0)$ となり，流入量・末梢抵抗・収縮力の変化の効果を計算できる．SV だけでは収縮力の低下と末梢抵抗の上昇を区別できず，1 点の測定では傾きと位置を区別できないので，EDV を変えた複数点の SV と収縮末期の圧の両方が原因の判定に必要になる．"
  },
  "concepts": [
-  "body-fluid"
+  "body-fluid",
+  "circulation"
  ],
  "laws": [],
  "misconceptions": [],

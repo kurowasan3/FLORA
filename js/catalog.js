@@ -2,7 +2,7 @@
 //   一覧 data/index.json、本文 data/f-<単元ID>.json、概念・法則・誤概念 data/knowledge.json、学ぶ data/learn.json
 import { retrievability, dueAt, TARGET_R } from './scheduler.js';
 
-export const FILE_VERSION = '0.2.0';
+export const FILE_VERSION = '0.3.0';
 
 // 難易度（data/index.json の levels で上書きされる）。Lemma と同じ6段階（数学探究 → 生物探究）
 export let LEVELS = { 0: '基礎', 1: '標準', 2: '入試基礎', 3: '入試標準', 4: '入試発展', 5: '生物探究' };
@@ -261,6 +261,20 @@ export async function loadLearn() {
       .catch(e => { learn = null; throw e; });
   }
   return learn;
+}
+
+// ---------- 知識の地図（data/kmap/ を初めて使うときに読む。一覧は軽く、詳細は分野ごと） ----------
+let kmapIndex = null;
+const kmapFields = new Map();
+const fetchData = (path) => fetch(path).then(r => { if (!r.ok) throw new Error(`${path} を読めません（${r.status}）`); return r.json(); })
+  .then(d => { if (META.dataVersion && d.dataVersion !== META.dataVersion) staleData.add(path); return d; });
+export function loadKmapIndex() {
+  if (!kmapIndex) kmapIndex = fetchData('data/kmap/index.json').catch(e => { kmapIndex = null; throw e; });
+  return kmapIndex;
+}
+export function loadKmapField(field) {
+  if (!kmapFields.has(field)) kmapFields.set(field, fetchData(`data/kmap/${field}.json`).catch(e => { kmapFields.delete(field); throw e; }));
+  return kmapFields.get(field);
 }
 
 // ---------- 検索（data/search.json を初めて使うときに読む） ----------

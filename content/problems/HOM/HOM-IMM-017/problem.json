@@ -70,7 +70,10 @@
   "tex": "免疫記憶は抗原特異的なので，抗原が変異しやすい病原体（インフルエンザ，HIV）では以前の記憶細胞が対応できず二次応答が起こらない．これがくり返しの発病やワクチンの難しさの原因になる．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "immune-memory",
+  "immune-disorders",
+  "virus"
  ],
  "laws": [],
  "misconceptions": [],

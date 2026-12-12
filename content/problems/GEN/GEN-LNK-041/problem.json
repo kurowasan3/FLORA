@@ -79,7 +79,9 @@
  },
  "concepts": [
   "linkage",
-  "dna-structure"
+  "recombination-value",
+  "dna-structure",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

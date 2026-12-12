@@ -78,7 +78,9 @@
   "tex": "光合成の反応式を 6CO₂＋12H₂A → C₆H₁₂O₆＋6H₂O＋12A と一般化すると，H₂A は電子供与体で A が副産物（O₂ または S）になる．発生する O₂ は H₂A＝水に由来し，生成するグルコースと水の酸素原子は CO₂ に由来するので，同位体の行方を原子の帳簿で追える．"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "chemosynthesis",
+  "oxygen-history"
  ],
  "laws": [],
  "misconceptions": [],

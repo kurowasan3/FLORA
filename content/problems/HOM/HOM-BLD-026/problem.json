@@ -79,7 +79,10 @@
  },
  "concepts": [
   "body-fluid",
-  "dna-structure"
+  "blood-components",
+  "stem-cell",
+  "antigen-antibody",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

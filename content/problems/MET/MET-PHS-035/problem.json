@@ -78,7 +78,9 @@
   "tex": "光を色ごとに分けて当てた効果の合計は，光飽和に達しない弱い光の範囲では全体の光の効果に等しいが，全体の光が光飽和に達すると限定要因が CO₂ の固定などに移るため合計より小さくなる．光飽和下で効くのは CO₂ や温度である．"
  },
  "concepts": [
-  "photosynthesis"
+  "photosynthesis",
+  "limiting-factors",
+  "photosynthetic-pigments"
  ],
  "laws": [],
  "misconceptions": [],

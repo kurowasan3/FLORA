@@ -78,7 +78,10 @@
   "tex": "触媒に必要な 2 つの残基のうち一方は電離した形，他方は電離していない形が必要なとき，活性はそれぞれの割合の積に比例し，pH との関係は山形になって最大の pH は 2 つの pK の平均になる．周囲の環境（疎水性）で pK がずれると最適 pH と活性の幅が変わり，曲線の形だけでは残基の役割を決められない．"
  },
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "substrate-specificity",
+  "enzyme-conditions",
+  "activation-energy"
  ],
  "laws": [],
  "misconceptions": [],

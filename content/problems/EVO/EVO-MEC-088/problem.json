@@ -86,7 +86,10 @@
   "tex": "ホモ接合で死ぬ顕性形質の遺伝子の頻度は，任意交配のもとで $q_{n+1}=q_n/(1+q_n)$，すなわち $1/q$ が毎世代 1 ずつ増えるようにゆっくり減る．これは失われる割合が $q$ 自身で，遺伝子の多くがヘテロ接合体に残るためである．ヘテロ接合体にも不利があると減り方は等比的になって速まり，観察された減り方からその不利 $s$ を求められる．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "natural-selection",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

@@ -23,7 +23,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from content_lib import CONTENT, ROOT  # noqa: E402
+from content_lib import CONTENT, ROOT, load_concepts  # noqa: E402
 
 # 単元名の略し方・言い換え → taxonomy.json の単元名
 ALIASES = {'細胞の構造': '生物の共通性と細胞の構造', '細胞小器官': '生物の共通性と細胞の構造', '生体膜': '生体膜と物質輸送', '物質輸送': '生体膜と物質輸送',
@@ -220,7 +220,7 @@ def main(argv):
     S = load_sheet(sheet)
     tax = json.loads((CONTENT / 'taxonomy.json').read_text(encoding='utf-8'))
     units = {u['name']: u for u in tax['units']}
-    concepts = {c['id'] for c in json.loads((CONTENT / 'concepts.json').read_text(encoding='utf-8'))['concepts']}
+    concepts = {c['id'] for c in load_concepts()}
     n, merged, problems, nofig = 0, [], [], []
     for d in sorted(p for p in src.iterdir() if (p / 'item.json').exists()):
         it = json.loads((d / 'item.json').read_text(encoding='utf-8'))

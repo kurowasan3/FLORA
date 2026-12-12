@@ -70,7 +70,8 @@
   "tex": "タンパク質だけに含まれる S と DNA だけに含まれる P で別々に標識すると、細胞内に入り子に受け継がれるのが DNA であることを区別して示せる（両方に含まれる元素では区別できない）。"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "dna-is-genetic-material"
  ],
  "laws": [],
  "misconceptions": [],

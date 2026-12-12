@@ -77,7 +77,9 @@
   "tex": "師管では糖を積み込む部分で浸透圧が上がり水が入って膨圧が高く，糖を取り出す部分で浸透圧が下がり水が出て膨圧が低くなるので，師管液は膨圧の差で供給側から消費側へまとまって流れる．どちらが供給側かは器官ではなくその時期の糖の積み込み・取り出しで決まる．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "diffusion-osmosis",
+  "plasmolysis"
  ],
  "laws": [],
  "misconceptions": [],

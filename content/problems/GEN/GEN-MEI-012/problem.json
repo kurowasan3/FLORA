@@ -78,8 +78,9 @@
   "tex": "雄の精巣の分裂像（2n・二価染色体・第二分裂中期の染色体数の2種類）から，相手のいない性染色体があることを読み取り XO 型と判断する。X 染色体は第一分裂で片方の極にしか入らないので，二次精母細胞の染色体数が2種類になる。"
  },
  "concepts": [
-  "mendel",
-  "meiosis"
+  "meiosis",
+  "meiosis-process",
+  "sex-linked"
  ],
  "laws": [],
  "misconceptions": [],

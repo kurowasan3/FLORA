@@ -78,8 +78,10 @@
   "tex": "戻し交配のたびに供与親に由来するゲノムの割合は半分になるので，BCk でもとの品種に由来する割合は 1−(1/2)^(k+1)，ヘテロ接合の遺伝子座の割合は (1/2)^k である．個体間のばらつきを DNA マーカーで利用すると回復が速まり，潜性の形質は表現型ではヘテロ接合を見分けられないので選抜に余分な世代がかかる．"
  },
  "concepts": [
-  "mendel",
-  "dna-structure"
+  "meiosis",
+  "segregation-dominance",
+  "dna-structure",
+  "genome-gene"
  ],
  "laws": [],
  "misconceptions": [],

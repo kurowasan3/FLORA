@@ -71,8 +71,10 @@
  },
  "concepts": [
   "homeostasis",
-  "kidney-liver",
-  "hormone"
+  "blood-glucose",
+  "diabetes",
+  "hormone-feedback",
+  "negative-feedback"
  ],
  "laws": [],
  "misconceptions": [],

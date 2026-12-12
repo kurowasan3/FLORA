@@ -87,7 +87,9 @@
  },
  "concepts": [
   "neuron",
-  "hormone"
+  "action-potential",
+  "synaptic-transmission",
+  "hormone-feedback"
  ],
  "laws": [],
  "misconceptions": [],

@@ -79,7 +79,9 @@
  },
  "concepts": [
   "evolution-mechanism",
-  "dna-structure"
+  "genetic-drift",
+  "hardy-weinberg",
+  "mitochondria"
  ],
  "laws": [],
  "misconceptions": [],

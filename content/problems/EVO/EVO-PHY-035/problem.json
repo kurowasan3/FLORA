@@ -87,8 +87,9 @@
  },
  "concepts": [
   "phylogeny",
-  "protein-structure",
-  "gene-expression"
+  "translation",
+  "evidence-of-evolution",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

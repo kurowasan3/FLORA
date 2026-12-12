@@ -70,8 +70,10 @@
   "tex": "伴性潜性の系統の雌を母親にすると息子全員に形質が現れ，常染色体潜性では性差が出ないこと，および別の遺伝子の突然変異どうしの子は野生型にもどること（相補性）を使って，同じ表現型の 2 系統を 1 回の交配で見分ける．"
  },
  "concepts": [
-  "mendel",
-  "phylogeny"
+  "meiosis",
+  "segregation-dominance",
+  "sex-linked",
+  "nucleotide"
  ],
  "laws": [],
  "misconceptions": [],

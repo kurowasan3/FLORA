@@ -86,7 +86,10 @@
   "tex": "ろ過と飽和する分泌が同時にはたらく物質では，低濃度ではクリアランスが腎血しょう流量に等しく，濃度を上げると分泌が上限に達してクリアランスが原尿量に近づく．排出量−ろ過量から分泌の上限を求め，同じ輸送体を使う薬物の競合を予測する．"
  },
  "concepts": [
-  "kidney-liver"
+  "kidney-liver",
+  "nephron",
+  "blood-components",
+  "passive-transport"
  ],
  "laws": [],
  "misconceptions": [],

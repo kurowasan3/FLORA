@@ -70,7 +70,9 @@
   "tex": "反応が止まったあと、基質を足すと再開し酵素を足しても再開しなければ基質が尽きたとわかる（煮沸した酵素ではその逆）。触媒は反応の前後で変化しないが、酵素だけが熱で失活し基質特異性をもつ。"
  },
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "activation-energy",
+  "substrate-specificity"
  ],
  "laws": [],
  "misconceptions": [],

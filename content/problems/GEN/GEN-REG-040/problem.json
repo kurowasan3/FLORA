@@ -87,8 +87,10 @@
  },
  "concepts": [
   "gene-regulation",
-  "enzyme",
-  "gene-expression"
+  "transcription-factor",
+  "hormone-feedback",
+  "negative-feedback",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

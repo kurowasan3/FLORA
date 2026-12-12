@@ -79,7 +79,10 @@
  },
  "concepts": [
   "biotech",
-  "dna-structure"
+  "pcr",
+  "dna-structure",
+  "transcription",
+  "splicing"
  ],
  "laws": [],
  "misconceptions": [],

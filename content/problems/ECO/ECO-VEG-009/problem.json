@@ -70,7 +70,8 @@
   "tex": "休眠芽の位置による生活形は不適な季節への適応を反映するので，地域の生活形の組成から気候（高温多湿・寒冷・乾燥）を推定できる．"
  },
  "concepts": [
-  "vegetation"
+  "vegetation",
+  "biome"
  ],
  "laws": [],
  "misconceptions": [],

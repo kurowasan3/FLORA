@@ -86,7 +86,9 @@
   "tex": "ヘテロ接合体の不足は，近親交配ならゲノム全体の中立な遺伝子座で同じ大きさに，集団の分断なら遺伝子座ごとに集団間の頻度差の2乗に比例した大きさに，選択なら特定の遺伝子座だけに現れる．集団を分けて集計し直すと分断による不足は消え，選択によるずれは残るので，逆向きのずれが打ち消し合った遺伝子座も見抜ける．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

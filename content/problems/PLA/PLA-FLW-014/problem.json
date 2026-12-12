@@ -70,7 +70,8 @@
   "tex": "短日植物の品種ごとの「日長と開花までの日数」の関係から日長への感受性と限界暗期を読み取り、栽培地の日長と使える期間に当てはめて、開花できるか・どの品種がもっとも多く生長できるかを判断する。"
  },
  "concepts": [
-  "photoperiodism"
+  "photoperiodism",
+  "flowering"
  ],
  "laws": [],
  "misconceptions": [],

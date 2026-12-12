@@ -77,7 +77,10 @@
   "tex": "反射の反応時間から神経繊維の伝導時間を差し引くと，シナプスでの遅れが求まり，経路にあるシナプスの数が推定できる．膝蓋腱反射は感覚ニューロンと運動ニューロンが直接つながる単シナプス反射である．"
  },
  "concepts": [
-  "neuron"
+  "neuron",
+  "synaptic-transmission",
+  "nervous-system",
+  "conduction"
  ],
  "laws": [],
  "misconceptions": [],

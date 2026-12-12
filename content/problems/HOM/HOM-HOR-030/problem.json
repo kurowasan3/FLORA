@@ -79,7 +79,10 @@
  },
  "concepts": [
   "hormone",
-  "enzyme"
+  "hormone-feedback",
+  "negative-feedback",
+  "enzyme-inhibition",
+  "synaptic-transmission"
  ],
  "laws": [],
  "misconceptions": [],

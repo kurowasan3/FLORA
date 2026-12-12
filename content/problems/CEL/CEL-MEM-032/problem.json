@@ -78,7 +78,9 @@
   "tex": "貼り合わさった2つの組織では，吸水による伸びの大きい側が外側（凸）になって組織片が曲がり，両者の長さが等しくなる濃度以上ではまっすぐになる。伸びの差が浸透圧の差によるか細胞壁の伸びにくさによるかは，長さではなく限界原形質分離の濃度を比べると区別できる。"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "diffusion-osmosis",
+  "plasmolysis"
  ],
  "laws": [],
  "misconceptions": [],

@@ -70,7 +70,11 @@
   "tex": "選択的スプライシングで組織によって使うエキソンが異なるとき，タンパク質の長さの差からどのエキソンが除かれたかを決められ，そのエキソンの中の変異はそのエキソンを含む mRNA をつくる組織のタンパク質だけを変える．両方で使われるエキソンの変異は両方に影響するので，症状の現れる組織から変異の位置をしぼりこめる．"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "splicing",
+  "translation",
+  "mutation",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

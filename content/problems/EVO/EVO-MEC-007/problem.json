@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection",
+  "hardy-weinberg"
  ],
  "laws": [
   "hardy-weinberg"

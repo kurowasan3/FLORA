@@ -78,8 +78,9 @@
   "tex": "はたらきを失った対立遺伝子は，残った正常な遺伝子 1 個分の産物（半量）で必要量が足りる場合には表現型に現れないので潜性になる．ヘテロ接合体の酵素活性が半分でも表現型が正常と同じことから，これを読み取る．"
  },
  "concepts": [
-  "mendel",
-  "enzyme"
+  "meiosis",
+  "segregation-dominance",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

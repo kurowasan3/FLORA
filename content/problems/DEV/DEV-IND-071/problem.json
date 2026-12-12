@@ -79,7 +79,8 @@
  },
  "concepts": [
   "induction",
-  "gene-expression"
+  "positional-info",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

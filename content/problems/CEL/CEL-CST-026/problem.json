@@ -78,7 +78,9 @@
   "tex": "カドヘリンは Ca²⁺ 依存的に同じ種類のカドヘリンどうしで結合するので，細胞は種類ごとに選別されて集まる．発生では，カドヘリンの種類の切り替えが組織の分離（神経管の形成など）に使われる．"
  },
  "concepts": [
-  "cell-structure"
+  "cell-structure",
+  "cell-junction",
+  "germ-layer-fate"
  ],
  "laws": [],
  "misconceptions": [],

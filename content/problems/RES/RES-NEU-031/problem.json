@@ -79,7 +79,10 @@
  },
  "concepts": [
   "neuron",
-  "membrane-transport"
+  "synaptic-transmission",
+  "action-potential",
+  "excitation-contraction",
+  "passive-transport"
  ],
  "laws": [],
  "misconceptions": [],

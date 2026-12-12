@@ -78,7 +78,10 @@
   "tex": "全生物の系統樹には外群がないが，共通祖先以前の遺伝子重複でできた 2 つの遺伝子を 1 本の系統樹にまとめると，一方のなかまが他方の外群となって根の位置が決まる．重複が 3 ドメインの分岐より前であることは両方の遺伝子が全ドメインにあることからわかる．"
  },
  "concepts": [
-  "phylogeny"
+  "phylogeny",
+  "three-domains",
+  "classification",
+  "molecular-phylogeny"
  ],
  "laws": [],
  "misconceptions": [],

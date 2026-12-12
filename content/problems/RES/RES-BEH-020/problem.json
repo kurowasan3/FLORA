@@ -69,7 +69,8 @@
   "tex": "生得的行動は，対象全体ではなく特定の単純な特徴（かぎ刺激）によって引き起こされる．繁殖期の雄の婚姻色に反応することは，学習なしに競争相手を見分けられる点で繁殖に有利である．"
  },
  "concepts": [
-  "behavior"
+  "behavior",
+  "innate-behavior"
  ],
  "laws": [],
  "misconceptions": [],

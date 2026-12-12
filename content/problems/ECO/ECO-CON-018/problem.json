@@ -78,7 +78,8 @@
   "tex": "体内濃度は「餌からの取りこみ」と「排出・分解＋成長による希釈」のつり合いで決まり，濃縮の倍率は αf/(k+g) になる。排出の遅い脂溶性物質だけが餌より高濃度になり，成長の速い魚では希釈で低く，成長の止まった老齢魚では高くなる。"
  },
  "concepts": [
-  "biodiversity"
+  "biodiversity",
+  "trophic-structure"
  ],
  "laws": [],
  "misconceptions": [],

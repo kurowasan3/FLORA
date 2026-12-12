@@ -78,8 +78,9 @@
   "tex": "ハーディ・ワインベルグ集団から選んだ形質を示さない人の保因確率 2q/(1+q) は，その人の子の表現型という新しい情報で更新される（各遺伝子型の事前の確率×その結果が起こる確率の比）．発症者の夫との子が発症しないたびに保因確率は下がり，一方で発症者の子は表現型によらず確実に保因者になる．"
  },
  "concepts": [
-  "mendel",
-  "evolution-mechanism"
+  "meiosis",
+  "segregation-dominance",
+  "hardy-weinberg"
  ],
  "laws": [],
  "misconceptions": [],

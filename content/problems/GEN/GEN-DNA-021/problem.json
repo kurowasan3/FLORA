@@ -78,7 +78,8 @@
   "tex": "1 回分裂後の結果だけでは半保存的と分散的を区別できず，2 回目の分布や 1 本鎖にしたときの分布を見る必要がある．どの観察がどの仮説を否定するかを予想と照合して判断する．"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "replication"
  ],
  "laws": [],
  "misconceptions": [],

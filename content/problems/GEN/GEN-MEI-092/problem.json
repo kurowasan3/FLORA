@@ -86,8 +86,9 @@
   "tex": "ハーディ・ワインベルグ平衡の集団から選んだ顕性形質の人がヘテロ接合である確率は 2q/(1+q) で，子の表現型の情報を条件にすると親の遺伝子型の確率がベイズの考え方で更新される．顕性の子が生まれると次の子が潜性になる確率は下がり，潜性の子が生まれると両親がヘテロ接合と確定して 1/4 になる．"
  },
  "concepts": [
-  "mendel",
-  "evolution-mechanism"
+  "meiosis",
+  "segregation-dominance",
+  "hardy-weinberg"
  ],
  "laws": [],
  "misconceptions": [],

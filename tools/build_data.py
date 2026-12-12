@@ -30,6 +30,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from content_lib import CONTENT, ROOT, load_bio, load_knowledge, load_problems, read  # noqa: E402
+from kmap_lib import build_kmap  # noqa: E402
 from biolib import propagate  # noqa: E402
 from latex_html import WARN, render  # noqa: E402
 import tags as TG  # noqa: E402
@@ -92,7 +93,8 @@ def plain(tex):
 
 def data_version(content, problem_dirs):
     h = hashlib.sha256()
-    files = [content / n for n in ('taxonomy.json', 'concepts.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json')]
+    files = [content / n for n in ('taxonomy.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json')] \
+        + sorted((content / 'knowledge').rglob('*.json'))
     files += sorted((content / 'bio').rglob('*.*'))
     files += sorted((content / 'collections').glob('*.json')) if (content / 'collections').exists() else []
     for d in problem_dirs:
@@ -231,12 +233,34 @@ def build(content=CONTENT, out=ROOT / 'data'):
     dump(out / 'index.json', idx)
     for key, b in bodies.items():
         dump(out / f'f-{key}.json', b)
+    # 問題を解くときの登録簿（概念は名前と単元だけ。詳しい内容は知識の地図 data/kmap/ に）
     knowledge = {'dataVersion': version,
-                 'concepts': K['concepts'],
+                 'concepts': [{'id': c['id'], 'name': c['name'], 'unit': c['unit'], 'field': c['field']} for c in K['concepts']],
                  'laws': [law_html(x, unknown) for x in K['laws']],
                  'misconceptions': K['misconceptions']}
     dump(out / 'knowledge.json', knowledge)
-    build_learn(content, out, version)
+    z = build_learn(content, out, version)
+    kidx, kdet, term_links = build_kmap(K['concepts'], K['laws'], K['misconceptions'], index, tax['units'], z)
+    z['terms'] = [{**t, **({'c': term_links[t['id']]} if t['id'] in term_links else {})} for t in z['terms']]
+    # 用語カードから知識の地図へ移るときの表示名（概念の名前は知識の地図が正本。ここは表示用の写し）
+    z['conceptNames'] = {c['id']: c['name'] for c in K['concepts'] if any(c['id'] in v for v in term_links.values())}
+    dump(out / 'learn.json', z)
+    if (out / 'kmap').exists():
+        shutil.rmtree(out / 'kmap')
+    (out / 'kmap').mkdir()
+    rel_names = {'prerequisite': ['前提', 'これを前提とする'], 'part_of': ['一部である', '構成要素'], 'is_a': ['一種である', '種類'],
+                 'located_in': ['ある場所', 'ここにあるもの'], 'performs': ['働き', 'この働きを担うもの'], 'causes': ['引き起こす', '原因'],
+                 'regulates': ['調節する', '調節するもの'], 'activates': ['促す', '促すもの'], 'inhibits': ['抑える', '抑えるもの'],
+                 'produces': ['つくる', 'つくるもの'], 'transports': ['運ぶ', '運ぶもの'], 'contrasts_with': ['比べる', '比べる'],
+                 'related_to': ['関連', '関連']}
+    dump(out / 'kmap' / 'index.json', {'dataVersion': version, 'relations': rel_names,
+                                      'stages': {'basic': '生物基礎', 'bio': '生物', 'adv': '発展'},
+                                      'kinds': {'topic': '単元の要', 'structure': '構造', 'molecule': '分子', 'process': '過程・しくみ',
+                                                'function': '働き', 'principle': '法則・原理', 'method': '実験・手法',
+                                                'phenomenon': '現象', 'organism': '生物'},
+                                      'concepts': kidx})
+    for f, cs in kdet.items():
+        dump(out / 'kmap' / f'{f}.json', {'dataVersion': version, 'field': f, 'concepts': cs})
     dump(out / 'search.json', {'dataVersion': version, 'items': search})
     ids = {e['id'] for e in index}
     cols = []
@@ -288,7 +312,7 @@ def build_learn(content, out, version):
             an = []
         terms.append({**t, **({'dg': dg} if dg else {}), **({'an': an} if an else {})})
     z['terms'] = terms
-    dump(out / 'learn.json', z)
+    return z
 
 
 def law_html(x, unknown):

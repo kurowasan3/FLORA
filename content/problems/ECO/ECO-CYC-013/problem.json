@@ -85,7 +85,9 @@
   "tex": "硝化は酸素を必要とし，脱窒は酸素不足で進むので，薬剤や湛水などの条件で土壌の NH₄⁺・NO₃⁻ の量が決まった向きに変わる。窒素固定をもつマメ科植物は土壌の窒素に頼らずに育つ。"
  },
  "concepts": [
-  "ecosystem"
+  "ecosystem",
+  "nitrogen-cycle",
+  "forest-structure"
  ],
  "laws": [],
  "misconceptions": [],

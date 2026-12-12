@@ -78,7 +78,10 @@
   "tex": "浸透圧が内液と等しい溶液でも，膜を通る溶質を含んでいれば，その溶質が入るにつれて水も入り細胞は膨らむ．グリセロールを含む等張液での膨張の有無から水だけを通すチャネルとグリセロールも通すチャネルを見分け，平衡体積は膜を通らない溶質だけで決まることを計算する．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "passive-transport",
+  "plasmolysis",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

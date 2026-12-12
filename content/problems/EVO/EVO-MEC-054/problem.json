@@ -78,7 +78,9 @@
   "tex": "ヘテロ接合の母親の子では，自殖は 1：2：1，他殖は花粉の遺伝子頻度で決まる比となり，その混合から他殖率を求める．ヘテロ接合の子の割合はつねに 1/2 なので情報をもたず，ホモ接合の 2 種類の比が手がかりになる．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

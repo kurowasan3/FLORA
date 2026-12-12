@@ -1,0 +1,450 @@
+{
+ "schema": "flora.knowledge/1",
+ "field": "RES",
+ "concepts": [
+  {
+   "id": "receptor",
+   "name": "受容器と感覚（眼・耳）",
+   "aliases": [
+    "受容器",
+    "感覚"
+   ],
+   "unit": "RES-01",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "外界の刺激を受け取る受容器（眼・耳・皮膚など）と、その情報が感覚神経で中枢に送られて感覚が生じるしくみ。",
+   "detail": "各受容器が受け取ることのできる刺激を適刺激という。感覚は大脳の感覚野で生じる。",
+   "relations": [],
+   "learn": [
+    "labels/eye",
+    "labels/ear"
+   ]
+  },
+  {
+   "id": "eye-structure",
+   "name": "眼の構造と視細胞",
+   "aliases": [
+    "網膜",
+    "水晶体",
+    "錐体細胞",
+    "桿体細胞",
+    "黄斑",
+    "盲斑",
+    "ロドプシン",
+    "遠近調節",
+    "明暗順応"
+   ],
+   "unit": "RES-01",
+   "kind": "structure",
+   "stage": "bio",
+   "importance": 3,
+   "def": "光は角膜・水晶体を通って網膜に像を結び、視細胞（色を区別する錐体細胞、弱い光を感じる桿体細胞）で受容される。",
+   "detail": "黄斑には錐体細胞が密集し、盲斑には視細胞がない。遠近調節は毛様体の筋とチン小帯による水晶体の厚さの変化で行う。桿体細胞のロドプシンは暗所で再合成され、暗順応が起こる。",
+   "exam": "視細胞の分布のグラフ、遠近調節のしくみ、盲斑の位置の測定が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "receptor"
+    }
+   ],
+   "learn": [
+    "labels/eye"
+   ]
+  },
+  {
+   "id": "ear-structure",
+   "name": "耳の構造（聴覚と平衡覚）",
+   "aliases": [
+    "うずまき管",
+    "コルチ器",
+    "基底膜",
+    "聴細胞",
+    "半規管",
+    "前庭",
+    "耳小骨"
+   ],
+   "unit": "RES-01",
+   "kind": "structure",
+   "stage": "bio",
+   "importance": 3,
+   "def": "音は鼓膜・耳小骨を経てうずまき管のリンパ液を振動させ、コルチ器の聴細胞で受容される。体の回転は半規管、傾きは前庭で感じる。",
+   "detail": "基底膜は場所によって振動しやすい周波数が異なり、高い音は入口側（基部）、低い音は奥（頂部）で受容される。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "receptor"
+    }
+   ],
+   "learn": [
+    "labels/ear"
+   ]
+  },
+  {
+   "id": "neuron",
+   "name": "ニューロンの興奮と伝導・伝達",
+   "aliases": [
+    "ニューロン",
+    "神経細胞"
+   ],
+   "unit": "RES-02",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "神経系をつくるニューロンが、膜電位の変化（活動電位）として情報を伝え、シナプスで次の細胞へ伝えるしくみ。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "membrane-transport"
+    }
+   ],
+   "learn": [
+    "labels/neuron",
+    "anim/action",
+    "anim/synapse"
+   ]
+  },
+  {
+   "id": "resting-potential",
+   "name": "静止電位",
+   "aliases": [
+    "膜電位"
+   ],
+   "unit": "RES-02",
+   "kind": "phenomenon",
+   "stage": "bio",
+   "importance": 3,
+   "def": "刺激を受けていないニューロンで、細胞の内側が外側に対して負（約 −60〜−90 mV）に保たれている電位。",
+   "detail": "ナトリウムポンプがつくる Na⁺・K⁺ の濃度差と、静止状態で開いている K⁺ チャネルから K⁺ が流出することで生じる。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "neuron"
+    },
+    {
+     "type": "prerequisite",
+     "to": "active-transport"
+    }
+   ],
+   "learn": [
+    "anim/action"
+   ]
+  },
+  {
+   "id": "action-potential",
+   "name": "活動電位と全か無かの法則",
+   "aliases": [
+    "活動電位",
+    "閾値",
+    "全か無かの法則",
+    "不応期",
+    "脱分極",
+    "電位依存性ナトリウムチャネル"
+   ],
+   "unit": "RES-02",
+   "kind": "phenomenon",
+   "stage": "bio",
+   "importance": 3,
+   "def": "閾値以上の刺激で、電位依存性 Na⁺ チャネルが開いて Na⁺ が流入し、膜電位が一時的に逆転する変化。",
+   "detail": "閾値未満では生じず、閾値以上では刺激の強さに関係なく一定の大きさになる（全か無かの法則）。刺激の強さは活動電位の発生頻度で伝えられる。直後は不応期で、再び興奮できない。",
+   "exam": "膜電位の時間変化のグラフで、各時期にどのイオンが動くかを問う問題が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "neuron"
+    },
+    {
+     "type": "prerequisite",
+     "to": "resting-potential"
+    }
+   ],
+   "learn": [
+    "anim/action"
+   ]
+  },
+  {
+   "id": "conduction",
+   "name": "興奮の伝導",
+   "aliases": [
+    "伝導",
+    "跳躍伝導",
+    "髄鞘",
+    "有髄神経繊維",
+    "ランビエ絞輪"
+   ],
+   "unit": "RES-02",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "活動電位が軸索に沿って隣へ次々に伝わること。有髄神経繊維では、髄鞘の切れ目（ランビエ絞輪）を跳ぶように伝わる（跳躍伝導）ので速い。",
+   "detail": "軸索の途中を刺激すると両方向に伝わるが、興奮した直後の部分は不応期なので逆戻りしない。2点の刺激での潜伏時間の差から伝導速度を求められる。",
+   "exam": "伝導速度・伝達にかかる時間の計算が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "neuron"
+    },
+    {
+     "type": "prerequisite",
+     "to": "action-potential"
+    }
+   ],
+   "learn": [
+    "labels/neuron"
+   ]
+  },
+  {
+   "id": "synaptic-transmission",
+   "name": "シナプスでの伝達",
+   "aliases": [
+    "シナプス",
+    "伝達",
+    "神経伝達物質",
+    "アセチルコリン",
+    "興奮性シナプス後電位",
+    "抑制性シナプス後電位"
+   ],
+   "unit": "RES-02",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "神経終末に活動電位が届くと Ca²⁺ が流入し、神経伝達物質が放出されて、次の細胞の受容体（伝達物質依存性イオンチャネル）に結合して膜電位を変化させる。",
+   "detail": "伝達は一方向のみ。興奮性シナプスでは脱分極（EPSP）、抑制性シナプスでは過分極（IPSP）が生じ、それらの総和（加重）で次の細胞が興奮するかが決まる。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "neuron"
+    },
+    {
+     "type": "prerequisite",
+     "to": "action-potential"
+    }
+   ],
+   "learn": [
+    "anim/synapse"
+   ]
+  },
+  {
+   "id": "nervous-system",
+   "name": "中枢神経系と脳の働き",
+   "aliases": [
+    "大脳",
+    "小脳",
+    "間脳",
+    "中脳",
+    "延髄",
+    "脊髄",
+    "反射",
+    "反射弓"
+   ],
+   "unit": "RES-02",
+   "kind": "structure",
+   "stage": "bio",
+   "importance": 3,
+   "def": "中枢神経系は脳と脊髄からなる。大脳は感覚・随意運動・高次機能、小脳は運動の調節と平衡、間脳は自律神経とホルモンの中枢、延髄は呼吸・心拍の中枢。",
+   "detail": "反射は大脳を経ない速い反応で、受容器→感覚神経→反射中枢（脊髄など）→運動神経→効果器の経路（反射弓）をとる。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "neuron"
+    },
+    {
+     "type": "related_to",
+     "to": "autonomic"
+    }
+   ],
+   "learn": [
+    "labels/brain"
+   ]
+  },
+  {
+   "id": "muscle",
+   "name": "筋収縮のしくみ（滑り説）",
+   "aliases": [
+    "筋収縮"
+   ],
+   "unit": "RES-03",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "骨格筋が、アクチンフィラメントとミオシンフィラメントの滑り込みによって収縮するしくみ。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "neuron"
+    },
+    {
+     "type": "prerequisite",
+     "to": "atp"
+    }
+   ],
+   "learn": [
+    "labels/sarcomere",
+    "anim/muscle"
+   ]
+  },
+  {
+   "id": "sliding-filament",
+   "name": "滑り説とサルコメア",
+   "aliases": [
+    "滑り説",
+    "サルコメア",
+    "アクチン",
+    "ミオシン",
+    "明帯",
+    "暗帯",
+    "Z膜"
+   ],
+   "unit": "RES-03",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "ミオシン頭部が ATP のエネルギーを使ってアクチンフィラメントをたぐり寄せ、サルコメアが短くなる。暗帯の長さは変わらず、明帯が短くなる。",
+   "detail": "サルコメアの長さと張力の関係は、アクチンとミオシンの重なりの量で説明できる。",
+   "exam": "サルコメアの長さと発生する張力のグラフの読み取りが頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "muscle"
+    }
+   ],
+   "learn": [
+    "labels/sarcomere",
+    "anim/muscle"
+   ]
+  },
+  {
+   "id": "excitation-contraction",
+   "name": "興奮収縮連関",
+   "aliases": [
+    "筋小胞体",
+    "Ca²⁺",
+    "トロポニン",
+    "トロポミオシン",
+    "神経筋接合部"
+   ],
+   "unit": "RES-03",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "運動神経の興奮が筋繊維に伝わり、筋小胞体から Ca²⁺ が放出されて、トロポニンに結合することでアクチンとミオシンが結合できるようになる過程。",
+   "detail": "弛緩時は Ca²⁺ が能動輸送で筋小胞体に回収される。ATP がなくなるとミオシンがアクチンから離れられず、筋肉は硬直する。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "muscle"
+    },
+    {
+     "type": "prerequisite",
+     "to": "synaptic-transmission"
+    },
+    {
+     "type": "activates",
+     "to": "sliding-filament"
+    }
+   ],
+   "learn": [
+    "anim/muscle"
+   ]
+  },
+  {
+   "id": "muscle-twitch",
+   "name": "単収縮と強縮",
+   "aliases": [
+    "単収縮",
+    "強縮",
+    "潜伏期",
+    "クレアチンリン酸"
+   ],
+   "unit": "RES-03",
+   "kind": "phenomenon",
+   "stage": "bio",
+   "importance": 2,
+   "def": "1回の刺激による収縮が単収縮、刺激の間隔が短く収縮が重なって大きく持続するのが強縮。",
+   "detail": "筋肉は ATP を消費し、クレアチンリン酸から ADP にリン酸を渡して ATP を素早く補給する。",
+   "exam": "キモグラフの記録から潜伏期・収縮期を読む問題が出る。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "muscle"
+    }
+   ]
+  },
+  {
+   "id": "behavior",
+   "name": "動物の行動（生得的行動・学習）",
+   "aliases": [
+    "行動"
+   ],
+   "unit": "RES-04",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "動物の行動は、生まれつき備わった生得的行動と、経験によって変化する学習による行動に分けられる。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "neuron"
+    }
+   ]
+  },
+  {
+   "id": "innate-behavior",
+   "name": "生得的行動",
+   "aliases": [
+    "走性",
+    "かぎ刺激",
+    "固定的動作パターン",
+    "定位",
+    "フェロモン",
+    "太陽コンパス",
+    "8の字ダンス"
+   ],
+   "unit": "RES-04",
+   "kind": "phenomenon",
+   "stage": "bio",
+   "importance": 3,
+   "def": "経験がなくても特定の刺激によって起こる行動。走性・かぎ刺激による固定的動作パターン・フェロモンによる行動など。",
+   "detail": "ミツバチは8の字ダンスで餌の方向（太陽との角度）と距離を仲間に伝える。カイコガの雄は雌のフェロモンに向かって定位する。",
+   "exam": "ダンスの向きと餌場の方角の対応を求める問題が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "behavior"
+    },
+    {
+     "type": "contrasts_with",
+     "to": "learning"
+    }
+   ]
+  },
+  {
+   "id": "learning",
+   "name": "学習による行動",
+   "aliases": [
+    "慣れ",
+    "鋭敏化",
+    "古典的条件づけ",
+    "オペラント条件づけ",
+    "刷込み",
+    "試行錯誤"
+   ],
+   "unit": "RES-04",
+   "kind": "phenomenon",
+   "stage": "bio",
+   "importance": 3,
+   "def": "経験によって行動が変化すること。慣れ・鋭敏化・刷込み・古典的条件づけ・オペラント条件づけなど。",
+   "detail": "アメフラシのえら引っ込め反射の慣れは、シナプスでの伝達物質の放出量の減少による。刷込みは生後の限られた時期（臨界期）に起こる。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "behavior"
+    },
+    {
+     "type": "prerequisite",
+     "to": "synaptic-transmission"
+    }
+   ]
+  }
+ ]
+}

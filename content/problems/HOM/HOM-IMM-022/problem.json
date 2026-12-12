@@ -78,7 +78,9 @@
   "tex": "HLA 遺伝子群はハプロタイプとしてまとまって遺伝するので，兄弟姉妹で一致する確率は1/4，親と子は（ハプロタイプを共有しない限り）一致しない．複数の候補者から適合者が見つかる確率を余事象で求める．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "acquired-immunity",
+  "immune-disorders"
  ],
  "laws": [],
  "misconceptions": [],

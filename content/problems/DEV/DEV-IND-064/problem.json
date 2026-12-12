@@ -79,8 +79,9 @@
  },
  "concepts": [
   "induction",
-  "gene-expression",
-  "hormone"
+  "positional-info",
+  "hormone-feedback",
+  "negative-feedback"
  ],
  "laws": [],
  "misconceptions": [],

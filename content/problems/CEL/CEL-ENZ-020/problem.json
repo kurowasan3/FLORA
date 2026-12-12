@@ -77,7 +77,10 @@
   "tex": "同じ活性部位を2つの基質が奪い合うと，一方の基質は他方の基質にとって競争的阻害剤としてはたらき，反応速度は各基質の濃度÷ミカエリス定数の比で分け合われる．式から阻害の程度と必要な濃度を求め，二重逆数プロットで傾きだけが変わることを導く．"
  },
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "substrate-specificity",
+  "enzyme-inhibition",
+  "enzyme-kinetics"
  ],
  "laws": [],
  "misconceptions": [],

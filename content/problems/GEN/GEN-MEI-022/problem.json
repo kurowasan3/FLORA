@@ -77,7 +77,10 @@
   "tex": "一方の遺伝子の潜性ホモが他方の遺伝子の発現を隠す（条件遺伝子）と F₂ は 9:3:4 になる．隠された遺伝子型は，隠す遺伝子が顕性ホモの相手との交配で明らかにできる．"
  },
  "concepts": [
-  "mendel"
+  "meiosis",
+  "gene-interaction",
+  "segregation-dominance",
+  "test-cross"
  ],
  "laws": [],
  "misconceptions": [],

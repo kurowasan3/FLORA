@@ -86,9 +86,9 @@
   "tex": "コケ植物では胞子・原糸体・茎葉体が単相なので，ヘテロ接合の胞子体の減数分裂でできた胞子の分離比（1:1）がそのまま表現型の比として現れ，顕性・潜性の関係は比に影響しない．配偶体の自家受精では1世代で完全なホモ接合体の胞子体ができる．"
  },
  "concepts": [
-  "mendel",
   "meiosis",
-  "fertilization"
+  "segregation-dominance",
+  "plant-phylogeny"
  ],
  "laws": [],
  "misconceptions": [],

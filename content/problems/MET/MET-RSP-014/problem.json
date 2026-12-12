@@ -78,7 +78,9 @@
   "tex": "呼吸では O₂ 吸収量と CO₂ 放出量が等しいことを使い、測定した O₂・CO₂ から CO₂ を呼吸分と発酵分に分け、それぞれのグルコース消費量を逆算する。呼吸商が 1 を大きく超えることを発酵の指標として読み、酸素供給を増やしたときの変化（パスツール効果）も問う。"
  },
  "concepts": [
-  "respiration"
+  "respiration",
+  "fermentation",
+  "respiratory-quotient"
  ],
  "laws": [],
  "misconceptions": [],

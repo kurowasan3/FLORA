@@ -20,11 +20,30 @@ def load_problems(content=CONTENT):
     return [(d, read(d / 'problem.json')) for d in problem_dirs(content)]
 
 
+KNOWLEDGE_DIR = Path('knowledge') / 'concepts'
+
+
+def load_concepts(content=CONTENT):
+    """知識の地図の概念（content/knowledge/concepts/<分野>.json を分野順に連結）。
+    互換のため field（単元の分野）と requires（prerequisite の関係の相手）を足して返す（ファイルには書かない）"""
+    c = Path(content)
+    tax = read(c / 'taxonomy.json')
+    field_of = {u['key']: u['field'] for u in tax['units']}
+    order = {f['key']: i for i, f in enumerate(tax.get('fields', []))}
+    files = sorted((c / KNOWLEDGE_DIR).glob('*.json'), key=lambda f: (order.get(f.stem, 99), f.stem))
+    out = []
+    for f in files:
+        for x in read(f)['concepts']:
+            out.append({**x, 'field': field_of.get(x['unit'], x['unit'][:3]),
+                        'requires': [r['to'] for r in x.get('relations', []) if r['type'] == 'prerequisite']})
+    return out
+
+
 def load_knowledge(content=CONTENT):
     c = Path(content)
     return {
         'taxonomy': read(c / 'taxonomy.json'),
-        'concepts': read(c / 'concepts.json')['concepts'],
+        'concepts': load_concepts(content),
         'laws': read(c / 'laws.json')['laws'],
         'misconceptions': read(c / 'misconceptions.json')['misconceptions'],
     }

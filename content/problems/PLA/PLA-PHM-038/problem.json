@@ -79,8 +79,10 @@
  },
  "concepts": [
   "plant-hormone",
-  "enzyme",
-  "hormone"
+  "other-plant-hormones",
+  "hormone-feedback",
+  "negative-feedback",
+  "enzyme-inhibition"
  ],
  "laws": [],
  "misconceptions": [],

@@ -77,7 +77,9 @@
   "tex": "血液凝固には Ca²⁺ とフィブリノーゲンが必要なので，Ca²⁺ を除く・補う，フィブリンを取り除くといった操作で凝固の有無が変わり，血清と血しょうはフィブリノーゲンの有無で区別できる．"
  },
  "concepts": [
-  "body-fluid"
+  "body-fluid",
+  "blood-clotting",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

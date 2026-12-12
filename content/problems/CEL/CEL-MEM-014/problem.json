@@ -79,7 +79,9 @@
  },
  "concepts": [
   "membrane-transport",
-  "enzyme"
+  "passive-transport",
+  "diffusion-osmosis",
+  "plasmolysis"
  ],
  "laws": [],
  "misconceptions": [],

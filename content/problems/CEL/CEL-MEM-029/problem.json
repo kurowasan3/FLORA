@@ -86,7 +86,10 @@
   "tex": "原形質分離が起こり続けるか，復帰するか，起こらないかは，溶質が細胞膜を通る速さで決まる．「変化がない」ことは，溶質が膜に届かない場合と膜をすばやく通る場合の両方で起こりうるので，溶質が膜に届いたことを別の現象（膜の傷害による色素の漏出）で確かめて区別する．"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "plasmolysis",
+  "fluid-mosaic",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

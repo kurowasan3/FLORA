@@ -70,7 +70,9 @@
   "tex": "ウイルスの侵入に 2 種類の受容体が両方必要なとき，どちらかをふさげば侵入は止まるが，治療に使えるのは体に必須でない分子（補助受容体 CCR5）をふさぐ方法やウイルス側をおとりで捕える方法であり，補助受容体の種類が違う株には効かない．"
  },
  "concepts": [
-  "immunity"
+  "immunity",
+  "immune-disorders",
+  "acquired-immunity"
  ],
  "laws": [],
  "misconceptions": [],

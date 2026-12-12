@@ -78,7 +78,11 @@
   "tex": "分節遺伝子の変異体では，連続した領域の欠失（ギャップ）・1 つおきの欠失（ペアルール）・各体節内のパターンの乱れ（セグメントポラリティー）のように，欠け方の周期が正常な発現パターンの周期と対応する．上流の遺伝子の変異は下流の発現を変えるが逆は変えない．"
  },
  "concepts": [
-  "induction"
+  "induction",
+  "positional-info",
+  "homeotic",
+  "succession",
+  "germ-layer-fate"
  ],
  "laws": [],
  "misconceptions": [],

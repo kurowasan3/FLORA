@@ -71,7 +71,8 @@
  },
  "concepts": [
   "gene-expression",
-  "protein-structure"
+  "translation",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

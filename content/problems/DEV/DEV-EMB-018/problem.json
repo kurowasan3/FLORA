@@ -87,8 +87,10 @@
  },
  "concepts": [
   "animal-development",
-  "gene-expression",
-  "gene-regulation"
+  "gastrulation",
+  "transcription-factor",
+  "sliding-filament",
+  "cytoskeleton"
  ],
  "laws": [],
  "misconceptions": [],

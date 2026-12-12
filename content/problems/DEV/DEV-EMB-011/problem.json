@@ -70,7 +70,10 @@
   "tex": "局所生体染色法で胞胚表面の各部の予定運命を追跡すると，背側の動物極側は神経，原口の上の帯域は脊索，原口より植物極側は内胚葉になり，帯域と植物極側の細胞は原腸胚期に内部へ移動する。"
  },
  "concepts": [
-  "animal-development"
+  "animal-development",
+  "gastrulation",
+  "germ-layer-fate",
+  "cleavage"
  ],
  "laws": [],
  "misconceptions": [],

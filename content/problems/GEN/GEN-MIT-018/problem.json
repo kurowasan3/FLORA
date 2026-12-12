@@ -78,7 +78,8 @@
   "tex": "連続標識では時刻 0 の標識率が S 期の割合 $T_S/T$ を，標識率が 100% に達する時間が S 期以外の長さ $T-T_S$ を表すので，2 つを連立して周期と S 期の長さを求められる．"
  },
  "concepts": [
-  "cell-cycle"
+  "cell-cycle",
+  "cell-cycle-phases"
  ],
  "laws": [],
  "misconceptions": [],

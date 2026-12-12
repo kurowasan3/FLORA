@@ -79,8 +79,9 @@
  },
  "concepts": [
   "respiration",
-  "enzyme",
-  "atp"
+  "atp",
+  "electron-transport",
+  "enzyme-kinetics"
  ],
  "laws": [],
  "misconceptions": [],

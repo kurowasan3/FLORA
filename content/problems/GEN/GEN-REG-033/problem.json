@@ -87,8 +87,9 @@
  },
  "concepts": [
   "gene-regulation",
-  "enzyme",
-  "gene-expression"
+  "transcription-factor",
+  "mutation",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

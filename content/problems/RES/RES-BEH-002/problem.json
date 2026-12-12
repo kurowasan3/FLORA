@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "behavior"
+  "behavior",
+  "innate-behavior",
+  "learning"
  ],
  "laws": [],
  "misconceptions": [],

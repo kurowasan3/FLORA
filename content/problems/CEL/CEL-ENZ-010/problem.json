@@ -69,7 +69,9 @@
   "tex": "デンプン→マルトース→グルコースの2段階の分解はそれぞれ別の酵素が担い、基質特異性のため一方だけでは最終産物ができない。前段の酵素を失活させると後段も進まない。"
  },
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "substrate-specificity",
+  "gibberellin"
  ],
  "laws": [],
  "misconceptions": [],

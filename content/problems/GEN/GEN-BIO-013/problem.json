@@ -71,8 +71,10 @@
  },
  "concepts": [
   "biotech",
-  "enzyme",
-  "dna-structure"
+  "recombinant-dna",
+  "transcription",
+  "translation",
+  "recombination-value"
  ],
  "laws": [],
  "misconceptions": [],

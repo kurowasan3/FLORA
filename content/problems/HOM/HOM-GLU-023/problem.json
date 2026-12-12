@@ -86,7 +86,9 @@
   "tex": "甘味の受容は迷走神経（副交感神経）を通して血糖が上がる前にインスリンを分泌させる．血糖を上げない甘味料・水・神経の切断・口を通さない投与の比較で，血糖による分泌と神経を介した早い分泌を区別できる．"
  },
  "concepts": [
-  "homeostasis"
+  "homeostasis",
+  "blood-glucose",
+  "autonomic"
  ],
  "laws": [],
  "misconceptions": [],

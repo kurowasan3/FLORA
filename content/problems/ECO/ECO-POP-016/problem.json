@@ -78,7 +78,8 @@
   "tex": "個体間のつつき回数の行列から 2 個体ずつの優劣を判定し，直線的な順位と循環する 3 すくみを見分け，体格だけでは順位が決まらない例を見つける．"
  },
  "concepts": [
-  "population"
+  "population",
+  "intraspecific"
  ],
  "laws": [],
  "misconceptions": [],

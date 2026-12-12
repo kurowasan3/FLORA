@@ -43,7 +43,9 @@
  ],
  "concepts": [
   "behavior",
-  "neuron"
+  "neuron",
+  "learning",
+  "synaptic-transmission"
  ],
  "laws": [],
  "misconceptions": [],

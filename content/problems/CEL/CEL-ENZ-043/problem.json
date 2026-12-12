@@ -78,7 +78,10 @@
   "tex": "阻害物質の性質は，基質を増やすと効かなくなるか（活性部位を奪い合うか）と，透析などで除くと活性がもどるか（可逆か不可逆か）の 2 つの試験で分けられる．不可逆的な阻害では結合した分子だけがはたらけなくなるので結合部位によらず同じ結果になり，結合部位は活性部位をふさぐ可逆的な物質による保護の有無で調べる．"
  },
  "concepts": [
-  "enzyme"
+  "enzyme",
+  "enzyme-inhibition",
+  "substrate-specificity",
+  "enzyme-kinetics"
  ],
  "laws": [],
  "misconceptions": [],

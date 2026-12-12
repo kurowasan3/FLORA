@@ -78,7 +78,10 @@
   "tex": "実測の遺伝子型から遺伝子頻度を求め，ハーディ・ワインベルグ平衡の期待数と比べてヘテロ接合体の過剰を見つける．生活史の段階（芽生えと成熟個体）で比べると，平衡からのずれがどの段階で生じたか（生存の段階での選択）を特定できる．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "natural-selection",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

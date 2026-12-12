@@ -78,7 +78,9 @@
   "tex": "粒子の密度は RNA とタンパク質の質量の割合で決まるので，平衡密度勾配の位置から粒子の組成を逆算できる．mRNA の結合は密度をわずかに上げるだけで大きなずれは説明できず，タンパク質の一部が失われた粒子と考えると量的に合う．2 つの解釈で予想が分かれる実験だけが検証に役立つ．"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "transcription",
+  "translation"
  ],
  "laws": [],
  "misconceptions": [],

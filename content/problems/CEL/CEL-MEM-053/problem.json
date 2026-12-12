@@ -86,7 +86,9 @@
   "tex": "膨張の初速度は，脂質二重層を通る分とチャネル数に比例する分の和で，どちらも浸透圧差に比例する。これからチャネル1個の通水量を求め，条件を変えたときの初速度や平衡に近づく速さを予測できる一方，平衡の体積は浸透圧だけで決まりチャネルの数によらない。膜のチャネル数の測定と組み合わせると，輸送の異常と通水能の異常を区別できる。"
  },
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "passive-transport",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

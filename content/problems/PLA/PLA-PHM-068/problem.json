@@ -86,7 +86,8 @@
   "tex": "受容体が「リガンドのないときに応答を抑えている」負の調節の経路では，受容体を失うと応答が恒常的に起こる．二重変異体で下流の変異の表現型が現れること（上位性）から，負の調節因子を含む経路の順序と矢印の向きを決める．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "other-plant-hormones"
  ],
  "laws": [],
  "misconceptions": [],

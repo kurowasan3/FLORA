@@ -60,7 +60,9 @@
   }
  ],
  "concepts": [
-  "induction"
+  "induction",
+  "organizer",
+  "bmp"
  ],
  "laws": [],
  "misconceptions": [],

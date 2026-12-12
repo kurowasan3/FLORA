@@ -71,8 +71,10 @@
  },
  "concepts": [
   "biotech",
-  "cell-structure",
-  "enzyme"
+  "recombinant-dna",
+  "splicing",
+  "translation",
+  "dna-structure"
  ],
  "laws": [],
  "misconceptions": [],

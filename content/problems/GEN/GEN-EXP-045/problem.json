@@ -87,7 +87,9 @@
  },
  "concepts": [
   "gene-expression",
-  "protein-structure"
+  "translation",
+  "mutation",
+  "amino-acid"
  ],
  "laws": [],
  "misconceptions": [],

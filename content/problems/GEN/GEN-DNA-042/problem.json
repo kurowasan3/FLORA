@@ -78,7 +78,10 @@
   "tex": "GC 対の多い二本鎖ほど熱に安定だが，生物のゲノム DNA の GC 含量は生育温度と関係せず，超好熱菌では試験管内の融解温度が生育温度を下回る。ゲノム DNA は塩や結合タンパク質など別のしくみで守られるのに対し，短い分子内二本鎖で立体構造をつくる rRNA では GC 含量が生育温度とともに高くなることから，「高温には GC が多い」という単純な仮説を，データと実験で検証・修正する。"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "genome-gene",
+  "nucleotide",
+  "origin-of-life"
  ],
  "laws": [],
  "misconceptions": [],

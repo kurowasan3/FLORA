@@ -79,7 +79,10 @@
  },
  "concepts": [
   "respiration",
-  "enzyme"
+  "respiratory-quotient",
+  "citric-acid-cycle",
+  "coenzyme",
+  "electron-transport"
  ],
  "laws": [],
  "misconceptions": [],

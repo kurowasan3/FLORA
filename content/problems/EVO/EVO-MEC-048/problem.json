@@ -78,7 +78,10 @@
   "tex": "適応度は生存率と繁殖力の積で評価する必要があり、成分ごとには逆の対立遺伝子が有利に見えても、積でヘテロ接合体が最も高ければ、どちらの対立遺伝子も少なくなると増えるので両方が集団に保たれる。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "natural-selection",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

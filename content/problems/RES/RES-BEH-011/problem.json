@@ -70,7 +70,9 @@
   "tex": "閾値の異なる2種類の感覚細胞のどちらが興奮するかで刺激の強さ（距離）が区別され，異なる行動が選ばれる．感覚細胞の欠如や刺激の強さの変化が行動をどう変えるかを因果でたどる．"
  },
  "concepts": [
-  "behavior"
+  "behavior",
+  "innate-behavior",
+  "action-potential"
  ],
  "laws": [],
  "misconceptions": [],

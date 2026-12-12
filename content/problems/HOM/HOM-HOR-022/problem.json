@@ -78,7 +78,10 @@
   "tex": "チロキシンが高い原因を，TSH が抑えられているか（負のフィードバックの有無），甲状腺が自らつくっているか，標的細胞が反応しているか，TRH に反応するかの組合せで切り分け，フィードバックのループから切り離された自律的な分泌と，受容体の感度低下によるつり合い点のずれを区別する．"
  },
  "concepts": [
-  "hormone"
+  "hormone",
+  "endocrine-glands",
+  "hormone-feedback",
+  "negative-feedback"
  ],
  "laws": [],
  "misconceptions": [],

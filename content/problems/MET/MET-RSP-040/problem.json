@@ -77,8 +77,7 @@
   "tex": "呼吸の反応式からグルコース 1 mol の分解に O₂ 6 mol が必要であることを使い，肺での O₂ の取り込み量（動静脈の酸素含量の差×血流量）と比べて，糖の分解に必要な呼吸の回数とその割合を見積もる．"
  },
  "concepts": [
-  "respiration",
-  "enzyme"
+  "respiration"
  ],
  "laws": [],
  "misconceptions": [],

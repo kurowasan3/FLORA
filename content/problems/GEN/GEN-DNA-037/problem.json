@@ -78,7 +78,10 @@
   "tex": "塩基組成から期待されるジヌクレオチドの頻度と観測値を比べると，メチル化される CpG だけが減り，相補鎖の対称性から TpG と CpA が同じだけ増えることが読み取れる．GpC の対照で配列そのものの不安定さを否定でき，世代を超えた組成の変化を決めるのは生殖細胞系列でのメチル化である．"
  },
  "concepts": [
-  "dna-structure"
+  "dna-structure",
+  "nucleotide",
+  "genome-gene",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

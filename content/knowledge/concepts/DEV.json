@@ -1,0 +1,534 @@
+{
+ "schema": "flora.knowledge/1",
+ "field": "DEV",
+ "concepts": [
+  {
+   "id": "fertilization",
+   "name": "配偶子形成と受精",
+   "aliases": [
+    "受精",
+    "配偶子形成"
+   ],
+   "unit": "DEV-01",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "減数分裂を経て精子・卵がつくられる過程と、精子と卵が合体して受精卵ができる過程。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "meiosis"
+    }
+   ]
+  },
+  {
+   "id": "gametogenesis",
+   "name": "精子・卵の形成",
+   "aliases": [
+    "精原細胞",
+    "卵原細胞",
+    "一次精母細胞",
+    "一次卵母細胞",
+    "極体",
+    "精子形成",
+    "卵形成"
+   ],
+   "unit": "DEV-01",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "始原生殖細胞から生じた精原細胞・卵原細胞が体細胞分裂で増え、減数分裂を経て精子・卵になる過程。",
+   "detail": "1個の一次精母細胞から4個の精子ができるが、1個の一次卵母細胞からは1個の卵と3個（または2個）の極体ができ、卵に細胞質が集められる。",
+   "exam": "各段階の細胞の核相・DNA 量・数の比較が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "fertilization"
+    },
+    {
+     "type": "prerequisite",
+     "to": "meiosis-process"
+    }
+   ]
+  },
+  {
+   "id": "fertilization-process",
+   "name": "受精のしくみ",
+   "aliases": [
+    "先体反応",
+    "受精膜",
+    "表層反応",
+    "多精拒否"
+   ],
+   "unit": "DEV-01",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "精子が卵に近づき先体反応を起こして卵の膜と融合し、卵では表層反応によって受精膜ができて他の精子の進入を防ぐ過程。",
+   "detail": "ウニでは、精子が卵に触れると膜電位が急速に変化して（速い多精拒否）、続いて表層粒の放出で受精膜ができる（遅い多精拒否）。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "fertilization"
+    },
+    {
+     "type": "prerequisite",
+     "to": "gametogenesis"
+    },
+    {
+     "type": "causes",
+     "to": "cleavage"
+    }
+   ]
+  },
+  {
+   "id": "animal-development",
+   "name": "動物の発生（卵割・原腸形成・胚葉）",
+   "aliases": [
+    "動物の発生",
+    "発生"
+   ],
+   "unit": "DEV-02",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "受精卵が卵割を繰り返し、胚葉が分かれ、器官がつくられて個体になる過程。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "fertilization"
+    }
+   ],
+   "learn": [
+    "anim/develop",
+    "labels/gastrula"
+   ]
+  },
+  {
+   "id": "cleavage",
+   "name": "卵割と卵の種類",
+   "aliases": [
+    "卵割",
+    "等割",
+    "不等割",
+    "盤割",
+    "表割",
+    "等黄卵",
+    "端黄卵",
+    "心黄卵",
+    "桑実胚",
+    "胞胚"
+   ],
+   "unit": "DEV-02",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "受精卵が行う体細胞分裂。間期に成長しないので割球は分裂のたびに小さくなる。卵黄の量と分布によって分裂の様式が異なる。",
+   "detail": "卵黄の少ない等黄卵（ウニ・哺乳類）は等割、端黄卵の両生類は不等割、鳥類・魚類は盤割、心黄卵の昆虫は表割。桑実胚・胞胚を経る。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "animal-development"
+    }
+   ],
+   "learn": [
+    "anim/develop"
+   ]
+  },
+  {
+   "id": "gastrulation",
+   "name": "原腸胚形成と胚葉",
+   "aliases": [
+    "原腸胚",
+    "原口",
+    "外胚葉",
+    "中胚葉",
+    "内胚葉",
+    "陥入",
+    "胞胚腔"
+   ],
+   "unit": "DEV-02",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "胞胚の一部が内側へ陥入して原腸ができ、外胚葉・中胚葉・内胚葉の3胚葉が分かれる過程。",
+   "detail": "原口が肛門になる動物を新口動物（脊椎動物・棘皮動物）、口になる動物を旧口動物という。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "animal-development"
+    },
+    {
+     "type": "prerequisite",
+     "to": "cleavage"
+    },
+    {
+     "type": "related_to",
+     "to": "germ-layer-fate"
+    }
+   ],
+   "learn": [
+    "labels/gastrula",
+    "anim/develop"
+   ]
+  },
+  {
+   "id": "germ-layer-fate",
+   "name": "胚葉から生じる器官",
+   "aliases": [
+    "神経管",
+    "脊索",
+    "体節",
+    "神経胚",
+    "尾芽胚",
+    "神経堤"
+   ],
+   "unit": "DEV-02",
+   "kind": "structure",
+   "stage": "bio",
+   "importance": 3,
+   "def": "外胚葉からは表皮・神経管（脳・脊髄）、中胚葉からは脊索・体節（骨格筋・骨格）・腎節・側板（心臓・血管）、内胚葉からは消化管・肺・肝臓などができる。",
+   "detail": "神経胚期に外胚葉から神経板ができ、閉じて神経管になる。各器官がどの胚葉に由来するかは、局所生体染色法による原基分布図で調べられた。",
+   "exam": "器官と胚葉の対応、原基分布図の読み取りが頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "animal-development"
+    },
+    {
+     "type": "prerequisite",
+     "to": "gastrulation"
+    }
+   ]
+  },
+  {
+   "id": "induction",
+   "name": "誘導・形成体・位置情報（ホメオティック遺伝子）",
+   "aliases": [
+    "誘導"
+   ],
+   "unit": "DEV-03",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "胚の一部が隣接する未分化な部分に働きかけて分化の方向を決める誘導と、体の軸や位置の情報が遺伝子発現によって決まるしくみ。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "animal-development"
+    },
+    {
+     "type": "prerequisite",
+     "to": "gene-regulation"
+    }
+   ]
+  },
+  {
+   "id": "organizer",
+   "name": "形成体と神経誘導",
+   "aliases": [
+    "形成体",
+    "オーガナイザー",
+    "原口背唇",
+    "シュペーマン",
+    "神経誘導",
+    "二次胚"
+   ],
+   "unit": "DEV-03",
+   "kind": "phenomenon",
+   "stage": "bio",
+   "importance": 3,
+   "def": "原口背唇部は形成体としてはたらき、隣接する外胚葉を神経に誘導する。シュペーマンらの移植実験で示された。",
+   "detail": "原口背唇部を別の胚の腹側に移植すると二次胚ができる。形成体はノギン・コーディンなどを分泌し、外胚葉で BMP の働きを妨げて神経を誘導する。",
+   "exam": "移植実験の結果から、どの組織が移植片由来かを判断させる問題が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "induction"
+    },
+    {
+     "type": "inhibits",
+     "to": "bmp"
+    }
+   ]
+  },
+  {
+   "id": "bmp",
+   "name": "BMP と表皮・神経の分化",
+   "aliases": [
+    "BMP",
+    "ノギン",
+    "コーディン"
+   ],
+   "unit": "DEV-03",
+   "kind": "molecule",
+   "stage": "adv",
+   "importance": 2,
+   "def": "外胚葉は BMP が働くと表皮に、BMP の働きが妨げられると神経に分化するという考え方。",
+   "detail": "形成体から分泌されるノギン・コーディンが BMP に結合してその働きを阻害する。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "mesoderm-induction",
+   "name": "中胚葉誘導",
+   "aliases": [
+    "ノーダル",
+    "βカテニン",
+    "表層回転"
+   ],
+   "unit": "DEV-03",
+   "kind": "phenomenon",
+   "stage": "bio",
+   "importance": 3,
+   "def": "両生類で、予定内胚葉が予定外胚葉に働きかけて中胚葉を誘導すること。背腹は精子進入後の表層回転で決まる。",
+   "detail": "表層回転によって背側にディシェベルドが運ばれ βカテニンが蓄積し、ノーダルの濃度勾配が背側の中胚葉（形成体）を生む。ニューコープの組み合わせ実験で示された。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "induction"
+    },
+    {
+     "type": "prerequisite",
+     "to": "gastrulation"
+    },
+    {
+     "type": "causes",
+     "to": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "positional-info",
+   "name": "位置情報と体節の形成",
+   "aliases": [
+    "位置情報",
+    "ビコイド",
+    "ナノス",
+    "ギャップ遺伝子",
+    "ペアルール遺伝子",
+    "セグメントポラリティー遺伝子",
+    "母性効果遺伝子",
+    "モルフォゲン"
+   ],
+   "unit": "DEV-03",
+   "kind": "principle",
+   "stage": "bio",
+   "importance": 3,
+   "def": "物質の濃度勾配などによって細胞が胚の中での自分の位置を知り、それに応じて分化すること。ショウジョウバエでは前後軸が母性因子の濃度勾配で決まる。",
+   "detail": "ビコイド mRNA は前端、ナノス mRNA は後端に局在する。母性効果遺伝子 → ギャップ遺伝子 → ペアルール遺伝子 → セグメントポラリティー遺伝子 → ホメオティック遺伝子の順に発現し、体節がつくられる。",
+   "exam": "母性効果遺伝子の変異体が母の遺伝子型で決まることを問う問題が出る。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "induction"
+    },
+    {
+     "type": "regulates",
+     "to": "homeotic"
+    }
+   ]
+  },
+  {
+   "id": "homeotic",
+   "name": "ホメオティック遺伝子",
+   "aliases": [
+    "Hox遺伝子",
+    "ホメオボックス",
+    "アンテナペディア",
+    "バイソラックス"
+   ],
+   "unit": "DEV-03",
+   "kind": "molecule",
+   "stage": "bio",
+   "importance": 3,
+   "def": "体の各部にどの器官をつくるかを決める調節遺伝子。変異すると体の一部が別の部分の構造に置き換わる（ホメオティック突然変異）。",
+   "detail": "ショウジョウバエのアンテナペディア変異では触角の位置に脚ができる。Hox 遺伝子群は染色体上の並び順と体の前後での発現順が対応し、動物に広く共通する。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "induction"
+    },
+    {
+     "type": "regulates",
+     "to": "differentiation"
+    },
+    {
+     "type": "related_to",
+     "to": "transcription-factor"
+    }
+   ]
+  },
+  {
+   "id": "apoptosis-regeneration",
+   "name": "アポトーシスと再生",
+   "aliases": [
+    "アポトーシス",
+    "プログラム細胞死",
+    "再生",
+    "再生芽"
+   ],
+   "unit": "DEV-03",
+   "kind": "phenomenon",
+   "stage": "bio",
+   "importance": 2,
+   "def": "発生の過程で、決まった細胞が遺伝的にプログラムされて死ぬこと（アポトーシス）と、失われた部分がつくり直される再生。",
+   "detail": "指の間の細胞の除去やオタマジャクシの尾の消失はアポトーシスによる。イモリの肢の再生では脱分化した細胞が再生芽をつくる。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "induction"
+    }
+   ]
+  },
+  {
+   "id": "plant-development",
+   "name": "植物の発生（重複受精・胚と胚乳・ABCモデル）",
+   "aliases": [
+    "植物の発生"
+   ],
+   "unit": "DEV-04",
+   "kind": "topic",
+   "stage": "bio",
+   "importance": 3,
+   "def": "被子植物の配偶子形成・重複受精・種子形成から、花の器官形成までの過程。",
+   "relations": [
+    {
+     "type": "prerequisite",
+     "to": "fertilization"
+    }
+   ],
+   "learn": [
+    "labels/embryo-sac",
+    "labels/flower"
+   ]
+  },
+  {
+   "id": "double-fertilization",
+   "name": "重複受精",
+   "aliases": [
+    "胚のう",
+    "極核",
+    "胚乳",
+    "花粉管",
+    "精細胞"
+   ],
+   "unit": "DEV-04",
+   "kind": "process",
+   "stage": "bio",
+   "importance": 3,
+   "def": "被子植物で、花粉管から放出された2個の精細胞のうち1つが卵細胞と、もう1つが中央細胞（極核2個）と合体すること。",
+   "detail": "受精卵（2n）は胚に、中央細胞（3n）は胚乳になる。胚のうは胚のう細胞の3回の核分裂で8核となり、卵細胞・助細胞・反足細胞・中央細胞をつくる。",
+   "exam": "胚・胚乳・種皮・果皮の核相と遺伝子型（キセニア）を問う問題が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "plant-development"
+    },
+    {
+     "type": "prerequisite",
+     "to": "meiosis-process"
+    }
+   ],
+   "learn": [
+    "labels/embryo-sac"
+   ]
+  },
+  {
+   "id": "seed-formation",
+   "name": "種子の形成",
+   "aliases": [
+    "種子",
+    "胚",
+    "子葉",
+    "有胚乳種子",
+    "無胚乳種子",
+    "種皮",
+    "果実"
+   ],
+   "unit": "DEV-04",
+   "kind": "structure",
+   "stage": "bio",
+   "importance": 2,
+   "def": "受精後、胚珠は種子（胚・胚乳・種皮）に、子房は果実になる。",
+   "detail": "イネ・カキは有胚乳種子、マメ科・ナズナは子葉に養分を蓄える無胚乳種子。種皮は珠皮（母の組織）に由来する。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "plant-development"
+    },
+    {
+     "type": "prerequisite",
+     "to": "double-fertilization"
+    }
+   ]
+  },
+  {
+   "id": "abc-model",
+   "name": "ABCモデル",
+   "aliases": [
+    "花器官",
+    "がく片",
+    "花弁",
+    "おしべ",
+    "めしべ"
+   ],
+   "unit": "DEV-04",
+   "kind": "principle",
+   "stage": "bio",
+   "importance": 3,
+   "def": "花の4つの器官（がく片・花弁・おしべ・めしべ）が、A・B・C の3クラスの調節遺伝子の組み合わせで決まるというモデル。",
+   "detail": "A のみ→がく片、A+B→花弁、B+C→おしべ、C のみ→めしべ。A と C は互いの働きを抑え合う。いずれかが欠けた変異体の花の構造を推定させる問題が頻出。",
+   "exam": "変異体の花の器官の並びを推定する問題が頻出。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "plant-development"
+    },
+    {
+     "type": "related_to",
+     "to": "homeotic"
+    }
+   ],
+   "learn": [
+    "labels/flower"
+   ]
+  },
+  {
+   "id": "meristem",
+   "name": "分裂組織と植物の体のつくり",
+   "aliases": [
+    "頂端分裂組織",
+    "形成層",
+    "茎頂分裂組織",
+    "根端分裂組織",
+    "木部",
+    "師部",
+    "維管束"
+   ],
+   "unit": "DEV-04",
+   "kind": "structure",
+   "stage": "bio",
+   "importance": 2,
+   "def": "植物の成長は、茎頂・根端の頂端分裂組織と、肥大成長を担う形成層での細胞分裂による。",
+   "detail": "茎や根の維管束は水を運ぶ木部（道管）と有機物を運ぶ師部（師管）からなる。葉は表皮・さく状組織・海綿状組織・維管束からなる。",
+   "relations": [
+    {
+     "type": "part_of",
+     "to": "plant-development"
+    },
+    {
+     "type": "related_to",
+     "to": "plant-hormone"
+    }
+   ],
+   "learn": [
+    "labels/leaf"
+   ]
+  }
+ ]
+}

@@ -78,8 +78,11 @@
   "tex": "同じ 2:1 の性比を生む複数の仮説（X 連鎖潜性致死・常染色体の雄特異的致死・雄の生存率を半減させる遺伝子のホモ接合）は、次世代の雌雄の交配で予想が分かれる場合と分かれない場合がある。区別できない仮説は X 染色体上の目印遺伝子との連鎖で判定でき、生き残った雄の目印の比から組換え価まで求められる。"
  },
  "concepts": [
-  "mendel",
-  "linkage"
+  "meiosis",
+  "recombination-value",
+  "segregation-dominance",
+  "gene-interaction",
+  "sex-linked"
  ],
  "laws": [],
  "misconceptions": [],

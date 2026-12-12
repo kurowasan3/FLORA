@@ -42,7 +42,9 @@
   }
  ],
  "concepts": [
-  "membrane-transport"
+  "membrane-transport",
+  "plasmolysis",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

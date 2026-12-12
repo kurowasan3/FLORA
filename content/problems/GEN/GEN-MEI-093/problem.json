@@ -86,9 +86,11 @@
   "tex": "酵素多型のヘテロ接合体のバンド数はサブユニットのランダムな組合せの数（単量体 2，二量体 3，四量体 5 本で濃さは二項係数の比）で決まる．性別を区別しない集計でも，ヘテロ接合の数が HW 平衡の期待値の約半分しかないことから，ヘテロ接合になれない性がある性染色体（ZW 型では Z）上の遺伝子座と判定でき，頻度も推定できる．"
  },
  "concepts": [
-  "mendel",
-  "enzyme",
-  "biotech"
+  "meiosis",
+  "segregation-dominance",
+  "electrophoresis",
+  "sex-linked",
+  "hardy-weinberg"
  ],
  "laws": [],
  "misconceptions": [],

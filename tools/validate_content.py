@@ -152,7 +152,7 @@ def check_problem(d, p, K, R, ids_seen):
     mcs = {m['id'] for m in K['misconceptions']}
     for c in p['concepts']:
         if c not in concepts:
-            R.err(where, f'概念 {c} が concepts.json にありません')
+            R.err(where, f'概念 {c} が知識の地図（content/knowledge/concepts/）にありません')
     for x in p['laws']:
         if x not in laws:
             R.err(where, f'法則 {x} が laws.json にありません')
@@ -369,23 +369,49 @@ def check_knowledge(K, problem_ids, R):
                 R.err(f'{name}.json', f'ID {it["id"]} が重複しています')
             seen.add(it['id'])
     concepts = {c['id']: c for c in K['concepts']}
-    laws = {x['id'] for x in K['laws']}
-    fields = {f['key'] for f in K['taxonomy']['fields']}
+    units = {u['key'] for u in K['taxonomy']['units']}
+    W = 'knowledge/concepts'
+    names = {}
+    symmetric = {'contrasts_with', 'related_to'}
     for c in K['concepts']:
-        if c['field'] not in fields:
-            R.err('concepts.json', f'{c["id"]} の分野 {c["field"]} がありません')
-        for r in c['requires']:
-            if r not in concepts:
-                R.err('concepts.json', f'{c["id"]} の前提 {r} がありません')
-        for x in c['laws']:
-            if x not in laws:
-                R.err('concepts.json', f'{c["id"]} の法則 {x} が laws.json にありません')
+        where = f'{W}/{c["field"]}.json {c["id"]}'
+        if c['unit'] not in units:
+            R.err(where, f'単元 {c["unit"]} が taxonomy.json にありません')
+        if not c['def'].strip():
+            R.err(where, '定義（def）が空です')
+        seen_rel = set()
+        for r in c['relations']:
+            if r['to'] not in concepts:
+                R.err(where, f'関係 {r["type"]} の相手 {r["to"]} がありません')
+            if r['to'] == c['id']:
+                R.err(where, f'自分自身への関係 {r["type"]} があります')
+            k = (r['type'], r['to'])
+            if k in seen_rel:
+                R.err(where, f'関係 {r["type"]}:{r["to"]} が重複しています')
+            seen_rel.add(k)
+        for n in [c['name']] + c['aliases']:
+            if n in names and names[n] != c['id']:
+                R.err(where, f'名前・別名「{n}」が {names[n]} と重なっています（用語・問題との対応づけがあいまいになる）')
+            names.setdefault(n, c['id'])
+        if c['kind'] != 'topic' and not any(r['type'] in ('part_of', 'is_a') for r in c['relations']) \
+                and not any(r['type'] == 'related_to' for r in c['relations']):
+            R.warn(where, '単元の要の概念へのつながり（part_of など）がありません')
+        for x in c.get('learn', []):
+            pg, _, key = x.partition('/')
+            check_learn_ref({'page': pg, 'key': key}, R, where)
+    # 対称な関係（contrasts_with・related_to）は片側に書けばよい。両側に書いたものは警告（重複定義）
+    for c in K['concepts']:
+        for r in c['relations']:
+            if r['type'] in symmetric and r['to'] in concepts and \
+                    any(x['type'] == r['type'] and x['to'] == c['id'] for x in concepts[r['to']]['relations']) and c['id'] < r['to']:
+                R.warn(f'{W} {c["id"]}', f'{r["type"]}:{r["to"]} が両側に書かれています（片側だけでよい）')
+    # 法則とのつながりは laws.json の concepts だけが持つ
     # 前提関係に循環が無いか
     state = {}
 
     def visit(cid, path):
         if state.get(cid) == 1:
-            R.err('concepts.json', f'前提関係が循環しています：{" → ".join(path + [cid])}')
+            R.err('knowledge/concepts', f'前提関係が循環しています：{" → ".join(path + [cid])}')
             return
         if state.get(cid) == 2 or cid not in concepts:
             return
@@ -398,7 +424,7 @@ def check_knowledge(K, problem_ids, R):
     for x in K['laws']:
         for c in x['concepts']:
             if c not in concepts:
-                R.err('laws.json', f'{x["id"]} の概念 {c} が concepts.json にありません')
+                R.err('laws.json', f'{x["id"]} の概念 {c} が知識の地図にありません')
     for m in K['misconceptions']:
         for c in m['concepts']:
             if c not in concepts:

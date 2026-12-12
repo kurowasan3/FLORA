@@ -78,7 +78,8 @@
   "tex": "「A が B を抑えて正常な形態をつくる」という仮説は，二重欠失で A 欠失の異常が消える（B が必要）ことと，B の強制発現で異常が再現される（B で十分）ことで支持される．もともと発現していない B の単独欠失が正常であることは仮説と矛盾しない．"
  },
  "concepts": [
-  "gene-regulation"
+  "gene-regulation",
+  "mutation"
  ],
  "laws": [],
  "misconceptions": [],

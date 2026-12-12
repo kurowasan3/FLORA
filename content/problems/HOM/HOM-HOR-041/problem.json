@@ -86,7 +86,11 @@
   "tex": "レニンとアルドステロンの組合せから負のフィードバックのどこが自律的に変化しているか（副腎・腎動脈・受容体・副腎の破壊）を判別する。アルドステロン過剰では Na⁺ の再吸収と引きかえに K⁺ と H⁺ が失われて低 K⁺ とアルカローシスになるが，Na⁺ の蓄積は細胞外液と血圧の増加による上流での再吸収の低下で数日で止まり，K⁺ の喪失だけが続く。"
  },
  "concepts": [
-  "hormone"
+  "hormone",
+  "hormone-feedback",
+  "negative-feedback",
+  "nephron",
+  "endocrine-glands"
  ],
  "laws": [],
  "misconceptions": [],

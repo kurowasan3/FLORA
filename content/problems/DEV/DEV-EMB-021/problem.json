@@ -70,7 +70,9 @@
   "tex": "幹細胞の仮説は，除去による必要性の示唆に加えて，除去した個体に候補細胞だけを戻して機能が回復するか（十分性）と，標識で回復した組織がその細胞に由来するかを確かめて検証する．"
  },
  "concepts": [
-  "animal-development"
+  "animal-development",
+  "stem-cell",
+  "apoptosis-regeneration"
  ],
  "laws": [],
  "misconceptions": [],

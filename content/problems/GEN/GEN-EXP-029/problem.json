@@ -78,7 +78,10 @@
   "tex": "G が T と対をつくるように変化させる変異原は G:C→A:T の置換だけを起こすので，mRNA ではコドンの G→A か C→U だけが起こる。この制約のもとで終止コドンになれるのはトリプトファン（UGG），グルタミン（CAA・CAG），アルギニン（CGA）のコドンに限られる。"
  },
  "concepts": [
-  "gene-expression"
+  "gene-expression",
+  "translation",
+  "mutation",
+  "transcription"
  ],
  "laws": [],
  "misconceptions": [],

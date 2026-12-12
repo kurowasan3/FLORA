@@ -86,7 +86,11 @@
   "tex": "ヘテロ接合体の生存率が両方のホモ接合体より高いと，両側の選択による対立遺伝子の損失がつり合う頻度 s/(s+t) で多型が安定に保たれる。選択圧の一方（マラリア）が除かれると平衡がくずれるが，潜性の不利な遺伝子はヘテロ接合体に隠れるため減り方は遅い。"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "natural-selection",
+  "segregation-dominance",
+  "blood-components"
  ],
  "laws": [],
  "misconceptions": [],

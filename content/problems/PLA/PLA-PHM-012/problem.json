@@ -70,7 +70,8 @@
   "tex": "長さの異なる切片の遅れ時間の差を使うと，寒天片との出入りなど長さに関係しない時間を除いて，オーキシンの極性移動の速度を求めることができる．"
  },
  "concepts": [
-  "plant-hormone"
+  "plant-hormone",
+  "auxin"
  ],
  "laws": [],
  "misconceptions": [],

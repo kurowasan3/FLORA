@@ -81,7 +81,9 @@
   "tex": "家族の情報がない人が保因者である確率は，集団の遺伝子頻度からハーディ・ワインベルグの式で求め，さらに形質を示さないという条件で ee を除いた 2pq/(p²+2pq) を使う．集団全体のヘテロ接合体の割合 2pq とは異なる．"
  },
  "concepts": [
-  "evolution-mechanism"
+  "evolution-mechanism",
+  "hardy-weinberg",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

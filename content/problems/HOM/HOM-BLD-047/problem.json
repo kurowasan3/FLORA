@@ -87,7 +87,10 @@
  },
  "concepts": [
   "body-fluid",
-  "respiration"
+  "blood-components",
+  "oxygen-dissociation",
+  "passive-transport",
+  "diffusion-osmosis"
  ],
  "laws": [],
  "misconceptions": [],

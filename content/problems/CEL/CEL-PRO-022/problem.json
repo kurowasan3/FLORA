@@ -79,7 +79,9 @@
  },
  "concepts": [
   "protein-structure",
-  "enzyme"
+  "amino-acid",
+  "protein-levels",
+  "substrate-specificity"
  ],
  "laws": [],
  "misconceptions": [],

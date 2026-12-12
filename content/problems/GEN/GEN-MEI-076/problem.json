@@ -94,8 +94,9 @@
   "tex": "がん抑制遺伝子は細胞レベルでは 2 つとも失われてはじめてがん化する潜性だが，保因者はすべての細胞が 1 つめの異常をもつのでどこかで 2 つめが起こりやすく，家系では顕性のように伝わる．保因の確率は家系の各世代の 1/2 をかけて求め，きょうだいの結果では変わらず，途中の人が非保因者なら子孫には伝わらない．"
  },
  "concepts": [
-  "mendel",
-  "membrane-transport"
+  "meiosis",
+  "gene-interaction",
+  "segregation-dominance"
  ],
  "laws": [],
  "misconceptions": [],

@@ -87,7 +87,10 @@
  },
  "concepts": [
   "respiration",
-  "enzyme"
+  "citric-acid-cycle",
+  "electron-transport",
+  "coenzyme",
+  "glycolysis"
  ],
  "laws": [],
  "misconceptions": [],

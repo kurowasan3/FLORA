@@ -9,7 +9,7 @@
 import { sanitizeSVG } from './problem/figures.js';
 import { frame, ANIMS, VIEWBOX } from './anim.js';
 
-export const FILE_VERSION = '0.2.0';
+export const FILE_VERSION = '0.3.0';
 
 let L = null, C = null;   // 学ぶのデータ、アプリから渡される道具
 const $ = (s, el = document) => el.querySelector(s);
@@ -19,6 +19,7 @@ const br = (s) => e(s).replace(/\n/g, '<br>');
 const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 export const PAGES = [
+  { id: 'kmap', name: '知識の地図', desc: '概念どうしのつながり（前提・構成・働き・因果）。前提を遡り、関連する問題・カード・図へ', icon: 'map', href: '#kmap' },
   { id: 'labels', name: '図へのラベル付け', desc: '細胞・心臓・眼・ネフロン…。各部の名前を答え、どこにあるかを指す', icon: 'pin' },
   { id: 'cards', name: '用語・概念カード', desc: 'めくって思い出す単語帳。忘れかけた頃にもう一度出す', icon: 'card' },
   { id: 'anim', name: '生命現象のアニメーション', desc: '分裂・複製・翻訳・活動電位・筋収縮…を段階ごとに再生', icon: 'play' },
@@ -32,6 +33,7 @@ const ICONS = {
   play: '<circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/>',
   flow: '<rect x="3" y="4" width="7" height="5" rx="1.5"/><rect x="14" y="4" width="7" height="5" rx="1.5"/><rect x="8.5" y="15" width="7" height="5" rx="1.5"/><path d="M6.5 9v2.5h11V9M12 11.5V15"/>',
   tree: '<path d="M4 20h16M7 20V12M7 12h5M12 12V6M12 6h7M12 12h7M17 6v0M19 6h1M19 12h1"/><circle cx="20" cy="6" r="1.5"/><circle cx="20" cy="12" r="1.5"/><circle cx="7" cy="20" r="0.5"/>',
+  map: '<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.3 6.3l7.3.5M7.2 8.2l3.7 7.6M16.9 9.2l-3.8 6.6"/>',
   law: '<path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/>',
 };
 const icon = (k) => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k]}</svg>`;
@@ -274,7 +276,8 @@ function termBody(t) {
   const an = (t.an || []).map(id => L.anims.find(a => a.id === id)).filter(Boolean);
   return `<p>${e(t.def)}</p><div class="tlinks"><span class="chip plain">${e(subjOf(t.unit))}・${e(unitName(t.unit))}</span>
     ${dg.map(d => `<a class="chip link" href="#learn=labels/${e(d.id)}">図：${e(d.title)}</a>`).join('')}
-    ${an.map(a => `<a class="chip link" href="#learn=anim/${e(a.id)}">アニメ：${e(a.title)}</a>`).join('')}</div>`;
+    ${an.map(a => `<a class="chip link" href="#learn=anim/${e(a.id)}">アニメ：${e(a.title)}</a>`).join('')}
+    ${(t.c || []).map(id => `<a class="chip link" href="#concept=${e(id)}">知識の地図：${e(((L.conceptNames || {})[id] || id).replace(/（.*?）/g, ''))}</a>`).join('')}</div>`;
 }
 function study(view, cards, sel) {
   const dir = C.prefs.cardDir || 'term';

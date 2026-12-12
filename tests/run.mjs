@@ -38,6 +38,7 @@ sys.exit(0 if ok else 1)`]],
   ['すべての数式を KaTeX で描画できる', 'node', ['tools/check_katex.cjs']],
   ['自動採点の回帰テスト', 'node', ['tests/answer.test.mjs']],
   ['catalog.js・anim.js の単体テスト（共通ビュー・図・概念・学ぶのデータ・アニメーション・因果の計算・出題形式・検索・問題セット）', 'node', ['tests/catalog.test.mjs']],
+  ['知識の地図（習得状況・前提のたどり方の計算、data/kmap/ の参照・つながり・問題との対応）', 'node', ['tests/kmap.test.mjs']],
   ['選択式の選択肢（content/choices.json）が入力用の答えと合っている', 'node', ['tools/make_choices.mjs', 'content', '--check']],
   ['同期の単体テスト（記録の合わせ方・にせ Supabase との通信）', 'node', ['tests/sync.test.mjs']],
   ['学習記録の保存・点検・バックアップ・移行（store.js）の単体テスト', 'node', ['tests/store.test.mjs']],
@@ -46,7 +47,7 @@ sys.exit(0 if ok else 1)`]],
   ['配信用の dist/（必要なファイルだけ・CSP・配信してはいけないものが無い）', py, ['tools/build_dist.py', path.join(tmp, 'dist')]],
   ['すべての JS モジュールを読み込める（構文エラーがない）', 'node', ['tests/syntax.test.mjs']],
 ];
-if (process.argv.includes('--e2e')) steps.push(['ブラウザでの通し操作', 'node', ['tests/e2e.mjs']], ['今日の学習・解答の形式・ブックマーク・バックアップ（v0.2）', 'node', ['tests/e2e_modes.mjs']]);
+if (process.argv.includes('--e2e')) steps.push(['ブラウザでの通し操作', 'node', ['tests/e2e.mjs']], ['今日の学習・解答の形式・ブックマーク・バックアップ（v0.2）', 'node', ['tests/e2e_modes.mjs']], ['知識の地図（PC・スマートフォン、ライト・ダーク、オフライン、問題・用語カードからの移動）', 'node', ['tests/e2e_kmap.mjs']]);
 
 let failed = 0;
 for (const [name, cmd, args] of steps) {
