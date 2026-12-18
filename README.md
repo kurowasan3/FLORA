@@ -75,6 +75,7 @@ docs/review.md           人による確認の手順
 docs/explanation-audit.md  解説・図表の監査（2026-12-19。tools/explanation_audit.py）
 docs/explanation-style.md  解説・図・グラフの書き方の基準
 docs/explanation-roadmap.md 解説・図表の改善の計画（未実装）
+docs/plot-json-design.md  グラフ（plot-json）と別解・補足の表示の設計（未実装）
 supabase/schema.sql      同期用の表（Supabase の SQL Editor で1回実行）
 ```
 
