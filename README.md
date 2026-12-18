@@ -72,6 +72,9 @@ docs/audit-2026-12.md    現状監査（v0.3 の前）
 docs/rights.md           出典・権利と公開の条件
 docs/misconceptions.md   誤概念と補強問題
 docs/review.md           人による確認の手順
+docs/explanation-audit.md  解説・図表の監査（2026-12-19。tools/explanation_audit.py）
+docs/explanation-style.md  解説・図・グラフの書き方の基準
+docs/explanation-roadmap.md 解説・図表の改善の計画（未実装）
 supabase/schema.sql      同期用の表（Supabase の SQL Editor で1回実行）
 ```
 

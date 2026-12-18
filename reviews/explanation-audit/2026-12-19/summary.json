@@ -1,0 +1,1483 @@
+{
+ "n": 1084,
+ "sol_present": 1084,
+ "sol_chars_median": 500,
+ "sol_chars_q": [
+  90,
+  500,
+  678
+ ],
+ "has_alt": 0,
+ "has_note": 0,
+ "has_idea": 791,
+ "has_learn": 131,
+ "fig_in_solution": 0,
+ "graph_fig": 0,
+ "fig_missing": 10,
+ "fig_missing_explicit": 0,
+ "sol_fig_unbacked": 14,
+ "reason": 863,
+ "thin": 277,
+ "connected": 1084,
+ "with_fig": 14,
+ "sol_blocks_1": 1084,
+ "needs_wrong": 186,
+ "wrong_analysis": 48,
+ "needs_exp": 429,
+ "needs_graph": 74,
+ "num_series": 82,
+ "by_level": {
+  "基礎": {
+   "n": 52,
+   "median_chars": 51,
+   "median_per_part": 48,
+   "median_parts": 1,
+   "thin": 17
+  },
+  "標準": {
+   "n": 190,
+   "median_chars": 74,
+   "median_per_part": 68,
+   "median_parts": 1,
+   "thin": 80
+  },
+  "入試基礎": {
+   "n": 85,
+   "median_chars": 65,
+   "median_per_part": 60,
+   "median_parts": 1,
+   "thin": 72
+  },
+  "入試標準": {
+   "n": 455,
+   "median_chars": 502,
+   "median_per_part": 122,
+   "median_parts": 4,
+   "thin": 95
+  },
+  "入試発展": {
+   "n": 268,
+   "median_chars": 806,
+   "median_per_part": 174,
+   "median_parts": 5,
+   "thin": 11
+  },
+  "生物探究": {
+   "n": 34,
+   "median_chars": 834,
+   "median_per_part": 185,
+   "median_parts": 5,
+   "thin": 2
+  }
+ },
+ "by_origin": {
+  "オリンピック由来": {
+   "n": 254,
+   "median_chars": 458,
+   "idea": 254,
+   "thin": 36,
+   "fig_missing": 6
+  },
+  "入試由来": {
+   "n": 537,
+   "median_chars": 635,
+   "idea": 537,
+   "thin": 40,
+   "fig_missing": 4
+  },
+  "自作": {
+   "n": 293,
+   "median_chars": 60,
+   "idea": 0,
+   "thin": 201,
+   "fig_missing": 0
+  }
+ },
+ "by_unit": {
+  "CEL-01": {
+   "n": 19,
+   "median_chars": 126,
+   "thin": 4,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 6,
+   "num_series": 2,
+   "wrong": [
+    1,
+    4
+   ],
+   "own": 10,
+   "levels": {
+    "基礎": 2,
+    "標準": 7,
+    "入試基礎": 3,
+    "入試標準": 5,
+    "入試発展": 2
+   }
+  },
+  "CEL-02": {
+   "n": 35,
+   "median_chars": 606,
+   "thin": 2,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 3,
+   "needs_exp": 11,
+   "num_series": 3,
+   "wrong": [
+    2,
+    7
+   ],
+   "own": 9,
+   "levels": {
+    "基礎": 2,
+    "標準": 7,
+    "入試基礎": 2,
+    "入試標準": 13,
+    "入試発展": 11
+   }
+  },
+  "CEL-03": {
+   "n": 30,
+   "median_chars": 544,
+   "thin": 6,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 17,
+   "num_series": 4,
+   "wrong": [
+    0,
+    2
+   ],
+   "own": 7,
+   "levels": {
+    "基礎": 1,
+    "標準": 6,
+    "入試基礎": 2,
+    "入試標準": 10,
+    "入試発展": 10,
+    "生物探究": 1
+   }
+  },
+  "CEL-04": {
+   "n": 27,
+   "median_chars": 489,
+   "thin": 7,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 3,
+   "needs_exp": 12,
+   "num_series": 8,
+   "wrong": [
+    2,
+    9
+   ],
+   "own": 9,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 2,
+    "入試標準": 11,
+    "入試発展": 7
+   }
+  },
+  "DEV-01": {
+   "n": 25,
+   "median_chars": 475,
+   "thin": 7,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 15,
+   "num_series": 0,
+   "wrong": [
+    1,
+    4
+   ],
+   "own": 7,
+   "levels": {
+    "基礎": 1,
+    "標準": 4,
+    "入試基礎": 2,
+    "入試標準": 11,
+    "入試発展": 7
+   }
+  },
+  "DEV-02": {
+   "n": 23,
+   "median_chars": 389,
+   "thin": 9,
+   "with_fig": 1,
+   "fig_missing": 1,
+   "needs_graph": 1,
+   "needs_exp": 12,
+   "num_series": 3,
+   "wrong": [
+    1,
+    4
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 2,
+    "入試標準": 7,
+    "入試発展": 5,
+    "生物探究": 2
+   }
+  },
+  "DEV-03": {
+   "n": 42,
+   "median_chars": 518,
+   "thin": 8,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 30,
+   "num_series": 2,
+   "wrong": [
+    2,
+    9
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 7,
+    "入試基礎": 3,
+    "入試標準": 18,
+    "入試発展": 12,
+    "生物探究": 1
+   }
+  },
+  "DEV-04": {
+   "n": 29,
+   "median_chars": 459,
+   "thin": 8,
+   "with_fig": 2,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 8,
+   "num_series": 1,
+   "wrong": [
+    0,
+    3
+   ],
+   "own": 7,
+   "levels": {
+    "基礎": 1,
+    "標準": 8,
+    "入試基礎": 2,
+    "入試標準": 11,
+    "入試発展": 7
+   }
+  },
+  "ECO-01": {
+   "n": 17,
+   "median_chars": 351,
+   "thin": 8,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 3,
+   "num_series": 1,
+   "wrong": [
+    1,
+    5
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 7,
+    "入試基礎": 1,
+    "入試標準": 4,
+    "入試発展": 2,
+    "生物探究": 1
+   }
+  },
+  "ECO-02": {
+   "n": 50,
+   "median_chars": 478,
+   "thin": 15,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 6,
+   "needs_exp": 20,
+   "num_series": 4,
+   "wrong": [
+    2,
+    5
+   ],
+   "own": 8,
+   "levels": {
+    "標準": 5,
+    "基礎": 1,
+    "入試基礎": 3,
+    "入試標準": 29,
+    "入試発展": 10,
+    "生物探究": 2
+   }
+  },
+  "ECO-03": {
+   "n": 26,
+   "median_chars": 466,
+   "thin": 9,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 3,
+   "needs_exp": 8,
+   "num_series": 2,
+   "wrong": [
+    1,
+    3
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 5,
+    "入試基礎": 2,
+    "入試標準": 14,
+    "入試発展": 4
+   }
+  },
+  "ECO-04": {
+   "n": 16,
+   "median_chars": 252,
+   "thin": 7,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 3,
+   "num_series": 1,
+   "wrong": [
+    0,
+    5
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 3,
+    "入試基礎": 3,
+    "入試標準": 4,
+    "入試発展": 5
+   }
+  },
+  "EVO-01": {
+   "n": 10,
+   "median_chars": 64,
+   "thin": 6,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 0,
+   "num_series": 0,
+   "wrong": [
+    1,
+    3
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 4,
+    "入試基礎": 3,
+    "入試標準": 2
+   }
+  },
+  "EVO-02": {
+   "n": 64,
+   "median_chars": 580,
+   "thin": 14,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 5,
+   "needs_exp": 14,
+   "num_series": 3,
+   "wrong": [
+    2,
+    7
+   ],
+   "own": 10,
+   "levels": {
+    "基礎": 1,
+    "標準": 10,
+    "入試基礎": 3,
+    "入試標準": 26,
+    "入試発展": 18,
+    "生物探究": 6
+   }
+  },
+  "EVO-03": {
+   "n": 14,
+   "median_chars": 64,
+   "thin": 7,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 1,
+   "num_series": 0,
+   "wrong": [
+    1,
+    6
+   ],
+   "own": 9,
+   "levels": {
+    "基礎": 2,
+    "標準": 4,
+    "入試基礎": 3,
+    "入試標準": 1,
+    "入試発展": 4
+   }
+  },
+  "GEN-01": {
+   "n": 21,
+   "median_chars": 564,
+   "thin": 5,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 11,
+   "num_series": 2,
+   "wrong": [
+    1,
+    3
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 3,
+    "入試基礎": 2,
+    "入試標準": 10,
+    "生物探究": 2,
+    "入試発展": 2
+   }
+  },
+  "GEN-02": {
+   "n": 24,
+   "median_chars": 531,
+   "thin": 7,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 12,
+   "num_series": 1,
+   "wrong": [
+    1,
+    6
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 3,
+    "入試基礎": 2,
+    "入試標準": 8,
+    "入試発展": 7,
+    "生物探究": 2
+   }
+  },
+  "GEN-03": {
+   "n": 35,
+   "median_chars": 517,
+   "thin": 8,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 4,
+   "needs_exp": 6,
+   "num_series": 1,
+   "wrong": [
+    1,
+    2
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 9,
+    "入試基礎": 2,
+    "入試標準": 14,
+    "入試発展": 8
+   }
+  },
+  "GEN-04": {
+   "n": 53,
+   "median_chars": 620,
+   "thin": 8,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 38,
+   "num_series": 4,
+   "wrong": [
+    3,
+    10
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 3,
+    "入試基礎": 3,
+    "入試標準": 25,
+    "入試発展": 19,
+    "生物探究": 2
+   }
+  },
+  "GEN-05": {
+   "n": 33,
+   "median_chars": 480,
+   "thin": 8,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 2,
+   "needs_exp": 16,
+   "num_series": 3,
+   "wrong": [
+    3,
+    5
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 7,
+    "入試基礎": 2,
+    "入試標準": 18,
+    "入試発展": 3,
+    "生物探究": 2
+   }
+  },
+  "GEN-06": {
+   "n": 72,
+   "median_chars": 537,
+   "thin": 13,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 20,
+   "num_series": 0,
+   "wrong": [
+    3,
+    4
+   ],
+   "own": 9,
+   "levels": {
+    "基礎": 1,
+    "標準": 10,
+    "入試基礎": 4,
+    "入試標準": 32,
+    "入試発展": 21,
+    "生物探究": 4
+   }
+  },
+  "GEN-07": {
+   "n": 36,
+   "median_chars": 638,
+   "thin": 7,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 7,
+   "num_series": 0,
+   "wrong": [
+    0,
+    1
+   ],
+   "own": 7,
+   "levels": {
+    "標準": 1,
+    "入試基礎": 3,
+    "入試標準": 13,
+    "入試発展": 16,
+    "生物探究": 3
+   }
+  },
+  "HOM-01": {
+   "n": 27,
+   "median_chars": 516,
+   "thin": 9,
+   "with_fig": 1,
+   "fig_missing": 1,
+   "needs_graph": 2,
+   "needs_exp": 5,
+   "num_series": 1,
+   "wrong": [
+    0,
+    2
+   ],
+   "own": 7,
+   "levels": {
+    "基礎": 2,
+    "標準": 6,
+    "入試基礎": 2,
+    "入試標準": 11,
+    "入試発展": 5,
+    "生物探究": 1
+   }
+  },
+  "HOM-02": {
+   "n": 14,
+   "median_chars": 236,
+   "thin": 7,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 2,
+   "num_series": 0,
+   "wrong": [
+    0,
+    3
+   ],
+   "own": 7,
+   "levels": {
+    "基礎": 1,
+    "標準": 3,
+    "入試基礎": 2,
+    "入試標準": 6,
+    "入試発展": 2
+   }
+  },
+  "HOM-03": {
+   "n": 29,
+   "median_chars": 510,
+   "thin": 5,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 1,
+   "needs_exp": 14,
+   "num_series": 2,
+   "wrong": [
+    0,
+    7
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 3,
+    "入試基礎": 2,
+    "入試標準": 14,
+    "入試発展": 8
+   }
+  },
+  "HOM-04": {
+   "n": 16,
+   "median_chars": 233,
+   "thin": 6,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 5,
+   "num_series": 2,
+   "wrong": [
+    0,
+    6
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 4,
+    "入試基礎": 2,
+    "入試標準": 5,
+    "入試発展": 4
+   }
+  },
+  "HOM-05": {
+   "n": 40,
+   "median_chars": 504,
+   "thin": 9,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 26,
+   "num_series": 3,
+   "wrong": [
+    2,
+    7
+   ],
+   "own": 7,
+   "levels": {
+    "基礎": 1,
+    "標準": 8,
+    "入試基礎": 2,
+    "入試標準": 18,
+    "入試発展": 11
+   }
+  },
+  "MET-01": {
+   "n": 12,
+   "median_chars": 68,
+   "thin": 4,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 1,
+   "needs_exp": 1,
+   "num_series": 0,
+   "wrong": [
+    1,
+    4
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 3,
+    "標準": 3,
+    "入試基礎": 1,
+    "入試標準": 3,
+    "入試発展": 2
+   }
+  },
+  "MET-02": {
+   "n": 29,
+   "median_chars": 523,
+   "thin": 6,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 11,
+   "num_series": 3,
+   "wrong": [
+    3,
+    6
+   ],
+   "own": 9,
+   "levels": {
+    "基礎": 2,
+    "標準": 4,
+    "入試基礎": 2,
+    "入試標準": 13,
+    "入試発展": 8
+   }
+  },
+  "MET-03": {
+   "n": 42,
+   "median_chars": 530,
+   "thin": 8,
+   "with_fig": 1,
+   "fig_missing": 1,
+   "needs_graph": 4,
+   "needs_exp": 11,
+   "num_series": 2,
+   "wrong": [
+    5,
+    9
+   ],
+   "own": 10,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 3,
+    "入試標準": 19,
+    "入試発展": 12,
+    "生物探究": 1
+   }
+  },
+  "PLA-01": {
+   "n": 55,
+   "median_chars": 547,
+   "thin": 10,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 6,
+   "needs_exp": 39,
+   "num_series": 6,
+   "wrong": [
+    2,
+    7
+   ],
+   "own": 9,
+   "levels": {
+    "基礎": 1,
+    "標準": 5,
+    "入試基礎": 3,
+    "入試標準": 29,
+    "入試発展": 16,
+    "生物探究": 1
+   }
+  },
+  "PLA-02": {
+   "n": 20,
+   "median_chars": 388,
+   "thin": 7,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 11,
+   "num_series": 4,
+   "wrong": [
+    1,
+    9
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 5,
+    "入試基礎": 3,
+    "入試標準": 8,
+    "入試発展": 3
+   }
+  },
+  "RES-01": {
+   "n": 25,
+   "median_chars": 393,
+   "thin": 10,
+   "with_fig": 2,
+   "fig_missing": 0,
+   "needs_graph": 3,
+   "needs_exp": 5,
+   "num_series": 4,
+   "wrong": [
+    2,
+    6
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 2,
+    "入試標準": 11,
+    "入試発展": 5
+   }
+  },
+  "RES-02": {
+   "n": 28,
+   "median_chars": 472,
+   "thin": 9,
+   "with_fig": 2,
+   "fig_missing": 1,
+   "needs_graph": 3,
+   "needs_exp": 7,
+   "num_series": 5,
+   "wrong": [
+    0,
+    2
+   ],
+   "own": 9,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 2,
+    "入試標準": 11,
+    "入試発展": 6,
+    "生物探究": 2
+   }
+  },
+  "RES-03": {
+   "n": 14,
+   "median_chars": 80,
+   "thin": 7,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 3,
+   "needs_exp": 5,
+   "num_series": 1,
+   "wrong": [
+    1,
+    3
+   ],
+   "own": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 3,
+    "入試基礎": 3,
+    "入試標準": 5,
+    "入試発展": 2
+   }
+  },
+  "RES-04": {
+   "n": 32,
+   "median_chars": 448,
+   "thin": 7,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 4,
+   "needs_exp": 17,
+   "num_series": 4,
+   "wrong": [
+    2,
+    8
+   ],
+   "own": 7,
+   "levels": {
+    "基礎": 1,
+    "標準": 8,
+    "入試基礎": 2,
+    "入試標準": 16,
+    "入試発展": 4,
+    "生物探究": 1
+   }
+  }
+ },
+ "focus": {
+  "代謝/酵素反応": {
+   "n": 27,
+   "median_chars": 489,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 3,
+   "needs_exp": 12,
+   "num_series": 8,
+   "own": 9,
+   "thin": 7,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 2,
+    "入試標準": 11,
+    "入試発展": 7
+   }
+  },
+  "代謝/呼吸": {
+   "n": 29,
+   "median_chars": 523,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 11,
+   "num_series": 3,
+   "own": 9,
+   "thin": 6,
+   "levels": {
+    "基礎": 2,
+    "標準": 4,
+    "入試基礎": 2,
+    "入試標準": 13,
+    "入試発展": 8
+   }
+  },
+  "代謝/光合成": {
+   "n": 42,
+   "median_chars": 530,
+   "with_fig": 1,
+   "fig_missing": 1,
+   "needs_graph": 4,
+   "needs_exp": 11,
+   "num_series": 2,
+   "own": 10,
+   "thin": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 3,
+    "入試標準": 19,
+    "入試発展": 12,
+    "生物探究": 1
+   }
+  },
+  "代謝/ATP合成": {
+   "n": 28,
+   "median_chars": 620,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 13,
+   "num_series": 4,
+   "own": 3,
+   "thin": 6,
+   "levels": {
+    "入試標準": 14,
+    "入試発展": 10,
+    "生物探究": 1,
+    "基礎": 1,
+    "標準": 1,
+    "入試基礎": 1
+   }
+  },
+  "代謝/反応速度と環境条件": {
+   "n": 36,
+   "median_chars": 570,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 6,
+   "needs_exp": 11,
+   "num_series": 9,
+   "own": 7,
+   "thin": 6,
+   "levels": {
+    "標準": 5,
+    "入試基礎": 2,
+    "入試標準": 16,
+    "入試発展": 12,
+    "生物探究": 1
+   }
+  },
+  "遺伝情報/DNA複製": {
+   "n": 21,
+   "median_chars": 564,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 11,
+   "num_series": 2,
+   "own": 8,
+   "thin": 5,
+   "levels": {
+    "基礎": 2,
+    "標準": 3,
+    "入試基礎": 2,
+    "入試標準": 10,
+    "生物探究": 2,
+    "入試発展": 2
+   }
+  },
+  "遺伝情報/転写・翻訳": {
+   "n": 35,
+   "median_chars": 517,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 4,
+   "needs_exp": 6,
+   "num_series": 1,
+   "own": 8,
+   "thin": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 9,
+    "入試基礎": 2,
+    "入試標準": 14,
+    "入試発展": 8
+   }
+  },
+  "遺伝情報/遺伝子発現調節": {
+   "n": 53,
+   "median_chars": 620,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 38,
+   "num_series": 4,
+   "own": 8,
+   "thin": 8,
+   "levels": {
+    "基礎": 1,
+    "標準": 3,
+    "入試基礎": 3,
+    "入試標準": 25,
+    "入試発展": 19,
+    "生物探究": 2
+   }
+  },
+  "遺伝情報/遺伝子組換え": {
+   "n": 13,
+   "median_chars": 535,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 7,
+   "num_series": 2,
+   "own": 3,
+   "thin": 0,
+   "levels": {
+    "基礎": 1,
+    "標準": 1,
+    "入試標準": 10,
+    "入試発展": 1
+   }
+  },
+  "遺伝情報/PCR・塩基配列解析": {
+   "n": 38,
+   "median_chars": 615,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 2,
+   "needs_exp": 27,
+   "num_series": 3,
+   "own": 3,
+   "thin": 4,
+   "levels": {
+    "入試標準": 17,
+    "入試発展": 15,
+    "標準": 4,
+    "入試基礎": 1,
+    "生物探究": 1
+   }
+  },
+  "発生/減数分裂": {
+   "n": 50,
+   "median_chars": 528,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 3,
+   "needs_exp": 14,
+   "num_series": 1,
+   "own": 6,
+   "thin": 11,
+   "levels": {
+    "入試標準": 25,
+    "基礎": 2,
+    "標準": 6,
+    "入試発展": 13,
+    "生物探究": 3,
+    "入試基礎": 1
+   }
+  },
+  "発生/受精": {
+   "n": 25,
+   "median_chars": 475,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 15,
+   "num_series": 0,
+   "own": 7,
+   "thin": 7,
+   "levels": {
+    "基礎": 1,
+    "標準": 4,
+    "入試基礎": 2,
+    "入試標準": 11,
+    "入試発展": 7
+   }
+  },
+  "発生/胚発生": {
+   "n": 23,
+   "median_chars": 389,
+   "with_fig": 1,
+   "fig_missing": 1,
+   "needs_graph": 1,
+   "needs_exp": 12,
+   "num_series": 3,
+   "own": 8,
+   "thin": 9,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 2,
+    "入試標準": 7,
+    "入試発展": 5,
+    "生物探究": 2
+   }
+  },
+  "発生/誘導": {
+   "n": 21,
+   "median_chars": 417,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 16,
+   "num_series": 1,
+   "own": 4,
+   "thin": 6,
+   "levels": {
+    "基礎": 1,
+    "標準": 3,
+    "入試基礎": 1,
+    "入試標準": 10,
+    "入試発展": 6
+   }
+  },
+  "発生/発生における遺伝子発現": {
+   "n": 16,
+   "median_chars": 627,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 8,
+   "num_series": 0,
+   "own": 3,
+   "thin": 4,
+   "levels": {
+    "入試標準": 4,
+    "入試発展": 7,
+    "標準": 3,
+    "入試基礎": 2
+   }
+  },
+  "体内環境・神経/血糖濃度調節": {
+   "n": 11,
+   "median_chars": 78,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 2,
+   "num_series": 0,
+   "own": 7,
+   "thin": 6,
+   "levels": {
+    "入試標準": 6,
+    "基礎": 1,
+    "標準": 2,
+    "入試基礎": 2
+   }
+  },
+  "体内環境・神経/免疫": {
+   "n": 40,
+   "median_chars": 504,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 26,
+   "num_series": 3,
+   "own": 7,
+   "thin": 9,
+   "levels": {
+    "基礎": 1,
+    "標準": 8,
+    "入試基礎": 2,
+    "入試標準": 18,
+    "入試発展": 11
+   }
+  },
+  "体内環境・神経/腎臓": {
+   "n": 20,
+   "median_chars": 494,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 4,
+   "num_series": 2,
+   "own": 7,
+   "thin": 6,
+   "levels": {
+    "入試標準": 9,
+    "基礎": 2,
+    "入試発展": 5,
+    "標準": 2,
+    "入試基礎": 2
+   }
+  },
+  "体内環境・神経/神経": {
+   "n": 28,
+   "median_chars": 472,
+   "with_fig": 2,
+   "fig_missing": 1,
+   "needs_graph": 3,
+   "needs_exp": 7,
+   "num_series": 5,
+   "own": 9,
+   "thin": 9,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 2,
+    "入試標準": 11,
+    "入試発展": 6,
+    "生物探究": 2
+   }
+  },
+  "体内環境・神経/筋収縮": {
+   "n": 14,
+   "median_chars": 80,
+   "with_fig": 1,
+   "fig_missing": 0,
+   "needs_graph": 3,
+   "needs_exp": 5,
+   "num_series": 1,
+   "own": 8,
+   "thin": 7,
+   "levels": {
+    "基礎": 1,
+    "標準": 3,
+    "入試基礎": 3,
+    "入試標準": 5,
+    "入試発展": 2
+   }
+  },
+  "植物/光合成": {
+   "n": 42,
+   "median_chars": 530,
+   "with_fig": 1,
+   "fig_missing": 1,
+   "needs_graph": 4,
+   "needs_exp": 11,
+   "num_series": 2,
+   "own": 10,
+   "thin": 8,
+   "levels": {
+    "基礎": 2,
+    "標準": 5,
+    "入試基礎": 3,
+    "入試標準": 19,
+    "入試発展": 12,
+    "生物探究": 1
+   }
+  },
+  "植物/蒸散": {
+   "n": 17,
+   "median_chars": 590,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 7,
+   "num_series": 2,
+   "own": 1,
+   "thin": 4,
+   "levels": {
+    "入試標準": 11,
+    "入試発展": 5,
+    "入試基礎": 1
+   }
+  },
+  "植物/植物ホルモン": {
+   "n": 55,
+   "median_chars": 547,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 6,
+   "needs_exp": 39,
+   "num_series": 6,
+   "own": 9,
+   "thin": 10,
+   "levels": {
+    "基礎": 1,
+    "標準": 5,
+    "入試基礎": 3,
+    "入試標準": 29,
+    "入試発展": 16,
+    "生物探究": 1
+   }
+  },
+  "植物/光屈性": {
+   "n": 9,
+   "median_chars": 552,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 5,
+   "num_series": 1,
+   "own": 2,
+   "thin": 1,
+   "levels": {
+    "入試標準": 4,
+    "標準": 1,
+    "入試基礎": 1,
+    "入試発展": 3
+   }
+  },
+  "植物/光周性": {
+   "n": 25,
+   "median_chars": 473,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 12,
+   "num_series": 4,
+   "own": 7,
+   "thin": 6,
+   "levels": {
+    "標準": 6,
+    "入試標準": 10,
+    "入試発展": 6,
+    "基礎": 1,
+    "入試基礎": 2
+   }
+  },
+  "生態・進化/個体群": {
+   "n": 18,
+   "median_chars": 542,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 4,
+   "num_series": 2,
+   "own": 3,
+   "thin": 6,
+   "levels": {
+    "入試発展": 7,
+    "標準": 2,
+    "基礎": 1,
+    "入試標準": 7,
+    "生物探究": 1
+   }
+  },
+  "生態・進化/生存曲線": {
+   "n": 3,
+   "median_chars": 375,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 1,
+   "num_series": 1,
+   "own": 1,
+   "thin": 2,
+   "levels": {
+    "入試基礎": 1,
+    "入試標準": 1,
+    "入試発展": 1
+   }
+  },
+  "生態・進化/種間関係": {
+   "n": 66,
+   "median_chars": 567,
+   "with_fig": 0,
+   "fig_missing": 1,
+   "needs_graph": 5,
+   "needs_exp": 40,
+   "num_series": 4,
+   "own": 6,
+   "thin": 11,
+   "levels": {
+    "入試基礎": 3,
+    "入試発展": 20,
+    "入試標準": 32,
+    "標準": 5,
+    "生物探究": 6
+   }
+  },
+  "生態・進化/物質生産": {
+   "n": 13,
+   "median_chars": 516,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 1,
+   "needs_exp": 3,
+   "num_series": 2,
+   "own": 2,
+   "thin": 2,
+   "levels": {
+    "入試標準": 9,
+    "標準": 1,
+    "入試基礎": 1,
+    "入試発展": 2
+   }
+  },
+  "生態・進化/物質循環": {
+   "n": 15,
+   "median_chars": 573,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 6,
+   "num_series": 1,
+   "own": 4,
+   "thin": 4,
+   "levels": {
+    "入試発展": 5,
+    "標準": 3,
+    "入試基礎": 1,
+    "入試標準": 5,
+    "生物探究": 1
+   }
+  },
+  "生態・進化/集団遺伝": {
+   "n": 42,
+   "median_chars": 579,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 2,
+   "needs_exp": 11,
+   "num_series": 2,
+   "own": 6,
+   "thin": 13,
+   "levels": {
+    "入試発展": 13,
+    "基礎": 1,
+    "標準": 4,
+    "入試基礎": 1,
+    "入試標準": 19,
+    "生物探究": 4
+   }
+  },
+  "生態・進化/系統樹": {
+   "n": 13,
+   "median_chars": 712,
+   "with_fig": 0,
+   "fig_missing": 0,
+   "needs_graph": 0,
+   "needs_exp": 3,
+   "num_series": 0,
+   "own": 3,
+   "thin": 3,
+   "levels": {
+    "標準": 2,
+    "入試標準": 3,
+    "入試発展": 6,
+    "入試基礎": 2
+   }
+  }
+ }
+}

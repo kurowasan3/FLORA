@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-19",
+ "by": "AI（Claude、claude-opus-5-5）",
+ "note": "人の確認ではない。tools/explanation_audit.py の規則の当たり外れを見るための見本",
+ "criteria": {
+  "reasoned": "答えと解説を合わせて、なぜその答えになるか（根拠・しくみ・計算）が書かれている",
+  "supplement": "答えは示されるが、解説は関連する事実の補足で、なぜその答えかは述べていない（一問一答では自然な形）",
+  "inconsistent": "答え・選択肢・解説のあいだに食い違いがある"
+ },
+ "samples": [
+  {
+   "set": "単元ごとに1問（乱数 20261219）",
+   "items": [
+    {
+     "id": "CEL-CST-038",
+     "judge": "reasoned",
+     "note": "実験の確認（対照）の説明があるが、文字列の規則では検出できなかった（規則の見逃し）"
+    },
+    {
+     "id": "CEL-MEM-040",
+     "judge": "reasoned"
+    },
+    {
+     "id": "CEL-PRO-040",
+     "judge": "reasoned",
+     "note": "同上（規則の見逃し）"
+    },
+    {
+     "id": "CEL-ENZ-032",
+     "judge": "reasoned"
+    },
+    {
+     "id": "DEV-FER-033",
+     "judge": "reasoned"
+    },
+    {
+     "id": "DEV-EMB-025",
+     "judge": "reasoned",
+     "note": "文字数の規則では「薄い」になるが、仮説の検証を小問ごとに十分説明している（規則の誤検出）"
+    },
+    {
+     "id": "DEV-IND-055",
+     "judge": "reasoned"
+    },
+    {
+     "id": "DEV-PDV-018",
+     "judge": "reasoned"
+    },
+    {
+     "id": "ECO-VEG-006",
+     "judge": "supplement",
+     "note": "並べる順は答えにだけあり、解説は原理（気温の低下）のみ"
+    },
+    {
+     "id": "ECO-POP-070",
+     "judge": "reasoned"
+    },
+    {
+     "id": "ECO-CYC-038",
+     "judge": "reasoned"
+    },
+    {
+     "id": "ECO-CON-006",
+     "judge": "supplement",
+     "note": "論述。同上"
+    },
+    {
+     "id": "EVO-HIS-004",
+     "judge": "supplement"
+    },
+    {
+     "id": "EVO-MEC-069",
+     "judge": "reasoned"
+    },
+    {
+     "id": "EVO-PHY-008",
+     "judge": "reasoned"
+    },
+    {
+     "id": "GEN-DNA-006",
+     "judge": "reasoned"
+    },
+    {
+     "id": "GEN-MIT-022",
+     "judge": "reasoned",
+     "note": "しくみを矢印でつないで説明しているが、規則では「しくみの説明なし」と判定された（規則の見逃し）"
+    },
+    {
+     "id": "GEN-EXP-049",
+     "judge": "reasoned"
+    },
+    {
+     "id": "GEN-REG-059",
+     "judge": "reasoned"
+    },
+    {
+     "id": "GEN-BIO-008",
+     "judge": "supplement"
+    },
+    {
+     "id": "GEN-MEI-070",
+     "judge": "reasoned"
+    },
+    {
+     "id": "GEN-LNK-049",
+     "judge": "reasoned"
+    },
+    {
+     "id": "HOM-BLD-006",
+     "judge": "supplement",
+     "note": "一問一答。解説は答えの語（洞房結節）に触れず、自動性の補足のみ"
+    },
+    {
+     "id": "HOM-KID-019",
+     "judge": "reasoned"
+    },
+    {
+     "id": "HOM-HOR-046",
+     "judge": "reasoned"
+    },
+    {
+     "id": "HOM-GLU-018",
+     "judge": "reasoned"
+    },
+    {
+     "id": "HOM-IMM-041",
+     "judge": "reasoned"
+    },
+    {
+     "id": "MET-ATP-004",
+     "judge": "supplement"
+    },
+    {
+     "id": "MET-RSP-036",
+     "judge": "reasoned"
+    },
+    {
+     "id": "MET-PHS-039",
+     "judge": "reasoned"
+    },
+    {
+     "id": "PLA-PHM-044",
+     "judge": "reasoned",
+     "note": "同上（規則の誤検出）"
+    },
+    {
+     "id": "PLA-FLW-023",
+     "judge": "reasoned"
+    },
+    {
+     "id": "RES-SEN-004",
+     "judge": "reasoned",
+     "note": "同上（規則の誤検出）"
+    },
+    {
+     "id": "RES-NEU-008",
+     "judge": "supplement",
+     "note": "論述。理由は「答え」の文に書かれており、解説は補足のみ。答えと解説を合わせれば根拠はわかる"
+    },
+    {
+     "id": "RES-MUS-008",
+     "judge": "reasoned",
+     "note": "同上（規則の誤検出）"
+    },
+    {
+     "id": "RES-BEH-037",
+     "judge": "reasoned"
+    }
+   ]
+  },
+  {
+   "set": "自作の問題から40問（乱数 7）",
+   "items": [
+    {
+     "id": "GEN-MIT-002",
+     "judge": "supplement"
+    },
+    {
+     "id": "ECO-CYC-005",
+     "judge": "reasoned"
+    },
+    {
+     "id": "HOM-HOR-008",
+     "judge": "supplement"
+    },
+    {
+     "id": "CEL-MEM-006",
+     "judge": "supplement"
+    },
+    {
+     "id": "DEV-EMB-003",
+     "judge": "reasoned"
+    },
+    {
+     "id": "RES-MUS-007",
+     "judge": "reasoned"
+    },
+    {
+     "id": "DEV-FER-006",
+     "judge": "reasoned"
+    },
+    {
+     "id": "HOM-GLU-001",
+     "judge": "supplement"
+    },
+    {
+     "id": "CEL-PRO-002",
+     "judge": "supplement"
+    },
+    {
+     "id": "PLA-PHM-008",
+     "judge": "supplement"
+    },
+    {
+     "id": "EVO-MEC-005",
+     "judge": "reasoned"
+    },
+    {
+     "id": "CEL-MEM-001",
+     "judge": "supplement"
+    },
+    {
+     "id": "DEV-FER-002",
+     "judge": "reasoned"
+    },
+    {
+     "id": "MET-ATP-006",
+     "judge": "supplement"
+    },
+    {
+     "id": "HOM-KID-005",
+     "judge": "reasoned"
+    },
+    {
+     "id": "DEV-EMB-001",
+     "judge": "reasoned"
+    },
+    {
+     "id": "EVO-PHY-009",
+     "judge": "reasoned"
+    },
+    {
+     "id": "DEV-FER-004",
+     "judge": "reasoned"
+    },
+    {
+     "id": "RES-NEU-007",
+     "judge": "reasoned"
+    },
+    {
+     "id": "MET-ATP-001",
+     "judge": "reasoned"
+    },
+    {
+     "id": "CEL-PRO-003",
+     "judge": "reasoned"
+    },
+    {
+     "id": "RES-SEN-005",
+     "judge": "reasoned"
+    },
+    {
+     "id": "DEV-PDV-006",
+     "judge": "reasoned"
+    },
+    {
+     "id": "EVO-MEC-010",
+     "judge": "reasoned"
+    },
+    {
+     "id": "CEL-PRO-004",
+     "judge": "reasoned"
+    },
+    {
+     "id": "HOM-IMM-001",
+     "judge": "supplement"
+    },
+    {
+     "id": "CEL-MEM-007",
+     "judge": "inconsistent",
+     "note": "答えの文（リン脂質を合成して膜を厚くする）と、選ぶ{…}の正解の選択肢（リン脂質を分解して膜に穴をあけ…）が食い違う。解説は後者に合わせて書かれている。内容の点検（AI 点検）に回す"
+    },
+    {
+     "id": "EVO-MEC-009",
+     "judge": "reasoned"
+    },
+    {
+     "id": "CEL-MEM-005",
+     "judge": "reasoned",
+     "note": "答えは「0.2 以上 0.4 以下の浸透圧にほぼ等しい」、解説は「およそ 0.4 と同じくらい」で言い方がずれる。内容の点検に回す"
+    },
+    {
+     "id": "RES-SEN-001",
+     "judge": "supplement"
+    },
+    {
+     "id": "ECO-CON-004",
+     "judge": "reasoned"
+    },
+    {
+     "id": "GEN-LNK-001",
+     "judge": "supplement"
+    },
+    {
+     "id": "ECO-CYC-001",
+     "judge": "supplement"
+    },
+    {
+     "id": "RES-NEU-001",
+     "judge": "supplement"
+    },
+    {
+     "id": "DEV-PDV-003",
+     "judge": "reasoned"
+    },
+    {
+     "id": "RES-SEN-008",
+     "judge": "reasoned"
+    },
+    {
+     "id": "GEN-MEI-003",
+     "judge": "reasoned"
+    },
+    {
+     "id": "RES-SEN-002",
+     "judge": "supplement"
+    },
+    {
+     "id": "ECO-VEG-004",
+     "judge": "reasoned"
+    },
+    {
+     "id": "DEV-IND-003",
+     "judge": "reasoned"
+    }
+   ]
+  }
+ ]
+}
