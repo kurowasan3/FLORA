@@ -1,0 +1,18 @@
+{
+ "id": "CEL-ENZ-027",
+ "revision": 2,
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "alt の「ATP を加えると、どれも対照より大きいか等しい」は不正確（6点とも対照より大きく、等しい点はない）",
+ "previous_record": "reviews/plot-pilot/records/CEL-ENZ-027.json",
+ "previous_record_sha256": "9dcb301f7a31eb1984cc2514d91843aad6f78a3843aee1f1fd1886c5bc738f16",
+ "previous_audit": "reviews/plot-pilot/audit/CEL-ENZ-027.json",
+ "previous_audit_sha256": "5321702eb46417ba6860192623dcc0ac4990a8d26c65c9c5e1ad20c6dc945f4c",
+ "previous_figure_draft": "reviews/plot-pilot/drafts/CEL-ENZ-027/figure.rev1.json",
+ "previous_figure_draft_sha256": "6b350859f8ccd1337fa7a2e227181511d4a0c02652ec3d89116a8c22f408010c",
+ "problem_sha256_at_start": "0fef9ff78a0721ac23ca8ca9463f7a5ce055e19031a6207f29f8a7a6e06c001c",
+ "editable": [
+  "alt",
+  "caption"
+ ]
+}

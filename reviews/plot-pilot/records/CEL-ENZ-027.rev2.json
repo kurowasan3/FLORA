@@ -1,0 +1,23 @@
+{
+ "id": "CEL-ENZ-027",
+ "revision": 2,
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "alt の「ATP を加えると、どれも対照より大きいか等しい」は不正確（6点とも対照より大きく、等しい点はない）",
+ "previous_record": "reviews/plot-pilot/records/CEL-ENZ-027.json",
+ "previous_record_sha256": "9dcb301f7a31eb1984cc2514d91843aad6f78a3843aee1f1fd1886c5bc738f16",
+ "start": "reviews/plot-pilot/revisions/CEL-ENZ-027.rev2.json",
+ "start_sha256": "15e68ca50eb0e64ebd17fc1659e4b1a82c47ba05a8fd5decf62bebaea1cb8cdf",
+ "changed": [
+  "figures[a-plot1].alt",
+  "provenance.revisions（1行追加）"
+ ],
+ "sha256_before": "0fef9ff78a0721ac23ca8ca9463f7a5ce055e19031a6207f29f8a7a6e06c001c",
+ "sha256_after": "3d579e9d3cce4ff6d3f0d9bf23cd6573039cb583aefcc8404efeaa969e95742b",
+ "plot_sha256": "ae1b9f06df32c381f03dda0428879db4315c20e69a96364e64d3d63d62d4297e",
+ "figure_sha256": "a095bdb0d97d1ab191778c67cbecba2f4916022a36b8abbe599a7975c39da32c",
+ "audit": "reviews/plot-pilot/audit/CEL-ENZ-027.rev2.json",
+ "audit_sha256": "690f63c2bee456df10825cdac9716fe3f9a63c963c67ca71936e6b34ab0f8c15",
+ "validate": "問題 1873問・図 20枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件",
+ "warnings": []
+}

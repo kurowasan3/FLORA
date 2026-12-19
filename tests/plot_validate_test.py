@@ -21,8 +21,8 @@ def check(cond, msg):
 TABLE = r"""次の表は測定の結果である．膜電位は $E = 58\log_{10}(x/140)$ で表される．室温は $20$ ℃．
 \[\begin{array}{c|ccccc}
 \text{濃度（mM）} & 1 & 2 & 5 & 10 & 20\\ \hline
-\text{対照} & 4 & 14 & 50 & 80.0 & 94\\
-\text{阻害剤} & 1 & -4.5 & 20 & 50 & 80
+\text{対照} & 4 & 14 & 50 & 80 & 94\\
+\text{阻害剤} & 1.0 & -4.5 & 20.0 & 50.0 & 80.0
 \end{array}\]
 \[\begin{array}{c|cc}
 \multicolumn{3}{c}{x}\\
@@ -247,6 +247,61 @@ for mut, msg, needle in [
     mut(fg, sp)
     errs, _ = run(sp, fig=fg)
     check(any(needle in e for e in errs), f'{msg}：エラーにならない {errs[:2]}')
+
+# --- 「表で見る」の表示の精度（問題文の表のセルの文字列と同じになること）
+DISP = r"""\[\begin{array}{c|cccc}
+t & 0 & 0.5 & 1 & 2\\
+\text{整数} & 4 & -14 & 50 & 120\\
+\text{小数} & -2.0 & -1.4 & 0.0 & 8.5\\
+\text{末尾0} & 0.50 & 0.25 & 1.00 & 2.10\\
+\text{混在} & 1 & 2.5 & 3 & 4\\
+\text{末尾0のみ} & 0.5 & 0.50 & 1.5 & 2.5
+\end{array}\]
+\[\begin{array}{c|ccc}
+t & 1.0 & 2.0 & 3.0\\
+v & 1 & 2 & 3
+\end{array}\]"""
+DPROB = {'id': 'T-2', 'statement': {'blocks': [{'type': 'text', 'tex': DISP}]}}
+
+
+def dspec(rows, table=0, xrow=0, to=4):
+    sp = {'schema': 'flora-plot/1', 'schematic': False,
+          'x': {'label': 't', 'unit': '秒', 'scale': 'linear', 'min': 0, 'max': 3},
+          'y': {'label': 'v', 'unit': '相対値', 'scale': 'linear', 'min': -20, 'max': 130},
+          'series': [{'id': f's{r}', 'label': f'系列{r}', 'mark': m, 'line': 'none',
+                      'source': {'kind': 'table', 'table': table, 'x': {'row': xrow, 'from': 1, 'to': to}, 'y': {'row': r, 'from': 1, 'to': to}},
+                      'points': []} for r, m in zip(rows, ['circle', 'square', 'triangle', 'diamond'])]}
+    return PL.fill_points(sp, DPROB)
+
+
+for rows, want, msg in [
+    ([1, 2], [], '整数・負数・小数（末尾の 0 を含む -2.0・0.0）の列は元の表記のまま'),
+    ([3], [], '末尾の 0 がそろった列（0.50・1.00・2.10）は元の表記のまま'),
+    ([4], ['「1」', '「3」', '「4」'], '整数と小数が混ざった列（1 と 2.5）はエラー'),
+    ([5], ['「0.50」'], '同じ列で 0.5 と 0.50 が混ざるとエラー'),
+]:
+    errs = PL.check_display(dspec(rows), DPROB)
+    if want:
+        check(errs and all(any(w in e for e in errs) for w in want), f'{msg}：{errs}')
+    else:
+        check(not errs, f'{msg}：{errs}')
+# 横軸：0.5 はそのまま、1.0・2.0 は「1」「2」になってしまうのでエラー
+errs = PL.check_display(dspec([1]), DPROB)
+check(not errs, f'横軸 0・0.5・1・2 は元の表記のまま：{errs}')
+errs = PL.check_display(dspec([1], table=1, to=3), DPROB)
+check(any('横軸' in e and '「1.0」' in e for e in errs), f'横軸の 1.0 は「1」に変わるのでエラー：{errs}')
+# 系列によって x が違うとき、その x にない系列のセルは「—」（表示の行は x の和集合）
+sp = dspec([1, 2])
+sp['series'][1]['points'] = sp['series'][1]['points'][:2]
+sp['series'][1]['source']['y']['to'] = 2
+sp['series'][1]['source']['x']['to'] = 2
+_, rows = PL.display_rows(sp)
+check([r[2] for r in rows] == ['−2.0', '−1.4', '—', '—'], f'ない値は —：{rows}')
+check(not PL.check_display(sp, DPROB), 'x が違う系列があっても、元の表記と一致')
+# check_spec からも同じエラーが出る（ビルドを止める）
+sp = dspec([4])
+errs, _ = run(sp, problem=DPROB, fig=dict(FIG, alt='横軸は t（秒）、縦軸は v（相対値）。混在の列の値は 1・2.5・3・4 である。'))
+check(any('表示の精度' in e for e in errs), f'check_plot でも表示の精度の不一致がエラー：{errs[:2]}')
 
 # --- 解釈の語は警告
 s = copy.deepcopy(GOOD)

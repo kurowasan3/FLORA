@@ -1,0 +1,23 @@
+{
+ "id": "HOM-GLU-016",
+ "revision": 2,
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "alt の「どちらも 0 分で 40.0 ℃」と「どの時刻でも小型種のほうが低い」が食い違う（0 分では等しい）",
+ "previous_record": "reviews/plot-pilot/records/HOM-GLU-016.json",
+ "previous_record_sha256": "73d55d157f3357119c024dc49d4f7e9abe86464fd15f6c1ff915a4ca93f27cf1",
+ "start": "reviews/plot-pilot/revisions/HOM-GLU-016.rev2.json",
+ "start_sha256": "0dcd826c1621822a0c30c94237a6c271e2a6f9ae2bfb3dfd9d1e5ffa0e46ca72",
+ "changed": [
+  "figures[a-plot1].alt",
+  "provenance.revisions（1行追加）"
+ ],
+ "sha256_before": "4ba7c5eb7dd91acd2c51294adc7b5610d508c6085ed3e97decf8187bb8fa6499",
+ "sha256_after": "600b5075d09d25f810cbc5ad712e872d75d3e3631166d179d99ad27a7e32f35a",
+ "plot_sha256": "75b58f2afe8b3cc24f8263ba3490e396476e573b255f429845ec6f71eb2ef065",
+ "figure_sha256": "4f3140cfda78ff0aee1bda4b1f3c0d5953112eee3488e2279138346b34b2cb89",
+ "audit": "reviews/plot-pilot/audit/HOM-GLU-016.rev2.json",
+ "audit_sha256": "a045602feba303afcf89ee24824b7060ff3b09805c4d2846663d5aca96792c02",
+ "validate": "問題 1873問・図 20枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件",
+ "warnings": []
+}

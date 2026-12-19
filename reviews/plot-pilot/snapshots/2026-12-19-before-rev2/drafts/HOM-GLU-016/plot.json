@@ -1,0 +1,112 @@
+{
+ "schema": "flora-plot/1",
+ "schematic": false,
+ "x": {
+  "label": "時間 t",
+  "unit": "分",
+  "scale": "linear",
+  "min": 0,
+  "max": 4
+ },
+ "y": {
+  "label": "胸部温度",
+  "unit": "℃",
+  "scale": "linear",
+  "min": 15,
+  "max": 45
+ },
+ "series": [
+  {
+   "id": "large",
+   "label": "大型種（体長 60 mm）",
+   "mark": "circle",
+   "line": "none",
+   "source": {
+    "kind": "table",
+    "table": 0,
+    "x": {
+     "row": 0,
+     "from": 1,
+     "to": 5
+    },
+    "y": {
+     "row": 1,
+     "from": 1,
+     "to": 5
+    }
+   },
+   "points": [
+    [
+     0,
+     40.0
+    ],
+    [
+     1,
+     37.0
+    ],
+    [
+     2,
+     34.5
+    ],
+    [
+     3,
+     32.3
+    ],
+    [
+     4,
+     30.4
+    ]
+   ]
+  },
+  {
+   "id": "small",
+   "label": "小型種（体長 15 mm）",
+   "mark": "square",
+   "line": "none",
+   "source": {
+    "kind": "table",
+    "table": 0,
+    "x": {
+     "row": 0,
+     "from": 1,
+     "to": 5
+    },
+    "y": {
+     "row": 2,
+     "from": 1,
+     "to": 5
+    }
+   },
+   "points": [
+    [
+     0,
+     40.0
+    ],
+    [
+     1,
+     28.0
+    ],
+    [
+     2,
+     23.2
+    ],
+    [
+     3,
+     21.3
+    ],
+    [
+     4,
+     20.5
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "axis": "y",
+   "value": 20,
+   "label": "室温 20 ℃"
+  }
+ ],
+ "note": "測定点のみ（1 分ごと）。点と点の間の値は測られていない"
+}

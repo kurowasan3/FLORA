@@ -133,6 +133,100 @@ def table_cells(tables, src, which):
     return vals
 
 
+# ---------------------------------------------------------------- 「表で見る」の表示（js/problem/plot.js の tableRows・tableHTML と同じ規則）
+# 規則（docs/plot-json-design.md §2.3）：
+#   ・行：表の系列の x をすべて合わせ、数値の小さい順。その x にない系列のセルは「—」
+#   ・x の列：JavaScript の String(数値) のまま（桁をそろえない）
+#   ・y の列：系列ごとに、その列の値の小数点以下の桁数の最大にそろえる（toFixed）
+#   ・負の数は「−」（U+2212）で書く
+# JSON の数値からは「2.0」と「2」の区別などを復元できないので、表示が問題文の表のセルの文字列と
+# 1つでも違えばエラーにする（check_display）。
+def js_string(v):
+    """JavaScript の String(数値) と同じ文字列（1e-6 ≤ |v| < 1e21 と 0 の範囲だけ）"""
+    v = float(v)
+    if v == 0:
+        return '0'
+    if not (1e-6 <= abs(v) < 1e21):
+        raise PlotError(f'表示できない大きさの数 {v}')
+    if v == int(v):
+        return str(int(v))
+    d = Decimal(repr(v))
+    return format(d, 'f')
+
+
+def js_decimals(v):
+    """plot.js の decimals：String(+v.toPrecision(10)) の小数点以下の桁数。
+    JS の String が指数表記（e-）になる小さい数だけ 6 までに抑える（plot.js と同じ）"""
+    w = float(f'{float(v):.10g}')
+    if w != 0 and abs(w) < 1e-6:
+        return 6
+    t = js_string(w)
+    return len(t.split('.')[1]) if '.' in t else 0
+
+
+def js_to_fixed(v, dec):
+    q = Decimal(repr(float(v))).quantize(Decimal(1).scaleb(-dec), rounding='ROUND_HALF_UP')
+    return format(q, 'f')
+
+
+def display_rows(spec):
+    """「表で見る」の行（文字列）。[[x の文字列, y の文字列 または '—', …], …]"""
+    tab = [s for s in spec['series'] if s['source']['kind'] != 'formula']
+    xs = sorted({p[0] for s in tab for p in s['points']})
+    cols = []
+    for s in tab:
+        m = {}
+        for x, y in s['points']:
+            m.setdefault(x, y)
+        cols.append(m)
+    dec = [max([js_decimals(m[x]) for x in xs if x in m] or [0]) for m in cols]
+    out = []
+    for x in xs:
+        row = [js_string(x).replace('-', '−', 1)]
+        for k, m in enumerate(cols):
+            row.append('—' if x not in m else js_to_fixed(m[x], dec[k]).replace('-', '−', 1))
+        out.append(row)
+    return tab, out
+
+
+def table_cell_strings(tables, src, which):
+    ti = src['table']
+    grid = tables[ti][0]
+    c = src[which]
+    if 'row' in c:
+        return [grid[c['row']][j] for j in range(c['from'], c['to'] + 1)]
+    return [grid[i][c['col']] for i in range(c['from'], c['to'] + 1)]
+
+
+def check_display(spec, problem):
+    """「表で見る」の文字列が、問題文の表のセルの文字列と一致するか。不一致の説明の並び"""
+    tables = statement_tables(problem)
+    tab, rows = display_rows(spec)
+    shown = {}
+    for r in rows:
+        shown[r[0]] = r
+    errs = []
+    for k, s in enumerate(tab):
+        src = s['source']
+        try:
+            xs, ys = table_cell_strings(tables, src, 'x'), table_cell_strings(tables, src, 'y')
+        except (IndexError, TypeError):
+            continue   # セルの位置のエラーは check_spec が出す
+        seen = set()
+        for (px, py), ox, oy in zip(s['points'], xs, ys):
+            if px in seen:
+                errs.append(f'系列 {s["id"]}：x = {ox} が2回あります（「表で見る」では1つしか出せない）')
+                continue
+            seen.add(px)
+            r = shown.get(js_string(px).replace('-', '−', 1))
+            dx, dy = r[0].replace('−', '-'), r[k + 1].replace('−', '-')
+            if dx != ox:
+                errs.append(f'系列 {s["id"]}：横軸の値が問題文では「{ox}」、「表で見る」では「{dx}」になります')
+            if dy != oy:
+                errs.append(f'系列 {s["id"]}：x = {ox} の値が問題文では「{oy}」、「表で見る」では「{dy}」になります（表示の精度が変わる）')
+    return errs
+
+
 # ---------------------------------------------------------------- 式
 def compile_expr(expr):
     if len(expr) > EXPR_MAX_LEN:
@@ -359,6 +453,13 @@ def check_spec(spec, problem, fig, errs=None, warns=None):
                 if ax['scale'] == 'log10' and v <= 0:
                     errs.append(f'{where}：対数の {k} 軸に 0 以下の値 {v} があります')
                     break
+    # 「表で見る」の表示が問題文の表の文字列と同じか（表示の精度）
+    if not errs:
+        try:
+            for m in check_display(spec, problem):
+                errs.append(f'{name}：{m}')
+        except PlotError as e:
+            errs.append(f'{name}：{e}')
     # 外挿しない：式の x の範囲は表の系列の x の範囲の中
     if table_x:
         lo, hi = min(table_x), max(table_x)

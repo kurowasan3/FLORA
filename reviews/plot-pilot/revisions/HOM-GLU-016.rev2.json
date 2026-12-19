@@ -1,0 +1,18 @@
+{
+ "id": "HOM-GLU-016",
+ "revision": 2,
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "alt の「どちらも 0 分で 40.0 ℃」と「どの時刻でも小型種のほうが低い」が食い違う（0 分では等しい）",
+ "previous_record": "reviews/plot-pilot/records/HOM-GLU-016.json",
+ "previous_record_sha256": "73d55d157f3357119c024dc49d4f7e9abe86464fd15f6c1ff915a4ca93f27cf1",
+ "previous_audit": "reviews/plot-pilot/audit/HOM-GLU-016.json",
+ "previous_audit_sha256": "df5f31bd93d13c0663a992d3b01f92bb7ea09e3b3990611392e75d5b05cd3171",
+ "previous_figure_draft": "reviews/plot-pilot/drafts/HOM-GLU-016/figure.rev1.json",
+ "previous_figure_draft_sha256": "1a624b1de7b18a0a9ddc3fe88fd5735cd8624be6e754333fb1f307214f122f2c",
+ "problem_sha256_at_start": "4ba7c5eb7dd91acd2c51294adc7b5610d508c6085ed3e97decf8187bb8fa6499",
+ "editable": [
+  "alt",
+  "caption"
+ ]
+}
