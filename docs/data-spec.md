@@ -122,6 +122,8 @@ JSON Schema は `tools/schema/`、Schema で見られない関係の検査は `t
 
 本文の HTML では、図は `<figure class="pfig" data-fig="図ID"></figure>` の空の枠で、`js/problem/figures.js` が中身を入れる。
 
+データからのグラフ（`format: "plot-json"`）は、問題フォルダの JSON（`tools/schema/plot.schema.json`）を `js/problem/plot.js` が SVG に描く。値は `tools/plot_lib.py` が問題文の表・式と照合する。グラフを持つ問題は `quality.checks.figures` を `"auto"`（機械で照合）か `"human"` にする（[plot-json-design.md](plot-json-design.md)）。
+
 ## 版は3つを分ける（Lemma と同じ）
 
 | 版 | 場所 | いつ上げるか |

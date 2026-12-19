@@ -9,7 +9,7 @@
 //     未確認 → 誤解の可能性あり → 補強学習中 → 補強問題を完答 → 時間を空けた再確認済み → 解消の可能性が高い
 //     再び検出されたら「誤解の可能性あり」に戻る。どの段階も推定で、誤解が無くなったことを保証するものではない。
 //   間隔（RECHECK）は仮の値（学習効果の実験から決めたものではない。docs/misconceptions.md）
-export const FILE_VERSION = '0.4.0';
+export const FILE_VERSION = '0.5.0';
 
 const DAY = 86400000;
 export const RECHECK = { gap: 3 * DAY, likelyChecks: 2, likelySpan: 7 * DAY };

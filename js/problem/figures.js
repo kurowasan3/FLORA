@@ -3,12 +3,22 @@
 //   ここで data/f-*.json の figs の情報から中身を入れる。
 //   解答用（role: "answer"）の図は、allowAnswer を付けて呼ぶまで中身を入れない（ファイルも読まない）。
 //   SVG は文字として読み込んで埋め込む（色が明暗の設定に合わせて変わる・将来の操作できる図のため）。
-export const FILE_VERSION = '0.4.0';
+import { plotSVG, tableHTML } from './plot.js';
+export const FILE_VERSION = '0.5.0';
 
 let esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export function setFigureEsc(fn) { esc = fn; }
 
 const svgCache = new Map();
+const jsonCache = new Map();
+async function loadJSON(src) {
+  if (!jsonCache.has(src)) {
+    jsonCache.set(src, fetch(src).then(r => { if (!r.ok) throw new Error(`${src} を読めません（${r.status}）`); return r.json(); })
+      .catch(e => { jsonCache.delete(src); throw e; }));
+  }
+  return jsonCache.get(src);
+}
+const plainText = (html) => String(html || '').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').trim();
 async function loadSVG(src) {
   if (!svgCache.has(src)) {
     svgCache.set(src, fetch(src).then(r => { if (!r.ok) throw new Error(`${src} を読めません（${r.status}）`); return r.text(); })
@@ -66,8 +76,23 @@ export function mountFigures(container, figs, { allowAnswer = false, onDone = ()
     } else if (info.format === 'png' || info.format === 'webp') {
       box.innerHTML = `<div class="fig-body"><img src="${esc(info.src)}" alt="${esc(info.alt)}" loading="lazy" decoding="async"></div>${captionHTML(info)}`;
       onDone(box);
+    } else if (info.format === 'plot-json' && info.src) {
+      // データからのグラフ：JSON の points をそのまま描く（値の検査はビルド前に済んでいる）
+      box.classList.add('fig-plot-box');
+      box.innerHTML = `<div class="fig-body loading" role="img" aria-label="${esc(info.alt)}"></div>${captionHTML(info)}`;
+      jobs.push(loadJSON(info.src).then(spec => {
+        const body = box.querySelector('.fig-body');
+        body.classList.remove('loading');
+        body.classList.add('fig-plot');
+        body.innerHTML = plotSVG(spec);
+        body.querySelector('svg')?.setAttribute('aria-hidden', 'true');
+        const det = document.createElement('details');
+        det.className = 'plot-data';
+        det.innerHTML = `<summary>表で見る</summary>${tableHTML(spec, plainText(info.cap))}`;
+        body.after(det);
+        onDone(box);
+      }).catch(e => { box.querySelector('.fig-body').innerHTML = `<div class="fig-missing">${esc(e.message)}</div>`; }));
     } else {
-      // plot-json はまだ描けない
       box.innerHTML = `<div class="fig-body fig-pending" role="img" aria-label="${esc(info.alt)}">${esc(info.alt)}<small>（準備中の図）</small></div>${captionHTML(info)}`;
       onDone(box);
     }

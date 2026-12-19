@@ -27,6 +27,7 @@ from content_lib import CONTENT, ROOT, figure_refs, load_bio, load_knowledge, lo
 from chemlib import check_equation  # noqa: E402
 from biolib import propagate, tree_nodes, tree_leaves  # noqa: E402
 import rights_lib as RL  # noqa: E402
+import plot_lib as PL  # noqa: E402
 
 GOLDEN = ROOT / 'tests' / 'golden' / 'ids.txt'
 SVGNS = '{http://www.w3.org/2000/svg}'
@@ -122,6 +123,8 @@ def check_problem(d, p, K, R, ids_seen):
             R.err(where, f'解答用の図 {fid} が解説で使われていません')
     used_files = {'problem.json'}
     for fg in p['figures']:
+        if fg['format'] == 'plot-json' and not fg.get('src'):
+            R.err(where, f'plot-json の図 {fg["id"]} に src（グラフの JSON）がありません')
         if fg.get('src'):
             f = d / fg['src']
             used_files.add(fg['src'])
@@ -133,6 +136,20 @@ def check_problem(d, p, K, R, ids_seen):
                 if spec.exists():
                     used_files.add(spec.name)
                 check_svg_file(f, R, where)
+            elif fg['format'] == 'plot-json':
+                # データからのグラフ：値が問題文の表・式と一致するか（docs/plot-json-design.md）
+                if f.suffix != '.json':
+                    R.err(where, f'plot-json の図 {fg["id"]} のファイルは .json にしてください')
+                    continue
+                pe, pw = PL.check_plot(f, p, fg)
+                if p['quality']['checks'].get('figures') not in ('auto', 'human'):
+                    pe.append(f'plot-json の図 {fg["id"]} があるのに quality.checks.figures が "auto"（値を機械で照合した）か "human" になっていません')
+                for m in pe:
+                    R.err(where, m)
+                for m in pw:
+                    R.warn(where, m)
+            elif f.suffix == '.json':
+                R.err(where, f'{fg["src"]} は .json ですが、format が plot-json ではありません')
             elif f.stat().st_size > MAX_IMG:
                 R.err(where, f'{fg["src"]} が大きすぎます（{f.stat().st_size} バイト。長辺 1600px 以下の WebP に）')
     for f in d.iterdir():

@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "flora-plot/1",
+  "title": "FLORA のデータからのグラフ（plot-json）",
+  "description": "描画（js/problem/plot.js）は points だけを使う。値が問題文の表・式と一致するかは tools/plot_lib.py が検査する。docs/plot-json-design.md",
+  "type": "object",
+  "required": ["schema", "schematic", "x", "y", "series"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "flora-plot/1" },
+    "schematic": { "type": "boolean", "description": "true なら模式図（目盛りの数値を描かない）。この段階では使わない" },
+    "x": { "$ref": "#/$defs/axis" },
+    "y": { "$ref": "#/$defs/axis" },
+    "series": { "type": "array", "minItems": 1, "maxItems": 4, "items": { "$ref": "#/$defs/series" } },
+    "refs": {
+      "type": "array", "maxItems": 4,
+      "items": {
+        "type": "object", "required": ["axis", "value"], "additionalProperties": false,
+        "properties": {
+          "axis": { "enum": ["x", "y"] },
+          "value": { "type": "number" },
+          "label": { "type": "string", "maxLength": 40 }
+        }
+      }
+    },
+    "note": { "type": "string", "maxLength": 200 }
+  },
+  "$defs": {
+    "axis": {
+      "type": "object", "required": ["label", "unit", "scale", "min", "max"], "additionalProperties": false,
+      "properties": {
+        "label": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "unit": { "type": "string", "minLength": 1, "maxLength": 20 },
+        "scale": { "enum": ["linear", "log10"] },
+        "min": { "type": "number" },
+        "max": { "type": "number" }
+      }
+    },
+    "cells": {
+      "type": "object", "additionalProperties": false,
+      "description": "行と列の番号は 0 始まり。from と to は両端を含む",
+      "properties": {
+        "row": { "type": "integer", "minimum": 0 },
+        "col": { "type": "integer", "minimum": 0 },
+        "from": { "type": "integer", "minimum": 0 },
+        "to": { "type": "integer", "minimum": 0 }
+      },
+      "required": ["from", "to"],
+      "oneOf": [ { "required": ["row"], "not": { "required": ["col"] } }, { "required": ["col"], "not": { "required": ["row"] } } ]
+    },
+    "tableSource": {
+      "type": "object", "required": ["kind", "table", "x", "y"], "additionalProperties": false,
+      "properties": {
+        "kind": { "const": "table" },
+        "table": { "type": "integer", "minimum": 0, "description": "問題文の text ブロックの array を現れた順に 0 から数えた番号" },
+        "x": { "$ref": "#/$defs/cells" },
+        "y": { "$ref": "#/$defs/cells" }
+      }
+    },
+    "formulaSource": {
+      "type": "object", "required": ["kind", "expr", "x"], "additionalProperties": false,
+      "properties": {
+        "kind": { "const": "formula" },
+        "expr": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "x": {
+          "type": "object", "required": ["from", "to", "n", "spacing"], "additionalProperties": false,
+          "properties": {
+            "from": { "type": "number" }, "to": { "type": "number" },
+            "n": { "type": "integer", "minimum": 2, "maximum": 200 },
+            "spacing": { "enum": ["linear", "log"] }
+          }
+        }
+      }
+    },
+    "series": {
+      "type": "object", "required": ["id", "label", "mark", "line", "source", "points"], "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "mark": { "enum": ["circle", "square", "triangle", "diamond", "none"] },
+        "line": { "enum": ["none", "solid", "dashed", "dotted"] },
+        "join": { "enum": ["measured", "formula"] },
+        "joinNote": { "type": "string", "minLength": 10, "maxLength": 200 },
+        "formulaLabel": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "source": { "oneOf": [ { "$ref": "#/$defs/tableSource" }, { "$ref": "#/$defs/formulaSource" } ] },
+        "points": {
+          "type": "array", "minItems": 1, "maxItems": 200,
+          "items": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number" } }
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "source": { "properties": { "kind": { "const": "formula" } } } } },
+          "then": {
+            "required": ["formulaLabel"],
+            "properties": { "mark": { "const": "none" }, "line": { "enum": ["solid", "dashed", "dotted"] }, "join": { "const": "formula" } },
+            "not": { "required": ["joinNote"] }
+          }
+        },
+        {
+          "if": { "properties": { "source": { "properties": { "kind": { "const": "table" } } } } },
+          "then": {
+            "not": { "required": ["formulaLabel"] },
+            "properties": { "join": { "const": "measured" } },
+            "if": { "required": ["join"] },
+            "then": {
+              "required": ["joinNote"],
+              "properties": { "line": { "enum": ["solid", "dashed", "dotted"] }, "mark": { "enum": ["circle", "square", "triangle", "diamond"] } }
+            },
+            "else": {
+              "not": { "required": ["joinNote"] },
+              "properties": { "line": { "const": "none" }, "mark": { "enum": ["circle", "square", "triangle", "diamond"] } }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,5 @@
 :root {
-  --flora-version: '0.4.0';
+  --flora-version: '0.5.0';
   --paper: #f6f4ee;
   --card: #ffffff;
   --ink: #1c1d21;
@@ -14,6 +14,10 @@
   --bad-soft: #fbe9e5;
   --warn: #b7791f;
   --warn-soft: #fbf1df;
+  --plot-1: #1f5fa8;
+  --plot-2: #b8442f;
+  --plot-3: #2f7a34;
+  --plot-4: #7b4ba0;
   --radius: 14px;
   --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
@@ -55,6 +59,10 @@
     --bad-soft: #3a1f1a;
     --warn: #e5b45e;
     --warn-soft: #352a15;
+    --plot-1: #8ab8f2;
+    --plot-2: #f0907e;
+    --plot-3: #8fd493;
+    --plot-4: #cba3ec;
     --g-bg: #1b1d22;
     --g-grid: #24272d;
     --g-major: #343841;
@@ -90,6 +98,10 @@
     --bad-soft: #3a1f1a;
     --warn: #e5b45e;
     --warn-soft: #352a15;
+    --plot-1: #8ab8f2;
+    --plot-2: #f0907e;
+    --plot-3: #8fd493;
+    --plot-4: #cba3ec;
     --g-bg: #1b1d22;
     --g-grid: #24272d;
     --g-major: #343841;
@@ -1123,3 +1135,34 @@ details.howto ol { margin: 8px 0 0; padding-left: 1.2em; line-height: 1.8; }
 .misc-alert { margin: 10px 0; display: grid; gap: 8px; }
 .misc-alert .misc { display: grid; gap: 4px; padding: 10px 12px; border-radius: 10px; border: 1.5px dashed var(--warn); background: var(--warn-soft); }
 .misc-alert .btn { justify-self: start; margin-top: 4px; }
+
+/* データからのグラフ（js/problem/plot.js）。色に加えて印の形・線の種類で系列を区別する */
+figure.pfig .fig-body.fig-plot { max-width: 460px; color: var(--ink); }
+.pfig svg.plot text { font-family: system-ui, -apple-system, "Hiragino Sans", sans-serif; fill: currentColor; }
+.pfig svg.plot .tick { font-size: 12px; fill: var(--ink-2); }
+.pfig svg.plot .atitle { }
+.pfig svg.plot .slabel { font-size: 12.5px; }
+.pfig svg.plot .reflabel { font-size: 11.5px; fill: var(--ink-2); }
+.pfig svg.plot .grid { stroke: var(--line); stroke-width: 1; }
+.pfig svg.plot .axis { stroke: currentColor; stroke-width: 1.2; fill: none; }
+.pfig svg.plot .ref { stroke: var(--ink-3); stroke-width: 1.2; stroke-dasharray: 3 3; }
+.pfig svg.plot .ln { fill: none; stroke-width: 2; }
+.pfig svg.plot .mk { stroke-width: 1.6; }
+.pfig svg.plot .s0 { color: var(--plot-1); } .pfig svg.plot .s1 { color: var(--plot-2); }
+.pfig svg.plot .s2 { color: var(--plot-3); } .pfig svg.plot .s3 { color: var(--plot-4); }
+.pfig svg.plot .series .ln { stroke: currentColor; }
+.pfig svg.plot .series .mk { fill: currentColor; stroke: var(--card, #fff); }
+/* 2・4 番目の系列は中抜きの印（重なった点も見え、色に頼らない区別が増える） */
+.pfig svg.plot .s1 .mk, .pfig svg.plot .s3 .mk { fill: none; stroke: currentColor; stroke-width: 1.8; }
+.pfig svg.plot .series .slabel { fill: currentColor; }
+figure.pfig details.plot-data { margin: 6px auto 0; max-width: 460px; text-align: left; font-size: 13px; overflow-x: auto; }
+figure.pfig details.plot-data summary { cursor: pointer; color: var(--accent); }
+figure.pfig table.plot-table { border-collapse: collapse; margin: 6px 0; font-variant-numeric: tabular-nums; width: 100%; }
+figure.pfig table.plot-table caption { text-align: left; color: var(--ink-2); padding-bottom: 4px; }
+figure.pfig table.plot-table th, figure.pfig table.plot-table td { border: 1px solid var(--line); padding: 3px 6px; text-align: right; }
+figure.pfig table.plot-table thead th { text-align: center; font-weight: 500; }
+figure.pfig .plot-formula, figure.pfig .plot-note { margin: 4px 0; color: var(--ink-2); }
+/* 別解・補足（solutions の alt・note） */
+details.sol-alt { margin: 10px 0 0; border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; }
+details.sol-alt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+details.sol-alt[open] > summary { margin-bottom: 6px; }

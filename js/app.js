@@ -1,6 +1,7 @@
 import { mountFigures, setFigureEsc } from './problem/figures.js';
 // 版の確認用（古いファイルに FILE_VERSION が無くても読み込みが止まらないよう名前空間で取り込む）
 import * as M_FIG from './problem/figures.js';
+import * as M_PLOT from './problem/plot.js';
 import * as M_SCHED from './scheduler.js';
 import * as M_PARSER from './parser.js';
 import * as M_CAT from './catalog.js';
@@ -18,7 +19,7 @@ import {
   loadKmapIndex, loadKmapField, normText,
 } from './catalog.js';
 
-const VERSION = '0.4.0';
+const VERSION = '0.5.0';
 const KEY = M_STORE.KEY;   // 'flora.v1'：同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -618,6 +619,12 @@ function nextStep() { lastActivity = Date.now(); stopTimer(); session.i++; saveS
 function bigOps(html) {
   return html.replace(/\$([^$]+)\$/g, (m, body) => /\\(int|iint|sum|prod|lim)\b/.test(body) && !/\\displaystyle/.test(body) ? `$\\displaystyle ${body}$` : m);
 }
+// 別解（alt）・補足（note）を開閉式で。図と数式は解説の枠ごと mountFigures・math で描く（閉じていても中身は作っておく）
+function altSolutionsHTML(alt) {
+  return (alt || []).map(x => `<details class="sol-alt" data-sol="${esc(x.id)}"><summary>${x.kind === 'alt' ? '別解' : '補足'}</summary>`
+    + `<div class="qhtml sol">${formatSolution(x.html)}</div></details>`).join('');
+}
+
 function formatSolution(html) {
   if (!html) return '';
   const keep = [];
@@ -1159,6 +1166,7 @@ function renderWritten(step, e) {
     return `<div class="solution fade-in" id="solbox">
         <div class="title">解答・解説</div>
         <div class="qhtml sol">${formatSolution(b.s) || '（解説なし）'}</div>
+        ${altSolutionsHTML(b.alt)}
         ${b.k ? `<div class="keypoint"><b>核となる考え方</b>${b.k}</div>` : ''}
         ${conceptBlock(e)}
         ${e.th || e.tg ? `<div class="methods">${e.th ? `<span class="chip plain">${e.th}</span>` : ''}${(e.tg || []).map(t => `<span class="chip plain">${esc(t)}</span>`).join('')}</div>` : ''}
@@ -1927,7 +1935,7 @@ loadCatalog().then((meta) => {
 // アップロード漏れの検出：各ファイルの版が app.js と一致するか
 function staleFiles() {
   const cssV = getComputedStyle(document.documentElement).getPropertyValue('--flora-version').replace(/['"\s]/g, '');
-  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/misc_model.js': M_MISC.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'css/style.css': cssV };
+  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/misc_model.js': M_MISC.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'js/problem/plot.js': M_PLOT.FILE_VERSION, 'css/style.css': cssV };
   return Object.entries(list).filter(([, v]) => v !== VERSION).map(([k]) => k);
 }
 // 起動時の記録の読み込みで起きたこと（読めない・一部壊れていた・新しい版の記録）

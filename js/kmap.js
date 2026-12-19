@@ -6,7 +6,7 @@
 import { isActive, stage, STAGE_LABEL } from './misc_model.js';
 import { MASTERY, STATUS_LABEL, STATUS_MARK, masteryMap, prerequisiteChain, missingPrerequisites, dependents, unitLayers, searchConcepts } from './kmap_model.js';
 
-export const FILE_VERSION = '0.4.0';
+export const FILE_VERSION = '0.5.0';
 
 let C = null;   // app.js から渡すもの（esc・math・状態・問題の一覧・開く関数など）
 const $ = (s, el = document) => el.querySelector(s);
