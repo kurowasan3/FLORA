@@ -1,0 +1,12 @@
+{
+ "id": "HOM-GLU-016",
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "sha256_before": "733624d88de8191558864585d0e939830a2d795b92171627c01f26ff6883c3ba",
+ "sha256_after": "4ba7c5eb7dd91acd2c51294adc7b5610d508c6085ed3e97decf8187bb8fa6499",
+ "plot_sha256": "75b58f2afe8b3cc24f8263ba3490e396476e573b255f429845ec6f71eb2ef065",
+ "audit": "reviews/plot-pilot/audit/HOM-GLU-016.json",
+ "audit_sha256": "df5f31bd93d13c0663a992d3b01f92bb7ea09e3b3990611392e75d5b05cd3171",
+ "validate": "問題 1873問・図 20枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件",
+ "warnings": []
+}

@@ -1,0 +1,12 @@
+{
+ "id": "CEL-ENZ-027",
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "sha256_before": "e9d9bac6a403d91b0d5b129f1bddf1f29d0110d6758d630b0f4679806590b3d5",
+ "sha256_after": "0fef9ff78a0721ac23ca8ca9463f7a5ce055e19031a6207f29f8a7a6e06c001c",
+ "plot_sha256": "ae1b9f06df32c381f03dda0428879db4315c20e69a96364e64d3d63d62d4297e",
+ "audit": "reviews/plot-pilot/audit/CEL-ENZ-027.json",
+ "audit_sha256": "5321702eb46417ba6860192623dcc0ac4990a8d26c65c9c5e1ad20c6dc945f4c",
+ "validate": "問題 1873問・図 15枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件",
+ "warnings": []
+}

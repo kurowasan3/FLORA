@@ -1,0 +1,159 @@
+{
+ "schema": "flora-plot/1",
+ "schematic": false,
+ "x": {
+  "label": "基質濃度",
+  "unit": "mM",
+  "scale": "linear",
+  "min": 0,
+  "max": 40
+ },
+ "y": {
+  "label": "反応速度",
+  "unit": "相対値",
+  "scale": "linear",
+  "min": 0,
+  "max": 100
+ },
+ "series": [
+  {
+   "id": "ctrl",
+   "label": "対照",
+   "mark": "circle",
+   "line": "none",
+   "source": {
+    "kind": "table",
+    "table": 0,
+    "x": {
+     "row": 0,
+     "from": 1,
+     "to": 6
+    },
+    "y": {
+     "row": 1,
+     "from": 1,
+     "to": 6
+    }
+   },
+   "points": [
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     5,
+     50
+    ],
+    [
+     10,
+     80
+    ],
+    [
+     20,
+     94
+    ],
+    [
+     40,
+     98
+    ]
+   ]
+  },
+  {
+   "id": "ctp",
+   "label": "CTP を加えた",
+   "mark": "square",
+   "line": "none",
+   "source": {
+    "kind": "table",
+    "table": 0,
+    "x": {
+     "row": 0,
+     "from": 1,
+     "to": 6
+    },
+    "y": {
+     "row": 2,
+     "from": 1,
+     "to": 6
+    }
+   },
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     5,
+     20
+    ],
+    [
+     10,
+     50
+    ],
+    [
+     20,
+     80
+    ],
+    [
+     40,
+     94
+    ]
+   ]
+  },
+  {
+   "id": "atp",
+   "label": "ATP を加えた",
+   "mark": "triangle",
+   "line": "none",
+   "source": {
+    "kind": "table",
+    "table": 0,
+    "x": {
+     "row": 0,
+     "from": 1,
+     "to": 6
+    },
+    "y": {
+     "row": 3,
+     "from": 1,
+     "to": 6
+    }
+   },
+   "points": [
+    [
+     1,
+     10
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     5,
+     74
+    ],
+    [
+     10,
+     92
+    ],
+    [
+     20,
+     98
+    ],
+    [
+     40,
+     99
+    ]
+   ]
+  }
+ ],
+ "note": "測定点のみ。点と点の間の値は測られていない"
+}

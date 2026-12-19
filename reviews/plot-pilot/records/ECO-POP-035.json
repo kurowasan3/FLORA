@@ -1,0 +1,12 @@
+{
+ "id": "ECO-POP-035",
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "sha256_before": "55b52a2d774454fe0f5501d11faac451eba18222fc51e5c144aad34d95d2cb70",
+ "sha256_after": "14458c40f76aad5b3da780b11eb491bbd0b96c1b41f699b27582ddbb1281d5a0",
+ "plot_sha256": "30bbe5780cb41fe89abe048c373c6f8900caaee84fdb7aacc77fb97695a689ae",
+ "audit": "reviews/plot-pilot/audit/ECO-POP-035.json",
+ "audit_sha256": "a014c2456daef5374cb9d80e97130cf3c0e98a8e82c9253fdd4d7dff59e5b939",
+ "validate": "問題 1873問・図 19枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件",
+ "warnings": []
+}

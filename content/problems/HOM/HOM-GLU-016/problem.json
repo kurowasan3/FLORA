@@ -45,7 +45,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-plot1",
+   "role": "answer",
+   "kind": "graph",
+   "format": "plot-json",
+   "src": "a-plot1.json",
+   "alt": "横軸はライトを消してからの時間 t（分）、縦軸は胸部温度（℃）。どちらも 0 分で 40.0 ℃。大型種は 1・2・3・4 分で 37.0・34.5・32.3・30.4 ℃、小型種は 28.0・23.2・21.3・20.5 ℃で、どの時刻でも小型種のほうが低い。点線は室温 20 ℃。",
+   "caption": "問題文の表の値（測定点）と室温（点線）"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -72,6 +82,10 @@
    "kind": "main",
    "blocks": [
     {
+     "type": "figure",
+     "ref": "a-plot1"
+    },
+    {
      "type": "text",
      "tex": "\\textbf{(1)} 大型種：$\\dfrac{\\Delta T_b}{\\Delta t}=34.5-37.0=\\boldsymbol{-2.5}$，$T_b-T_a=37.0-20=\\boldsymbol{17.0}$，$K=\\dfrac{2.5}{17.0}=0.147\\approx\\boldsymbol{0.15}$．\n小型種：$23.2-28.0=\\boldsymbol{-4.8}$，$28.0-20=\\boldsymbol{8.0}$，$K=\\dfrac{4.8}{8.0}=\\boldsymbol{0.60}$．ほかの時刻でも大型種は約 0.15，小型種は約 0.60 でほぼ一定であり，体の小さい種ほど速く冷える．\n\n\\textbf{(2)} 1 分間に $T_b-T_a$ が $K(T_b-T_a)$ だけ減るので，1 分後には $\\boldsymbol{(1-K)}$ \\textbf{倍}になる．温度差は一定の時間ごとに一定の割合で減っていく．大型種では $t=0$ の差 20 が 0.85 倍ずつになるので，$t=6$ では $20\\times0.85^6=20\\times0.377=7.5$，$T_b=20+7.5=\\boldsymbol{27.5\\,^\\circ\\mathrm{C}}$．\n\n\\textbf{(3)} $T_b-T_a$ が 20 から 5 になる，すなわち $\\dfrac14$ になるまでの分数 $n$ を求める．\n大型種：$0.85^n=\\dfrac14$．$\\log_{10}0.85=\\log_{10}\\dfrac{17}{20}=1.230-1.301=-0.071$ より $n=\\dfrac{-0.602}{-0.071}=8.48\\approx\\boldsymbol{8.5}$ \\textbf{分}．\n小型種：$0.40^n=\\dfrac14$．$\\log_{10}0.4=2\\times0.301-1=-0.398$ より $n=\\dfrac{-0.602}{-0.398}=1.51\\approx\\boldsymbol{1.5}$ \\textbf{分}．\n\n\\textbf{(4)} 室温 $10\\,^\\circ\\mathrm{C}$ では温度差が 30 から 15，すなわち $\\dfrac12$ になるまでの時間：$0.85^n=\\dfrac12$ より $n=\\dfrac{-0.301}{-0.071}=4.24\\approx\\boldsymbol{4.2}$ 分．\n冷える速さは温度差に比例するので，室温が低いほど同じ温度まで速く下がる．風が当たると体表の暖まった空気が吹き払われて熱が奪われやすくなるので，\\textbf{$K$ は大きくなる}．\\hfill$\\square$"
     }
@@ -96,7 +110,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-19",
+    "by": "Claude（claude-opus-5-5）",
+    "note": "データからのグラフ a-plot1（plot-json、問題文の表の値）を解説の先頭に追加。値は tools/plot_lib.py で照合。点検 reviews/plot-pilot/audit/HOM-GLU-016.json"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -118,7 +139,7 @@
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false,
    "ai": {

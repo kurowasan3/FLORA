@@ -41,7 +41,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-plot1",
+   "role": "answer",
+   "kind": "graph",
+   "format": "plot-json",
+   "src": "a-plot1.json",
+   "alt": "横軸は基質濃度（mM）、縦軸は反応速度（相対値）。対照では、基質濃度 1・2・5・10・20・40 mM で反応速度が 4・14・50・80・94・98。CTP を加えると、同じ基質濃度での値はどれも対照より小さい（1・4・20・50・80・94）。ATP を加えると、どれも対照より大きいか等しい（10・31・74・92・98・99）。",
+   "caption": "問題文の表の値（測定点）"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -67,6 +77,10 @@
    "id": "main",
    "kind": "main",
    "blocks": [
+    {
+     "type": "figure",
+     "ref": "a-plot1"
+    },
     {
      "type": "text",
      "tex": "\\textbf{(1)} $14\\div4=\\boldsymbol{3.5}$ 倍。基質と酵素の結合が単純な（双曲線形の）場合，基質濃度を 2 倍にしても速度は 2 倍未満にしかならない。2 倍を超えて増えるのは，基質が結合すると酵素の立体構造が変わって次の基質が結合しやすくなるためで，曲線は低濃度で立ち上がりのゆるやかな \\textbf{S 字形}になる。このように活性部位以外の部位への結合などで立体構造が変わり活性が調節される酵素を\\textbf{アロステリック酵素}という。\n\n\\textbf{(2)} 基質 40 mM では対照 98，CTP 94 で，基質濃度をさらに上げればほぼ同じ最大の速度に近づく。CTP は最大の速度を\\textbf{下げず}，同じ速度を得るのに必要な基質濃度を高くする（曲線が右へずれる）。反応系の最終産物が最初の段階の酵素を抑えるので\\textbf{フィードバック調節（フィードバック阻害）}である。\n\n\\textbf{(3)} ａ CTP↑ → 酵素 E の活性↓ → CTP の合成↓（\\textbf{減る}）。最終産物が増えすぎるのを防ぐ負のフィードバックである。ｂ ATP↑ → 酵素 E の活性↑ → CTP の合成↑（\\textbf{増える}）。\n\n\\textbf{(4)} DNA や RNA の合成にはプリンヌクレオチドとピリミジンヌクレオチドの両方がほぼ決まった割合で必要である。ATP が多いときに CTP の合成を促し，CTP が多いときに抑えることで，\\textbf{両者の量のつり合い}が保たれる。\\hfill$\\square$"
@@ -94,7 +108,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-19",
+    "by": "Claude（claude-opus-5-5）",
+    "note": "データからのグラフ a-plot1（plot-json、問題文の表の値）を解説の先頭に追加。値は tools/plot_lib.py で照合。点検 reviews/plot-pilot/audit/CEL-ENZ-027.json"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -116,7 +137,7 @@
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

@@ -1,0 +1,147 @@
+{
+ "schema": "flora-plot/1",
+ "schematic": false,
+ "x": {
+  "label": "パルス開始からの時間",
+  "unit": "秒",
+  "scale": "linear",
+  "min": 0,
+  "max": 120
+ },
+ "y": {
+  "label": "全放射能に対する割合",
+  "unit": "%",
+  "scale": "linear",
+  "min": 0,
+  "max": 100
+ },
+ "series": [
+  {
+   "id": "c4",
+   "label": "C₄ 化合物",
+   "mark": "circle",
+   "line": "none",
+   "source": {
+    "kind": "table",
+    "table": 0,
+    "x": {
+     "row": 0,
+     "from": 1,
+     "to": 5
+    },
+    "y": {
+     "row": 5,
+     "from": 1,
+     "to": 5
+    }
+   },
+   "points": [
+    [
+     5,
+     86
+    ],
+    [
+     15,
+     70
+    ],
+    [
+     30,
+     50
+    ],
+    [
+     60,
+     30
+    ],
+    [
+     120,
+     18
+    ]
+   ]
+  },
+  {
+   "id": "pga",
+   "label": "PGA",
+   "mark": "square",
+   "line": "none",
+   "source": {
+    "kind": "table",
+    "table": 0,
+    "x": {
+     "row": 0,
+     "from": 1,
+     "to": 5
+    },
+    "y": {
+     "row": 4,
+     "from": 1,
+     "to": 5
+    }
+   },
+   "points": [
+    [
+     5,
+     10
+    ],
+    [
+     15,
+     20
+    ],
+    [
+     30,
+     26
+    ],
+    [
+     60,
+     20
+    ],
+    [
+     120,
+     12
+    ]
+   ]
+  },
+  {
+   "id": "sugar",
+   "label": "糖リン酸・スクロース",
+   "mark": "triangle",
+   "line": "none",
+   "source": {
+    "kind": "table",
+    "table": 0,
+    "x": {
+     "row": 0,
+     "from": 1,
+     "to": 5
+    },
+    "y": {
+     "row": 6,
+     "from": 1,
+     "to": 5
+    }
+   },
+   "points": [
+    [
+     5,
+     4
+    ],
+    [
+     15,
+     10
+    ],
+    [
+     30,
+     24
+    ],
+    [
+     60,
+     50
+    ],
+    [
+     120,
+     70
+    ]
+   ]
+  }
+ ],
+ "note": "草本 Y の測定点のみ（草本 X は表を参照）。点と点の間の値は測られていない"
+}

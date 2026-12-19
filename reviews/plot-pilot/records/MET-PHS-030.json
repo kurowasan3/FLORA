@@ -1,0 +1,12 @@
+{
+ "id": "MET-PHS-030",
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "sha256_before": "fe079df555b4aaf01c75e631f0990ab1c7a1ac0850e53d778d26202f4e915559",
+ "sha256_after": "96adfe3229010f363e6ca02824fe4e2512ce99149073116b50206ef831a61cd9",
+ "plot_sha256": "162f254609eda31f7460e52f8ad8e49ad482167e54076c012ba91616f277833b",
+ "audit": "reviews/plot-pilot/audit/MET-PHS-030.json",
+ "audit_sha256": "32dda355fb368ec6c8384e6b5afbd5b0f40212566353c0cd05264c13742dcbd9",
+ "validate": "問題 1873問・図 17枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件",
+ "warnings": []
+}

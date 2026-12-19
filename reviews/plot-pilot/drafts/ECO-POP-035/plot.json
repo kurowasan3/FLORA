@@ -1,0 +1,91 @@
+{
+ "schema": "flora-plot/1",
+ "schematic": false,
+ "x": {
+  "label": "繁殖つがい数 N",
+  "unit": "つがい",
+  "scale": "linear",
+  "min": 0,
+  "max": 50
+ },
+ "y": {
+  "label": "巣立ちひな数 f",
+  "unit": "羽／つがい",
+  "scale": "linear",
+  "min": 0,
+  "max": 10
+ },
+ "series": [
+  {
+   "id": "obs",
+   "label": "巣箱をかけたあとの測定値",
+   "mark": "circle",
+   "line": "none",
+   "source": {
+    "kind": "table",
+    "table": 0,
+    "x": {
+     "row": 0,
+     "from": 1,
+     "to": 5
+    },
+    "y": {
+     "row": 1,
+     "from": 1,
+     "to": 5
+    }
+   },
+   "points": [
+    [
+     18,
+     8.3
+    ],
+    [
+     25,
+     7.5
+    ],
+    [
+     30,
+     6.9
+    ],
+    [
+     36,
+     6.2
+    ],
+    [
+     45,
+     5.1
+    ]
+   ]
+  },
+  {
+   "id": "fit",
+   "label": "近似直線（問題文の式）",
+   "mark": "none",
+   "line": "solid",
+   "join": "formula",
+   "formulaLabel": "f = 10.5 − 0.12N",
+   "source": {
+    "kind": "formula",
+    "expr": "10.5-0.12*x",
+    "x": {
+     "from": 18,
+     "to": 45,
+     "n": 2,
+     "spacing": "linear"
+    }
+   },
+   "points": [
+    [
+     18.0,
+     8.34
+    ],
+    [
+     45.0,
+     5.1
+    ]
+   ]
+  }
+ ],
+ "note": "測定値は点のみ。近似直線は測定の範囲（N = 18〜45）だけを描いた"
+}

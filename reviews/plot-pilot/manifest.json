@@ -1,0 +1,132 @@
+{
+ "what": "データからのグラフ（plot-json）を1問ずつ付ける（最初の段階）",
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "base_commit": "5d61bb91be596a76b0ef6b539c749ed35a7c9d2b",
+ "design": "docs/plot-json-design.md",
+ "items": [
+  {
+   "id": "CEL-ENZ-027",
+   "file": "content/problems/CEL/CEL-ENZ-027/problem.json",
+   "sha256_before": "e9d9bac6a403d91b0d5b129f1bddf1f29d0110d6758d630b0f4679806590b3d5",
+   "figure": {
+    "id": "a-plot1",
+    "src": "a-plot1.json",
+    "role": "answer",
+    "kind": "graph",
+    "format": "plot-json"
+   }
+  },
+  {
+   "id": "MET-PHS-029",
+   "file": "content/problems/MET/MET-PHS-029/problem.json",
+   "sha256_before": "0d0982d89cc41b5335d880f4136c3e891b17b6da5f181c6654a15d0049a3e724",
+   "figure": {
+    "id": "a-plot1",
+    "src": "a-plot1.json",
+    "role": "answer",
+    "kind": "graph",
+    "format": "plot-json"
+   }
+  },
+  {
+   "id": "MET-PHS-030",
+   "file": "content/problems/MET/MET-PHS-030/problem.json",
+   "sha256_before": "fe079df555b4aaf01c75e631f0990ab1c7a1ac0850e53d778d26202f4e915559",
+   "figure": {
+    "id": "a-plot1",
+    "src": "a-plot1.json",
+    "role": "answer",
+    "kind": "graph",
+    "format": "plot-json"
+   }
+  },
+  {
+   "id": "RES-NEU-049",
+   "file": "content/problems/RES/RES-NEU-049/problem.json",
+   "sha256_before": "3b237dc706b9d9fb3486d2e7c7d3da98f5ea26160c7ec9d210a631f1373d2a5f",
+   "figure": {
+    "id": "a-plot1",
+    "src": "a-plot1.json",
+    "role": "answer",
+    "kind": "graph",
+    "format": "plot-json"
+   }
+  },
+  {
+   "id": "ECO-POP-035",
+   "file": "content/problems/ECO/ECO-POP-035/problem.json",
+   "sha256_before": "55b52a2d774454fe0f5501d11faac451eba18222fc51e5c144aad34d95d2cb70",
+   "figure": {
+    "id": "a-plot1",
+    "src": "a-plot1.json",
+    "role": "answer",
+    "kind": "graph",
+    "format": "plot-json"
+   }
+  },
+  {
+   "id": "HOM-GLU-016",
+   "file": "content/problems/HOM/HOM-GLU-016/problem.json",
+   "sha256_before": "733624d88de8191558864585d0e939830a2d795b92171627c01f26ff6883c3ba",
+   "figure": {
+    "id": "a-plot1",
+    "src": "a-plot1.json",
+    "role": "answer",
+    "kind": "graph",
+    "format": "plot-json"
+   }
+  }
+ ],
+ "allowed_changes": [
+  "figures（1つ追加）",
+  "solutions[0].blocks（先頭に figure ブロックを1つ追加）",
+  "provenance.revisions（1行追加）",
+  "quality.checks.figures（\"auto\"）"
+ ],
+ "unchanged": [
+  "id",
+  "answer（採点を含む）",
+  "statement",
+  "解説の文章",
+  "rights",
+  "quality.checks.human",
+  "quality.checks.ai",
+  "学習記録の形式"
+ ],
+ "checklist": [
+  {
+   "key": "values",
+   "text": "グラフの値は問題文の表（と問題文の式）だけから作られ、検査を通った"
+  },
+  {
+   "key": "meaning",
+   "text": "グラフにする意味がある（問題の要点が形・比較として見える。表のままで十分ではない）"
+  },
+  {
+   "key": "axes",
+   "text": "軸の量の名前・単位・範囲が問題文と合い、点がすべて範囲の中にある"
+  },
+  {
+   "key": "join",
+   "text": "測定点を線で結んでいない（結ぶなら joinNote に根拠がある）。式の系列は問題文の式で、外挿していない"
+  },
+  {
+   "key": "facts",
+   "text": "alt・caption・note・系列名は表から直接読み取れる事実だけで、曲線の形の名前やしくみの解釈を含まない"
+  },
+  {
+   "key": "answer",
+   "text": "答えの手がかりになる図なので role は answer（答え合わせまで出さない）"
+  },
+  {
+   "key": "derived",
+   "text": "解説で求める値（問題文にない値）を使った線を描いていない"
+  },
+  {
+   "key": "distinct",
+   "text": "系列は印の形か線の種類で区別でき、色だけに頼らない"
+  }
+ ],
+ "note": "コミットは結果を見てから判断するため、変更前の状態は base_commit（git にある）と sha256_before で保証する"
+}

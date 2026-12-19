@@ -1,0 +1,12 @@
+{
+ "id": "RES-NEU-049",
+ "date": "2026-12-19",
+ "by": "Claude（claude-opus-5-5）",
+ "sha256_before": "3b237dc706b9d9fb3486d2e7c7d3da98f5ea26160c7ec9d210a631f1373d2a5f",
+ "sha256_after": "379b24b1c92187fb1fd31f97427f4c4e4b97c9f72824482f6e03d4f70cc381c6",
+ "plot_sha256": "f4087583a312f52e962d65a46d4d6d314ce2b958b9e61299b31645cc1942ff7e",
+ "audit": "reviews/plot-pilot/audit/RES-NEU-049.json",
+ "audit_sha256": "8320695bfded632ba03a20d655e5ebe39401230134206601ebe5a0f2feb95f1c",
+ "validate": "問題 1873問・図 18枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件",
+ "warnings": []
+}

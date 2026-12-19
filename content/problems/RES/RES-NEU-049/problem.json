@@ -41,7 +41,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-plot1",
+   "role": "answer",
+   "kind": "graph",
+   "format": "plot-json",
+   "src": "a-plot1.json",
+   "alt": "横軸は細胞外の K⁺ 濃度（mmol/L、対数の目盛り）、縦軸は静止電位（mV）。測定値は 2.5・5・10・20・50・100・140 mmol/L で −82・−73・−60・−46・−25・−8・0 mV。破線は、問題文の式 58 log₁₀([K⁺]ₒ / 140) による K⁺ の平衡電位。50 mmol/L 以上では測定値と破線の差は 1 mV 以下で、濃度が低いほど測定値は破線より上（正の側）に離れ、2.5 mmol/L では約 19 mV 上にある。",
+   "caption": "問題文の表の値（測定点）と、問題文の式による K⁺ の平衡電位（破線）"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -68,6 +78,10 @@
    "kind": "main",
    "blocks": [
     {
+     "type": "figure",
+     "ref": "a-plot1"
+    },
+    {
      "type": "text",
      "tex": "\\textbf{(1)} $E_{\\mathrm{K}}=58\\log_{10}(5/140)=58\\times(-1.447)\\approx-84\\,\\mathrm{mV}$，$E_{\\mathrm{K}}=58\\log_{10}(100/140)=58\\times(-0.146)\\approx-8\\,\\mathrm{mV}$．\n$100\\,\\mathrm{mmol/L}$ では測定値 $-8\\,\\mathrm{mV}$ と一致するが，$5\\,\\mathrm{mmol/L}$ では測定値 $-73\\,\\mathrm{mV}$ は $E_{\\mathrm{K}}$ より約 $11\\,\\mathrm{mV}$ 正である．\n近似式の分子は $[\\mathrm{K^+}]_o+\\alpha[\\mathrm{Na^+}]_o$ である．$\\alpha$ が小さくても $[\\mathrm{Na^+}]_o$ が大きいので $\\alpha[\\mathrm{Na^+}]_o$ は数 $\\mathrm{mmol/L}$ 相当になる．$[\\mathrm{K^+}]_o$ が $100\\,\\mathrm{mmol/L}$ ならこの項は無視でき，膜は実質的に $\\mathrm{K^+}$ だけの電極としてふるまう（傾きはほぼ 1 けたあたり $58\\,\\mathrm{mV}$）．しかし $[\\mathrm{K^+}]_o$ が数 $\\mathrm{mmol/L}$ になると両項が同じ程度になり，\\textbf{わずかに漏れ込む }$\\boldsymbol{\\mathrm{Na^+}}$\\textbf{ の影響が無視できなくなって} $V$ は $E_{\\mathrm{K}}$ より正（$\\mathrm{Na^+}$ の平衡電位の側）にずれ，グラフの傾きもゆるやかになる．\n\n\\textbf{(2)} $x=10^{V/58}=10^{-73/58}\\approx0.0553$ とおくと，\n\\[ x=\\dfrac{5+140\\alpha}{140+14\\alpha}\\ \\Longrightarrow\\ \\alpha=\\dfrac{140x-5}{140-14x}=\\dfrac{7.74-5}{139.2}\\approx\\boldsymbol{0.020} \\]\nすなわち静止状態の膜は $\\mathrm{Na^+}$ を $\\mathrm{K^+}$ の約 $1/50$ の割合で通している．（検算：$\\alpha=0.020$ で $[\\mathrm{K^+}]_o=20\\,\\mathrm{mmol/L}$ を計算すると $58\\log_{10}(22.8/140.3)\\approx-46\\,\\mathrm{mV}$ で，表の値と合う．）\n\n\\textbf{(3)} 分子の $\\alpha[\\mathrm{Na^+}]_o$ が 0 になるので，$V=58\\log_{10}\\dfrac{5}{140+0.020\\times14}=58\\log_{10}\\dfrac{5}{140.3}\\approx\\boldsymbol{-84\\,\\mathrm{mV}}$．分母の $\\alpha[\\mathrm{Na^+}]_i$ はごく小さいので，$V$ はほぼ $E_{\\mathrm{K}}$ まで下がる（過分極する）．これは「ずれの原因が細胞外からの $\\mathrm{Na^+}$ の漏れ込みである」ことを確かめる実験にもなる．\n\n\\textbf{(4)} $V>E_{\\mathrm{K}}$ なので，$\\mathrm{K^+}$ には電位差より濃度差の力が勝り，$\\boldsymbol{\\mathrm{K^+}}$\\textbf{ は細胞外へ流出}し続ける．$\\mathrm{Na^+}$ は濃度差・電位差ともに内向きなので\\textbf{細胞内へ流入}し続ける（静止電位はこの 2 つの電流がつり合う電位である）．このままでは濃度差がしだいに失われるので，\\textbf{ナトリウムポンプ}が ATP のエネルギーで $\\mathrm{Na^+}$ を細胞外へ，$\\mathrm{K^+}$ を細胞内へ能動輸送して漏れを補い，濃度を一定に保っている．\\hfill$\\square$"
     }
@@ -93,7 +107,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-19",
+    "by": "Claude（claude-opus-5-5）",
+    "note": "データからのグラフ a-plot1（plot-json、問題文の表・式の値）を解説の先頭に追加。値は tools/plot_lib.py で照合。点検 reviews/plot-pilot/audit/RES-NEU-049.json"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -115,7 +136,7 @@
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },
