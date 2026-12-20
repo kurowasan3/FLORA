@@ -1,0 +1,24 @@
+{
+ "id": "RES-NEU-049",
+ "revision": 2,
+ "kind": "human-figures",
+ "date": "2026-12-20",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する",
+ "previous_record": "reviews/plot-pilot/records/RES-NEU-049.json",
+ "previous_record_sha256": "cc202f32671c32a6e92463a29792284bc7c9444b965d3a23082ea5c02498978c",
+ "start": "reviews/plot-pilot/revisions/RES-NEU-049.rev2.json",
+ "start_sha256": "69d5b81e5510aa1198704d94be4717bff3b38bec14501f19739a9b25fdf1b5d8",
+ "review": "reviews/plot-pilot/human-review/2026-12-20.json",
+ "review_sha256": "43b442c70c7fa07d4e2232e3c707319e1928c540fbc280c3260a0aab8b729ef7",
+ "changed": [
+  "quality.checks.figures（\"auto\" → \"human\"）",
+  "provenance.revisions（1行追加）"
+ ],
+ "sha256_before": "379b24b1c92187fb1fd31f97427f4c4e4b97c9f72824482f6e03d4f70cc381c6",
+ "sha256_after": "c1c2cc3d3f454ca851d723a37a9f9856feb394aa2518525f761a0ffed5ddb831",
+ "plot_sha256": "f4087583a312f52e962d65a46d4d6d314ce2b958b9e61299b31645cc1942ff7e",
+ "audit": "reviews/plot-pilot/audit/RES-NEU-049.json",
+ "audit_sha256": "8320695bfded632ba03a20d655e5ebe39401230134206601ebe5a0f2feb95f1c",
+ "validate": "問題 1873問・図 20枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件"
+}

@@ -119,6 +119,11 @@
     "date": "2026-12-19",
     "by": "Claude（claude-opus-5-5）",
     "note": "図 a-plot1 の alt を修正（alt の「ATP を加えると、どれも対照より大きいか等しい」は不正確（6点とも対照より大きく、等しい点はない））。グラフの値は変えていない。点検 reviews/plot-pilot/audit/CEL-ENZ-027.rev2.json"
+   },
+   {
+    "date": "2026-12-20",
+    "by": "Claude（claude-opus-5-5）",
+    "note": "人による図の確認（reviews/plot-pilot/human-review/2026-12-20.json、4項目すべて「問題なし」）を受けて quality.checks.figures を \"human\" に。quality.checks.human（問題全体の内容の確認）は変えていない"
    }
   ]
  },
@@ -142,7 +147,7 @@
   "checks": {
    "schema": true,
    "units": false,
-   "figures": "auto",
+   "figures": "human",
    "biology": true,
    "human": false
   },

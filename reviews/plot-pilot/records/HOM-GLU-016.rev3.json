@@ -1,0 +1,24 @@
+{
+ "id": "HOM-GLU-016",
+ "revision": 3,
+ "kind": "human-figures",
+ "date": "2026-12-20",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する",
+ "previous_record": "reviews/plot-pilot/records/HOM-GLU-016.rev2.json",
+ "previous_record_sha256": "509b90ca1d4f3e645e0762f158ba7ab3292b8a0c94958d4ec0554a2bafa1abda",
+ "start": "reviews/plot-pilot/revisions/HOM-GLU-016.rev3.json",
+ "start_sha256": "ca44c68d2cc81e725d5ff9512e4872b84b8bb363605c3dad92bae797352e1246",
+ "review": "reviews/plot-pilot/human-review/2026-12-20.json",
+ "review_sha256": "43b442c70c7fa07d4e2232e3c707319e1928c540fbc280c3260a0aab8b729ef7",
+ "changed": [
+  "quality.checks.figures（\"auto\" → \"human\"）",
+  "provenance.revisions（1行追加）"
+ ],
+ "sha256_before": "600b5075d09d25f810cbc5ad712e872d75d3e3631166d179d99ad27a7e32f35a",
+ "sha256_after": "6cd42daf7c37ae01d72cce42b54f00a2ef80f0ffd6c1ec8adf4712f1cac2c34f",
+ "plot_sha256": "75b58f2afe8b3cc24f8263ba3490e396476e573b255f429845ec6f71eb2ef065",
+ "audit": "reviews/plot-pilot/audit/HOM-GLU-016.rev2.json",
+ "audit_sha256": "a045602feba303afcf89ee24824b7060ff3b09805c4d2846663d5aca96792c02",
+ "validate": "問題 1873問・図 20枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件"
+}

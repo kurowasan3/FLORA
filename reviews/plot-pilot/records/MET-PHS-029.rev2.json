@@ -1,0 +1,24 @@
+{
+ "id": "MET-PHS-029",
+ "revision": 2,
+ "kind": "human-figures",
+ "date": "2026-12-20",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する",
+ "previous_record": "reviews/plot-pilot/records/MET-PHS-029.json",
+ "previous_record_sha256": "8f8d5cc025e2590f262a619600b443be89c3e9e86886527fd0cf5b5fac1ce10d",
+ "start": "reviews/plot-pilot/revisions/MET-PHS-029.rev2.json",
+ "start_sha256": "ee5b84e33d78d61ed5d85584e24f845492867fa9605babf66223c9281779ba34",
+ "review": "reviews/plot-pilot/human-review/2026-12-20.json",
+ "review_sha256": "43b442c70c7fa07d4e2232e3c707319e1928c540fbc280c3260a0aab8b729ef7",
+ "changed": [
+  "quality.checks.figures（\"auto\" → \"human\"）",
+  "provenance.revisions（1行追加）"
+ ],
+ "sha256_before": "e0148fedc8fefe4e875ed8c779114434b8edeb4686b4cc695139d03e39de7b63",
+ "sha256_after": "854eaec165802158b187790dc0a69531ac543e495c064690a99576013072b225",
+ "plot_sha256": "edab1d2f605732a2865598bfdee0f02b2b9bd9550680754d7b25ccd9a3ef20e0",
+ "audit": "reviews/plot-pilot/audit/MET-PHS-029.json",
+ "audit_sha256": "e929854a6f8864703ced96b61a41945db30aff4cc2c121ca999108d18f913779",
+ "validate": "問題 1873問・図 20枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件"
+}

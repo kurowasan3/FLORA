@@ -1,0 +1,20 @@
+{
+ "id": "CEL-ENZ-027",
+ "revision": 3,
+ "kind": "human-figures",
+ "date": "2026-12-20",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する",
+ "review": "reviews/plot-pilot/human-review/2026-12-20.json",
+ "review_sha256": "43b442c70c7fa07d4e2232e3c707319e1928c540fbc280c3260a0aab8b729ef7",
+ "addenda": [
+  {
+   "path": "reviews/plot-pilot/human-review/2026-12-20.addendum-1.json",
+   "sha256": "5de4bbd834438f9186e11ce7fecbee9b6926fd98c4e05aee14394b48dda31d3d"
+  }
+ ],
+ "previous_record": "reviews/plot-pilot/records/CEL-ENZ-027.rev2.json",
+ "previous_record_sha256": "ec8500035b5b16d6aef777805818a74dcb54d52e8280070abb3125465c94c045",
+ "problem_sha256_at_start": "3d579e9d3cce4ff6d3f0d9bf23cd6573039cb583aefcc8404efeaa969e95742b",
+ "change": "quality.checks.figures: \"auto\" → \"human\""
+}

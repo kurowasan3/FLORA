@@ -1,0 +1,24 @@
+{
+ "id": "CEL-ENZ-027",
+ "revision": 3,
+ "kind": "human-figures",
+ "date": "2026-12-20",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する",
+ "previous_record": "reviews/plot-pilot/records/CEL-ENZ-027.rev2.json",
+ "previous_record_sha256": "ec8500035b5b16d6aef777805818a74dcb54d52e8280070abb3125465c94c045",
+ "start": "reviews/plot-pilot/revisions/CEL-ENZ-027.rev3.json",
+ "start_sha256": "6e5ef25b8d8d77711aa18c6a4d3ab8b285ae56598e5909630a65f01851af73e2",
+ "review": "reviews/plot-pilot/human-review/2026-12-20.json",
+ "review_sha256": "43b442c70c7fa07d4e2232e3c707319e1928c540fbc280c3260a0aab8b729ef7",
+ "changed": [
+  "quality.checks.figures（\"auto\" → \"human\"）",
+  "provenance.revisions（1行追加）"
+ ],
+ "sha256_before": "3d579e9d3cce4ff6d3f0d9bf23cd6573039cb583aefcc8404efeaa969e95742b",
+ "sha256_after": "05794a0287f14d2bfd6d05197ca9840505a4796fa69186b30082833de2f875b6",
+ "plot_sha256": "ae1b9f06df32c381f03dda0428879db4315c20e69a96364e64d3d63d62d4297e",
+ "audit": "reviews/plot-pilot/audit/CEL-ENZ-027.rev2.json",
+ "audit_sha256": "690f63c2bee456df10825cdac9716fe3f9a63c963c67ca71936e6b34ab0f8c15",
+ "validate": "問題 1873問・図 20枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件"
+}

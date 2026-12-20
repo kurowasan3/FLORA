@@ -113,6 +113,11 @@
     "date": "2026-12-19",
     "by": "Claude（claude-opus-5-5）",
     "note": "データからのグラフ a-plot1（plot-json、問題文の表の値）を解説の先頭に追加。値は tools/plot_lib.py で照合。点検 reviews/plot-pilot/audit/MET-PHS-029.json"
+   },
+   {
+    "date": "2026-12-20",
+    "by": "Claude（claude-opus-5-5）",
+    "note": "人による図の確認（reviews/plot-pilot/human-review/2026-12-20.json、4項目すべて「問題なし」）を受けて quality.checks.figures を \"human\" に。quality.checks.human（問題全体の内容の確認）は変えていない"
    }
   ]
  },
@@ -136,7 +141,7 @@
   "checks": {
    "schema": true,
    "units": false,
-   "figures": "auto",
+   "figures": "human",
    "biology": true,
    "human": false
   },

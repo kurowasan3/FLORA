@@ -1,0 +1,20 @@
+{
+ "id": "MET-PHS-029",
+ "revision": 2,
+ "kind": "human-figures",
+ "date": "2026-12-20",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する",
+ "review": "reviews/plot-pilot/human-review/2026-12-20.json",
+ "review_sha256": "43b442c70c7fa07d4e2232e3c707319e1928c540fbc280c3260a0aab8b729ef7",
+ "addenda": [
+  {
+   "path": "reviews/plot-pilot/human-review/2026-12-20.addendum-1.json",
+   "sha256": "5de4bbd834438f9186e11ce7fecbee9b6926fd98c4e05aee14394b48dda31d3d"
+  }
+ ],
+ "previous_record": "reviews/plot-pilot/records/MET-PHS-029.json",
+ "previous_record_sha256": "8f8d5cc025e2590f262a619600b443be89c3e9e86886527fd0cf5b5fac1ce10d",
+ "problem_sha256_at_start": "e0148fedc8fefe4e875ed8c779114434b8edeb4686b4cc695139d03e39de7b63",
+ "change": "quality.checks.figures: \"auto\" → \"human\""
+}

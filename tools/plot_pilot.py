@@ -8,6 +8,11 @@
   python3 tools/plot_pilot.py verify          反映した問題について、受け入れの条件を確かめる
   python3 tools/plot_pilot.py revise-start ID 理由   反映ずみの図の alt・caption を直す準備（旧い記録は上書きしない）
   python3 tools/plot_pilot.py revise-apply ID        直した下書きと再点検の記録（audit/ID.revN.json）を反映する
+  python3 tools/plot_pilot.py human-start ID 確認の記録 [追記…]   人による図の確認を反映する準備（確認の記録の sha256 を封印）
+  python3 tools/plot_pilot.py human-apply ID                      quality.checks.figures を "auto" から "human" にする
+
+人による図の確認（human-start・human-apply）で変えるのは quality.checks.figures と provenance.revisions の1行だけ。
+quality.checks.human（問題全体の内容の確認）は変えない。
 
 直すとき：旧い下書きは drafts/ID/figure.rev(N-1).json に写し、旧い audit・record はそのまま残す。
 新しい点検は audit/ID.revN.json、反映の記録は records/ID.revN.json、準備の記録は revisions/ID.revN.json。
@@ -302,6 +307,100 @@ def cmd_revise_apply(pid):
     print(f'{pid}：第{n}版を反映しました（{"・".join(changed)}。{r.stdout.strip().splitlines()[-1]}）')
 
 
+def human_review_ok(pid, review_path, prob_sha):
+    """確認の記録で、この問題の4項目がすべて「問題なし」で、対象の sha256 が一致するか。理由の文字列（空なら合格）"""
+    rv = read_json(review_path)
+    if not rv.get('complete') or rv.get('counts', {}).get('unchecked'):
+        return '確認の記録が完了していない'
+    pr = next((x for x in rv['problems'] if x['id'] == pid), None)
+    if not pr:
+        return '確認の記録にこの問題がない'
+    bad = [k for k, c in pr['checks'].items() if c['state'] != 'ok']
+    if bad:
+        return f'「問題なし」でない項目がある：{bad}'
+    if pr['sha256']['problem'] != prob_sha:
+        return '確認したときの problem.json と、いまの problem.json が違う'
+    return ''
+
+
+def cmd_human_start(pid, review, addenda):
+    m = manifest()
+    it = item(m, pid)
+    ch = chain(pid)
+    if not ch:
+        sys.exit(f'{pid} はまだ反映していません')
+    n = ch[-1][0] + 1
+    start = DIR / 'revisions' / f'{pid}.rev{n}.json'
+    if start.exists():
+        sys.exit(f'{start.relative_to(ROOT)} がすでにあります')
+    last = read_json(ch[-1][1])
+    pp = problem_path(pid)
+    cur = pp.read_bytes()
+    if sha(cur) != last['sha256_after']:
+        sys.exit(f'{pid}：problem.json が最後の反映の記録と違います')
+    if json.loads(cur)['quality']['checks'].get('figures') != 'auto':
+        sys.exit(f'{pid}：quality.checks.figures が "auto" ではありません')
+    rp = ROOT / review
+    why = human_review_ok(pid, rp, sha(cur))
+    if why:
+        sys.exit(f'{pid}：{why}')
+    write_json(start, {'id': pid, 'revision': n, 'kind': 'human-figures', 'date': date.today().isoformat(), 'by': MODEL,
+                       'reason': '人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する',
+                       'review': review, 'review_sha256': sha(rp.read_bytes()),
+                       'addenda': [{'path': a, 'sha256': sha((ROOT / a).read_bytes())} for a in addenda],
+                       'previous_record': str(ch[-1][1].relative_to(ROOT)), 'previous_record_sha256': sha(ch[-1][1].read_bytes()),
+                       'problem_sha256_at_start': last['sha256_after'], 'change': 'quality.checks.figures: "auto" → "human"'})
+    print(f'{pid}：第{n}版（人による図の確認の反映）の準備をしました')
+
+
+def cmd_human_apply(pid):
+    m = manifest()
+    item(m, pid)
+    ch = chain(pid)
+    n = ch[-1][0] + 1
+    start_p = DIR / 'revisions' / f'{pid}.rev{n}.json'
+    if not start_p.exists():
+        sys.exit(f'先に human-start してください（{start_p.relative_to(ROOT)} がない）')
+    start = read_json(start_p)
+    if start.get('kind') != 'human-figures':
+        sys.exit(f'{start_p.relative_to(ROOT)} は人による図の確認の準備ではありません')
+    last = read_json(ch[-1][1])
+    pp = problem_path(pid)
+    before = pp.read_bytes()
+    if sha(before) != start['problem_sha256_at_start'] or sha(before) != last['sha256_after']:
+        sys.exit(f'{pid}：problem.json が準備のときと違います')
+    if sha(ch[-1][1].read_bytes()) != start['previous_record_sha256']:
+        sys.exit(f'{pid}：旧い反映の記録が準備のあとで変わっています')
+    rp = ROOT / start['review']
+    if sha(rp.read_bytes()) != start['review_sha256'] or any(sha((ROOT / a['path']).read_bytes()) != a['sha256'] for a in start['addenda']):
+        sys.exit(f'{pid}：確認の記録が準備のあとで変わっています')
+    why = human_review_ok(pid, rp, sha(before))
+    if why:
+        sys.exit(f'{pid}：{why}')
+    p = read_json(pp)
+    new = copy.deepcopy(p)
+    new['quality']['checks']['figures'] = 'human'
+    new['provenance']['revisions'].append({
+        'date': date.today().isoformat(), 'by': MODEL,
+        'note': f'人による図の確認（{start["review"]}、4項目すべて「問題なし」）を受けて quality.checks.figures を "human" に。quality.checks.human（問題全体の内容の確認）は変えていない'})
+    pp.write_text(json.dumps(new, ensure_ascii=False, indent=1) + '\n')
+    r = subprocess.run([sys.executable, str(ROOT / 'tools' / 'validate_content.py')], cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0 or '警告 0件' not in r.stdout:
+        pp.write_bytes(before)
+        sys.exit(f'{pid}：反映後の検査が通らないので元に戻しました\n{r.stdout[-800:]}')
+    src = pp.parent / 'a-plot1.json'
+    write_json(DIR / 'records' / f'{pid}.rev{n}.json', {
+        'id': pid, 'revision': n, 'kind': 'human-figures', 'date': date.today().isoformat(), 'by': MODEL, 'reason': start['reason'],
+        'previous_record': start['previous_record'], 'previous_record_sha256': start['previous_record_sha256'],
+        'start': str(start_p.relative_to(ROOT)), 'start_sha256': sha(start_p.read_bytes()),
+        'review': start['review'], 'review_sha256': start['review_sha256'],
+        'changed': ['quality.checks.figures（"auto" → "human"）', 'provenance.revisions（1行追加）'],
+        'sha256_before': sha(before), 'sha256_after': sha(pp.read_bytes()), 'plot_sha256': sha(src.read_bytes()),
+        'audit': last['audit'], 'audit_sha256': last['audit_sha256'],
+        'validate': r.stdout.strip().splitlines()[-1]})
+    print(f'{pid}：第{n}版を反映しました（quality.checks.figures = "human"。{r.stdout.strip().splitlines()[-1]}）')
+
+
 def strip_allowed(p, fig_id, nrev=1):
     q = copy.deepcopy(p)
     q['figures'] = [f for f in q['figures'] if f['id'] != fig_id]
@@ -339,6 +438,15 @@ def cmd_verify():
             r, prev_p = recs[k], ch[k - 1][1]
             say(r['sha256_before'] == recs[k - 1]['sha256_after'], f'{pid}：第{k + 1}版の変更前が第{k}版の変更後と一致')
             say(sha(prev_p.read_bytes()) == r['previous_record_sha256'], f'{pid}：第{k}版の反映の記録は上書きされていない')
+            if r.get('kind') == 'human-figures':
+                st = ROOT / r['start']
+                sd = read_json(st)
+                say(sha(st.read_bytes()) == r['start_sha256'], f'{pid}：第{k + 1}版（人による図の確認）の準備の記録が変わっていない')
+                rp = ROOT / r['review']
+                say(sha(rp.read_bytes()) == r['review_sha256'] and all(sha((ROOT / a['path']).read_bytes()) == a['sha256'] for a in sd['addenda']),
+                    f'{pid}：人による確認の記録（と追記）が反映のときから変わっていない')
+                say(human_review_ok(pid, rp, r['sha256_before']) == '', f'{pid}：確認の記録で4項目すべて「問題なし」、確認した problem.json が第{k}版の変更後と一致')
+                continue
             st = DIR / r['start'].split('reviews/plot-pilot/', 1)[1]
             sd = read_json(st)
             say(sha(st.read_bytes()) == r['start_sha256'], f'{pid}：第{k + 1}版の準備の記録が変わっていない')
@@ -360,6 +468,8 @@ def cmd_verify():
         for k in ('id', 'answer', 'statement', 'rights'):
             say(p0[k] == p1[k], f'{pid}：{k} は変わっていない')
         say(p0['quality']['checks'].get('human') == p1['quality']['checks'].get('human'), f'{pid}：quality.checks.human は変わっていない')
+        want_fig = 'human' if any(r.get('kind') == 'human-figures' for r in recs) else 'auto'
+        say(p1['quality']['checks'].get('figures') == want_fig, f'{pid}：quality.checks.figures は "{want_fig}"')
         say(p0['quality']['checks'].get('ai') == p1['quality']['checks'].get('ai'), f'{pid}：quality.checks.ai は変わっていない')
         t0 = [b for b in p0['solutions'][0]['blocks']]
         t1 = [b for b in p1['solutions'][0]['blocks'] if b.get('type') != 'figure' or b.get('ref') != fig]
@@ -403,6 +513,10 @@ def main(argv):
         return cmd_revise_start(rest[0], ' '.join(rest[1:]) or sys.exit('理由を書いてください'))
     if c == 'revise-apply':
         return cmd_revise_apply(rest[0])
+    if c == 'human-start':
+        return cmd_human_start(rest[0], rest[1], rest[2:])
+    if c == 'human-apply':
+        return cmd_human_apply(rest[0])
     print(__doc__)
     return 2
 

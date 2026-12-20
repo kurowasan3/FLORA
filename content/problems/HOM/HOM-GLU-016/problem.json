@@ -121,6 +121,11 @@
     "date": "2026-12-19",
     "by": "Claude（claude-opus-5-5）",
     "note": "図 a-plot1 の alt を修正（alt の「どちらも 0 分で 40.0 ℃」と「どの時刻でも小型種のほうが低い」が食い違う（0 分では等しい））。グラフの値は変えていない。点検 reviews/plot-pilot/audit/HOM-GLU-016.rev2.json"
+   },
+   {
+    "date": "2026-12-20",
+    "by": "Claude（claude-opus-5-5）",
+    "note": "人による図の確認（reviews/plot-pilot/human-review/2026-12-20.json、4項目すべて「問題なし」）を受けて quality.checks.figures を \"human\" に。quality.checks.human（問題全体の内容の確認）は変えていない"
    }
   ]
  },
@@ -144,7 +149,7 @@
   "checks": {
    "schema": true,
    "units": false,
-   "figures": "auto",
+   "figures": "human",
    "biology": true,
    "human": false,
    "ai": {

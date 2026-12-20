@@ -1,0 +1,297 @@
+{
+ "what": "FLORA データからのグラフ（6問）の人による確認",
+ "reviewer": "mitoka",
+ "reviewer_note": "名前は 2026-12-20 23:46 にチャットで本人が答えたもの（ページの欄は空のまま）",
+ "date": "2026-12-20",
+ "base_commit": "97c91062abd880249b9098ff441b446b68c2b8ed",
+ "app_version": "0.5.0",
+ "method": "確認用ページ（claude.ai の artifact「FLORA グラフの確認」、slug 2f496f00-7606-4383-aee3-0a636a733287）。アプリ（97c9106）をスマートフォン幅 375px のライト・ダークで表示した画面の写し、「表で見る」を開いた画面、問題文（幅 760px）、alt の文を見て、4項目に答えた",
+ "items": {
+  "science": {
+   "title": "科学的正確性",
+   "question": "表・式と図の値、関係、単位が一致しているか"
+  },
+  "visibility": {
+   "title": "視認性",
+   "question": "軸、凡例、線、点、文字が読み取れるか（ライト・ダークの両方）"
+  },
+  "misread": {
+   "title": "誤解の可能性",
+   "question": "線や点の意味、測定値と式の線の区別がはっきりしているか"
+  },
+  "alt": {
+   "title": "代替情報",
+   "question": "alt の文だけでも、図の大事な情報が伝わるか"
+  }
+ },
+ "complete": true,
+ "counts": {
+  "ok": 24,
+  "concern": 0,
+  "unchecked": 0
+ },
+ "via_counts": {
+  "page": 21,
+  "chat": 3
+ },
+ "timing": {
+  "first": "2026-12-20 23:34",
+  "last": "2026-12-20 23:41",
+  "note": "RES-NEU-049 の3項目は 23:34〜23:37 にチャットで1項目ずつ答えた。ほかの21項目は 23:40〜23:41 にページで入力された（約1分）。時刻は各項目の最後の入力時刻で、ページを開いた端末の時計による"
+ },
+ "followups": [
+  {
+   "id": "CEL-ENZ-027",
+   "at": "2026-12-20 23:43",
+   "via": "チャットでの本人の回答を Claude が入力",
+   "question": "1・2 mM の縦軸の近くに3系列の点が集まっているところで、塗った円・中抜きの四角・三角を見分けられたか",
+   "answer": "見分けられた",
+   "why": "ページで 23:40 に全項目「問題なし」と入力されたあと、チャットで追加の確認として聞いた"
+  }
+ ],
+ "problems": [
+  {
+   "id": "CEL-ENZ-027",
+   "sha256": {
+    "dark": "1b6ebc39e12958e0bbaa5966bb4f7f4e3f0d961176314d56a74d5adcd395e978",
+    "light": "169c1d2469425c5d5a8a768b3a42ddcb8c719ea3fd2597eab04384ee2c7d91bc",
+    "plot": "ae1b9f06df32c381f03dda0428879db4315c20e69a96364e64d3d63d62d4297e",
+    "problem": "3d579e9d3cce4ff6d3f0d9bf23cd6573039cb583aefcc8404efeaa969e95742b",
+    "question": "ca56c2cc0dc123caf182621c94c911094ae31e3d667e1afd429ec5e7cf9a7b39",
+    "table": "5abd4a83fb5b785312115aac99f6cf48371837053a676d63f6a204c965b4e701"
+   },
+   "checks": {
+    "science": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "visibility": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "misread": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "alt": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    }
+   },
+   "note": "",
+   "db_version": 4,
+   "db_updated_at": "2026-12-20T14:40:44.744606Z"
+  },
+  {
+   "id": "MET-PHS-029",
+   "sha256": {
+    "dark": "db6714fcd326213a19f51e153c2000c549b76fb8ce35d6abc0e4174f0a6e11c0",
+    "light": "29f7e05aa44ab26b86faab87be0a1f51eda861f593f15ecd2dc47b9941f1f3b6",
+    "plot": "edab1d2f605732a2865598bfdee0f02b2b9bd9550680754d7b25ccd9a3ef20e0",
+    "problem": "e0148fedc8fefe4e875ed8c779114434b8edeb4686b4cc695139d03e39de7b63",
+    "question": "be6d0663ae5ed797a6d1c56843c228a2d5e0194c6f03c965baa0d65260aed53d",
+    "table": "8ec3755fba9edb9c912f86595e5cb63124e939417ee868fd8e817afec2a7ac7c"
+   },
+   "checks": {
+    "science": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "visibility": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "misread": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "alt": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    }
+   },
+   "note": "",
+   "db_version": 4,
+   "db_updated_at": "2026-12-20T14:40:50.682862Z"
+  },
+  {
+   "id": "MET-PHS-030",
+   "sha256": {
+    "dark": "633cf5f8e4732b511e4cd05e5a7d3b61a91f8bdfa2799c60f862275d78f6cea8",
+    "light": "cf8ef58749f752be7d700f1bf1fa73d902a47e5bf61505100d17428e9d7ead39",
+    "plot": "162f254609eda31f7460e52f8ad8e49ad482167e54076c012ba91616f277833b",
+    "problem": "96adfe3229010f363e6ca02824fe4e2512ce99149073116b50206ef831a61cd9",
+    "question": "821ff60f7a0ae51909ecff06cc333a987965954c153aa05164e7b27c466c6fb8",
+    "table": "a06b80ac2c1ac3c85448def5220cf7596431f91af1c4c8fe0cf48c323bd65ea2"
+   },
+   "checks": {
+    "science": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "visibility": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "misread": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "alt": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    }
+   },
+   "note": "",
+   "db_version": 4,
+   "db_updated_at": "2026-12-20T14:40:35.712316Z"
+  },
+  {
+   "id": "RES-NEU-049",
+   "sha256": {
+    "dark": "f0e8c791d52bb6df257d5d99be09461836ac7af64180ca5ceed2f3556eaddaa8",
+    "light": "50b1b3f8b4d36d8ac6651f6287144ab013c8b15abfc995e4074950ce980ffb02",
+    "plot": "f4087583a312f52e962d65a46d4d6d314ce2b958b9e61299b31645cc1942ff7e",
+    "problem": "379b24b1c92187fb1fd31f97427f4c4e4b97c9f72824482f6e03d4f70cc381c6",
+    "question": "94e7e8e6d682b1125384d89a79f5c008f4cd4f24c7bf90943e1f227f785f703d",
+    "table": "eef31d4837a9b12e86d76906d29aee62df61da8c7a35122a5da4814154982702"
+   },
+   "checks": {
+    "science": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "visibility": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:35",
+     "via": "チャットでの本人の回答を Claude が入力"
+    },
+    "misread": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:34",
+     "via": "チャットでの本人の回答を Claude が入力"
+    },
+    "alt": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:37",
+     "via": "チャットでの本人の回答を Claude が入力"
+    }
+   },
+   "note": "",
+   "db_version": 3,
+   "db_updated_at": "2026-12-20T14:40:28.639338Z"
+  },
+  {
+   "id": "ECO-POP-035",
+   "sha256": {
+    "dark": "bb5f832ddf4a056254fea2034df1b58ac0c8928ca26853eef1bf052607f2a6a6",
+    "light": "e2722c9e280050921187770b4269e31dd3c9dc70f909a796ced5f21e545b4372",
+    "plot": "30bbe5780cb41fe89abe048c373c6f8900caaee84fdb7aacc77fb97695a689ae",
+    "problem": "14458c40f76aad5b3da780b11eb491bbd0b96c1b41f699b27582ddbb1281d5a0",
+    "question": "91766b44efd420508463d0b03ff0c2520fe027fcb4830a774298612799e262a8",
+    "table": "4d0b2914e11c98a78715507511a195cd0fe769b270723cad6dc86470c5c4ea44"
+   },
+   "checks": {
+    "science": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "visibility": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "misread": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    },
+    "alt": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:40",
+     "via": "ページで本人が入力"
+    }
+   },
+   "note": "",
+   "db_version": 4,
+   "db_updated_at": "2026-12-20T14:40:25.209684Z"
+  },
+  {
+   "id": "HOM-GLU-016",
+   "sha256": {
+    "dark": "215d85e2b0c5aae78b84995f0e3f4b3e55312791052e77db2dccd2f2df6c3373",
+    "light": "ebc22abdf2e100d1c412e48b2bbe387b8c6c10b3e3581fc225f91c1e65566b1e",
+    "plot": "75b58f2afe8b3cc24f8263ba3490e396476e573b255f429845ec6f71eb2ef065",
+    "problem": "600b5075d09d25f810cbc5ad712e872d75d3e3631166d179d99ad27a7e32f35a",
+    "question": "6b463d26c49d057155becd24ed635a2b7c5fcb8fbe50f38101291e19337f1d8d",
+    "table": "e5dc0a87b93631050cb7332dafbcf03a4586943635c18924b513b4fb7e9905ee"
+   },
+   "checks": {
+    "science": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:41",
+     "via": "ページで本人が入力"
+    },
+    "visibility": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:41",
+     "via": "ページで本人が入力"
+    },
+    "misread": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:41",
+     "via": "ページで本人が入力"
+    },
+    "alt": {
+     "state": "ok",
+     "memo": "",
+     "at": "2026-12-20 23:41",
+     "via": "ページで本人が入力"
+    }
+   },
+   "note": "",
+   "db_version": 4,
+   "db_updated_at": "2026-12-20T14:41:03.817343Z"
+  }
+ ],
+ "sha256_check": "取り込みのときに、各問題の problem.json・グラフの JSON（97c9106）と、確認に使った画面の写し4枚の SHA256 が、答えと一緒に保存された値とすべて一致することを確かめた",
+ "not_changed": "この記録を取り込んでも quality.checks.human は変えていない。変えるかどうかは別に決める",
+ "source": "ページのデータベース（collection reviews の6文書と followups の1文書）を Claude が読み取って作った"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "HOM-GLU-016",
+ "revision": 3,
+ "kind": "human-figures",
+ "date": "2026-12-20",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する",
+ "review": "reviews/plot-pilot/human-review/2026-12-20.json",
+ "review_sha256": "43b442c70c7fa07d4e2232e3c707319e1928c540fbc280c3260a0aab8b729ef7",
+ "addenda": [
+  {
+   "path": "reviews/plot-pilot/human-review/2026-12-20.addendum-1.json",
+   "sha256": "5de4bbd834438f9186e11ce7fecbee9b6926fd98c4e05aee14394b48dda31d3d"
+  }
+ ],
+ "previous_record": "reviews/plot-pilot/records/HOM-GLU-016.rev2.json",
+ "previous_record_sha256": "509b90ca1d4f3e645e0762f158ba7ab3292b8a0c94958d4ec0554a2bafa1abda",
+ "problem_sha256_at_start": "600b5075d09d25f810cbc5ad712e872d75d3e3631166d179d99ad27a7e32f35a",
+ "change": "quality.checks.figures: \"auto\" → \"human\""
+}

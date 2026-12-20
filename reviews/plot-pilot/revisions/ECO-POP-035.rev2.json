@@ -1,0 +1,20 @@
+{
+ "id": "ECO-POP-035",
+ "revision": 2,
+ "kind": "human-figures",
+ "date": "2026-12-20",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する",
+ "review": "reviews/plot-pilot/human-review/2026-12-20.json",
+ "review_sha256": "43b442c70c7fa07d4e2232e3c707319e1928c540fbc280c3260a0aab8b729ef7",
+ "addenda": [
+  {
+   "path": "reviews/plot-pilot/human-review/2026-12-20.addendum-1.json",
+   "sha256": "5de4bbd834438f9186e11ce7fecbee9b6926fd98c4e05aee14394b48dda31d3d"
+  }
+ ],
+ "previous_record": "reviews/plot-pilot/records/ECO-POP-035.json",
+ "previous_record_sha256": "e50f04ffd1c83ce8faef32ffe5ecc7b63362245bc3b4a2ec98d377f476ab2cd1",
+ "problem_sha256_at_start": "14458c40f76aad5b3da780b11eb491bbd0b96c1b41f699b27582ddbb1281d5a0",
+ "change": "quality.checks.figures: \"auto\" → \"human\""
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ECO-POP-035",
+ "revision": 2,
+ "kind": "human-figures",
+ "date": "2026-12-20",
+ "by": "Claude（claude-opus-5-5）",
+ "reason": "人による図の確認（4項目すべて「問題なし」）を quality.checks.figures に反映する",
+ "previous_record": "reviews/plot-pilot/records/ECO-POP-035.json",
+ "previous_record_sha256": "e50f04ffd1c83ce8faef32ffe5ecc7b63362245bc3b4a2ec98d377f476ab2cd1",
+ "start": "reviews/plot-pilot/revisions/ECO-POP-035.rev2.json",
+ "start_sha256": "d2f40e8bbe56c8eaf9fc37970b283164b62bd5a26b46f468919a473dcdc398d3",
+ "review": "reviews/plot-pilot/human-review/2026-12-20.json",
+ "review_sha256": "43b442c70c7fa07d4e2232e3c707319e1928c540fbc280c3260a0aab8b729ef7",
+ "changed": [
+  "quality.checks.figures（\"auto\" → \"human\"）",
+  "provenance.revisions（1行追加）"
+ ],
+ "sha256_before": "14458c40f76aad5b3da780b11eb491bbd0b96c1b41f699b27582ddbb1281d5a0",
+ "sha256_after": "2cceb21b3bebb552cd9b757e9487eda4e14f0f440ca5f290a436353ebcfb637d",
+ "plot_sha256": "30bbe5780cb41fe89abe048c373c6f8900caaee84fdb7aacc77fb97695a689ae",
+ "audit": "reviews/plot-pilot/audit/ECO-POP-035.json",
+ "audit_sha256": "a014c2456daef5374cb9d80e97130cf3c0e98a8e82c9253fdd4d7dff59e5b939",
+ "validate": "問題 1873問・図 20枚・概念 189・法則 14・誤概念 18・学ぶのデータ を検査：エラー 0件、警告 0件"
+}
