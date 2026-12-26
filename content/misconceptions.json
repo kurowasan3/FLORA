@@ -13,9 +13,7 @@
    ],
    "remedy": [
     "CEL-CST-043",
-    "CEL-CST-004",
-    "CEL-CST-019",
-    "CEL-CST-001"
+    "CEL-CST-019"
    ]
   },
   {
@@ -57,7 +55,6 @@
    ],
    "remedy": [
     "MET-PHS-004",
-    "MET-PHS-005",
     "MET-PHS-012"
    ],
    "distractors": [
@@ -95,15 +92,9 @@
    "remedy": [
     "GEN-MIT-034",
     "GEN-MIT-004",
-    "GEN-MIT-008",
-    "GEN-MIT-002"
+    "GEN-MIT-008"
    ],
    "distractors": [
-    {
-     "problem": "GEN-MIT-002",
-     "field": 0,
-     "value": "M期"
-    },
     {
      "problem": "GEN-MIT-034",
      "field": 0,
@@ -138,7 +129,6 @@
    ],
    "remedy": [
     "EVO-MEC-099",
-    "EVO-MEC-002",
     "EVO-MEC-013",
     "EVO-MEC-017"
    ]
@@ -153,8 +143,7 @@
    ],
    "remedy": [
     "GEN-MEI-002",
-    "GEN-MEI-013",
-    "GEN-MEI-041"
+    "GEN-MEI-013"
    ]
   },
   {
@@ -181,7 +170,6 @@
    ],
    "remedy": [
     "HOM-GLU-028",
-    "HOM-GLU-001",
     "HOM-GLU-004",
     "HOM-GLU-010"
    ]
@@ -226,7 +214,6 @@
    "remedy": [
     "EVO-MEC-100",
     "EVO-MEC-012",
-    "EVO-MEC-005",
     "EVO-MEC-087"
    ]
   },
@@ -240,7 +227,6 @@
    ],
    "remedy": [
     "ECO-CYC-004",
-    "ECO-CYC-005",
     "ECO-CYC-048"
    ]
   },
@@ -282,10 +268,7 @@
     "human-evolution"
    ],
    "remedy": [
-    "EVO-PHY-047",
-    "EVO-PHY-007",
-    "EVO-PHY-005",
-    "EVO-PHY-009"
+    "EVO-PHY-047"
    ]
   }
  ]
