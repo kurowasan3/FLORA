@@ -375,6 +375,10 @@
     {
      "type": "prerequisite",
      "to": "hormone"
+    },
+    {
+     "type": "prerequisite",
+     "to": "negative-feedback"
     }
    ],
    "learn": [
@@ -463,6 +467,10 @@
     {
      "type": "prerequisite",
      "to": "autonomic"
+    },
+    {
+     "type": "prerequisite",
+     "to": "endocrine-glands"
     }
    ],
    "learn": [

@@ -43,7 +43,7 @@ def build_kmap(concepts, laws, miscs, index_entries, units, learn):
     for c in concepts:
         for r in c['relations']:
             if r['to'] in incoming:
-                incoming[r['to']].append({'type': r['type'], 'from': c['id']})
+                incoming[r['to']].append({'type': r['type'], 'from': c['id'], **({'note': r['note']} if r.get('note') else {})})
     # 問題（公開分）
     probs = {c['id']: [] for c in concepts}
     confirmed = {c['id']: [] for c in concepts}   # 人が確認した結びつき（e['cv']）。それ以外は自動推定の候補

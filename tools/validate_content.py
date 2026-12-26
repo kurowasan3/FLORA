@@ -422,6 +422,12 @@ def check_knowledge(K, problem_ids, R):
             if r['type'] in symmetric and r['to'] in concepts and \
                     any(x['type'] == r['type'] and x['to'] == c['id'] for x in concepts[r['to']]['relations']) and c['id'] < r['to']:
                 R.warn(f'{W} {c["id"]}', f'{r["type"]}:{r["to"]} が両側に書かれています（片側だけでよい）')
+    # 因果の向き：A が B を引き起こす・つくる・活性化するのに、A の前提が B なら、向きが逆の疑い（例：原形質分離 → 浸透）
+    for c in K['concepts']:
+        pre = {r['to'] for r in c['relations'] if r['type'] == 'prerequisite'}
+        for r in c['relations']:
+            if r['type'] in ('causes', 'produces', 'activates') and r['to'] in pre:
+                R.err(f'{W} {c["id"]}', f'{r["type"]}:{r["to"]} の相手が前提（prerequisite）でもあります。因果の向きが逆ではありませんか')
     # 法則とのつながりは laws.json の concepts だけが持つ
     # 前提関係に循環が無いか
     state = {}

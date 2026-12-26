@@ -4,7 +4,7 @@
 //   #concept=<ID>    … 概念の詳細：定義・説明・関係の図・前提を遡る・発展へ進む・関連する問題・用語カード・学ぶ・法則・誤解
 // 計算（習得状況・前提のたどり方）は js/kmap_model.js。表示だけをここに置く。
 import { isActive, stage, STAGE_LABEL } from './misc_model.js';
-import { MASTERY, STATUS_LABEL, STATUS_MARK, masteryMap, prerequisiteChain, missingPrerequisites, dependents, unitLayers, searchConcepts } from './kmap_model.js';
+import { MASTERY, STATUS_LABEL, STATUS_MARK, masteryMap, prerequisiteChain, missingPrerequisites, dependents, unitLayers, searchConcepts, relationLabel } from './kmap_model.js';
 
 export const FILE_VERSION = '0.4.0';
 
@@ -193,13 +193,15 @@ async function conceptPage(view, env, id) {
   const missing = missingPrerequisites(id, byId, mastery);
   const deps = dependents(id, index);
   const parts = c.in.filter(r => r.type === 'part_of').map(r => r.from);
+  const unitParts = byId.get(id).k === 'topic' ? parts.filter(p => byId.get(p).u === byId.get(id).u) : [];   // 単元への所属
+  const realParts = parts.filter(p => !unitParts.includes(p));   // 構造としての一部
   const advanced = [...new Set([...deps, ...parts.filter(p => byId.get(p).s === 'adv')])];
   // 関係（両向き）を種類ごとに
   const groups = [];
-  for (const r of c.out) groups.push({ label: rel[r.type][0], id: r.to, t: r.type });
-  for (const r of c.in) if (!['contrasts_with', 'related_to'].includes(r.type) || !c.out.some(o => o.type === r.type && o.to === r.from)) groups.push({ label: rel[r.type][1], id: r.from, t: r.type, rev: true });
+  for (const r of c.out) groups.push({ label: relationLabel(r.type, byId.get(id), byId.get(r.to), rel), id: r.to, note: r.note });
+  for (const r of c.in) if (!['contrasts_with', 'related_to'].includes(r.type) || !c.out.some(o => o.type === r.type && o.to === r.from)) groups.push({ label: relationLabel(r.type, byId.get(r.from), byId.get(id), rel, true), id: r.from, note: r.note });
   const byLabel = new Map();
-  for (const g of groups) { if (!byLabel.has(g.label)) byLabel.set(g.label, []); byLabel.get(g.label).push(g.id); }
+  for (const g of groups) { if (!byLabel.has(g.label)) byLabel.set(g.label, []); byLabel.get(g.label).push(g); }
   // 学ぶのページの名前
   const learnName = (x) => {
     const [pg, key] = x.split('/');
@@ -225,13 +227,14 @@ async function conceptPage(view, env, id) {
     ${c.exam ? `<p class="km-exam"><b>入試では</b>${e(c.exam)}</p>` : ''}
     <h2>つながり</h2>
     <div class="km-graph-wrap">${egoSVG(c, byId, mastery, rel)}</div>
-    <div class="km-rels">${[...byLabel].map(([label, ids]) => `<div class="km-rel"><b>${e(label)}</b><span>${ids.map(chip).join('')}</span></div>`).join('')}</div>
+    <div class="km-rels">${[...byLabel].map(([label, gs]) => `<div class="km-rel"><b>${e(label)}</b><span>${gs.map(g => chip(g.id)).join('')}${gs.filter(g => g.note).map(g => `<small class="muted km-rnote">${e(nm(g.id))}：${e(g.note)}</small>`).join('')}</span></div>`).join('')}</div>
     ${chain.length ? `<h2>前提を遡る</h2>
       ${missing.length ? `<p class="km-warn"><b aria-hidden="true">!</b> まだ習得していない前提が ${missing.length}個あります。近いものから確かめると効果的です。</p>` : '<p class="muted small">前提の概念はすべて習得しています。</p>'}
       <ol class="km-chain">${chain.map(x => `<li style="--d:${x.depth - 1}"><a href="#concept=${e(x.id)}">${STATUS_MARK[mastery.get(x.id).status]} ${e(nm(x.id))}</a><span class="muted small">${x.depth === 1 ? '直接の前提' : `${x.depth}段前（${e(nm(x.via))} の前提）`}</span></li>`).join('')}</ol>` : ''}
     ${advanced.length || parts.length ? `<h2>発展へ進む</h2>
       ${deps.length ? `<p class="muted small">この概念を前提とする概念：</p><div class="km-chips">${deps.map(chip).join('')}</div>` : ''}
-      ${parts.length ? `<p class="muted small">この概念を構成する概念：</p><div class="km-chips">${parts.map(chip).join('')}</div>` : ''}` : ''}
+      ${unitParts.length ? `<p class="muted small">この単元で学ぶ概念：</p><div class="km-chips">${unitParts.map(chip).join('')}</div>` : ''}
+      ${realParts.length ? `<p class="muted small">この概念を構成する概念：</p><div class="km-chips">${realParts.map(chip).join('')}</div>` : ''}` : ''}
     <h2>関連する問題</h2>
     ${probs.length ? `<p class="muted small">${probs.length}問（解いた問題 ${solved}問）。単元をまたぐ問題も含みます。${km_linkNote(c)}</p>
       <div class="btn-row"><button class="btn primary" id="kmgo">この概念の問題を解く</button>${probs.length > solved ? '<button class="btn" id="kmnew">まだ解いていない問題から</button>' : ''}</div>`
@@ -270,7 +273,7 @@ function km_linkNote(c) {
 // 概念を中心にした図：上＝上位（一部である・一種である）、左＝前提、右＝これを前提とする、下＝そのほかの関係（矢印の言葉つき）
 function egoSVG(c, byId, mastery, rel) {
   const W = 360, NW = 100, NH = 36, cx = W / 2, MAX = 4;
-  const up = c.out.filter(r => r.type === 'part_of' || r.type === 'is_a').map(r => ({ id: r.to, label: rel[r.type][0] }));
+  const up = c.out.filter(r => r.type === 'part_of' || r.type === 'is_a').map(r => ({ id: r.to, label: relationLabel(r.type, byId.get(c.id), byId.get(r.to), rel) }));
   const left = c.out.filter(r => r.type === 'prerequisite').map(r => ({ id: r.to, label: '前提' }));
   const right = c.in.filter(r => r.type === 'prerequisite').map(r => ({ id: r.from, label: 'これを前提' }));
   const used = new Set([...up, ...left, ...right].map(x => x.id));
@@ -280,9 +283,12 @@ function egoSVG(c, byId, mastery, rel) {
   ].filter(x => !used.has(x.id) && (used.add(x.id), true));
   const sideH = Math.max(Math.min(left.length, MAX), Math.min(right.length, MAX), 1) * (NH + 10);
   const topH = up.length ? NH + 34 : 0;
-  const midY = topH + Math.max(sideH, NH) / 2 + 6;
+  // 左右の列（見出し・「ほか n」を含む）が図の外に出たり、下の段に重なったりしないように取る
+  const sideMore = left.length > MAX || right.length > MAX ? 16 : 0;
+  const midY = topH + sideH / 2 + 18;
+  const downY = midY + Math.max(NH / 2 + 30, left.length || right.length ? sideH / 2 + sideMore + 18 : 0);
   const downRows = Math.ceil(Math.min(down.length, 6) / 3);
-  const H = midY + NH / 2 + (downRows ? 30 + downRows * (NH + 26) : 10);
+  const H = downRows ? downY + downRows * (NH + 26) : midY + sideH / 2 + sideMore + 6;
   const node = (x, y, it, cls = '') => {
     const m = mastery.get(it.id) || { status: 'new' };
     const n = byId.get(it.id);
@@ -321,7 +327,7 @@ function egoSVG(c, byId, mastery, rel) {
   // 下
   down.slice(0, 6).forEach((it, i) => {
     const r = Math.floor(i / 3), k = i % 3, inRow = Math.min(3, Math.min(down.length, 6) - r * 3);
-    const x = cx - (inRow * (NW + 14) - 14) / 2 + k * (NW + 14), y = midY + NH / 2 + 30 + r * (NH + 26);
+    const x = cx - (inRow * (NW + 14) - 14) / 2 + k * (NW + 14), y = downY + r * (NH + 26);
     parts.push(`<path class="km-e oth" d="M${cx} ${center.y + center.h} L${x + NW / 2} ${y}"/><text class="km-el" x="${x + NW / 2}" y="${y - 4}">${e(it.label)}</text>`);
     parts.push(node(x, y, it));
   });

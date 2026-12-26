@@ -248,7 +248,8 @@
     },
     {
      "type": "inhibits",
-     "to": "bmp"
+     "to": "bmp",
+     "note": "BMP に結合するタンパク質（ノギン・コーディン）を分泌して働きを妨げる"
     }
    ]
   },
@@ -269,7 +270,7 @@
    "relations": [
     {
      "type": "part_of",
-     "to": "organizer"
+     "to": "induction"
     }
    ]
   },

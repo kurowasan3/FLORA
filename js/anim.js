@@ -381,7 +381,9 @@ const action = {
     for (let i = 0; i < 5; i++) o += ion(30 + i * 9, 40 + (i % 2) * 8, 'na') + ion(40 + i * 8, 120 + (i % 2) * 7, 'kk');
     if (naOpen) for (let i = 0; i < 3; i++) { const y = lerp(40, 125, clamp(u * 1.5 - i * 0.2)); o += ion(76, y, 'na'); }
     if (kOpen) for (let i = 0; i < 3; i++) { const y = lerp(125, 40, clamp((s === 2 ? u : 1) * 1.5 - i * 0.2)); o += ion(158, y, 'kk'); }
-    if (s === 4) { o += ion(214, lerp(120, 40, ease(u)), 'na') + ion(230, lerp(40, 120, ease(u)), 'kk'); }
+    // ポンプはいつもはたらく（静止電位に戻すのは K⁺ チャネルが閉じること。ポンプは濃度差を保つ）
+    o += ion(214, lerp(120, 40, ease(u)), 'na') + ion(230, lerp(40, 120, ease(u)), 'kk');
+    if (s === 4) o += tx(151, 164, '（閉じる）', 'tx tiny');
     o += `<circle cx="30" cy="196" r="5" class="na"/>${tx(40, 200, 'Na⁺', 'tx sm', 'text-anchor="start"')}<circle cx="100" cy="196" r="5" class="kk"/>${tx(110, 200, 'K⁺', 'tx sm', 'text-anchor="start"')}`;
     // 電荷の分布（膜の内側）
     const inside = vm(T) > 0 ? '+' : '−';

@@ -1088,6 +1088,7 @@ details.howto ol { margin: 8px 0 0; padding-left: 1.2em; line-height: 1.8; }
 .km-rel { display: grid; grid-template-columns: 9em 1fr; gap: 8px; align-items: start; font-size: 14px; }
 .km-rel > b { color: var(--ink-2); font-weight: 600; padding-top: 3px; }
 .km-rel > span, .km-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.km-rnote { flex-basis: 100%; line-height: 1.5; }
 .km-c b { margin-right: 3px; }
 .km-outside { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; }
 .km-chain { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 4px; }

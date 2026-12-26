@@ -8,7 +8,8 @@
    "conditions": "対立遺伝子の1対について（減数分裂で相同染色体が分かれて別々の配偶子に入る）",
    "concepts": [
     "mendel",
-    "meiosis"
+    "meiosis",
+    "segregation-dominance"
    ],
    "origin": "empirical",
    "basis": "メンデル（1865年）がエンドウの交配実験で、$F_2$ の表現型の比が 3:1 になることから見いだした。のちに、減数分裂で相同染色体が分かれて別々の配偶子に入ること（染色体説、サットン 1902年）で説明された。"
@@ -19,7 +20,8 @@
    "tex": "\\mathrm{AaBb}\\ \\text{の配偶子}\\ \\ \\mathrm{AB}:\\mathrm{Ab}:\\mathrm{aB}:\\mathrm{ab}=1:1:1:1",
    "conditions": "2対の対立遺伝子が別々の染色体にある（連鎖していない）とき",
    "concepts": [
-    "mendel"
+    "mendel",
+    "independent-assortment"
    ],
    "origin": "derived",
    "derivation": [
@@ -43,7 +45,8 @@
    "tex": "\\text{組換え価}=\\dfrac{\\text{組換えで生じた配偶子の数}}{\\text{配偶子の総数}}\\times100\\ (\\%)",
    "conditions": "連鎖している2つの遺伝子について。検定交雑の子の表現型の比から求める。50% 未満",
    "concepts": [
-    "linkage"
+    "linkage",
+    "recombination-value"
    ],
    "origin": "definition"
   },
@@ -53,7 +56,8 @@
    "tex": "[\\mathrm A]=[\\mathrm T],\\quad [\\mathrm G]=[\\mathrm C]",
    "conditions": "2本鎖 DNA の塩基組成（1本鎖の DNA や RNA では成り立たない）",
    "concepts": [
-    "dna-structure"
+    "dna-structure",
+    "nucleotide"
    ],
    "origin": "empirical",
    "basis": "シャルガフ（1949〜1950年）がいろいろな生物の DNA の塩基組成を測り、A と T、G と C の割合が等しいことを見いだした。のちにワトソンとクリックの二重らせんモデル（1953年）で、A–T・G–C の相補的な塩基対として説明された。"
@@ -109,7 +113,8 @@
    "tex": "\\mathrm{RQ}=\\dfrac{\\text{放出した }\\ce{CO2}\\text{ の体積}}{\\text{吸収した }\\ce{O2}\\text{ の体積}}",
    "conditions": "炭水化物 1.0・脂肪 約0.7・タンパク質 約0.8（呼吸基質の推定に使う）",
    "concepts": [
-    "respiration"
+    "respiration",
+    "respiratory-quotient"
    ],
    "origin": "definition"
   },
@@ -119,7 +124,8 @@
    "tex": "\\text{再吸収量}=\\text{ろ過量}-\\text{尿中の量},\\quad \\text{濃縮率}=\\dfrac{\\text{尿中の濃度}}{\\text{血しょう中の濃度}}",
    "conditions": "イヌリンのように再吸収も分泌もされない物質の濃縮率から、原尿量 = 尿量 × イヌリンの濃縮率",
    "concepts": [
-    "kidney-liver"
+    "kidney-liver",
+    "nephron"
    ],
    "origin": "derived",
    "derivation": [
@@ -143,7 +149,8 @@
    "tex": "\\text{刺激}<\\text{閾値}:\\ \\text{興奮しない},\\quad \\text{刺激}\\ge\\text{閾値}:\\ \\text{一定の大きさで興奮}",
    "conditions": "1本のニューロン（1つの筋繊維）について。神経全体（多数の繊維の束）では刺激が強いほど興奮する繊維が増える",
    "concepts": [
-    "neuron"
+    "neuron",
+    "action-potential"
    ],
    "origin": "empirical",
    "basis": "単一の神経繊維・筋繊維に強さを変えた刺激を与えると、閾値未満では活動電位が生じず、閾値以上では刺激の強さによらず同じ大きさの活動電位が生じる。刺激の強さは活動電位の発生頻度で伝えられる。"
@@ -154,7 +161,8 @@
    "tex": "v=\\dfrac{L_1-L_2}{t_1-t_2}",
    "conditions": "神経上の2点（筋からの距離 $L_1$, $L_2$）を刺激して、筋が収縮するまでの時間 $t_1$, $t_2$ を測る",
    "concepts": [
-    "neuron"
+    "neuron",
+    "conduction"
    ],
    "origin": "derived",
    "derivation": [
@@ -175,7 +183,8 @@
    "tex": "\\text{短日植物：連続暗期}\\ge\\text{限界暗期で花芽形成}",
    "conditions": "長日植物は連続暗期が限界暗期以下で花芽形成。暗期の途中の光中断で連続暗期が切れる",
    "concepts": [
-    "photoperiodism"
+    "photoperiodism",
+    "flowering"
    ],
    "origin": "empirical",
    "basis": "ガーナーとアラード（1920年）が日長と花芽形成の関係（光周性）を発見。その後、明期の長さではなく連続した暗期の長さが重要であることが、暗期の途中に短時間光を当てる光中断の実験で示された。"
@@ -186,7 +195,8 @@
    "tex": "N=\\dfrac{M\\times n}{m}",
    "conditions": "$M$：はじめに標識した数、$n$：2回目に捕獲した数、$m$：そのうち標識のある数。標識が外れない・個体群に出入りがない・よく混ざることが条件",
    "concepts": [
-    "population"
+    "population",
+    "population-growth"
    ],
    "origin": "derived",
    "derivation": [
@@ -207,7 +217,8 @@
    "tex": "\\text{純生産量}=\\text{総生産量}-\\text{呼吸量},\\quad \\text{成長量}=\\text{純生産量}-(\\text{被食量}+\\text{枯死量})",
    "conditions": "生産者について。消費者では 同化量 = 摂食量 − 不消化排出量、生産量 = 同化量 − 呼吸量、成長量 = 生産量 −（被食量 + 死滅量）",
    "concepts": [
-    "ecosystem"
+    "ecosystem",
+    "production"
    ],
    "origin": "definition"
   },
@@ -217,7 +228,8 @@
    "tex": "p^2+2pq+q^2=1\\quad(p+q=1)",
    "conditions": "集団が十分大きい・突然変異がない・移出入がない・自然選択がない・自由に交配する",
    "concepts": [
-    "evolution-mechanism"
+    "evolution-mechanism",
+    "hardy-weinberg"
    ],
    "origin": "derived",
    "derivation": [

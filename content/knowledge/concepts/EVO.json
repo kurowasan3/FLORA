@@ -264,6 +264,10 @@
     {
      "type": "contrasts_with",
      "to": "natural-selection"
+    },
+    {
+     "type": "prerequisite",
+     "to": "hardy-weinberg"
     }
    ],
    "learn": [

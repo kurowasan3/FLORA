@@ -402,6 +402,11 @@
     {
      "type": "prerequisite",
      "to": "fluid-mosaic"
+    },
+    {
+     "type": "causes",
+     "to": "plasmolysis",
+     "note": "植物細胞を高張液に入れたとき、浸透で水が細胞の外へ出る"
     }
    ],
    "learn": [
@@ -428,8 +433,8 @@
    "exam": "浸透圧・膨圧・吸水力と細胞の体積のグラフ、原形質分離が始まる濃度から浸透圧を求める問題が頻出。",
    "relations": [
     {
-     "type": "causes",
-     "to": "diffusion-osmosis"
+     "type": "part_of",
+     "to": "membrane-transport"
     },
     {
      "type": "related_to",
@@ -455,7 +460,7 @@
    "kind": "process",
    "stage": "basic",
    "importance": 3,
-   "def": "濃度勾配にしたがって、エネルギーを使わずに膜タンパク質を通して物質が移動する輸送。",
+   "def": "濃度勾配にしたがって、エネルギーを使わずに物質が膜を通る輸送。脂質二重層を直接通る単純な拡散と、チャネルや輸送体（担体）を通る促進拡散がある。",
    "detail": "チャネルは特定のイオンや水（アクアポリン）が通る通路で、開閉が調節される。輸送体は物質と結合して形を変えて運ぶ。",
    "relations": [
     {
@@ -647,10 +652,6 @@
     {
      "type": "part_of",
      "to": "protein-structure"
-    },
-    {
-     "type": "causes",
-     "to": "enzyme-conditions"
     }
    ]
   },
@@ -825,7 +826,8 @@
     },
     {
      "type": "inhibits",
-     "to": "enzyme-kinetics"
+     "to": "enzyme-kinetics",
+     "note": "阻害剤が反応速度を下げる"
     }
    ]
   },

@@ -4,7 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import {
-  MASTERY, problemValue, masteryMap, prerequisiteChain, missingPrerequisites, dependents, unitLayers, searchConcepts,
+  MASTERY, problemValue, masteryMap, prerequisiteChain, missingPrerequisites, dependents, unitLayers, searchConcepts, relationLabel,
 } from '../js/kmap_model.js';
 import { retrievability } from '../js/scheduler.js';
 
@@ -60,6 +60,16 @@ ok(layers.map(l => l.map(c => c.id).join('')).join('|') === 'hub|a|b|c', `単元
 const s = searchConcepts(idx, '基礎');
 ok(s[0].id === 'a' && s[1].id === 'z', '検索：名前に含む > 別名に含む');
 ok(searchConcepts(idx, '  ').length === 0, '空の検索は何も返さない');
+
+// ---------- 関係の見出し ----------
+{
+  const rel = { part_of: ['一部である', '構成要素'], causes: ['引き起こす', '原因'] };
+  const topic = { id: 't', u: 'GEN-03', k: 'topic' }, mut = { id: 'm', u: 'GEN-03', k: 'phenomenon' }, st = { id: 's', u: 'CEL-01', k: 'structure' };
+  ok(relationLabel('part_of', mut, topic, rel) === '単元の要' && relationLabel('part_of', mut, topic, rel, true) === 'この単元で学ぶ概念', '単元の要への part_of は「一部」と書かない');
+  ok(relationLabel('part_of', mut, st, rel) === '一部である' && relationLabel('part_of', mut, st, rel, true) === '構成要素', '構造としての part_of はそのまま');
+  ok(relationLabel('part_of', st, topic, rel) === '一部である', '別の単元の要への part_of はそのまま');
+  ok(relationLabel('causes', mut, topic, rel, true) === '原因', 'ほかの関係は relations のとおり');
+}
 
 // ---------- data/kmap/ の整合 ----------
 const I = read('data/kmap/index.json');

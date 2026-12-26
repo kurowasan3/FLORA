@@ -133,7 +133,8 @@
     },
     {
      "type": "inhibits",
-     "to": "gibberellin"
+     "to": "gibberellin",
+     "note": "種子の発芽やアミラーゼ合成を促す作用を打ち消す"
     }
    ],
    "learn": [
@@ -199,6 +200,10 @@
     {
      "type": "related_to",
      "to": "meristem"
+    },
+    {
+     "type": "prerequisite",
+     "to": "diffusion-osmosis"
     }
    ],
    "learn": [
@@ -248,6 +253,16 @@
     {
      "type": "part_of",
      "to": "photoperiodism"
+    },
+    {
+     "type": "regulates",
+     "to": "tropism",
+     "note": "青色光を受けたフォトトロピンが光屈性を引き起こす"
+    },
+    {
+     "type": "regulates",
+     "to": "water-transport",
+     "note": "青色光を受けたフォトトロピンが気孔を開かせる"
     }
    ]
   },

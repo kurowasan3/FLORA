@@ -251,6 +251,10 @@
     {
      "type": "related_to",
      "to": "autonomic"
+    },
+    {
+     "type": "prerequisite",
+     "to": "neuron"
     }
    ],
    "learn": [

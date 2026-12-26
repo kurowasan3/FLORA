@@ -101,6 +101,14 @@ export function unitLayers(unitConcepts) {
   return cols.filter(Boolean);
 }
 
+// 関係の見出し。part_of の相手が同じ単元の要（topic）のときは、構造の「一部」ではなく単元のまとまりを表すので、
+// 「一部である・構成要素」とは書かない（例：突然変異は「転写・翻訳」の一部ではない）
+//   from・to：関係の元と相手（index.json の概念）、rel：index.json の relations、rev：相手の側から読むとき
+export function relationLabel(type, from, to, rel, rev = false) {
+  if (type === 'part_of' && to && to.k === 'topic' && from && from.u === to.u) return rev ? 'この単元で学ぶ概念' : '単元の要';
+  return rel[type][rev ? 1 : 0];
+}
+
 // 検索：名前・別名に語を含む概念（名前の一致 > 名前に含む > 別名に含む、同点は重要度の高い順）
 export function searchConcepts(index, q, norm = (s) => String(s || '').normalize('NFKC').toLowerCase()) {
   const t = norm(q).trim();

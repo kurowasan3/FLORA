@@ -106,7 +106,8 @@
     },
     {
      "type": "located_in",
-     "to": "mitochondria"
+     "to": "mitochondria",
+     "note": "クエン酸回路と電子伝達系。解糖系は細胞質基質で進む"
     }
    ],
    "learn": [
@@ -469,10 +470,6 @@
     },
     {
      "type": "prerequisite",
-     "to": "calvin-cycle"
-    },
-    {
-     "type": "contrasts_with",
      "to": "calvin-cycle"
     }
    ]
