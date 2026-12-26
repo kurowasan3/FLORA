@@ -104,25 +104,42 @@ try {
     const page = await newPage();
     await page.goto(U + '#settings'); await wait(800);
     await page.click('#amode button[data-m="choice"]'); await wait(300);
-    await page.goto(U + '#ids=MET-PHS-004'); await wait(1500);
-    const i16 = await page.locator('#inputs [data-chk="0"]').evaluateAll(bs => bs.find(b => b.innerText.includes('16'))?.dataset.i);
-    await page.click(`#inputs [data-chk="0"][data-i="${i16}"]`);
+    await page.goto(U + '#ids=GEN-MIT-034'); await wait(1500);
+    const i28 = await page.locator('#inputs [data-chk="0"]').evaluateAll(bs => bs.find(b => b.innerText.includes('28'))?.dataset.i);
+    await page.click(`#inputs [data-chk="0"][data-i="${i28}"]`);
+    for (const k of [1, 2]) await page.click(`#inputs [data-pick="${k}"][data-i="1"]`);
     await page.locator('#conf button').nth(1).click();
     await page.click('#judge'); await wait(900);
     ok((await page.locator('.misc-alert').innerText()).includes('選んだ答えは、次の誤解から生まれやすい答えです'), '誤概念の誤答 → 確かな検出として知らせる');
     const st = await LS(page);
-    ok(st.misc['MC-PLANT-NORESP'] && st.misc['MC-PLANT-NORESP'].s === 1 && st.log.at(-1).mc[0] === 'MC-PLANT-NORESP', '記録に残る（state.misc・log.mc）');
-    await page.click('[data-remedy="MC-PLANT-NORESP"]'); await wait(1200);
-    ok((await page.locator('[data-remedy="MC-PLANT-NORESP"]').innerText()).includes('追加しました'), '補強問題を次に追加');
+    ok(st.misc['MC-DNA-DOUBLE'] && st.misc['MC-DNA-DOUBLE'].s === 1 && st.log.at(-1).mc[0] === 'MC-DNA-DOUBLE', '記録に残る（state.misc・log.mc）');
+    await page.click('[data-remedy="MC-DNA-DOUBLE"]'); await wait(1200);
+    ok((await page.locator('[data-remedy="MC-DNA-DOUBLE"]').innerText()).includes('追加しました'), '補強問題を次に追加');
     await page.click('#next'); await wait(1200);
     ok(((await page.locator('.why').innerText().catch(() => '')) || '').includes('誤解の確認'), '次の問題に「誤解の確認」の理由');
     await page.screenshot({ path: path.join(tmp, 'misc.png') });
     ok(page.errors.length === 0, `エラーなし ${page.errors}`);
     // 知識の地図の概念ページに、検出の記録
-    await page.goto(U + '#concept=photosynthesis'); await wait(1500);
+    await page.goto(U + '#concept=cell-cycle'); await wait(1500);
     ok((await page.locator('.km').innerText()).includes('いま気をつけたい誤解'), '知識の地図：いま気をつけたい誤解');
     ok((await page.locator('.km').innerText()).includes('自動で推定した候補'), '知識の地図：問題との結びつきが自動推定の候補であることを示す');
     ok((await page.locator('.km').innerText()).includes('目安'), '知識の地図：習得は目安として示す');
+    await page.context().close();
+  }
+
+  // 2'. ほかに公開中の補強問題がない誤概念：検出は知らせるが、足せる問題がないので「次に追加」は出さない
+  {
+    const mc = JSON.parse(fs.readFileSync(path.join(root, 'data/knowledge.json'), 'utf8')).misconceptions.find(m => m.id === 'MC-HUMAN-CHIMP');
+    ok(mc.remedy.join() === 'EVO-PHY-047', '前提：補強問題が1問だけ（足したら、この検査の題材を替える）');
+    const page = await newPage();
+    await page.goto(U + '#ids=EVO-PHY-047'); await wait(1500);
+    for (const [k, i] of [0, 0, 2].entries()) await page.click(`#inputs [data-pick="${k}"][data-i="${i}"]`);
+    await page.locator('#conf button').nth(1).click();
+    await page.click('#judge'); await wait(500);
+    await page.click('#giveup'); await wait(700);
+    ok((await page.locator('.misc-alert').innerText()).includes('次の誤解が原因かもしれません'), '補強問題が1問だけでも、疑いとして知らせる');
+    ok(await page.locator('[data-remedy]').count() === 0, '足せる問題がなければボタンを出さない');
+    ok(page.errors.length === 0, `エラーなし ${page.errors}`);
     await page.context().close();
   }
 

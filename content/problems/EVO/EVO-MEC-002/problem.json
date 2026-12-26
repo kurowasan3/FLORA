@@ -66,9 +66,7 @@
  "laws": [
   "hardy-weinberg"
  ],
- "misconceptions": [
-  "MC-DOMINANT-COMMON"
- ],
+ "misconceptions": [],
  "tags": [
   "ハーディ・ワインベルグ",
   "計算"
