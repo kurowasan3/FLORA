@@ -1,0 +1,110 @@
+{
+ "id": "CEL-CST-043",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-01",
+ "topic": "植物の細胞の細胞小器官",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 4,
+ "format": [
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "エンドウの葉の葉肉細胞と、土の中にある根の皮層の細胞を調べた。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "葉の葉肉細胞に含まれるものをすべて選べ。"
+     },
+     {
+      "id": "2",
+      "tex": "根の皮層の細胞に含まれるものをすべて選べ。"
+     },
+     {
+      "id": "3",
+      "tex": "夜、葉肉細胞が呼吸で有機物を分解し、ATP をつくっている。このとき ATP の大部分をつくる細胞小器官はどれか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "葉緑体・ミトコンドリア・核",
+    "grading": "葉肉細胞：すべて選ぶ{葉緑体|中心体|ミトコンドリア|核}=1,3,4"
+   },
+   {
+    "id": "2",
+    "tex": "ミトコンドリア・核",
+    "grading": "根の細胞：すべて選ぶ{葉緑体|中心体|ミトコンドリア|核}=3,4"
+   },
+   {
+    "id": "3",
+    "tex": "ミトコンドリア",
+    "grading": "選ぶ{葉緑体|液胞|ミトコンドリア|ゴルジ体}=3"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "植物細胞にもミトコンドリアがあり、葉でも根でも、昼も夜も呼吸をしている。葉緑体は光合成の場で、呼吸の場ではない。土の中の根の細胞はふつう葉緑体をもたないが、ミトコンドリアをもつので呼吸で ATP をつくれる。中心体は被子植物の細胞にはない。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "cell-structure",
+  "mitochondria",
+  "chloroplast",
+  "respiration"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-MITO-PLANT"
+ ],
+ "tags": [
+  "細胞小器官"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "labels",
+  "key": "plant-cell"
+ }
+}

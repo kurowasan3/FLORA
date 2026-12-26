@@ -1,0 +1,111 @@
+{
+ "id": "GEN-MIT-034",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-02",
+ "topic": "分裂後の染色体の数",
+ "course": "生物基礎",
+ "level": 1,
+ "minutes": 4,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "体細胞の染色体数が 2n = 14 の植物がある。根の先端にある G₁ 期の細胞 1 個が、体細胞分裂を 1 回行って 2 個の娘細胞になった。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "分裂を終えた娘細胞 1 個に含まれる染色体は何本か。"
+     },
+     {
+      "id": "2",
+      "tex": "はじめの細胞（G₁ 期）の DNA 量を 2 とすると、分裂を終えた直後の娘細胞 1 個の DNA 量はいくらか。"
+     },
+     {
+      "id": "3",
+      "tex": "娘細胞がさらに 2 回続けて体細胞分裂を行った。できた細胞 1 個に含まれる染色体は何本か。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "14 本",
+    "grading": "14"
+   },
+   {
+    "id": "2",
+    "tex": "2",
+    "grading": "選ぶ{1|2|4}=2"
+   },
+   {
+    "id": "3",
+    "tex": "14 本",
+    "grading": "選ぶ{7 本|14 本|28 本|112 本}=2"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "S 期に DNA が複製されて DNA 量は 2 から 4 になるが、染色体は 2 本の染色分体がついたまま 14 本と数える。後期に染色分体が分かれ、2 個の娘細胞に 14 本ずつ入るので、娘細胞の染色体数は 14 本、DNA 量は 2 にもどる。何回分裂しても、細胞 1 個の染色体数は変わらない。ふえるのは細胞の数である。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "cell-cycle",
+  "cell-cycle-phases",
+  "mitosis-process"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-DNA-DOUBLE"
+ ],
+ "tags": [
+  "染色体",
+  "DNA量"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "anim",
+  "key": "mitosis"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "EVO-PHY-047",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-03",
+ "topic": "ヒトとチンパンジーの系統",
+ "course": "生物",
+ "level": 2,
+ "minutes": 4,
+ "format": [
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "DNA の塩基配列を比べると、現在の 3 種の系統は次のようになる。まずゴリラの系統が分かれ、そのあと、およそ 700 万年前にヒトの系統とチンパンジーの系統が分かれた。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "ヒトの系統とチンパンジーの系統が分かれる直前にいた祖先は、どのような生物か。"
+     },
+     {
+      "id": "2",
+      "tex": "現在のヒトとチンパンジーの間に見られる DNA の塩基配列のちがいは、2 つの系統が分かれたあと、どの系統で生じた変化によるか。"
+     },
+     {
+      "id": "3",
+      "tex": "ゴリラの系統とヒトの系統が分かれた時期は、ゴリラの系統とチンパンジーの系統が分かれた時期と比べてどうか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "現在のヒトともチンパンジーともちがう種",
+    "grading": "選ぶ{現在のチンパンジーと同じ種|現在のヒトともチンパンジーともちがう種|現在のゴリラと同じ種}=2"
+   },
+   {
+    "id": "2",
+    "tex": "ヒトの系統とチンパンジーの系統の両方",
+    "grading": "選ぶ{ヒトの系統だけ|チンパンジーの系統だけ|ヒトの系統とチンパンジーの系統の両方}=3"
+   },
+   {
+    "id": "3",
+    "tex": "どちらも同じ",
+    "grading": "選ぶ{ヒトの系統と分かれた時期のほうが新しい|ヒトの系統と分かれた時期のほうが古い|どちらも同じ}=3"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "現在のチンパンジーはヒトの祖先ではない。ヒトとチンパンジーは共通の祖先から分かれ、それぞれの系統で、分かれてから今まで同じ長さの時間をかけて変化してきた。そのため DNA のちがいは、おもに両方の系統でそれぞれ生じた変化による。ゴリラの系統は、ヒトとチンパンジーの共通の祖先につながる系統と 1 回分かれただけなので、ヒトともチンパンジーとも、分かれた時期は同じである。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "human-evolution",
+  "phylogeny",
+  "molecular-phylogeny"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-HUMAN-CHIMP"
+ ],
+ "tags": [
+  "人類",
+  "系統樹"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "tree",
+  "key": "eras"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "HOM-GLU-028",
+ "schema": "flora.problem/1",
+ "field": "HOM",
+ "unit": "HOM-04",
+ "topic": "インスリンのはたらく場所",
+ "course": "生物基礎",
+ "level": 2,
+ "minutes": 4,
+ "format": [
+  "experiment",
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "同じ濃度のグルコースを含む液を試験管 X〜Z に同じ量ずつ入れた。X にはインスリンだけを、Y には生きた筋肉の小片だけを、Z にはインスリンと Y と同じ量の筋肉の小片を加えた。体温に近い温度でしばらく置いたあと、液の中のグルコース濃度を測る。微生物のはたらきは無視できるものとする。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "X の液のグルコース濃度は、はじめと比べてどうなると考えられるか。"
+     },
+     {
+      "id": "2",
+      "tex": "Z の液のグルコース濃度は、Y の液と比べてどうなると考えられるか。"
+     },
+     {
+      "id": "3",
+      "tex": "Z で液から減ったグルコースは、おもにどうなったと考えられるか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ほとんど変わらない",
+    "grading": "選ぶ{大きく下がる|ほとんど変わらない|上がる}=2"
+   },
+   {
+    "id": "2",
+    "tex": "Y より低い",
+    "grading": "選ぶ{Y より高い|Y と同じ|Y より低い}=3"
+   },
+   {
+    "id": "3",
+    "tex": "筋肉の細胞に取り込まれ、グリコーゲンなどになった",
+    "grading": "選ぶ{液の中で、インスリンによって分解された|インスリンと結合して、別の物質に変わった|筋肉の細胞に取り込まれ、グリコーゲンなどになった|筋肉の細胞の外で、アミノ酸に変わった}=3"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "インスリンはホルモンで、グルコースを分解する酵素ではない。細胞がない X では、インスリンがあってもグルコースはほとんど減らない。筋肉の細胞はインスリンを受け取ると、グルコースの取り込みとグリコーゲンの合成を盛んにするので、Z の液のグルコース濃度は Y より低くなる。体内でも、インスリンは筋肉や脂肪組織の細胞へのグルコースの取り込みと、肝臓や筋肉でのグリコーゲンの合成を促して血糖濃度を下げる。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "blood-glucose",
+  "homeostasis"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-INSULIN-LIVER"
+ ],
+ "tags": [
+  "インスリン",
+  "実験考察"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "causal",
+  "key": "glucose"
+ }
+}
