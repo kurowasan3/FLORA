@@ -31,7 +31,7 @@ import rights_lib as RL  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
 DIR = ROOT / 'reviews' / 'ai-audit'
-MODEL = 'Claude（claude-opus-5-5）'
+MODEL = 'Claude（claude-opus-5-6）'
 INSTRUCTION = """各問題の problem.json（問題文・小問・答え・解説・核となる考え方）を読み、次を確かめる。
 1. 問題文の生物学的な正しさ（事実・用語・実験の設定）
 2. 正答が正しく、条件から一意に決まるか
