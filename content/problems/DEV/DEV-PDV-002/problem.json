@@ -103,7 +103,14 @@
  ],
  "provenance": {
   "created": "2026-11-12",
-  "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+  "method": "FLORA 学ぶのデータをもとに作成（Claude）",
+  "revisions": [
+   {
+    "date": "2026-12-26",
+    "by": "Claude（claude-opus-5-6）・図と表現の再点検（人の確認なし）",
+    "note": "珠皮のすき間（珠孔）を開け、花粉管がそこを通る絵にした"
+   }
+  ]
  },
  "rights": {
   "origin": "original",

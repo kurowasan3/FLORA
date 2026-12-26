@@ -747,7 +747,7 @@ figure.pfig .fig-plot { max-width: 520px; }
 .dg .go { stroke: #c08a3e; stroke-width: 3; }
 .dg .fv, .dg .fly { fill: var(--g-pink); }
 .dg .fc2 { fill: var(--g-teal); }
-.dg .fb { fill: var(--g-orange); } .dg .fmat { fill: var(--g-yellow); } .dg .cris { fill: var(--g-orange); stroke-width: 1.2; }
+.dg .fb { fill: var(--g-orange); } .dg .fmat { fill: var(--g-yellow); } .dg .cris { fill: var(--g-orange); stroke-width: 1.2; } .dg .crisf { fill: var(--g-orange); stroke: none; }
 .dg .fdna { fill: var(--g-purple); }
 .dg .fwall { fill: var(--g-green2); stroke-width: 1.2; }
 .dg .fvac { fill: var(--g-blue); }
