@@ -882,7 +882,7 @@ figure.pfig .fig-plot { max-width: 520px; }
 .lab-wrap { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 10px; }
 @media (min-width: 760px) { .lab-wrap { grid-template-columns: 3fr 2fr; align-items: start; } .lab-side { position: sticky; top: 12px; } }
 .lab-fig { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; }
-.lab-fig .pin .tip { fill: var(--accent); stroke: none; }
+.dg .pin .tip { fill: var(--accent); stroke: none; }
 .lab-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .lab-legend li { display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 7px 10px; cursor: pointer; }
 .lab-legend li b { width: 22px; height: 22px; border-radius: 999px; border: 2px solid var(--accent); color: var(--accent); display: grid; place-items: center; font-size: 12px; }

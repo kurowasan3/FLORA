@@ -87,6 +87,28 @@ try:
     # 次のバッチは点検済みの問題を選ばない
     A.prepare(100, 4)
     ok(not set(A.read(A.bdir(100) / 'manifest.json')['ids']) & set(m['ids']), '次のバッチは点検済みの問題を選ばない')
+    # 図の修正（figure_replace）：この問題の図だけを、ちょうど 1 か所のときに直し、反映後の sha256 を残す
+    pf = F['HOM-BLD-002']
+    q = json.loads(pf.read_text(encoding='utf-8'))
+    q['quality']['checks'].pop('ai', None)
+    pf.write_text(json.dumps(q, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    A.load_problems = lambda: [(x, p) for x, p in CL.load_problems(c) if p['id'] == 'HOM-BLD-002']
+    svg = pf.parent / 'q-fig.svg'
+    before = svg.read_text(encoding='utf-8')
+    for n, old, good in ((101, '<circle', False), (102, '</svg>', True)):
+        A.prepare(n, 1)
+        A.write(A.bdir(n) / 'findings.json', {'schema': 'flora.ai-audit-findings/1', 'batch': n, 'checked': ['HOM-BLD-002'], 'findings': [
+            {'id': 'HOM-BLD-002', 'part': '図', 'kind': 'その他', 'severity': '軽微', 'summary': 's', 'basis': 'b', 'confidence': '高', 'method': 'm',
+             'decision': 'fix', 'figure_replace': [{'file': 'q-fig.svg', 'replace': [[old, '<!--直した-->' + old]]}]}]})
+        A.seal(n)
+        try:
+            A.apply(n)
+            done = True
+        except SystemExit:
+            done = False
+        now = svg.read_text(encoding='utf-8')
+        ok(done == good and (now.count('直した') == 1 if good else now == before), '図の修正を反映する' if good else '置きかえる場所が 1 か所に決まらない図の修正は反映しない')
+    ok(list(A.read(A.bdir(102) / 'applied.json')['figures_after_sha256'].values()) == [A.sha(svg)], '直した図の sha256 を残す')
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
 

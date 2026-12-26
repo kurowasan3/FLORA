@@ -12,4 +12,4 @@
 <path d="M150 116L132 108M150 184L132 192" class="zon"/>
 <circle cx="318" cy="150" r="5" class="fmac"/>
 <path d="M312 168Q318 176 326 180" class="thin"/>
-<g class="pin"><circle cx="146" cy="150" r="11"/><text x="146" y="154">ア</text></g><g class="pin"><circle cx="226" cy="250" r="11"/><text x="226" y="254">イ</text></g><g class="pin"><circle cx="318" cy="150" r="11"/><text x="318" y="154">ウ</text></g><g class="pin"><circle cx="326" cy="178" r="11"/><text x="326" y="182">エ</text></g></svg>
+<g class="pin"><circle cx="146" cy="150" r="11"/><text x="146" y="154">ア</text></g><g class="pin"><path class="lead" d="M226 222L226 245"/><circle cx="226" cy="245" r="2.5" class="tip"/><circle cx="226" cy="222" r="11"/><text x="226" y="226">イ</text></g><g class="pin"><path class="lead" d="M292 146L316 150"/><circle cx="316" cy="150" r="2.5" class="tip"/><circle cx="292" cy="146" r="11"/><text x="292" y="150">ウ</text></g><g class="pin"><path class="lead" d="M290 188L314 174"/><circle cx="314" cy="174" r="2.5" class="tip"/><circle cx="290" cy="188" r="11"/><text x="290" y="192">エ</text></g></svg>
