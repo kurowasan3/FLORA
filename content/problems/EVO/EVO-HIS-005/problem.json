@@ -45,15 +45,20 @@
   "history-of-life"
  ],
  "laws": [],
- "misconceptions": [
-  "MC-HUMAN-CHIMP"
- ],
+ "misconceptions": [],
  "tags": [
   "人類"
  ],
  "provenance": {
   "created": "2026-11-12",
-  "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+  "method": "FLORA 学ぶのデータをもとに作成（Claude）",
+  "revisions": [
+   {
+    "date": "2026-12-26",
+    "by": "Claude（claude-opus-5-6）・図と表現の点検（人の確認なし）",
+    "note": "「ヒトはチンパンジーから進化した」という誤解を確かめる問題ではないので、誤概念との結びつきを外す"
+   }
+  ]
  },
  "rights": {
   "origin": "original",

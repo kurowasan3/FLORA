@@ -1,0 +1,15 @@
+<svg class="dg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<circle cx="220" cy="150" r="112" class="fscl"/>
+<path d="M136 88.7A104 104 0 1 1 136 211.3" class="fcho"/>
+<path d="M136 99.5A98 98 0 1 1 136 200.5" class="fret"/>
+<path d="M136 112.5A92 92 0 1 1 136 187.5" class="fvit"/>
+<path d="M317 163L392 176L392 196L314 182Z" class="fnerve"/>
+<path d="M126 92Q84 150 126 208" class="fcor"/>
+<path d="M125 100H137V200H125Z" class="faq"/>
+<path d="M120 104L134 136M120 196L134 164" class="iris"/>
+<ellipse cx="146" cy="150" rx="13" ry="34" class="flens"/>
+<path d="M126 104L150 112M126 196L150 188" class="thin"/>
+<path d="M126 100Q136 100 140 112L132 114Z M126 200Q136 200 140 188L132 186Z" class="fcil"/>
+<path d="M150 116L132 108M150 184L132 192" class="zon"/>
+<circle cx="318" cy="150" r="5" class="fmac"/>
+<g class="pin"><circle cx="146" cy="150" r="11"/><text x="146" y="154">ア</text></g><g class="pin"><path class="lead" d="M226 222L226 245"/><circle cx="226" cy="245" r="2.5" class="tip"/><circle cx="226" cy="222" r="11"/><text x="226" y="226">イ</text></g><g class="pin"><path class="lead" d="M292 146L316 150"/><circle cx="316" cy="150" r="2.5" class="tip"/><circle cx="292" cy="146" r="11"/><text x="292" y="150">ウ</text></g><g class="pin"><path class="lead" d="M290 188L314 174"/><circle cx="314" cy="174" r="2.5" class="tip"/><circle cx="290" cy="188" r="11"/><text x="290" y="192">エ</text></g></svg>

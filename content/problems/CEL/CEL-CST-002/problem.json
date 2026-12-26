@@ -102,7 +102,19 @@
  ],
  "provenance": {
   "created": "2026-11-12",
-  "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+  "method": "FLORA 学ぶのデータをもとに作成（Claude）",
+  "revisions": [
+   {
+    "date": "2026-12-26",
+    "by": "Claude（claude-opus-5-6）・図と表現の点検（人の確認なし）",
+    "note": "図の「エ」が何もない細胞質を指していたので、リソソームを引き出し線で指す"
+   },
+   {
+    "date": "2026-12-26",
+    "by": "Claude（claude-opus-5-6）・図と表現の点検（人の確認なし）",
+    "note": "図の「ウ」の印が中心体を隠していたので、引き出し線で指す"
+   }
+  ]
  },
  "rights": {
   "origin": "original",

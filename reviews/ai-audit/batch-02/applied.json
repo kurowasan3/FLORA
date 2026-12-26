@@ -1,0 +1,173 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 2,
+ "date": "2026-12-26",
+ "findings_sha256": "ed4ed46f15a46ef8df4a3938f99121d48c8e789ddf99c1ab2f2349f8a06ccfe4",
+ "applied": [
+  {
+   "finding": 2,
+   "id": "MET-RSP-002",
+   "replace": [],
+   "choices_exclude": [],
+   "figure_replace": [
+    {
+     "file": "q-fig.svg",
+     "replace": [
+      [
+       "<path d=\"M60 59 L60 150 Q66 160 72 150 L72 59\" class=\"cris\"/>",
+       "<path d=\"M60 86 L60 150 Q66 160 72 150 L72 74\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M94 241 L94 140 Q100 130 106 140 L106 241\" class=\"cris\"/>",
+       "<path d=\"M94 239 L94 140 Q100 130 106 140 L106 243\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M128 59 L128 150 Q134 160 140 150 L140 59\" class=\"cris\"/>",
+       "<path d=\"M128 53 L128 150 Q134 160 140 150 L140 53\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M162 241 L162 140 Q168 130 174 140 L174 241\" class=\"cris\"/>",
+       "<path d=\"M162 247 L162 140 Q168 130 174 140 L174 247\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M196 59 L196 150 Q202 160 208 150 L208 59\" class=\"cris\"/>",
+       "<path d=\"M196 53 L196 150 Q202 160 208 150 L208 53\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M230 241 L230 140 Q236 130 242 140 L242 241\" class=\"cris\"/>",
+       "<path d=\"M230 247 L230 140 Q236 130 242 140 L242 247\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M264 59 L264 150 Q270 160 276 150 L276 59\" class=\"cris\"/>",
+       "<path d=\"M264 53 L264 150 Q270 160 276 150 L276 53\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M298 241 L298 140 Q304 130 310 140 L310 241\" class=\"cris\"/>",
+       "<path d=\"M298 242 L298 140 Q304 130 310 140 L310 237\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M332 59 L332 150 Q338 160 344 150 L344 59\" class=\"cris\"/>",
+       "<path d=\"M332 74 L332 150 Q338 160 344 150 L344 86\" class=\"cris\"/>"
+      ],
+      [
+       "<circle cx=\"170\" cy=\"200\" r=\"6\" class=\"fdna\"/><path d=\"M164 200q6 -10 12 0q-6 10 -12 0\" class=\"thin\"/>",
+       "<circle cx=\"145\" cy=\"205\" r=\"6\" class=\"fdna\"/><path d=\"M139 205q6 -10 12 0q-6 10 -12 0\" class=\"thin\"/>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"60\" cy=\"46\" r=\"11\"/><text x=\"60\" y=\"50\">ア</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M34 50L54 72\"/><circle cx=\"54\" cy=\"72\" r=\"2.5\" class=\"tip\"/><circle cx=\"34\" cy=\"50\" r=\"11\"/><text x=\"34\" y=\"54\">ア</text></g>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"36\" cy=\"150\" r=\"11\"/><text x=\"36\" y=\"154\">ウ</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M66 186L42 186\"/><circle cx=\"42\" cy=\"186\" r=\"2.5\" class=\"tip\"/><circle cx=\"66\" cy=\"186\" r=\"11\"/><text x=\"66\" y=\"190\">ウ</text></g>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"120\" cy=\"236\" r=\"11\"/><text x=\"120\" y=\"240\">イ</text></g>",
+       "<g class=\"pin\"><circle cx=\"270\" cy=\"205\" r=\"11\"/><text x=\"270\" y=\"209\">イ</text></g>"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "finding": 1,
+   "id": "RES-SEN-002",
+   "replace": [],
+   "choices_exclude": [],
+   "figure_replace": [
+    {
+     "file": "q-fig.svg",
+     "replace": [
+      [
+       "<g class=\"pin\"><circle cx=\"226\" cy=\"250\" r=\"11\"/><text x=\"226\" y=\"254\">イ</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M226 222L226 245\"/><circle cx=\"226\" cy=\"245\" r=\"2.5\" class=\"tip\"/><circle cx=\"226\" cy=\"222\" r=\"11\"/><text x=\"226\" y=\"226\">イ</text></g>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"318\" cy=\"150\" r=\"11\"/><text x=\"318\" y=\"154\">ウ</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M292 146L316 150\"/><circle cx=\"316\" cy=\"150\" r=\"2.5\" class=\"tip\"/><circle cx=\"292\" cy=\"146\" r=\"11\"/><text x=\"292\" y=\"150\">ウ</text></g>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"326\" cy=\"178\" r=\"11\"/><text x=\"326\" y=\"182\">エ</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M290 188L314 174\"/><circle cx=\"314\" cy=\"174\" r=\"2.5\" class=\"tip\"/><circle cx=\"290\" cy=\"188\" r=\"11\"/><text x=\"290\" y=\"192\">エ</text></g>"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "finding": 3,
+   "id": "DEV-IND-004",
+   "replace": [
+    [
+     "からだのある部分が別の部分に置きかわる突然変異を起こす遺伝子の総称を何というか。",
+     "からだのある部分が別の部分に置きかわる突然変異が知られている。このような突然変異の原因となる遺伝子の総称を何というか。"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [
+  {
+   "finding": 4,
+   "id": "CEL-PRO-004",
+   "decision": "no-change",
+   "why": "どちらも正しく、採点に影響しない"
+  }
+ ],
+ "after_sha256": {
+  "CEL-CST-003": "79e18fcece6f8eedda71258e0d8ba35cb552bed5a789880de9f3e159f34bfd95",
+  "CEL-MEM-003": "a35483314caf47c15737c502569514210f8685e4530a1944f249c17393fc819a",
+  "CEL-PRO-003": "c1ac53e43b30c80815742c58e072ae21a2855ab385e42102b082727d3f60c9ba",
+  "CEL-ENZ-003": "ab36b592afaf0a88cff58252063494741b0fef86d26df68d78ab5ae07d015756",
+  "DEV-FER-003": "79a6310b0a660001534edb6d9c8493cc6685d4990e7e177d8fda54fa0d873da4",
+  "DEV-EMB-003": "93a7bdff8e89dce3e9200160711e00e1859c76392f2e20c147cec82f89c11aa9",
+  "DEV-IND-003": "64b7342258c0e99edb7c86aa2bb7ee2bdaceffe446433ffcae2ed7c556dbccd3",
+  "DEV-PDV-003": "b49e489c3e3f8324713fa728c7d8f527c40bb52fe51df25f60eb21d4cd51597d",
+  "ECO-VEG-003": "3aae463ee0cd632f452e8fbf40e52ee1537dc7290e2ebc7c6ca38b82d6268904",
+  "ECO-POP-003": "8fbc78a76e3f534f6ccd8eec7189c3430a35149010b241594a9a2163154731ae",
+  "ECO-CYC-003": "3036944a629fa797590e7c7cae25b65cf454f049ad27a4311bf764f7184abc36",
+  "ECO-CON-003": "0d3629a63b799a0608012c44448b801976f98b35266c29b206b03291e48d4485",
+  "EVO-HIS-003": "8713c0cf4b5905854123e3864efa27cc7dd271879fd640373d1aaf5bca06311c",
+  "EVO-MEC-003": "afbee26ada9e2a01380d0f28b2211282d4a4e1538f38cbce324f8a32f7d75fb1",
+  "EVO-PHY-002": "488f10d0c8ddbf1df296cc43e5e3f87b00cba4eed6ef01f025f7cac1e85f7ec6",
+  "GEN-DNA-002": "06cc811095951db24cf93086b3cff93e00e37b28e97ec1e56d8f94cd4655730f",
+  "GEN-MIT-002": "4e9170c18f5dce7c695f0baf5addd369246488b5857445b0bc35c381c347bbae",
+  "GEN-EXP-002": "8328b51511f19ca7bcef2f9a04b4be040c27b0edb6c79c0237723cc4d699b722",
+  "GEN-REG-002": "e51bf7704bf8d73e3e6c7bac1d72113b4fdf3ee28dedabfc7aff8305354ac831",
+  "GEN-BIO-002": "dea242296b3c658aab73d7df8c6276d292f9dcef9d90b70d1f032869f9f10693",
+  "GEN-MEI-002": "0d5e3778ca406824620d669994aacc0d8681f9f8a806ae9e84b30ea9e16c8f15",
+  "GEN-LNK-002": "7269fd3097fa04eacd055f1048c0bcf8a6856a8b41151af26ab522dff3739bf5",
+  "HOM-BLD-002": "1eca29f6135839a3c945895690030d00e7d185afac75a1022e6b9f38d9da0969",
+  "HOM-KID-002": "529bf841564a49c9058dce13bdd83d612f37d66f9c45cdfd2cb097c4557ecf39",
+  "HOM-HOR-002": "5be103ae0b34b36d994eea4c7a852d6062b192665df349d76c5215376d6d4db3",
+  "HOM-GLU-002": "a1462916db6c093b913f48d6e63c62a6de64579a6da8d3232be2557b45ceeb5d",
+  "HOM-IMM-002": "429efda7ecd7df02dc1c38acd1bc3901f4ec44acc8272345f3b8478880dbb196",
+  "MET-ATP-002": "93151cb9e3e95beb08f792d48c7bf66369f6c2f41163ad348c144a9d384bafce",
+  "MET-RSP-002": "b95409298ae2dd9c595b65122e12a3cfaa05791185c80beec4e3e6d677b9af68",
+  "MET-PHS-002": "911c0bb4b81dc0423db9d45d6688c05be4f6ebc9fd53494db79b6b31b5c3f1c6",
+  "PLA-PHM-002": "01e75c05851681326ed722456ea49209ac6e1a67aa213f8705a0b0e0be351edc",
+  "PLA-FLW-002": "5a5f8e33bcefb9754488f66bc7cdbc8e26285c5e60152912d95b62bb5abee371",
+  "RES-SEN-002": "b75b099f5046274b87933bbf54d942d3ad5f39ce1d5c20e3e7789bb441226fa7",
+  "RES-NEU-002": "f243ec4fc40b95bde9e54c138ff6a092cd31465d5ee3e628c6fc20d44f7681ce",
+  "RES-MUS-002": "a9856c8af129275ff0e934473098b17fb342b8f0dfeefb79289d13d30d25c0eb",
+  "RES-BEH-002": "d442e255d6080e5c4003a75e5a8c6b249607d31d4876f7fc8fc679c572b0202f",
+  "CEL-CST-004": "746bc5f1c2aa4fda752183505e2b6656fc947a2c3b5dee0a8418ee6775230992",
+  "CEL-MEM-004": "e50b638bb301cbd1b6e93c4c9c3852ee497679af64b1c079885d377dbd706b86",
+  "CEL-PRO-004": "2dc0bd526230a5248f2ee23a4fd7ebd496d34a8c5685881da129f8e4fb69e3fa",
+  "CEL-ENZ-004": "bcb920d0fcfce24e9c75f25643febdaa7a852c959e41aa474fb4ab4c3460e57e",
+  "DEV-FER-004": "668c3727198197df48ac0558547446e51d8d77051a14c8dcf0e198adfdfb384f",
+  "DEV-EMB-004": "cf2247bcb2e8c32b93d901c068e1a5bb5549e4f16eaff030c6a20e3f06b386a1",
+  "DEV-IND-004": "a70f12ac2c4449fd67907896298bf3ff567e45a7b087872f151e402c42930f73",
+  "DEV-PDV-004": "3ba031689c06280b3e45776b4740071cf782dfb937b0937f7836d427e83239af",
+  "ECO-VEG-004": "383a7caf26b00c014d273bed1aa0d0defcb4fd5f95e5afb225ee2c87bfb7e55c",
+  "ECO-POP-004": "530bbbbd50c6dd034941cb175ba90480d52e6552c9995203e439cb110356e600",
+  "ECO-CYC-004": "ba2422bb0ad915ee7901c555e57daa1ff7979efae593e8f60b8978fee7f0e55b",
+  "ECO-CON-004": "c234c2707b2e21474e40b1fcb52eab0dec293275d745b8ae22f25edea25f0c12",
+  "EVO-HIS-004": "9278dd59721a9da8a4f55fbe14b70d91ad4cb2458a8a42820c828c73f98754cf",
+  "EVO-MEC-004": "be0cbf0dcdfef8679381e56180652338d6aa4d1eddbe9837511d95c054f43008"
+ },
+ "figures_after_sha256": {
+  "content/problems/MET/MET-RSP-002/q-fig.svg": "1bccdbe7530a03d8a4f697dc7a6732095043c460ea09f37ed1f4cd332a2b51e6",
+  "content/problems/RES/RES-SEN-002/q-fig.svg": "72324df186a3e147b2329b12146bc382544e22a6d8a98cf6359474a703dc34cf"
+ }
+}

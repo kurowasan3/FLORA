@@ -761,7 +761,7 @@ figure.pfig .fig-plot { max-width: 520px; }
 .dg .fsoma { fill: var(--g-yellow); } .dg .den { stroke-width: 3; stroke: #b99a3c; } .dg .axon { stroke-width: 4; stroke: #b99a3c; }
 .dg .fmy { fill: var(--g-white); } .dg .fknob { fill: var(--g-yellow); } .dg .fdot { fill: var(--g-purple); stroke-width: .8; }
 .dg .fnerve { fill: var(--g-yellow); } .dg .fscl { fill: var(--g-white); } .dg .fcho { fill: #7b5c4a; } .dg .fret { fill: var(--g-pink); }
-.dg .fvit { fill: var(--g-blue); stroke-width: .8; } .dg .fcor { fill: var(--g-blue); } .dg .iris { stroke-width: 5; stroke: #6b4b8f; }
+.dg .fvit { fill: var(--g-blue); stroke-width: .8; } .dg .fcor { fill: var(--g-blue); } .dg .faq { fill: var(--g-blue); stroke: none; } .dg .iris { stroke-width: 5; stroke: #6b4b8f; }
 .dg .flens { fill: var(--g-teal); } .dg .fcil { fill: var(--g-red); } .dg .zon { stroke-dasharray: 2 2; stroke-width: 1; } .dg .fmac { fill: #e0b23a; stroke: none; }
 .dg .fskin { fill: var(--g-orange); } .dg .fcanal { fill: var(--g-white); stroke: none; } .dg .drum { stroke-width: 3; stroke: #b8574a; }
 .dg .ossi { stroke-width: 3; } .dg .fos { fill: var(--g-brown); } .dg .fcoch { fill: var(--g-yellow); } .dg .coch { stroke-width: 2; }
@@ -782,7 +782,6 @@ figure.pfig .fig-plot { max-width: 520px; }
 .dg .fcer { fill: var(--g-pink); } .dg .gyr { stroke-width: 1; } .dg .fdien { fill: var(--g-orange); } .dg .fmid { fill: var(--g-yellow); }
 .dg .fmed { fill: var(--g-green); } .dg .fspin { fill: var(--g-teal); } .dg .fcbl { fill: var(--g-purple); } .dg .fpit { fill: var(--g-red); }
 .dg .fecto { fill: var(--g-blue); } .dg .fmeso { fill: var(--g-red); } .dg .fendo { fill: var(--g-yellow); } .dg .farch { fill: var(--g-white); } .dg .fblas { fill: var(--g-white); }
-.dg .lip { stroke-width: 4; stroke: var(--dg-ink); }
 .dg .fhead { fill: var(--g-yellow); } .dg .tail { stroke-width: 1.2; } .dg .fprot { fill: var(--g-purple); } .dg .pore { stroke-width: 6; stroke: var(--g-blue); }
 .dg .sugar { stroke-width: 1.4; } .dg .fsugc { fill: var(--g-green2); }
 .dg .stem { stroke-width: 6; stroke: #5d9a4a; } .dg .fsep { fill: var(--g-green2); } .dg .fpet { fill: var(--g-pink); } .dg .fova { fill: var(--g-green); }
@@ -882,7 +881,7 @@ figure.pfig .fig-plot { max-width: 520px; }
 .lab-wrap { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 10px; }
 @media (min-width: 760px) { .lab-wrap { grid-template-columns: 3fr 2fr; align-items: start; } .lab-side { position: sticky; top: 12px; } }
 .lab-fig { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; }
-.lab-fig .pin .tip { fill: var(--accent); stroke: none; }
+.dg .pin .tip { fill: var(--accent); stroke: none; }
 .lab-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .lab-legend li { display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 7px 10px; cursor: pointer; }
 .lab-legend li b { width: 22px; height: 22px; border-radius: 999px; border: 2px solid var(--accent); color: var(--accent); display: grid; place-items: center; font-size: 12px; }

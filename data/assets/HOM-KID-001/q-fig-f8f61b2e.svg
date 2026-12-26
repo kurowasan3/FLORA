@@ -5,4 +5,4 @@
 <path d="M140 80C170 90 150 120 180 118C210 116 190 70 222 74C254 78 236 120 250 132L250 250Q250 270 266 270Q282 270 282 250L282 120C282 96 312 96 312 120C312 140 290 150 316 160L336 160" class="tub"/>
 <path d="M336 30V284" class="duct"/>
 <path d="M330 290L344 290M337 284v12l-5 -5M337 296l5 -5" class="thin"/>
-<g class="pin"><circle cx="106" cy="66" r="11"/><text x="106" y="70">ア</text></g><g class="pin"><circle cx="120" cy="32" r="11"/><text x="120" y="36">イ</text></g><g class="pin"><circle cx="336" cy="220" r="11"/><text x="336" y="224">ウ</text></g></svg>
+<g class="pin"><circle cx="106" cy="66" r="11"/><text x="106" y="70">ア</text></g><g class="pin"><path class="lead" d="M130 14L117 37"/><circle cx="117" cy="37" r="2.5" class="tip"/><circle cx="130" cy="14" r="11"/><text x="130" y="18">イ</text></g><g class="pin"><circle cx="336" cy="220" r="11"/><text x="336" y="224">ウ</text></g></svg>

@@ -102,7 +102,19 @@
  ],
  "provenance": {
   "created": "2026-11-12",
-  "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+  "method": "FLORA 学ぶのデータをもとに作成（Claude）",
+  "revisions": [
+   {
+    "date": "2026-12-26",
+    "by": "Claude（claude-opus-5-6）・図と表現の点検（人の確認なし）",
+    "note": "図の「イ」が細胞の間のすき間にあったので、海綿状組織の細胞の上に移す"
+   },
+   {
+    "date": "2026-12-26",
+    "by": "Claude（claude-opus-5-6）・図と表現の点検（人の確認なし）",
+    "note": "図の「ウ」「エ」を引き出し線で指し、気孔の下をふさいでいたクチクラの線と、表皮の空きを直す"
+   }
+  ]
  },
  "rights": {
   "origin": "original",

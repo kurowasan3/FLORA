@@ -12,7 +12,8 @@
   findings.json … 指摘（問題・該当箇所・種類・重大度・根拠・確信度・確かめ方・判断・修正案）。封印後は変えない
   applied.json  … 実際に反映した修正（指摘ごと）と、反映しなかった指摘の理由
 判断（decision）：
-  fix         … 修正する。修正案（replace：[[前, 後], …]、または選択式の誤答の除外 choices_exclude：[{field, value}]）を必ず書く。
+  fix         … 修正する。修正案（replace：[[前, 後], …]、選択式の誤答の除外 choices_exclude：[{field, value}]、
+                または図の修正 figure_replace：[{file, replace：[[前, 後], …]}]）を必ず書く。
                 重大のものは、別の確かめ方（verification）を書いたときだけ
   hold        … 要人の確認（原典が要る・複数の解釈が成り立つ・確信度が低い）。問題は変えない
   no-change   … 指摘として残すが、直さない（表現の好みなど）
@@ -31,7 +32,7 @@ import rights_lib as RL  # noqa: E402
 
 JST = timezone(timedelta(hours=9))
 DIR = ROOT / 'reviews' / 'ai-audit'
-MODEL = 'Claude（claude-opus-5-5）'
+MODEL = 'Claude（claude-opus-5-6）'
 INSTRUCTION = """各問題の problem.json（問題文・小問・答え・解説・核となる考え方）を読み、次を確かめる。
 1. 問題文の生物学的な正しさ（事実・用語・実験の設定）
 2. 正答が正しく、条件から一意に決まるか
@@ -131,8 +132,8 @@ def check_findings(n):
             if not x.get(k):
                 errs.append(f'{w}：{k} が空')
         if x.get('decision') == 'fix':
-            if not x.get('replace') and not x.get('choices_exclude'):
-                errs.append(f'{w}：fix なのに修正案（replace または choices_exclude）がない')
+            if not x.get('replace') and not x.get('choices_exclude') and not x.get('figure_replace'):
+                errs.append(f'{w}：fix なのに修正案（replace・choices_exclude・figure_replace のどれか）がない')
             if x.get('confidence') == '低':
                 errs.append(f'{w}：確信度が低いのに fix')
             if x.get('severity') == '重大' and not x.get('verification'):
@@ -174,7 +175,7 @@ def apply(n, dry=False):
     F = files_by_id()
     date = datetime.now(JST).strftime('%Y-%m-%d')
     rec = f'reviews/ai-audit/batch-{int(n):02d}/findings.json'
-    applied, skipped = [], []
+    applied, skipped, figs = [], [], {}   # figs：直したあとの図（すべての置きかえが通ってから書く）
     by_id = {}
     for i, x in enumerate(fd['findings']):
         by_id.setdefault(x['id'], []).append((i + 1, x))
@@ -200,8 +201,18 @@ def apply(n, dry=False):
                 p = walk(p, a, b, cnt)
                 if cnt[0] != 1:
                     raise SystemExit(f'指摘 {k}（{pid}）：置きかえる文字列が {cnt[0]} か所にあります（ちょうど 1 か所のはず）：{a[:40]}')
+            for fr in x.get('figure_replace') or []:
+                svg = F[pid].parent / Path(fr['file']).name
+                if svg.name not in [g.get('src') for g in p.get('figures') or []]:
+                    raise SystemExit(f'指摘 {k}（{pid}）：{svg.name} はこの問題の図ではありません')
+                s = figs.get(svg) or svg.read_text(encoding='utf-8')
+                for a, b in fr['replace']:
+                    if s.count(a) != 1:
+                        raise SystemExit(f'指摘 {k}（{pid}）：図の置きかえる文字列が {s.count(a)} か所にあります（ちょうど 1 か所のはず）：{a[:40]}')
+                    s = s.replace(a, b)
+                figs[svg] = s
             p['provenance'].setdefault('revisions', []).append({'date': date, 'by': f'{MODEL}・AI の点検 バッチ {int(n)} 指摘 {k}（人の確認なし）', 'note': x['summary']})
-            applied.append({'finding': k, 'id': pid, 'replace': x.get('replace') or [], 'choices_exclude': x.get('choices_exclude') or []})
+            applied.append({'finding': k, 'id': pid, 'replace': x.get('replace') or [], 'choices_exclude': x.get('choices_exclude') or [], **({'figure_replace': x['figure_replace']} if x.get('figure_replace') else {})})
         holds = [x for _, x in fs if x['decision'] == 'hold']
         fixes = [x for _, x in fs if x['decision'] == 'fix']
         result = '指摘あり・要人の確認' if holds else '指摘あり・修正済み' if fixes else '指摘なし'
@@ -209,9 +220,14 @@ def apply(n, dry=False):
         assert json.dumps(p.get('rights'), sort_keys=True) == before_rights and p['quality']['status'] == before_status, '出典・権利と公開の状態は変えない'
         if not dry:
             F[pid].write_text(json.dumps(p, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    if not dry:
+        for svg, s in figs.items():
+            svg.write_text(s, encoding='utf-8')
     out = {'schema': 'flora.ai-audit-applied/1', 'batch': int(n), 'date': date, 'findings_sha256': m['findings_sha256'],
            'applied': applied, 'not_applied': skipped,
            'after_sha256': {} if dry else {pid: sha(F[pid]) for pid in m['ids']}}
+    if figs and not dry:
+        out['figures_after_sha256'] = {str(g.relative_to(ROOT)): sha(g) for g in figs}
     if not dry:
         write(bdir(n) / 'applied.json', out)
     print(f'{"（試し）" if dry else ""}修正を反映：{len(applied)}件、反映しない指摘：{len(skipped)}件（要人の確認 {sum(1 for s in skipped if s["decision"] == "hold")}）')
@@ -243,7 +259,18 @@ def verify(n):
         say(ap['findings_sha256'] == m['findings_sha256'], '反映は封印した記録にもとづく')
         fixes = {i + 1 for i, x in enumerate(fd['findings']) if x['decision'] == 'fix'}
         say({a['finding'] for a in ap['applied']} == fixes, '反映したのは「修正する」とした指摘だけ（提案と反映を区別）')
-        say(all(sha(F[pid]) == h for pid, h in ap['after_sha256'].items()), '反映のあと、問題が変わっていない（反映後の sha256 が一致）')
+        # 反映した時点の内容と比べる。あとの別の作業で直すことはあるので、いまの内容との違いは「参考」として出す
+        after = {**{rel[pid]: h for pid, h in ap['after_sha256'].items()}, **ap.get('figures_after_sha256', {})}
+        added = subprocess.run(['git', 'log', '--diff-filter=A', '--format=%H', '--', str((bdir(n) / 'applied.json').relative_to(ROOT))], cwd=ROOT, capture_output=True, text=True).stdout.split()
+
+        def at_apply(path):
+            if not added:
+                return (ROOT / path).read_bytes()   # まだコミットしていない
+            return subprocess.run(['git', 'show', f'{added[-1]}:{path}'], cwd=ROOT, capture_output=True).stdout
+        say(all(hashlib.sha256(at_apply(q)).hexdigest() == h for q, h in after.items()), '反映した時点の内容が、反映後の sha256 と一致する')
+        later = [q for q, h in after.items() if sha(ROOT / q) != h]
+        if later:
+            print(f'  － 参考：反映のあと、別の作業で変わったファイル {len(later)}件：' + '、'.join(Path(q).parent.name for q in later))
         changed_rights = 0
         for pid in m['ids']:
             blob = subprocess.run(['git', 'show', f'{m["git_commit"]}:{rel[pid]}'], cwd=ROOT, capture_output=True).stdout

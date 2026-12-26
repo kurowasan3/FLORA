@@ -105,5 +105,24 @@ ok(cols.length >= 1 && cols.every(c => c.items.every(it => CAT.entryById.has(it.
 const pc = CAT.pickCollection({ problems: { [cols[0].items[0].id]: { last: 1, n: 1 } } }, cols[0], 3);
 ok(pc.length === 3 && pc[0].pid === cols[0].items[1].id, 'pickCollection は未着手の問題から順に');
 
+// 図の問題（q-fig.svg）と「図へのラベル付け」の図：同じ絵なら、印の位置と引き出し線もそろっている
+{
+  const dir = new URL('../content/', import.meta.url), read = f => fs.readFileSync(new URL(f, dir), 'utf8');
+  const base = s => s.replace(/<g class="pin">[\s\S]*$/, '').replace(/<\/?svg[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+  const ds = JSON.parse(read('bio/diagrams.json')).diagrams.map(d => ({ ...d, base: base(read('bio/diagrams/' + d.src)) }));
+  const noBase = [], noPin = []; let n = 0;
+  for (const fld of fs.readdirSync(new URL('problems/', dir))) for (const id of fs.readdirSync(new URL(`problems/${fld}/`, dir))) {
+    const f = `problems/${fld}/${id}/q-fig.svg`; if (!fs.existsSync(new URL(f, dir))) continue;
+    const s = read(f), d = ds.find(x => x.base === base(s)); n++;
+    if (!d) { noBase.push(id); continue; }
+    for (const [, g] of s.matchAll(/<g class="pin">(.*?)<\/g>/g)) {
+      const [, x, y] = g.match(/<circle cx="([\d.]+)" cy="([\d.]+)" r="11"/), to = g.match(/class="lead" d="M[\d. ]+L([\d.]+) ([\d.]+)"/);
+      if (!d.pins.some(p => p.x === +x && p.y === +y && (p.to || []).join() === (to ? [+to[1], +to[2]] : []).join())) noPin.push(`${id}(${x},${y})`);
+    }
+  }
+  ok(n >= 14 && !noBase.length, `図の問題の絵が、図へのラベル付けの絵と同じ（違う：${noBase}）`);
+  ok(!noPin.length, `図の問題の印が、図へのラベル付けの印と同じ場所を指す（違う：${noPin}）`);
+}
+
 console.log(`catalog.test: ${pass} 件 OK${fail ? `、${fail} 件失敗` : ''}`);
 process.exitCode = fail ? 1 : 0;
