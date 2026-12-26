@@ -1,0 +1,1029 @@
+{
+ "schema": "flora.remedy-audit/1",
+ "date": "2026-12-26",
+ "by": "AI（Claude Opus 5.6）2回の独立判定",
+ "humanReviewed": false,
+ "note": "AIによる監査。人の確認ではない。remedy・remedyStatus・problem.json は変えていない。2回の判定が食い違った組は控えめな（低い）ほうを verdict とし、両方を first・second に残した。",
+ "criteria": {
+  "direct": "誤解のとおりに答えると、少なくとも1つの小問で誤答になる",
+  "partial": "正しい理解の一部を使うが、誤解をもったままでも正答できる。または問題文が正しい考えを先に述べている",
+  "none": "誤解をもっているかどうかが解答に影響しない"
+ },
+ "summary": {
+  "remedyPairs": {
+   "none": 16,
+   "direct": 22,
+   "partial": 16
+  },
+  "publicRemedyPairs": {
+   "none": 12,
+   "partial": 9,
+   "direct": 13
+  },
+  "pairs": 64,
+  "agree": 52,
+  "noPublicDirect": [
+   "MC-MITO-PLANT",
+   "MC-DNA-DOUBLE",
+   "MC-DOMINANT-COMMON",
+   "MC-INSULIN-LIVER",
+   "MC-EVO-NEED",
+   "MC-HUMAN-CHIMP"
+  ]
+ },
+ "misconceptions": [
+  {
+   "id": "MC-MITO-PLANT",
+   "publicDirect": [],
+   "shownFirst": [
+    "CEL-CST-004",
+    "CEL-CST-001"
+   ],
+   "remedy": [
+    {
+     "problem": "CEL-CST-004",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "none",
+     "first": "partial",
+     "second": "none",
+     "agree": false,
+     "why": "「植物にミトコンドリアはない」と考える人も、この選択肢を選ばないので正答になる",
+     "problemSha256": "4c95cbb7a7f199f0"
+    },
+    {
+     "problem": "CEL-CST-019",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)(2)で葉肉細胞・りん葉の表皮細胞にミトコンドリアがあると判断させる",
+     "problemSha256": "51e88ddc28708315"
+    },
+    {
+     "problem": "CEL-CST-001",
+     "role": "remedy",
+     "public": true,
+     "level": 0,
+     "verdict": "none",
+     "first": "none",
+     "second": "partial",
+     "agree": false,
+     "why": "呼吸を行う細胞小器官の名前だけを問い、植物細胞にあるかは問わない",
+     "problemSha256": "882d19deafca0d90"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-ENZ-HEAT",
+   "publicDirect": [
+    "CEL-ENZ-002"
+   ],
+   "shownFirst": [
+    "CEL-ENZ-008",
+    "CEL-ENZ-002"
+   ],
+   "remedy": [
+    {
+     "problem": "CEL-ENZ-008",
+     "role": "remedy",
+     "public": true,
+     "level": 3,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "高温で遅くなることは問題文が先に述べている。問うのは理由（変性・失活）",
+     "problemSha256": "54c87bbf70394034"
+    },
+    {
+     "problem": "CEL-ENZ-002",
+     "role": "remedy",
+     "public": true,
+     "level": 0,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "誤答に「温度が高いほど反応が速くなり続ける」がある",
+     "problemSha256": "6794f258f61faede"
+    },
+    {
+     "problem": "CEL-ENZ-018",
+     "role": "remedy",
+     "public": false,
+     "level": 4,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "失活の数値が与えられた計算。(3)で反応の速さと失活のかね合いを説明させる",
+     "problemSha256": "754505d7502fdfc7"
+    }
+   ],
+   "candidates": [
+    {
+     "problem": "CEL-ENZ-009",
+     "role": "candidate",
+     "public": true,
+     "level": 1,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "煮沸した肝臓片が失活することを問う。温度と速さの関係そのものは問わない",
+     "problemSha256": "193d7e3293e39f1a"
+    }
+   ]
+  },
+  {
+   "id": "MC-ENZ-USEDUP",
+   "publicDirect": [
+    "CEL-ENZ-002"
+   ],
+   "shownFirst": [
+    "CEL-ENZ-002"
+   ],
+   "remedy": [
+    {
+     "problem": "CEL-ENZ-011",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)で酵素が残っていること、(3)aでくり返しはたらくことを問う",
+     "problemSha256": "951d9ce3d6f45baa"
+    },
+    {
+     "problem": "CEL-ENZ-002",
+     "role": "remedy",
+     "public": true,
+     "level": 0,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "誤答に「反応すると酵素自身も分解されてなくなる」がある",
+     "problemSha256": "6794f258f61faede"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-PLANT-NORESP",
+   "publicDirect": [
+    "MET-PHS-004"
+   ],
+   "shownFirst": [
+    "MET-PHS-004",
+    "MET-PHS-005"
+   ],
+   "remedy": [
+    {
+     "problem": "MET-PHS-004",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "光の下での呼吸を足さないと16になり、20にならない",
+     "problemSha256": "38bb4d373511cb8f"
+    },
+    {
+     "problem": "MET-PHS-005",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "陰生植物の光補償点が低いことを問うだけで、昼の呼吸の有無は解答に影響しない",
+     "problemSha256": "3532b2c0fa4d970f"
+    },
+    {
+     "problem": "MET-PHS-012",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "(3)で日陰の葉の光合成と呼吸の収支を使うが、昼の呼吸の有無は問わない",
+     "problemSha256": "179f759fff7cc51b"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-O2-CO2",
+   "publicDirect": [
+    "MET-PHS-002",
+    "MET-PHS-045"
+   ],
+   "shownFirst": [
+    "MET-PHS-002",
+    "MET-PHS-045"
+   ],
+   "remedy": [
+    {
+     "problem": "MET-PHS-021",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)で同位体の実験から酸素の由来を結論させる",
+     "problemSha256": "a6bbfe6ee0201859"
+    },
+    {
+     "problem": "MET-PHS-018",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)の誤答ウと(4)で、酸素が水に由来することを使う",
+     "problemSha256": "6ff6fd9cc8d04aa0"
+    },
+    {
+     "problem": "MET-PHS-002",
+     "role": "remedy",
+     "public": true,
+     "level": 0,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "酸素の由来を直接問い、誤答に「二酸化炭素」がある",
+     "problemSha256": "1f9d08f5d6d9921d"
+    },
+    {
+     "problem": "MET-PHS-045",
+     "role": "remedy",
+     "public": true,
+     "level": 3,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)で発生する酸素が水に由来することを理由として答えさせる",
+     "problemSha256": "eb8e3dd630471f5b"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-DNA-DOUBLE",
+   "publicDirect": [],
+   "shownFirst": [
+    "GEN-MIT-004",
+    "GEN-MIT-008"
+   ],
+   "remedy": [
+    {
+     "problem": "GEN-MIT-004",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "direct",
+     "agree": false,
+     "why": "娘細胞のDNA量がもどることは問うが、染色体の数は問わない",
+     "problemSha256": "a3ac061e4e3a7c63"
+    },
+    {
+     "problem": "GEN-MIT-008",
+     "role": "remedy",
+     "public": true,
+     "level": 2,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "染色体と染色分体の数え方を問うが、分裂後の染色体の数は問わない",
+     "problemSha256": "9bd4299a95232ac5"
+    },
+    {
+     "problem": "GEN-MIT-002",
+     "role": "remedy",
+     "public": true,
+     "level": 0,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "DNAを複製する時期の名前だけを問う",
+     "problemSha256": "f20489a8a49b60a3"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-GENE-PROTEIN",
+   "publicDirect": [
+    "GEN-EXP-039"
+   ],
+   "shownFirst": [
+    "GEN-EXP-039"
+   ],
+   "remedy": [
+    {
+     "problem": "GEN-EXP-011",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "partial",
+     "first": "direct",
+     "second": "partial",
+     "agree": false,
+     "why": "イントロンの名称と長さの計算が中心。「すべてが指定する」と考えるかは直接問わない",
+     "problemSha256": "59540544dfd0bfd2"
+    },
+    {
+     "problem": "GEN-EXP-039",
+     "role": "remedy",
+     "public": true,
+     "level": 3,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)で非翻訳領域やイントロンの変異はアミノ酸配列を変えないと判断させる",
+     "problemSha256": "5f1d52889c68f40c"
+    },
+    {
+     "problem": "GEN-EXP-056",
+     "role": "remedy",
+     "public": false,
+     "level": 3,
+     "verdict": "partial",
+     "first": "direct",
+     "second": "partial",
+     "agree": false,
+     "why": "イントロンがあることを問題文が先に述べている。位置を探す計算が中心",
+     "problemSha256": "b8629447750b9ee8"
+    }
+   ],
+   "candidates": [
+    {
+     "problem": "GEN-EXP-007",
+     "role": "candidate",
+     "public": true,
+     "level": 2,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "イントロンが除かれることを選ばせるが、「すべてが指定する」という誤答はない",
+     "problemSha256": "2a876cdcbd59d027"
+    },
+    {
+     "problem": "GEN-DNA-008",
+     "role": "candidate",
+     "public": true,
+     "level": 3,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "指定する部分が約1%になる計算。前提の数値は問題文にある",
+     "problemSha256": "b1f3bc3a212a502d"
+    }
+   ]
+  },
+  {
+   "id": "MC-DOMINANT-COMMON",
+   "publicDirect": [],
+   "shownFirst": [
+    "EVO-MEC-002"
+   ],
+   "remedy": [
+    {
+     "problem": "EVO-MEC-002",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "頻度の計算だけで、顕性と多さの関係は問わない",
+     "problemSha256": "80ddcd8778ab2391"
+    },
+    {
+     "problem": "EVO-MEC-013",
+     "role": "remedy",
+     "public": false,
+     "level": 3,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "頻度の計算だけで、顕性と多さの関係は問わない",
+     "problemSha256": "1905f864ab2f0137"
+    },
+    {
+     "problem": "EVO-MEC-017",
+     "role": "remedy",
+     "public": false,
+     "level": 3,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "選択による頻度の変化の計算で、顕性と多さの関係は問わない",
+     "problemSha256": "fee0648e924cd5d7"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-MEIOSIS-SEP2",
+   "publicDirect": [
+    "GEN-MEI-002"
+   ],
+   "shownFirst": [
+    "GEN-MEI-002",
+    "GEN-MEI-041"
+   ],
+   "remedy": [
+    {
+     "problem": "GEN-MEI-002",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "「第一分裂で相同染色体が分かれる」を選ばせる",
+     "problemSha256": "57983e1dd11508ef"
+    },
+    {
+     "problem": "GEN-MEI-013",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)で相同染色体の分離と染色分体の分離の順序を並べさせる",
+     "problemSha256": "257935c21fc94e81"
+    },
+    {
+     "problem": "GEN-MEI-041",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "none",
+     "first": "partial",
+     "second": "none",
+     "agree": false,
+     "why": "組合せの数とDNA量は、何が先に分かれるかを誤っていても同じ値になる",
+     "problemSha256": "914077eb1215c7ee"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-ANTIBODY-KILL",
+   "publicDirect": [
+    "HOM-IMM-050"
+   ],
+   "shownFirst": [
+    "HOM-IMM-050",
+    "HOM-IMM-032"
+   ],
+   "remedy": [
+    {
+     "problem": "HOM-IMM-050",
+     "role": "remedy",
+     "public": true,
+     "level": 3,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(2)で抗体の結合した細菌が食作用で取りこまれやすくなることを説明させる",
+     "problemSha256": "401c97f0e59f19f7"
+    },
+    {
+     "problem": "HOM-IMM-032",
+     "role": "remedy",
+     "public": true,
+     "level": 3,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "毒素の中和を扱う。病原体を殺すかどうかは問わない",
+     "problemSha256": "b76ee4f9ffe45499"
+    },
+    {
+     "problem": "HOM-IMM-012",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(3)で抗体の結合のあと食作用で処理されることを答えさせる",
+     "problemSha256": "831ae893e739e0cd"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-INSULIN-LIVER",
+   "publicDirect": [],
+   "shownFirst": [
+    "HOM-GLU-001",
+    "HOM-GLU-004"
+   ],
+   "remedy": [
+    {
+     "problem": "HOM-GLU-001",
+     "role": "remedy",
+     "public": true,
+     "level": 0,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "ホルモンの名前だけを問い、下げるしくみは問わない",
+     "problemSha256": "4f86d1c2d29d6c5a"
+    },
+    {
+     "problem": "HOM-GLU-004",
+     "role": "remedy",
+     "public": true,
+     "level": 2,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "標的細胞に作用することは使うが、消去法で正答でき、取り込みか分解かは問わない",
+     "problemSha256": "6a2cab16810aabc5"
+    },
+    {
+     "problem": "HOM-GLU-010",
+     "role": "remedy",
+     "public": false,
+     "level": 3,
+     "verdict": "none",
+     "first": "none",
+     "second": "partial",
+     "agree": false,
+     "why": "ホルモンが血液で運ばれることを問い、下げるしくみは問わない",
+     "problemSha256": "e30be019f4e4aed1"
+    }
+   ],
+   "candidates": [
+    {
+     "problem": "CEL-MEM-031",
+     "role": "candidate",
+     "public": true,
+     "level": 3,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "(2)でインスリンが輸送体の数を増やすことを数値から読み取る。難易度3",
+     "problemSha256": "e421c5de9a1d910a"
+    },
+    {
+     "problem": "HOM-GLU-017",
+     "role": "candidate",
+     "public": true,
+     "level": 3,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "標的細胞への効きにくさを扱うが、取り込みか分解かは問わない",
+     "problemSha256": "2aa3bf4fe1e86ed9"
+    }
+   ]
+  },
+  {
+   "id": "MC-STIM-STRONG",
+   "publicDirect": [
+    "RES-NEU-005"
+   ],
+   "shownFirst": [
+    "RES-NEU-005"
+   ],
+   "remedy": [
+    {
+     "problem": "RES-NEU-005",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "誤答に「大きさがしだいに大きくなる」がある",
+     "problemSha256": "36f88f761efdea32"
+    },
+    {
+     "problem": "RES-NEU-019",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "partial",
+     "first": "direct",
+     "second": "partial",
+     "agree": false,
+     "why": "大きさの変化で伝えられないことを問題文が先に述べている。問うのは頻度で伝えること",
+     "problemSha256": "6af60413c74934d1"
+    },
+    {
+     "problem": "RES-MUS-013",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)で刺激を強くしたときの活動電位の大きさを問う",
+     "problemSha256": "e812f0c339e9f118"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-MUSCLE-SHORT",
+   "publicDirect": [
+    "RES-MUS-002"
+   ],
+   "shownFirst": [
+    "RES-MUS-002",
+    "RES-MUS-005"
+   ],
+   "remedy": [
+    {
+     "problem": "RES-MUS-002",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "収縮しても長さが変わらないものとして暗帯を選ばせる",
+     "problemSha256": "9e87e7c757e6c3a5"
+    },
+    {
+     "problem": "RES-MUS-005",
+     "role": "remedy",
+     "public": true,
+     "level": 2,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "フィラメントの長さが与えられた計算で、縮むかどうかは問わない",
+     "problemSha256": "e0f8308086936453"
+    },
+    {
+     "problem": "RES-MUS-006",
+     "role": "remedy",
+     "public": true,
+     "level": 3,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "重なりと張力の関係を問う。滑り説に基づくことは問題文にある",
+     "problemSha256": "23f6a6a32f50088e"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-EVO-NEED",
+   "publicDirect": [],
+   "shownFirst": [
+    "EVO-MEC-005"
+   ],
+   "remedy": [
+    {
+     "problem": "EVO-MEC-012",
+     "role": "remedy",
+     "public": false,
+     "level": 0,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "突然変異の分類で、変異の起こり方（目的の有無）は問わない",
+     "problemSha256": "64a2a5723cbda25d"
+    },
+    {
+     "problem": "EVO-MEC-005",
+     "role": "remedy",
+     "public": true,
+     "level": 2,
+     "verdict": "none",
+     "first": "none",
+     "second": "partial",
+     "agree": false,
+     "why": "「必要に応じて黒くなった」と考えても、どちらも「増える」で正答になる",
+     "problemSha256": "2380247e1d6b21f9"
+    },
+    {
+     "problem": "EVO-MEC-087",
+     "role": "remedy",
+     "public": false,
+     "level": 3,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "(1)で獲得形質の遺伝との矛盾を問う。変異が必要に応じて起こるかは直接問わない",
+     "problemSha256": "b0ee8dcfba71e7cf"
+    }
+   ],
+   "candidates": [
+    {
+     "problem": "EVO-MEC-074",
+     "role": "candidate",
+     "public": true,
+     "level": 4,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(4)で耐性が誘導されたのか、ランダムな突然変異かを区別させる。難易度4",
+     "problemSha256": "23d3cf5bd897d711"
+    },
+    {
+     "problem": "EVO-MEC-060",
+     "role": "candidate",
+     "public": true,
+     "level": 3,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "direct",
+     "agree": false,
+     "why": "(1)アで獲得した体色が直接遺伝するという誤答を退ける。難易度3",
+     "problemSha256": "a79cabde1bc03097"
+    }
+   ]
+  },
+  {
+   "id": "MC-ENERGY-CYCLE",
+   "publicDirect": [
+    "ECO-CYC-004"
+   ],
+   "shownFirst": [
+    "ECO-CYC-004",
+    "ECO-CYC-005"
+   ],
+   "remedy": [
+    {
+     "problem": "ECO-CYC-004",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "誤答に「物質もエネルギーも生態系内を循環する」がある",
+     "problemSha256": "b82d97f7774b3f82"
+    },
+    {
+     "problem": "ECO-CYC-005",
+     "role": "remedy",
+     "public": true,
+     "level": 2,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "エネルギー効率の計算だけで、循環するかは問わない",
+     "problemSha256": "edca54e121c80fb1"
+    },
+    {
+     "problem": "ECO-CYC-048",
+     "role": "remedy",
+     "public": false,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(4)で物質は循環しエネルギーは循環しないことを説明させる",
+     "problemSha256": "756588bbbe1e6f27"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "id": "MC-SUCCESSION-SUN",
+   "publicDirect": [
+    "ECO-VEG-029"
+   ],
+   "shownFirst": [
+    "ECO-VEG-003",
+    "ECO-VEG-029"
+   ],
+   "remedy": [
+    {
+     "problem": "ECO-VEG-003",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "陽樹林が陰樹林に変わることは問題文が先に述べている。問うのは理由",
+     "problemSha256": "aafa27489ade1614"
+    },
+    {
+     "problem": "ECO-VEG-020",
+     "role": "remedy",
+     "public": false,
+     "level": 3,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)で環境の表から遷移の順と優占する植物を答えさせる",
+     "problemSha256": "89995e02838ec116"
+    },
+    {
+     "problem": "ECO-VEG-029",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "(1)で陽樹林から陰樹林への順、(3)で今後の変化を答えさせる",
+     "problemSha256": "39b9640abc284ec7"
+    }
+   ],
+   "candidates": [
+    {
+     "problem": "ECO-VEG-001",
+     "role": "candidate",
+     "public": true,
+     "level": 0,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "遷移の順に並べ、陽樹林のあとに陰樹林を置かせる",
+     "problemSha256": "ed2a1f415b4ac03a"
+    }
+   ]
+  },
+  {
+   "id": "MC-LONGDAY-LIGHT",
+   "publicDirect": [
+    "PLA-FLW-002"
+   ],
+   "shownFirst": [
+    "PLA-FLW-002",
+    "PLA-FLW-018"
+   ],
+   "remedy": [
+    {
+     "problem": "PLA-FLW-002",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "direct",
+     "first": "direct",
+     "second": "direct",
+     "agree": true,
+     "why": "明期の長さを変えずに暗期だけを中断する。明期で決まると考えると「形成する」になる",
+     "problemSha256": "ff37e5d8ce5b6650"
+    },
+    {
+     "problem": "PLA-FLW-009",
+     "role": "remedy",
+     "public": false,
+     "level": 3,
+     "verdict": "partial",
+     "first": "direct",
+     "second": "partial",
+     "agree": false,
+     "why": "連続した暗期で決まることを問題文が先に述べている。残りは限界暗期の計算",
+     "problemSha256": "e7b9ba2808779781"
+    },
+    {
+     "problem": "PLA-FLW-018",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "partial",
+     "first": "partial",
+     "second": "partial",
+     "agree": true,
+     "why": "暗期の長さと花芽の関係の読み取り。明期で決まるという考えとは対比しない",
+     "problemSha256": "50aa74c8a2b8be45"
+    }
+   ],
+   "candidates": [
+    {
+     "problem": "PLA-FLW-008",
+     "role": "candidate",
+     "public": true,
+     "level": 2,
+     "verdict": "none",
+     "first": "none",
+     "second": "partial",
+     "agree": false,
+     "why": "明期と暗期が同時に変わるので、どちらで決まると考えても正答できる",
+     "problemSha256": "4b1b50ca2e53cf7c"
+    }
+   ]
+  },
+  {
+   "id": "MC-HUMAN-CHIMP",
+   "publicDirect": [],
+   "shownFirst": [
+    "EVO-PHY-007",
+    "EVO-PHY-005"
+   ],
+   "remedy": [
+    {
+     "problem": "EVO-PHY-007",
+     "role": "remedy",
+     "public": true,
+     "level": 2,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "イヌなどとの分岐年代の計算で、ヒトとチンパンジーの関係は問わない",
+     "problemSha256": "10d8f30242dec90c"
+    },
+    {
+     "problem": "EVO-PHY-005",
+     "role": "remedy",
+     "public": true,
+     "level": 1,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "羊膜をもつ動物を選ぶ問題で、誤解と関係がない",
+     "problemSha256": "7bf673348972b75d"
+    },
+    {
+     "problem": "EVO-PHY-009",
+     "role": "remedy",
+     "public": true,
+     "level": 2,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "植物の維管束の獲得を問う問題で、誤解と関係がない",
+     "problemSha256": "123f165145f57f83"
+    }
+   ],
+   "candidates": [
+    {
+     "problem": "EVO-HIS-005",
+     "role": "candidate",
+     "public": true,
+     "level": 2,
+     "verdict": "none",
+     "first": "none",
+     "second": "none",
+     "agree": true,
+     "why": "直立二足歩行という語だけを問う",
+     "problemSha256": "e01158c82a407a81"
+    }
+   ]
+  }
+ ]
+}
