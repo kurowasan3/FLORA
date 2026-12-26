@@ -1,0 +1,110 @@
+{
+ "id": "EVO-PHY-048",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-03",
+ "topic": "ヒトとチンパンジーの関係についての意見",
+ "course": "生物",
+ "level": 1,
+ "minutes": 4,
+ "format": [
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ヒトとチンパンジーの関係について、4 人の生徒が意見を述べた。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "正しい意見をすべて選べ。"
+     },
+     {
+      "id": "2",
+      "tex": "ヒトの系統がチンパンジーの系統と分かれたあとの、約 400 万年前の人類の化石が見つかっている。この人類は、現在のチンパンジーから見てどのような関係にあるか。"
+     },
+     {
+      "id": "3",
+      "tex": "現在のヒトと現在のチンパンジーの関係を家族にたとえると、最も近いものはどれか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "「チンパンジーの系統も、ヒトの系統と分かれてから変化してきた」「ヒトとチンパンジーは、どちらも同じ祖先の子孫だ」",
+    "grading": "すべて選ぶ{動物園のチンパンジーは、長い年月がたてばヒトになる|チンパンジーの系統も、ヒトの系統と分かれてから変化してきた|ヒトの祖先をさかのぼると、いまのチンパンジーに行き着く|ヒトとチンパンジーは、どちらも同じ祖先の子孫だ}=2,4"
+   },
+   {
+    "id": "2",
+    "tex": "祖先でも子孫でもない",
+    "grading": "選ぶ{祖先|子孫|祖先でも子孫でもない}=3"
+   },
+   {
+    "id": "3",
+    "tex": "いとこどうし",
+    "grading": "選ぶ{親と子|祖父母と孫|いとこどうし}=3"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "ヒトとチンパンジーは、およそ 700 万年前に共通の祖先から分かれた。現在のチンパンジーはヒトの祖先でも、ヒトになる途中の生物でもなく、ヒトと同じだけの時間をかけて別の道を進化してきた。約 400 万年前の人類（アウストラロピテクスなど）はヒトの側の系統にいるので、チンパンジーの祖先でも子孫でもない。共通の祖先をもつ「いとこ」にたとえられる。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "human-evolution",
+  "phylogeny",
+  "history-of-life"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-HUMAN-CHIMP"
+ ],
+ "tags": [
+  "人類",
+  "系統"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "tree",
+  "key": "eras"
+ }
+}

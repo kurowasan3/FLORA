@@ -13,7 +13,8 @@
    ],
    "remedy": [
     "CEL-CST-043",
-    "CEL-CST-019"
+    "CEL-CST-019",
+    "CEL-CST-044"
    ]
   },
   {
@@ -41,7 +42,8 @@
    ],
    "remedy": [
     "CEL-ENZ-011",
-    "CEL-ENZ-002"
+    "CEL-ENZ-002",
+    "CEL-ENZ-045"
    ]
   },
   {
@@ -55,13 +57,24 @@
    ],
    "remedy": [
     "MET-PHS-004",
-    "MET-PHS-012"
+    "MET-PHS-012",
+    "MET-PHS-071"
    ],
    "distractors": [
     {
      "problem": "MET-PHS-004",
      "field": 0,
      "value": "16"
+    },
+    {
+     "problem": "MET-PHS-071",
+     "field": 0,
+     "value": "30"
+    },
+    {
+     "problem": "MET-PHS-071",
+     "field": 1,
+     "value": "72"
     }
    ]
   },
@@ -114,7 +127,8 @@
    "remedy": [
     "GEN-EXP-011",
     "GEN-EXP-039",
-    "GEN-EXP-056"
+    "GEN-EXP-056",
+    "GEN-EXP-060"
    ]
   },
   {
@@ -130,7 +144,8 @@
    "remedy": [
     "EVO-MEC-099",
     "EVO-MEC-013",
-    "EVO-MEC-017"
+    "EVO-MEC-017",
+    "EVO-MEC-101"
    ]
   },
   {
@@ -143,7 +158,8 @@
    ],
    "remedy": [
     "GEN-MEI-002",
-    "GEN-MEI-013"
+    "GEN-MEI-013",
+    "GEN-MEI-113"
    ]
   },
   {
@@ -185,7 +201,8 @@
    "remedy": [
     "RES-NEU-005",
     "RES-NEU-019",
-    "RES-MUS-013"
+    "RES-MUS-013",
+    "RES-NEU-064"
    ]
   },
   {
@@ -214,7 +231,8 @@
    "remedy": [
     "EVO-MEC-100",
     "EVO-MEC-012",
-    "EVO-MEC-087"
+    "EVO-MEC-087",
+    "EVO-MEC-102"
    ]
   },
   {
@@ -227,7 +245,8 @@
    ],
    "remedy": [
     "ECO-CYC-004",
-    "ECO-CYC-048"
+    "ECO-CYC-048",
+    "ECO-CYC-054"
    ]
   },
   {
@@ -268,7 +287,8 @@
     "human-evolution"
    ],
    "remedy": [
-    "EVO-PHY-047"
+    "EVO-PHY-047",
+    "EVO-PHY-048"
    ]
   }
  ]

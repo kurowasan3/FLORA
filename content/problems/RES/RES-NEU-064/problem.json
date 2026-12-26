@@ -1,0 +1,110 @@
+{
+ "id": "RES-NEU-064",
+ "schema": "flora.problem/1",
+ "field": "RES",
+ "unit": "RES-02",
+ "topic": "1本の感覚ニューロンの記録",
+ "course": "生物",
+ "level": 1,
+ "minutes": 4,
+ "format": [
+  "experiment",
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "皮膚への圧力を伝える感覚ニューロンの軸索 1 本に電極を入れ、皮膚を押す強さを変えて活動電位を記録した。押す強さが 1.5 以上のとき活動電位が生じ、強さ 2 で押したときの活動電位の大きさは約 100 mV であった（強さは相対値）。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "皮膚を強さ 4 で押したとき、1 回の活動電位の大きさはおよそいくらか。"
+     },
+     {
+      "id": "2",
+      "tex": "皮膚を強さ 1 で押したとき、この軸索はどうなるか。"
+     },
+     {
+      "id": "3",
+      "tex": "この軸索 1 本は、皮膚を押す強さのちがいを、おもに何のちがいとして中枢に伝えるか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "約 100 mV",
+    "grading": "選ぶ{約 50 mV|約 100 mV|約 200 mV|約 400 mV}=2"
+   },
+   {
+    "id": "2",
+    "tex": "活動電位は生じない",
+    "grading": "選ぶ{約 50 mV の活動電位が生じる|約 100 mV の活動電位が生じる|活動電位は生じない}=3"
+   },
+   {
+    "id": "3",
+    "tex": "一定時間に生じる活動電位の回数",
+    "grading": "選ぶ{1 回の活動電位の大きさ|一定時間に生じる活動電位の回数|1 回の活動電位が続く時間}=2"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "1 本の軸索に生じる活動電位は、刺激が閾値より弱ければ生じず、閾値以上なら刺激の強さによらずほぼ一定の大きさになる（全か無かの法則）。強さ 4 でも大きさは約 100 mV のままである。刺激が強いほど、一定時間に生じる活動電位の回数（頻度）が多くなり、これが刺激の強さを伝える。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "neuron",
+  "action-potential"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-STIM-STRONG"
+ ],
+ "tags": [
+  "活動電位",
+  "全か無かの法則"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "anim",
+  "key": "action"
+ }
+}

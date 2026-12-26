@@ -1,0 +1,109 @@
+{
+ "id": "GEN-MEI-113",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-06",
+ "topic": "2回の分裂で分かれるもの",
+ "course": "生物",
+ "level": 2,
+ "minutes": 4,
+ "format": [
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "体細胞の染色体数が 2n = 8 の動物で、1 組の相同染色体の一方に対立遺伝子 A、もう一方に a がある。減数分裂の間、この相同染色体の間では乗換えが起こらず、染色体は正常に分かれるものとする。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "減数第一分裂を終えてできた細胞 1 個に含まれる染色体は何本か。"
+     },
+     {
+      "id": "2",
+      "tex": "減数第一分裂を終えてできた 2 個の細胞がもつ A と a は、どのようになっているか。"
+     },
+     {
+      "id": "3",
+      "tex": "減数第二分裂で分かれて、別々の細胞に入るものは何か。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "4 本",
+    "grading": "選ぶ{2 本|4 本|8 本|16 本}=2"
+   },
+   {
+    "id": "2",
+    "tex": "一方の細胞は A だけ、もう一方の細胞は a だけをもつ",
+    "grading": "選ぶ{どちらの細胞も A と a の両方をもつ|一方の細胞は A だけ、もう一方の細胞は a だけをもつ|一方の細胞は A と a の両方をもち、もう一方はどちらももたない}=2"
+   },
+   {
+    "id": "3",
+    "tex": "1 本の染色体をつくっていた 2 本の染色分体",
+    "grading": "選ぶ{対になっていた 2 本の相同染色体|1 本の染色体をつくっていた 2 本の染色分体|1 本の DNA をつくる 2 本のヌクレオチド鎖}=2"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "減数第一分裂では、対合した相同染色体が分かれて別々の細胞に入る。そのため第一分裂を終えた細胞の染色体は 4 本で、A をもつ染色体と a をもつ染色体は別の細胞に入っている。このときの染色体は、まだ 2 本の染色分体からなる。減数第二分裂では、その染色分体が分かれるので、できる細胞 1 個あたりの染色体の数は 4 本のまま変わらない。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "meiosis",
+  "meiosis-process"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-MEIOSIS-SEP2"
+ ],
+ "tags": [
+  "減数分裂",
+  "染色体"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "anim",
+  "key": "meiosis"
+ }
+}
