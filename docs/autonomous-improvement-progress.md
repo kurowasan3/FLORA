@@ -4,7 +4,7 @@
 
 - 最終更新日：2026-12-26
 - 基準の main：`75c85db`
-- 作業ブランチ：`fix/knowledge-map-biology`（サイクル 1）
+- 作業ブランチ：`fix/knowledge-map-biology`（サイクル 1、PR：https://github.com/kurowasan3/FLORA/pull/1 、人の確認待ち）
 - 調べたのは AI（Claude、claude-opus-5-6）。**人の確認ではない**
 
 ## 他の作業（先に確かめること）
