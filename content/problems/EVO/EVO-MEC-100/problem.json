@@ -1,0 +1,112 @@
+{
+ "id": "EVO-MEC-100",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-02",
+ "topic": "殺虫剤に強い昆虫",
+ "course": "生物",
+ "level": 2,
+ "minutes": 4,
+ "format": [
+  "experiment",
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "殺虫剤 X が一度も使われたことのない畑で、ある昆虫の雌雄の組を 3 組（A〜C）とった。組ごとに、生まれた幼虫を 2 つの群に分けた。一方の群には X をかけ、生き残った割合を調べた（表）。もう一方の群は、X に一度もふれさせずに育てた。X に強いかどうかは遺伝子で決まるものとする。\n\\[\\begin{array}{c|c} \\text{組} & \\text{生き残った割合（％）} \\\\ \\hline \\text{A} & 97 \\\\ \\text{B} & 4 \\\\ \\text{C} & 2 \\end{array}\\]"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "A 組の幼虫のうち、X にふれさせなかった群を成虫まで育て、その中で交配して子をとった。この子にはじめて X をかけると、生き残る割合はどちらに近いと考えられるか。"
+     },
+     {
+      "id": "2",
+      "tex": "X に強くする遺伝子の変化は、いつ生じたと考えられるか。"
+     },
+     {
+      "id": "3",
+      "tex": "この畑で X を使い続けると、X に強い個体の割合が年とともに増えた。そのしくみとして最も適当なものを選べ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "A 組の 97％",
+    "grading": "選ぶ{B 組・C 組の 2〜4％|A 組の 97％}=2"
+   },
+   {
+    "id": "2",
+    "tex": "X をかける前に、すでに生じていた",
+    "grading": "選ぶ{X をかけられた幼虫の体の中で、X に対応するために生じた|X をかける前に、すでに生じていた|X をかけて生き残った幼虫が、成虫になるときに生じた}=2"
+   },
+   {
+    "id": "3",
+    "tex": "もともと X に強い個体が多く生き残って子を残した",
+    "grading": "選ぶ{X にふれた個体が X に強い体に変わり、それが子に伝わった|X がどの個体にも、X に強くなる突然変異を起こした|もともと X に強い個体が多く生き残って子を残した}=3"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "結果は X をかける前の「組」によって大きくちがうので、X に強いかどうかは X にふれる前に決まっていた。X にふれなかった A 組のきょうだいも、X に強くする遺伝子をもつと考えられ、その子も多くが生き残る。突然変異は、生物の必要とは無関係に起こる。X を使うと、もともと強い個体が多く生き残って子を残すので、強くする遺伝子の頻度が高くなる（自然選択）。X が必要な変異を起こさせたのではない。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "natural-selection",
+  "genetic-variation",
+  "evolution-mechanism"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-EVO-NEED"
+ ],
+ "tags": [
+  "自然選択",
+  "突然変異",
+  "実験考察"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "causal",
+  "key": "selection"
+ }
+}

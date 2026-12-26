@@ -1,0 +1,113 @@
+{
+ "id": "EVO-MEC-099",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-02",
+ "topic": "顕性の形質と集団の中での割合",
+ "course": "生物",
+ "level": 2,
+ "minutes": 4,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある植物の花の色は 1 対の対立遺伝子で決まり、赤い花にする R が顕性、白い花にする r が潜性である。ハーディ・ワインベルグの法則が成り立つ大きな集団で、R の遺伝子頻度は 0.10、r の遺伝子頻度は 0.90 であった。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "この集団で、赤い花をつける個体の割合は何％か。"
+     },
+     {
+      "id": "2",
+      "tex": "この集団で、法則が成り立つ条件が保たれたまま何世代もたった。赤い花をつける個体の割合はどうなるか。"
+     },
+     {
+      "id": "3",
+      "tex": "R が「顕性」であるとは、どういうことか。最も適当なものを選べ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "19％",
+    "grading": "約{19|2} [%]"
+   },
+   {
+    "id": "2",
+    "tex": "変わらない",
+    "grading": "選ぶ{しだいに増える|しだいに減る|変わらない}=3"
+   },
+   {
+    "id": "3",
+    "tex": "R と r を 1 つずつもつ個体に、R の形質が現れること",
+    "grading": "選ぶ{R の形質をもつ個体が、集団の中で多いこと|R をもつ個体が、r だけをもつ個体より生存に有利なこと|R と r を 1 つずつもつ個体に、R の形質が現れること|R の遺伝子頻度が、世代とともに高くなること}=3"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "赤い花は RR と Rr なので $0.10^2+2\\times0.10\\times0.90=0.19$（19％）。白い花が 81％ で、潜性の形質のほうが多い。顕性・潜性は、ヘテロ接合体（Rr）にどちらの形質が現れるかを表す言葉で、集団の中での多さや有利さを表さない。法則が成り立つ集団では遺伝子頻度が変わらないので、顕性の形質が増えていくこともない。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "hardy-weinberg",
+  "segregation-dominance",
+  "evolution-mechanism"
+ ],
+ "laws": [
+  "hardy-weinberg"
+ ],
+ "misconceptions": [
+  "MC-DOMINANT-COMMON"
+ ],
+ "tags": [
+  "ハーディ・ワインベルグ",
+  "顕性と潜性"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "tree",
+  "key": "popgen"
+ }
+}

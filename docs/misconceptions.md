@@ -10,7 +10,7 @@
 | `remedyStatus` | 補強問題の人の確認（`confirmed`・`needs-fix`・`weak`）。書かれていない問題は自動推定の候補 |
 | `distractors` | この誤解から生まれる選択式の誤答 `{problem, field, value}`。`tools/make_choices.mjs` が選択肢に必ず入れる |
 
-補強問題が誤解を直接確かめているかの監査（AI、2026-12-26）：[remedy-audit.md](remedy-audit.md)。公開中に直接確かめる問題がない誤解が 6 件ある。
+補強問題が誤解を直接確かめているかの監査（AI、2026-12-26）：[remedy-audit.md](remedy-audit.md)。公開中に直接確かめる問題がなかった 6 件には、自作問題を 1 問ずつ足した（補強問題は のべ60問・59問、誤概念から作った誤答は `GEN-MIT-034` の「28」を足して 3つになった）。
 
 問題の `misconceptions` は「この問題を解けないとき、この誤解が原因かもしれない」という結びつき（検出に使う）。補強問題は自動でこれにも加えている。
 
