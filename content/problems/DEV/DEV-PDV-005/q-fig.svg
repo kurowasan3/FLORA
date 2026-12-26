@@ -9,4 +9,4 @@
 <path d="M200 168V92" class="style"/><ellipse cx="200" cy="86" rx="12" ry="6" class="fstig"/>
 <path d="M188 214Q160 170 156 116M212 214Q240 170 244 116" class="fil"/>
 <ellipse cx="155" cy="108" rx="7" ry="12" class="fanth"/><ellipse cx="245" cy="108" rx="7" ry="12" class="fanth"/>
-<g class="pin"><circle cx="200" cy="86" r="11"/><text x="200" y="90">ア</text></g><g class="pin"><circle cx="200" cy="178" r="11"/><text x="200" y="182">イ</text></g><g class="pin"><path class="lead" d="M236 212L206 196"/><circle cx="236" cy="212" r="11"/><text x="236" y="216">ウ</text></g></svg>
+<g class="pin"><circle cx="200" cy="86" r="11"/><text x="200" y="90">ア</text></g><g class="pin"><circle cx="200" cy="178" r="11"/><text x="200" y="182">イ</text></g><g class="pin"><path class="lead" d="M236 212L206 196"/><circle cx="206" cy="196" r="2.5" class="tip"/><circle cx="236" cy="212" r="11"/><text x="236" y="216">ウ</text></g></svg>

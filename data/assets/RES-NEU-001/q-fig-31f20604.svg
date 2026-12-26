@@ -7,4 +7,4 @@
 <path d="M330 150L360 124M330 150L366 150M330 150L360 178" class="axon"/>
 <circle cx="363" cy="122" r="5" class="fknob"/><circle cx="370" cy="150" r="5" class="fknob"/><circle cx="363" cy="180" r="5" class="fknob"/>
 <ellipse cx="150" cy="143" rx="4" ry="2.5" class="fdot"/>
-<g class="pin"><circle cx="56" cy="99" r="11"/><text x="56" y="103">ア</text></g><g class="pin"><circle cx="229" cy="150" r="11"/><text x="229" y="154">イ</text></g><g class="pin"><path class="lead" d="M208 186L208 150"/><circle cx="208" cy="186" r="11"/><text x="208" y="190">ウ</text></g></svg>
+<g class="pin"><circle cx="56" cy="99" r="11"/><text x="56" y="103">ア</text></g><g class="pin"><circle cx="229" cy="150" r="11"/><text x="229" y="154">イ</text></g><g class="pin"><path class="lead" d="M208 186L208 150"/><circle cx="208" cy="150" r="2.5" class="tip"/><circle cx="208" cy="186" r="11"/><text x="208" y="190">ウ</text></g></svg>
