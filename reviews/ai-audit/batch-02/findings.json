@@ -1,0 +1,191 @@
+{
+ "schema": "flora.ai-audit-findings/1",
+ "batch": 2,
+ "checked": [
+  "CEL-CST-003",
+  "CEL-MEM-003",
+  "CEL-PRO-003",
+  "CEL-ENZ-003",
+  "DEV-FER-003",
+  "DEV-EMB-003",
+  "DEV-IND-003",
+  "DEV-PDV-003",
+  "ECO-VEG-003",
+  "ECO-POP-003",
+  "ECO-CYC-003",
+  "ECO-CON-003",
+  "EVO-HIS-003",
+  "EVO-MEC-003",
+  "EVO-PHY-002",
+  "GEN-DNA-002",
+  "GEN-MIT-002",
+  "GEN-EXP-002",
+  "GEN-REG-002",
+  "GEN-BIO-002",
+  "GEN-MEI-002",
+  "GEN-LNK-002",
+  "HOM-BLD-002",
+  "HOM-KID-002",
+  "HOM-HOR-002",
+  "HOM-GLU-002",
+  "HOM-IMM-002",
+  "MET-ATP-002",
+  "MET-RSP-002",
+  "MET-PHS-002",
+  "PLA-PHM-002",
+  "PLA-FLW-002",
+  "RES-SEN-002",
+  "RES-NEU-002",
+  "RES-MUS-002",
+  "RES-BEH-002",
+  "CEL-CST-004",
+  "CEL-MEM-004",
+  "CEL-PRO-004",
+  "CEL-ENZ-004",
+  "DEV-FER-004",
+  "DEV-EMB-004",
+  "DEV-IND-004",
+  "DEV-PDV-004",
+  "ECO-VEG-004",
+  "ECO-POP-004",
+  "ECO-CYC-004",
+  "ECO-CON-004",
+  "EVO-HIS-004",
+  "EVO-MEC-004"
+ ],
+ "checked_at": "2026-12-26",
+ "model": "Claude（claude-opus-5-6）",
+ "notes": "50 問すべてを読み、計算（CEL-PRO-003・DEV-PDV-003・GEN-DNA-002・GEN-LNK-002・PLA-FLW-002）は手で検算した。図のある 3 問（HOM-BLD-002・MET-RSP-002・RES-SEN-002）は、アプリの画面を拡大し、印の座標にある図形も機械で調べた。選択式の誤答（content/choices.json）も見た。",
+ "findings": [
+  {
+   "id": "RES-SEN-002",
+   "part": "図（イ・ウ・エ）",
+   "kind": "その他",
+   "severity": "重大",
+   "summary": "図の「イ」の中心が網膜ではなく脈絡膜の上にあり、図のとおりに答えると正答（網膜）にならない。ウ・エも隣の層に重なるので、引き出し線で指す場所を示す",
+   "basis": "眼の中心から「イ」までは 100.2。図の網膜は半径 92〜98、脈絡膜は 98〜104 に描かれている",
+   "confidence": "高",
+   "method": "印の中心にある図形を調べると脈絡膜（fcho）だった",
+   "verification": "図の座標から距離を計算（√(6²+100²)=100.2）し、画面を 3 倍に拡大して目でも確かめた",
+   "decision": "fix",
+   "figure_replace": [
+    {
+     "file": "q-fig.svg",
+     "replace": [
+      [
+       "<g class=\"pin\"><circle cx=\"226\" cy=\"250\" r=\"11\"/><text x=\"226\" y=\"254\">イ</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M226 222L226 245\"/><circle cx=\"226\" cy=\"245\" r=\"2.5\" class=\"tip\"/><circle cx=\"226\" cy=\"222\" r=\"11\"/><text x=\"226\" y=\"226\">イ</text></g>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"318\" cy=\"150\" r=\"11\"/><text x=\"318\" y=\"154\">ウ</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M292 146L316 150\"/><circle cx=\"316\" cy=\"150\" r=\"2.5\" class=\"tip\"/><circle cx=\"292\" cy=\"146\" r=\"11\"/><text x=\"292\" y=\"150\">ウ</text></g>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"326\" cy=\"178\" r=\"11\"/><text x=\"326\" y=\"182\">エ</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M290 188L314 174\"/><circle cx=\"314\" cy=\"174\" r=\"2.5\" class=\"tip\"/><circle cx=\"290\" cy=\"188\" r=\"11\"/><text x=\"290\" y=\"192\">エ</text></g>"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MET-RSP-002",
+   "part": "図（ア・イ・ウ、クリステ）",
+   "kind": "その他",
+   "severity": "中",
+   "summary": "図の「ア（外膜）」が図の外に浮き、「イ」「ウ」は膜の境目に重なって、どこを指すか読み取りにくい。両端のクリステが外膜を突き抜け、ほかのクリステも内膜とつながっていない。DNA がクリステの中にある。印に引き出し線を付け、クリステを内膜につなげ、DNA をマトリックスに移す",
+   "basis": "クリステは内膜がひだ状に折れこんだもので、外膜の外には出ない。ミトコンドリア DNA はマトリックスにある",
+   "confidence": "高",
+   "method": "印の中心にある図形を調べ（アは図形なし）、画面を 3 倍に拡大して見た",
+   "decision": "fix",
+   "figure_replace": [
+    {
+     "file": "q-fig.svg",
+     "replace": [
+      [
+       "<path d=\"M60 59 L60 150 Q66 160 72 150 L72 59\" class=\"cris\"/>",
+       "<path d=\"M60 86 L60 150 Q66 160 72 150 L72 74\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M94 241 L94 140 Q100 130 106 140 L106 241\" class=\"cris\"/>",
+       "<path d=\"M94 239 L94 140 Q100 130 106 140 L106 243\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M128 59 L128 150 Q134 160 140 150 L140 59\" class=\"cris\"/>",
+       "<path d=\"M128 53 L128 150 Q134 160 140 150 L140 53\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M162 241 L162 140 Q168 130 174 140 L174 241\" class=\"cris\"/>",
+       "<path d=\"M162 247 L162 140 Q168 130 174 140 L174 247\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M196 59 L196 150 Q202 160 208 150 L208 59\" class=\"cris\"/>",
+       "<path d=\"M196 53 L196 150 Q202 160 208 150 L208 53\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M230 241 L230 140 Q236 130 242 140 L242 241\" class=\"cris\"/>",
+       "<path d=\"M230 247 L230 140 Q236 130 242 140 L242 247\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M264 59 L264 150 Q270 160 276 150 L276 59\" class=\"cris\"/>",
+       "<path d=\"M264 53 L264 150 Q270 160 276 150 L276 53\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M298 241 L298 140 Q304 130 310 140 L310 241\" class=\"cris\"/>",
+       "<path d=\"M298 242 L298 140 Q304 130 310 140 L310 237\" class=\"cris\"/>"
+      ],
+      [
+       "<path d=\"M332 59 L332 150 Q338 160 344 150 L344 59\" class=\"cris\"/>",
+       "<path d=\"M332 74 L332 150 Q338 160 344 150 L344 86\" class=\"cris\"/>"
+      ],
+      [
+       "<circle cx=\"170\" cy=\"200\" r=\"6\" class=\"fdna\"/><path d=\"M164 200q6 -10 12 0q-6 10 -12 0\" class=\"thin\"/>",
+       "<circle cx=\"145\" cy=\"205\" r=\"6\" class=\"fdna\"/><path d=\"M139 205q6 -10 12 0q-6 10 -12 0\" class=\"thin\"/>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"60\" cy=\"46\" r=\"11\"/><text x=\"60\" y=\"50\">ア</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M34 50L54 72\"/><circle cx=\"54\" cy=\"72\" r=\"2.5\" class=\"tip\"/><circle cx=\"34\" cy=\"50\" r=\"11\"/><text x=\"34\" y=\"54\">ア</text></g>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"36\" cy=\"150\" r=\"11\"/><text x=\"36\" y=\"154\">ウ</text></g>",
+       "<g class=\"pin\"><path class=\"lead\" d=\"M66 186L42 186\"/><circle cx=\"42\" cy=\"186\" r=\"2.5\" class=\"tip\"/><circle cx=\"66\" cy=\"186\" r=\"11\"/><text x=\"66\" y=\"190\">ウ</text></g>"
+      ],
+      [
+       "<g class=\"pin\"><circle cx=\"120\" cy=\"236\" r=\"11\"/><text x=\"120\" y=\"240\">イ</text></g>",
+       "<g class=\"pin\"><circle cx=\"270\" cy=\"205\" r=\"11\"/><text x=\"270\" y=\"209\">イ</text></g>"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DEV-IND-004",
+   "part": "問題文",
+   "kind": "説明・表記",
+   "severity": "軽微",
+   "summary": "「突然変異を起こす遺伝子」は、遺伝子が突然変異を引き起こすように読める。その遺伝子に突然変異が起こると部分が置きかわる、という書き方にする",
+   "basis": "ホメオティック突然変異は、ホメオティック遺伝子に生じた突然変異による",
+   "confidence": "高",
+   "method": "文の意味を読んで確かめた",
+   "decision": "fix",
+   "replace": [
+    [
+     "からだのある部分が別の部分に置きかわる突然変異を起こす遺伝子の総称を何というか。",
+     "からだのある部分が別の部分に置きかわる突然変異が知られている。このような突然変異の原因となる遺伝子の総称を何というか。"
+    ]
+   ]
+  },
+  {
+   "id": "CEL-PRO-004",
+   "part": "答え",
+   "kind": "説明・表記",
+   "severity": "軽微",
+   "summary": "答えの文と、正答の選択肢の文が少し違う（内容は同じ）",
+   "basis": "答えは「高温では…失う」、選択肢は「高温・強い酸などで…失うことがある」",
+   "confidence": "高",
+   "method": "見比べた",
+   "decision": "no-change",
+   "decision_note": "どちらも正しく、採点に影響しない"
+  }
+ ]
+}
