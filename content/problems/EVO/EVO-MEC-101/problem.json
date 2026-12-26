@@ -1,0 +1,111 @@
+{
+ "id": "EVO-MEC-101",
+ "schema": "flora.problem/1",
+ "field": "EVO",
+ "unit": "EVO-02",
+ "topic": "2つの集団の尾の長さ",
+ "course": "生物",
+ "level": 2,
+ "minutes": 4,
+ "format": [
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある魚の尾の長さは、1 対の対立遺伝子 T と t で決まる。2 つの湖で 200 匹ずつ遺伝子型を調べた。湖 S では TT が 1 匹、Tt が 18 匹、tt が 181 匹、湖 L では TT が 162 匹、Tt が 36 匹、tt が 2 匹であった。どちらの湖でも、TT と Tt の魚は尾が長く、tt の魚は尾が短かった。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "湖 S で数が多いのは、どちらの魚か。"
+     },
+     {
+      "id": "2",
+      "tex": "長い尾と短い尾のうち、顕性の形質はどちらか。"
+     },
+     {
+      "id": "3",
+      "tex": "湖 S の Tt の魚と tt の魚を交配した。生まれる子のうち、尾の長い魚の割合はどれに近いか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "尾の短い魚",
+    "grading": "選ぶ{尾の長い魚|尾の短い魚}=2"
+   },
+   {
+    "id": "2",
+    "tex": "どちらの湖でも、長い尾が顕性",
+    "grading": "選ぶ{どちらの湖でも、長い尾が顕性|どちらの湖でも、短い尾が顕性|湖 S では短い尾が顕性、湖 L では長い尾が顕性}=1"
+   },
+   {
+    "id": "3",
+    "tex": "50％",
+    "grading": "選ぶ{10％|50％|75％|100％}=2"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "顕性・潜性は、ヘテロ接合体（Tt）にどちらの形質が現れるかで決まる。どちらの湖でも Tt の魚は尾が長いので、長い尾が顕性である。湖 S では長い尾の魚は 200 匹のうち 19 匹しかいないが、それでも長い尾が顕性であることは変わらない。形質の多い・少ないは、顕性かどうかだけでは決まらず、集団の中の遺伝子頻度によって変わる。Tt と tt の交配では、子は Tt と tt が 1：1 になるので、長い尾は約 50％ である。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "segregation-dominance",
+  "mendel",
+  "hardy-weinberg",
+  "evolution-mechanism"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-DOMINANT-COMMON"
+ ],
+ "tags": [
+  "顕性と潜性",
+  "遺伝子型"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "tree",
+  "key": "popgen"
+ }
+}

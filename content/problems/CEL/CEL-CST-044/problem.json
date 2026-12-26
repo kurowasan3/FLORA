@@ -1,0 +1,103 @@
+{
+ "id": "CEL-CST-044",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-01",
+ "topic": "葉の細胞から集めた細胞小器官",
+ "course": "生物",
+ "level": 2,
+ "minutes": 4,
+ "format": [
+  "experiment",
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ホウレンソウの葉の細胞を、細胞小器官がこわれないようにすりつぶし、遠心分離で 2 つの画分を集めた。画分 P には緑色の細胞小器官が、画分 Q には緑色でない細胞小器官が集まっていた。電子顕微鏡で見ると、Q の細胞小器官は長さが数 µm 以下で、二重の膜をもち、内側の膜がひだ状に折れこんでいた。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "Q に集まっていた細胞小器官は何か。"
+     },
+     {
+      "id": "2",
+      "tex": "P と Q を同じ条件の暗所に置き、呼吸の材料となる有機酸と、ADP・リン酸などを加えた。酸素をさかんに消費するのはどちらか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ミトコンドリア",
+    "grading": "選ぶ{液胞|中心体|ミトコンドリア|ゴルジ体}=3"
+   },
+   {
+    "id": "2",
+    "tex": "Q",
+    "grading": "選ぶ{P だけ|Q だけ|P と Q の両方}=2"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "緑色の P は葉緑体、内膜がひだ（クリステ）になった Q はミトコンドリアである。植物の葉の細胞にも、葉緑体とミトコンドリアの両方がある。有機酸を分解し、酸素を消費して ATP をつくる呼吸の反応は、ミトコンドリアで進む。葉緑体は光を受けて光合成を行う場で、呼吸の場ではない。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "mitochondria",
+  "chloroplast",
+  "respiration",
+  "cell-structure"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-MITO-PLANT"
+ ],
+ "tags": [
+  "細胞分画",
+  "細胞小器官"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "labels",
+  "key": "plant-cell"
+ }
+}

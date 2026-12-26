@@ -127,17 +127,16 @@ try {
     await page.context().close();
   }
 
-  // 2'. ほかに公開中の補強問題がない誤概念：検出は知らせるが、足せる問題がないので「次に追加」は出さない
+  // 2'. 補強問題がすべて今の演習に入っているとき：検出は知らせるが、足せる問題がないので「次に追加」は出さない
   {
     const mc = JSON.parse(fs.readFileSync(path.join(root, 'data/knowledge.json'), 'utf8')).misconceptions.find(m => m.id === 'MC-HUMAN-CHIMP');
-    ok(mc.remedy.join() === 'EVO-PHY-047', '前提：補強問題が1問だけ（足したら、この検査の題材を替える）');
     const page = await newPage();
-    await page.goto(U + '#ids=EVO-PHY-047'); await wait(1500);
+    await page.goto(U + '#ids=' + ['EVO-PHY-047', ...mc.remedy.filter(x => x !== 'EVO-PHY-047')].join()); await wait(1500);
     for (const [k, i] of [0, 0, 2].entries()) await page.click(`#inputs [data-pick="${k}"][data-i="${i}"]`);
     await page.locator('#conf button').nth(1).click();
     await page.click('#judge'); await wait(500);
     await page.click('#giveup'); await wait(700);
-    ok((await page.locator('.misc-alert').innerText()).includes('次の誤解が原因かもしれません'), '補強問題が1問だけでも、疑いとして知らせる');
+    ok((await page.locator('.misc-alert').innerText()).includes('次の誤解が原因かもしれません'), '足せる補強問題がなくても、疑いとして知らせる');
     ok(await page.locator('[data-remedy]').count() === 0, '足せる問題がなければボタンを出さない');
     ok(page.errors.length === 0, `エラーなし ${page.errors}`);
     await page.context().close();

@@ -1,0 +1,108 @@
+{
+ "id": "MET-PHS-071",
+ "schema": "flora.problem/1",
+ "field": "MET",
+ "unit": "MET-03",
+ "topic": "1日の二酸化炭素の出入り",
+ "course": "生物",
+ "level": 2,
+ "minutes": 4,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "鉢植えの植物の葉と茎を透明な容器で包み、一定の温度で 12 時間は強い光を当て、続く 12 時間は暗所に置いて、葉と茎に出入りする二酸化炭素の量を測った。光を当てている間は 1 時間あたり 30 mg を吸収し、暗所では 1 時間あたり 6 mg を放出した。呼吸の速さは温度だけで決まるものとする。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "光を当てている間、葉と茎が光合成で使った二酸化炭素は、1 時間あたり何 mg か。"
+     },
+     {
+      "id": "2",
+      "tex": "24 時間に、葉と茎が呼吸で出した二酸化炭素は、合わせて何 mg か。"
+     },
+     {
+      "id": "3",
+      "tex": "光をしだいに弱くしていくと、ある強さで、二酸化炭素の吸収も放出も見られなくなった。このとき、葉と茎ではどうなっているか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "36 mg",
+    "grading": "約{36|2} [mg]"
+   },
+   {
+    "id": "2",
+    "tex": "144 mg",
+    "grading": "約{144|3} [mg]"
+   },
+   {
+    "id": "3",
+    "tex": "光合成と呼吸が同じ速さで進んでいる",
+    "grading": "選ぶ{光合成も呼吸も止まっている|光合成が呼吸より速く進んでいる|呼吸だけが止まっている|光合成と呼吸が同じ速さで進んでいる}=4"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "植物は光の下でも呼吸をしている。測定される吸収量 30 mg は、光合成で使った量から呼吸で出した量 6 mg を引いた値なので、光合成で使った量は 30 + 6 = 36 mg。呼吸は 24 時間続くので、6 × 24 = 144 mg。出入りが見られなくなる光の強さ（光補償点）では、光合成と呼吸の速さが等しく、つり合っている。どちらも止まってはいない。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "photosynthesis",
+  "respiration",
+  "limiting-factors"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-PLANT-NORESP"
+ ],
+ "tags": [
+  "光合成速度",
+  "呼吸",
+  "計算"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ }
+}

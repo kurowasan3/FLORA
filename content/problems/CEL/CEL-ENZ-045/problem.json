@@ -1,0 +1,106 @@
+{
+ "id": "CEL-ENZ-045",
+ "schema": "flora.problem/1",
+ "field": "CEL",
+ "unit": "CEL-04",
+ "topic": "酵素の量と反応する基質の量",
+ "course": "生物",
+ "level": 1,
+ "minutes": 4,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある酵素 2.0 nmol を含む液に、基質 1000 nmol を加えて適温に置くと、基質はすべて生成物に変わった。この間、熱や pH による酵素の失活は起こらず、生成物は反応をさまたげないものとする。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "酵素 1 分子は、平均して何分子の基質を反応させたか。"
+     },
+     {
+      "id": "2",
+      "tex": "反応が終わったとき、液の中にある、はたらくことのできる酵素の量はいくらか。"
+     },
+     {
+      "id": "3",
+      "tex": "反応が終わった液に、酵素は加えずに、基質だけをもう一度 1000 nmol 加えて適温に置いた。どうなるか。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "500 分子",
+    "grading": "500"
+   },
+   {
+    "id": "2",
+    "tex": "2.0 nmol",
+    "grading": "選ぶ{0 nmol|1.0 nmol|2.0 nmol}=3"
+   },
+   {
+    "id": "3",
+    "tex": "ふたたび、すべて反応する",
+    "grading": "選ぶ{まったく反応しない|半分だけ反応する|ふたたび、すべて反応する}=3"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "1000 ÷ 2.0 = 500 なので、酵素 1 分子が平均 500 分子の基質を反応させた。酵素は反応の前後で変化せず、生成物をはなすと次の基質と結合して、くり返しはたらく。反応が止まったのは基質がなくなったからで、酵素は 2.0 nmol のまま残っている。そのため基質だけを加えれば、ふたたび反応が進む。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "enzyme",
+  "activation-energy"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-ENZ-USEDUP"
+ ],
+ "tags": [
+  "酵素",
+  "計算"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ }
+}

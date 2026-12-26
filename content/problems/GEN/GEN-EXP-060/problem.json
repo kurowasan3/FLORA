@@ -1,0 +1,112 @@
+{
+ "id": "GEN-EXP-060",
+ "schema": "flora.problem/1",
+ "field": "GEN",
+ "unit": "GEN-03",
+ "topic": "塩基の変化とタンパク質",
+ "course": "生物",
+ "level": 2,
+ "minutes": 4,
+ "format": [
+  "calc",
+  "choice"
+ ],
+ "examStyle": "original",
+ "statement": {
+  "blocks": [
+   {
+    "type": "text",
+    "tex": "ある動物の遺伝子 G は、転写される領域の長さが 9000 塩基対で、400 個のアミノ酸からなるタンパク質 G を指定する。この遺伝子の塩基対を 1 つだけ別の塩基対に置きかえた細胞を、次のように 3 種類つくった。\\\\ ア　プロモーターの中の 1 か所を置きかえた。\\\\ イ　イントロンの中央部で、スプライシングに影響しない 1 か所を置きかえた。\\\\ ウ　エキソンの中のグルタミン酸のコドン GAA が、リシンのコドン AAA になるように置きかえた。"
+   },
+   {
+    "type": "parts",
+    "items": [
+     {
+      "id": "1",
+      "tex": "つくられるタンパク質 G のアミノ酸配列が変わる細胞をすべて選べ。"
+     },
+     {
+      "id": "2",
+      "tex": "転写される領域のうち、タンパク質 G のアミノ酸を指定している部分は何％か（終止コドンは含めない）。"
+     },
+     {
+      "id": "3",
+      "tex": "アの細胞で起こる可能性がある変化として、最も適当なものを選べ。"
+     }
+    ]
+   }
+  ]
+ },
+ "figures": [],
+ "answer": {
+  "parts": [
+   {
+    "id": "1",
+    "tex": "ウ",
+    "grading": "すべて選ぶ{ア|イ|ウ}=3"
+   },
+   {
+    "id": "2",
+    "tex": "13％",
+    "grading": "約{13|2} [%]"
+   },
+   {
+    "id": "3",
+    "tex": "タンパク質 G の量が変わる",
+    "grading": "選ぶ{タンパク質 G のアミノ酸が 1 つ別のものになる|タンパク質 G のアミノ酸の数がふえる|タンパク質 G の量が変わる}=3"
+   }
+  ]
+ },
+ "solutions": [
+  {
+   "id": "main",
+   "kind": "main",
+   "blocks": [
+    {
+     "type": "text",
+     "tex": "アミノ酸を指定するのは 400 × 3 = 1200 塩基対で、転写される領域の 1200 ÷ 9000 = 0.133…（約 13％）にすぎない。残りはイントロンや、mRNA にあっても翻訳されない部分である。イのようにイントロンの中が変わっても、スプライシングで除かれるので、アミノ酸配列は変わらない。アのプロモーターは転写の始まりを調節する部分で、変わると転写の量が変わり、タンパク質の量が変わることがある。"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  "gene-expression",
+  "genome-gene",
+  "splicing"
+ ],
+ "laws": [],
+ "misconceptions": [
+  "MC-GENE-PROTEIN"
+ ],
+ "tags": [
+  "イントロン",
+  "プロモーター",
+  "突然変異"
+ ],
+ "provenance": {
+  "created": "2026-12-26",
+  "method": "誤概念を直接確かめるために FLORA で新しく作成（Claude）"
+ },
+ "rights": {
+  "origin": "original",
+  "sourceKind": "none",
+  "permission": "not-needed",
+  "modification": "not-applicable",
+  "review": {
+   "status": "unreviewed",
+   "date": "2026-12-26",
+   "note": "誤概念の補強のために新しく作成（外部の問題を参照していない）。人の確認はまだ"
+  }
+ },
+ "quality": {
+  "status": "published",
+  "checks": {
+   "schema": true,
+   "biology": true
+  }
+ },
+ "learn": {
+  "page": "anim",
+  "key": "expression"
+ }
+}
