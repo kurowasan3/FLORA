@@ -326,6 +326,7 @@ ok((await db.query('select flora_private.guard_version() as v')).rows[0].v === '
 
   // バックアップで置き換え（restoreState replace）→ 同期で通り、サーバーの古い記録は持ち込まない
   const file = { ...ST.freshState(), log: [L('q30', now - 99 * 86400000)], pstat: { q30: review(null, 3, now - 99 * 86400000) } };
+  await wait(5);   // q08 の解答と置き換え（resetAt）が同じミリ秒になると、q08 は「消した時刻より前」に当たらず残る。人の操作では起きないので間を空ける
   oldDev.set(ST.restoreState(oldDev.get(), file, 'replace', Date.now()));
   await oldDev.sync.syncNow();
   const rs = (await srv(uid)).state;
