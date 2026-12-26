@@ -2,6 +2,7 @@
 <circle cx="200" cy="150" r="120" class="fecto"/>
 <circle cx="200" cy="150" r="104" class="fmeso"/>
 <path d="M200 46A104 104 0 0 0 96 150A104 104 0 0 0 200 254Q260 250 290 210Q250 180 210 172Q192 160 194 120Q196 80 200 46Z" class="fendo"/>
+<path d="M304 203L308.4 205.8L294.8 227.2L290 222Z" class="fcanal"/>
 <path d="M294 226L288 213Q240 196 208 190Q176 184 174 152Q174 118 198 106Q244 98 266 140Q280 176 298 203L307 205" class="farch"/>
 <path d="M98 130A104 104 0 0 1 160 54Q168 100 150 138Q120 146 98 130Z" class="fblas"/>
 <g class="pin"><circle cx="200" cy="34" r="11"/><text x="200" y="38">ア</text></g><g class="pin"><circle cx="226" cy="150" r="11"/><text x="226" y="154">イ</text></g><g class="pin"><path class="lead" d="M324 236L299 215"/><circle cx="299" cy="215" r="2.5" class="tip"/><circle cx="324" cy="236" r="11"/><text x="324" y="240">ウ</text></g></svg>

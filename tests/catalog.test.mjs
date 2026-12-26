@@ -105,6 +105,21 @@ ok(cols.length >= 1 && cols.every(c => c.items.every(it => CAT.entryById.has(it.
 const pc = CAT.pickCollection({ problems: { [cols[0].items[0].id]: { last: 1, n: 1 } } }, cols[0], 3);
 ok(pc.length === 3 && pc[0].pid === cols[0].items[1].id, 'pickCollection は未着手の問題から順に');
 
+// 選択式の誤答：塩基配列・遺伝子型の答えに用語を並べない、割合の誤答に 100％ を超える値を出さない（考えなくても正解が分かるため）
+{
+  const ch = JSON.parse(fs.readFileSync(new URL('../content/choices.json', import.meta.url), 'utf8'));
+  const seq = /^[ACGTU]{3,}$/, gen = /^(?:([a-z])\1{1,2})+$/i, bad = [], over = []; let n = 0;
+  for (const [id, c] of Object.entries(ch)) for (const f of c.f) {
+    if (!f) continue;
+    const re = seq.test(f[0]) ? seq : gen.test(f[0]) ? gen : null;
+    if (re) n++;
+    if (re ? !f.every(x => re.test(x)) : f.some(x => seq.test(x) || gen.test(x))) bad.push(id);
+  }
+  for (const [id, c] of Object.entries(ch)) if (c.f.length === 1 && c.f[0] && /[[]%[\]]$/.test(c.spec) && +c.f[0][0] <= 100 && c.f[0].some(x => +x > 100)) over.push(id);
+  ok(n >= 7 && !bad.length, `塩基配列・遺伝子型の選択肢は同じ形でそろう（違う：${bad}）`);
+  ok(!over.length, `割合の選択肢に 100％ を超える値がない（ある：${over}）`);
+}
+
 // 図の問題（q-fig.svg）と「図へのラベル付け」の図：同じ絵なら、印の位置と引き出し線もそろっている
 {
   const dir = new URL('../content/', import.meta.url), read = f => fs.readFileSync(new URL(f, dir), 'utf8');

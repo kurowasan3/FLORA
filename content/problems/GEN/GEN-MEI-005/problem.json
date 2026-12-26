@@ -25,7 +25,7 @@
    {
     "id": "main",
     "tex": "YyRr",
-    "grading": "語{YyRr}"
+    "grading": "語{YyRr|RrYy}"
    }
   ]
  },
@@ -54,7 +54,14 @@
  ],
  "provenance": {
   "created": "2026-11-12",
-  "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+  "method": "FLORA 学ぶのデータをもとに作成（Claude）",
+  "revisions": [
+   {
+    "date": "2026-12-26",
+    "by": "Claude（claude-opus-5-6）・選択肢と採点の点検（人の確認なし）",
+    "note": "同じ遺伝子型を表す「RrYy」も正解にする"
+   }
+  ]
  },
  "rights": {
   "origin": "original",

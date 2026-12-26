@@ -6,7 +6,8 @@
 //   語{ }  … 同じ単元・同じ分野の用語カード（content/bio/terms.json）と、ほかの問題の 語{ } の答えから、
 //            語尾（〜細胞・〜体・〜酵素 など）や文字の種類・長さが近いものを選ぶ。
 //            正解の別の書き方（語{ } の | の後ろ）・用語カードの説明に正解の語が出てくるもの（言い換えのおそれ）は使わない。
-//   約{ }・数 … 値を 2倍・半分・10倍・1/10 などに変える（有効数字は正解と同じ）。
+//   塩基配列（AUGCCU など）・遺伝子型（YyRr など）… 用語ではなく、同じ形の別の配列・遺伝子型を使う（用語が並ぶと、考えなくても正解が分かるため）。
+//   約{ }・数 … 値を 2倍・半分・10倍・1/10 などに変える（有効数字は正解と同じ）。正解が 100％ 以下の割合なら、100％ を超える値は使わない。
 //   比     … 項の数をそろえて、よく出る別の比・項を入れ替えた比を使う。
 //   選ぶ・すべて選ぶ・並べる・記述 … もともと選ぶ形か自己採点なので作らない（null）。
 //   content/choices_exclude.json に書いた語は誤答に使わない（正解とも言える語など）。
@@ -67,9 +68,37 @@ for (const p of probs) {
 // 用語の説明（言い換えの検出用）：語 → 説明（どの単元でも）
 const defOf = new Map(terms.map(t => [t.term, t.def || '']));
 
+// ---- 塩基配列・遺伝子型：同じ形の誤答
+const isSeq = (w) => /^[ACGTU]{3,}$/.test(w);
+const isGenotype = (w) => /^(?:([a-z])\1{1,2})+$/i.test(w);   // aa・Aaa・YyRr（同じ文字が 2〜3 個ずつ並ぶ）
+// アミノ酸の名前：ほかのアミノ酸を使う（用語カードにはアミノ酸の名前がほとんど無いため）
+const AMINO = ['アラニン', 'グリシン', 'セリン', 'リシン', 'ロイシン', 'グルタミン酸', 'フェニルアラニン', 'トリプトファン', 'メチオニン', 'システイン', 'バリン', 'チロシン'];
+function symbolChoices(p, f, k) {
+  const correct = f.accept[0], r = rng(seedOf(`${p.id}#${k}`)), rna = correct.includes('U');
+  let cand;
+  if (AMINO.includes(correct)) cand = AMINO.map(x => ({ x, o: r() })).sort((a, b) => a.o - b.o).map(y => y.x);
+  else if (isSeq(correct)) {
+    const comp = { A: rna ? 'U' : 'T', T: 'A', U: 'A', G: 'C', C: 'G' };
+    const rev = (s) => [...s].reverse().join(''), cmp = (s) => [...s].map(c => comp[c]).join('');
+    cand = [rev(correct), cmp(correct), rna ? correct.replace(/U/g, 'T') : correct.replace(/T/g, 'U'), cmp(rev(correct))];
+    if (rna && correct.length === 3) cand = ['UAA', 'UAG', 'UGA', ...cand];   // コドン：終止コドンを先に
+  } else {
+    // 遺伝子ごとに、顕性の文字の数を変えた組をすべて作る
+    const genes = correct.match(/([a-z])\1{1,2}/gi);
+    const kinds = (g, n) => Array.from({ length: n + 1 }, (_, i) => g[0].toUpperCase().repeat(n - i) + g[0].toLowerCase().repeat(i));
+    cand = genes.reduce((a, g) => a.flatMap(x => kinds(g, g.length).map(y => x + y)), ['']);
+    cand = cand.map(x => ({ x, o: r() })).sort((a, b) => a.o - b.o).map(y => y.x);
+    if (genes.length === 1) cand.push(...kinds(genes[0], genes[0].length === 2 ? 3 : 2).slice(1));   // 足りなければ核相のちがう組
+  }
+  const out = [];
+  for (const x of cand) if (out.length < 3 && x !== correct && !out.includes(x) && !ok(f, x) && !(EXCLUDE[p.id] || []).some(e => (e.field === undefined || e.field === k) && e.value === x)) out.push(x);
+  return out.length === 3 ? [correct, ...out] : null;
+}
+
 const script = (w) => /^[゠-ヿー・A-Za-z0-9⁺⁻\-]+$/.test(w) ? 'kana' : /[A-Za-z]/.test(w) ? 'mix' : 'kanji';
 function wordChoices(p, f, k, others = []) {
   const correct = f.accept[0];
+  if (isSeq(correct) || isGenotype(correct) || AMINO.includes(correct)) return symbolChoices(p, f, k);
   const nc = new Set(f.accept.map(normWord));
   // 同じ問題のほかの欄の正解は誤答に使わない（(1) の選択肢に (3) の答えが出ると紛らわしい）
   const taken = new Set(others.map(normWord));
@@ -105,6 +134,7 @@ function wordChoices(p, f, k, others = []) {
   const out = [];
   for (const { w } of scored) {
     if (out.length >= 3) break;
+    if (isSeq(w) || isGenotype(w)) continue;   // 用語の答えに、配列や遺伝子型は混ぜない
     if (out.some(x => normWord(x) === normWord(w))) continue;
     if (ok(f, w)) continue;   // 採点で正解になる候補は使わない
     out.push(w);
@@ -141,11 +171,13 @@ function numberChoices(p, f, k) {
   // 2つは正解を何倍かしたもの、3つ目はその誤答をさらに何倍かしたもの（正解だけが「真ん中」に見えないように）
   const tries = [];
   for (const m of shuffled([2, 0.5, 10, 0.1, 3, 1.5, 4, 0.25])) tries.push(m);
+  const percent = /^[%％]$/.test(f.unit || '') && Number(correct) <= 100;   // 割合：100％ を超える値はすぐ誤りと分かる
   const out = [];
   const push = (m) => {
     const s = make(m);
     if (!s || s === correct || out.includes(s) || Number(s) === 0 || !Number.isFinite(Number(s.replace('×10^', 'e')))) return false;
     if (ok(f, s)) return false;
+    if (percent && Number(s) > 100) return false;
     out.push(s); return true;
   };
   for (const m of tries) { if (out.length >= 2) break; push(m); }
