@@ -1,0 +1,262 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 10,
+ "date": "2026-12-27",
+ "findings_sha256": "823265327c6f846fbc840c3beca20a42b45ff51a6b2726662d9c7ad628a51c63",
+ "applied": [
+  {
+   "finding": 1,
+   "id": "CEL-CST-038",
+   "replace": [
+    [
+     "薬剤なしの区の量を $100$ とした相対値を表 2 に示す．",
+     "薬剤なしの区の L の分子数を $100$ とした相対値（L と S に共通の基準）を表 2 に示す．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 2,
+   "id": "CEL-CST-038",
+   "replace": [
+    [
+     "薬剤を加えない区の値を $100$ とした相対値を表 1 に示す．",
+     "1 分子に含まれる標識アミノ酸の数の違いを補正し，薬剤を加えない区の L の値を $100$ とした相対値（合成された分子数の比を表す）を表 1 に示す．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 15,
+   "id": "CEL-MEM-039",
+   "replace": [
+    [
+     "根でたくわえた糖が分解されて師管に積み込まれるので",
+     "根でたくわえた糖が師管に積み込まれるので"
+    ],
+    [
+     "根にたくわえた糖（スクロースやデンプン）が分解・動員されて根の師管に",
+     "根にたくわえた糖（おもにスクロース）が動員されて根の師管に"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 8,
+   "id": "CEL-PRO-033",
+   "replace": [
+    [
+     "ある遺伝子型の細胞では，mRNA の量は野生型と同じで，",
+     "$s$，$a$，$c$，$d$ のうちどれか 1 つだけが変化した，ある遺伝子型の細胞では，mRNA の量は野生型と同じで，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 9,
+   "id": "DEV-EMB-029",
+   "replace": [
+    [
+     "1 & \\text{野生型（四倍体）} & \\text{すべて変異} &",
+     "1 & \\text{野生型（四倍体）を含む} & \\text{すべて変異} &"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "EVO-PHY-040",
+   "replace": [
+    [
+     "独立した 4 つの遺伝子が同じ結果を示しており，1 つの遺伝子だけの結果よりも偶然や特定の遺伝子に固有の誤り（混入・遺伝子の水平移動など）の影響を受けにくいため．",
+     "独立した 4 つの遺伝子を合わせた結果であり，比べる塩基の数も多いので，1 つの遺伝子だけの結果よりも，偶然の置換のかたよりや特定の遺伝子に固有の事情（遺伝子の水平移動など）の影響を受けにくいため．"
+    ],
+    [
+     "1 つの遺伝子の結果は混入・遺伝子の水平移動・偶然の置換のかたよりなど",
+     "1 つの遺伝子の結果は，遺伝子の水平移動や偶然の置換のかたよりなど"
+    ],
+    [
+     "独立に進化した複数の遺伝子が同じ関係を示すなら，それらに共通する原因は種の系統そのものと考えられる．",
+     "独立に進化した複数の遺伝子を合わせて比べれば，遺伝子ごとの事情の影響は小さくなり，種の系統を反映しやすい．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "EVO-PHY-040",
+   "replace": [
+    [
+     "口はあるが肛門も体腔もない，体長数 mm の謎の動物 W",
+     "口はあるが肛門も体腔もなく，殻・外套膜・えらももたない，体長数 mm の謎の動物 W"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 16,
+   "id": "GEN-BIO-031",
+   "replace": [
+    [
+     "まだ $\\tfrac{3}{4}$ 近く残る",
+     "まだ $\\tfrac{3}{4}$ 以上残る"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 6,
+   "id": "HOM-HOR-027",
+   "replace": [
+    [
+     "U が T に結合することは応答に必要だが十分ではなく，U には",
+     "U が T に結合するだけでは応答を起こすのに十分ではなく，U には"
+    ],
+    [
+     "したがって\\textbf{結合は必要条件だが十分条件ではなく}，",
+     "したがって\\textbf{結合だけでは応答を起こすのに十分ではなく}，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 14,
+   "id": "HOM-IMM-035",
+   "replace": [
+    [
+     "R がないと，分泌された IFN-$\\beta$ が IFN 受容体に結合しても細胞がウイルスの増えにくい状態にならない（IFN-$\\beta$ に応答できない）から．",
+     "R がないと，IFN-$\\beta$ が分泌されても，細胞がそれに応答してウイルスの増えにくい状態になることができないから．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "MET-ATP-015",
+   "replace": [
+    [
+     "g & 51000 & 12 & 25 & 6000 & 100",
+     "g & 51000 & 12 & 250 & 4500 & 100"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 13,
+   "id": "RES-MUS-018",
+   "replace": [
+    [
+     "どちらの群も\\textbf{自分が飼育された温度に近い温度でよりよくはたらく}ように変化している．",
+     "どちらの群も，\\textbf{自分が飼育された温度に近い測定温度では，もう一方の群より速い}．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "ECO-POP-041",
+   "replace": [
+    [
+     "条件4：1日目と2日目に根を針で傷つけ（R は置かない）",
+     "条件4：1日目と2日目に，条件2で R が食べたのと同じ程度に根を針で傷つけ（R は置かない）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 11,
+   "id": "GEN-REG-031",
+   "replace": [
+    [
+     "哺乳類の胎児の赤血球は胎児型ヘモグロビン",
+     "ヒトなどの胎児の赤血球は胎児型ヘモグロビン"
+    ],
+    [
+     "ある哺乳類で，DNA に結合する",
+     "このような切りかえをする哺乳類で，DNA に結合する"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 12,
+   "id": "GEN-REG-031",
+   "replace": [
+    [
+     "発現できる理由を，表から説明せよ．",
+     "発現できる理由を，問題文と表から説明せよ．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 10,
+   "id": "GEN-BIO-034",
+   "replace": [
+    [
+     "(2) の条件で，酵素 Q の機能を完全に失ったと",
+     "(2) の条件で，読み枠がずれない欠失では酵素 Q の機能が残るとすると，酵素 Q の機能を完全に失ったと"
+    ],
+    [
+     "（1 アミノ酸程度を欠くだけの）",
+     "（1〜4 個のアミノ酸を欠くだけの）"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [],
+ "after_sha256": {
+  "CEL-CST-038": "376f9a898e23d0cffd0178bba9188c0592c3e318d02742b9a45a5a68a7b94830",
+  "CEL-MEM-039": "ccc13cf249b5580bff475bfe9c313c8be62132cf434d2101e8258c7e79de6ca7",
+  "CEL-PRO-033": "4c4ce2a911fd04aa1fa94a123ea67161b460185667ecfe17ea708a3351300f5e",
+  "CEL-ENZ-033": "03212869f4b360bcb5fca32b26e096e614b278eb2da66e529f0a68c45f8f573f",
+  "DEV-FER-031": "c917ce7f7dd4662202e29bcf89e444e137235c3c610ca9468ef27b9352c2529f",
+  "DEV-EMB-029": "016def634fd27e5f6b795f163346e4e22c4df81b0bdf435daccb4114d2b3ac2b",
+  "DEV-IND-040": "307384ccff87697651afd759024b71e4eaa10f7cfa83f4db96519caf3548e252",
+  "DEV-PDV-029": "4d0b6c4fcddd5a0c8746d62016d217c2a5e08602840dff9ee791c89f53aa221d",
+  "ECO-POP-040": "a67a42b704500da515ccce3bd50a747b16dce96f0e0d4662c380aacbcd43224a",
+  "ECO-CYC-038": "fbe9f575021e6b57f34b39bbb2ff9363e7a3d4dd1e740d082f1cb5ac4adbc5c7",
+  "EVO-MEC-041": "6660fd811a9628a2f5a3c41555f4d536d6ca7626c9adeca36e48fd40d33bb872",
+  "EVO-PHY-040": "491b2e04ee39d9fff0cd7cba0b6cc98eadd3b34a63c82f8fd327cee14a41ad95",
+  "GEN-DNA-032": "7ccf8849fe31a7b9a9f27ea92441092469d3404f628575ff6b219a6c76456a65",
+  "GEN-MIT-019": "5a0b06c09f47038fd00fa3cf4f288299394f0126fffe428e2efe919264c3429d",
+  "GEN-EXP-028": "2d2a9142b9b767c758db8223ab904355ed252fa531a9a3c59953d8fdb89c16b7",
+  "GEN-REG-030": "9835d380d8d7116422fe0e617604185343f4d6e920cc773037b01860665fb06f",
+  "GEN-BIO-031": "5c43b786dc66b235c93cfdfc4c398ff36a651fa23b26df6855ee40fee0c8fb28",
+  "GEN-MEI-035": "8777136a35390b86815a1bcd6f26109dea2daa69fdb54c87220f150c93181062",
+  "GEN-LNK-023": "cc20b4a22707075086c7e1804dd65dacdeee318c208a65e45d652afb6e31769f",
+  "HOM-BLD-023": "88db03c0efbd56e860031438e210c2fe60e7cd87f40ebd09e5102cee1de6a21d",
+  "HOM-KID-015": "c10cfe734d02afdc29b7d54f67cf63f7699d96005a7b7e2ede6def9f78d31bb1",
+  "HOM-HOR-027": "469ccbff881a1b47a28fe273ff01a926181386763cd0d3ad27805f2bb2369cb2",
+  "HOM-GLU-017": "599b0d4dcabe15e6cfa8ff9865e28d5cafeafd70439754282b5cb7d1d7595f61",
+  "HOM-IMM-035": "da6b1f576ec308d174e9a6ed0508ce4a6277d3c9c312b80d8dd2a50591aad5ce",
+  "MET-ATP-015": "0641dbb7314621bf07ce1b44e8231ea1bff51932be234cb77618332129314aee",
+  "MET-RSP-031": "35f3f721e0739d5c9043393895cdae9d43ccf105128d46b0d7b3e6846f9d5289",
+  "MET-PHS-010": "3b34ad2fd2422a9afd9cf5c9c960914ada7a032cd5d3c5f305b7509c3236f9bf",
+  "PLA-PHM-031": "34978bc31662ab2409ad896fc98b344cd2e838cc87c6de8e987c1cfaba6fd299",
+  "PLA-FLW-015": "2e219417876874f28eefd651e9545b6d810ca04c78fdeab2fffc415ab51a077a",
+  "RES-SEN-022": "01be7a15ef225233a36ab70d0674a94a76e9784554e5351201af8e0bcbce35ab",
+  "RES-NEU-031": "48e26c1e8ef1aa66369e3685cafb86ff1703e1d54eb916877b4afa32b5416d6b",
+  "RES-MUS-018": "ea74078956fe5c35a02d4dcf31531d600daa8af61c135617292ae12b03bf8d2e",
+  "RES-BEH-030": "b7729cde303e699f041a5ef465bd71305af55967f5bc1fdbd574e0a60d8efe66",
+  "CEL-CST-043": "add406c3e0006f70a19d212da60ed863faa82f823a1ed7b6e343fb872211e54b",
+  "CEL-MEM-040": "bdae9bbcd016cc5119aae7c96749b38d0aa26e6e1f44927411b462cd847afdd0",
+  "CEL-PRO-034": "28054fdc29b4c4370f38daaf041985ae07e84b34b16e01d60bb0f1b71bd57702",
+  "CEL-ENZ-034": "b1918a3d3e43d64090c9f0666b9976c67aae7013e69df2249900920077d43564",
+  "DEV-FER-032": "1f064c5a76d19e4ae3f6004392cc95ffa82e46977ae3f2e243e07b78c07c27b8",
+  "DEV-EMB-030": "5a223a62cc130db441bd1a574dfa0e81108b6e467b8d802fb4c32995cfa15a8e",
+  "DEV-IND-041": "6f6e2a0610bbb4afd4dfb653621a9043e0471bebe43b3c0ef694a7417155a0b8",
+  "DEV-PDV-030": "365a7c8a671f7a1de237a2ba6e195d96f33c5dbdc36ca44fc6ca4642a9497cf0",
+  "ECO-POP-041": "8ca1954a51ab4376af3d07e061270934cff241b6e357e5276b8286a00eb3610f",
+  "ECO-CYC-040": "5664afb47249d6d3681ab77860280cae50dff44e2d4b6e8d2353d5bc076e0bea",
+  "EVO-MEC-042": "e9648ee8e1d162faf5ee6298e5c5765fd962108352e422a623f7373e1f30b0ef",
+  "EVO-PHY-047": "5b2a15efe3c5a594855628a233cdebf0476e4a1bc403892d97dc9ffba3250312",
+  "GEN-DNA-033": "a96d5ff937789e927843ab4ec6c065cfc02c4f6ab719b095e8c0adba59e1243a",
+  "GEN-MIT-020": "3ffdcac700429375ee2e9adbbc9cbc974bc11dc33ead79b8824ef3608a0f66ab",
+  "GEN-EXP-029": "08557dab55b582e2bd568c1f9b8404856c3b437137e78ff8ac7211260ad48808",
+  "GEN-REG-031": "e254f7328188684521dcc64048d786a88416c9193d989eaafab1ee8ec84fb54f",
+  "GEN-BIO-034": "5d59f7d39824fdc1bc706fa6572e61fdab9e2c4c6ec1c8f099a12a4352dd51ab"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-27）"
+}

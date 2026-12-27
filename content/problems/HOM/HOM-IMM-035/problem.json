@@ -50,7 +50,7 @@
    },
    {
     "id": "2",
-    "tex": "R がないと，分泌された IFN-$\\beta$ が IFN 受容体に結合しても細胞がウイルスの増えにくい状態にならない（IFN-$\\beta$ に応答できない）から．"
+    "tex": "R がないと，IFN-$\\beta$ が分泌されても，細胞がそれに応答してウイルスの増えにくい状態になることができないから．"
    },
    {
     "id": "3",
@@ -93,7 +93,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-27",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 10 指摘 14（人の確認なし）",
+    "note": "IFN-β が受容体に結合したあとの段階だと決めている"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -117,7 +124,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-27",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-10/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
