@@ -46,7 +46,7 @@
   "parts": [
    {
     "id": "1",
-    "tex": "① $30\\,^\\circ\\mathrm{C}$ 以下の低い温度では，変異型のほうが同じ温度での反応速度（触媒としてのはたらき）が大きくなった．② 熱に対する安定性が下がり，$35\\,^\\circ\\mathrm{C}$ 以上では活性を完全に失うようになった．"
+    "tex": "① $20\\,^\\circ\\mathrm{C}$ 以下の低い温度では，変異型のほうが同じ温度での反応速度（触媒としてのはたらき）が大きくなった．② 熱に対する安定性が下がり，$35\\,^\\circ\\mathrm{C}$ 以上では活性を完全に失うようになった．"
    },
    {
     "id": "2",
@@ -95,7 +95,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-27",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 8 指摘 1（人の確認なし）",
+    "note": "「30 ℃ 以下では変異型のほうが反応速度が大きい」は、表と合わない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -119,7 +126,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-27",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-08/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }

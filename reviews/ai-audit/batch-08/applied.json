@@ -1,0 +1,228 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 8,
+ "date": "2026-12-27",
+ "findings_sha256": "84c9eedb225f10f62af07c0b788ebf1718ee30072a295e58ef0c77a112dd5c31",
+ "applied": [
+  {
+   "finding": 8,
+   "id": "CEL-MEM-035",
+   "replace": [
+    [
+     "濃度差に注目して，必要なものを説明せよ．",
+     "濃度差だけに注目して（膜の内外の電位差は考えない），必要なものを説明せよ．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 12,
+   "id": "CEL-PRO-029",
+   "replace": [
+    [
+     "はじめの場合と比べて何日長くなるか．",
+     "はじめの場合と比べて約何日長くなるか，整数で答えよ（$\\log_{2}10=3.32$ とする）．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "DEV-EMB-025",
+   "replace": [
+    [
+     "（核の数・DNA 量で決まる考えと矛盾しない）",
+     "（DNA 量で決まる考えと矛盾しない）"
+    ],
+    [
+     "胚は細胞の数（細胞質分裂の回数）ではなく，\\textbf{核の数か DNA 量}にもとづいて時期を決めている．",
+     "胚は細胞の数（細胞質分裂の回数）にもとづいて時期を決めているのではない．この実験だけでは，核の分裂の回数・時間・DNA 量のどれで決まるかはわからないが，実験 1 と合わせると，\\textbf{DNA 量}で決まる考えと合う．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 9,
+   "id": "DEV-PDV-025",
+   "replace": [
+    [
+     "何枚目まで数えても真上に完全に重なる葉が出てこない．",
+     "葉 144 までは，真上に完全に重なる葉が出てこない．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 10,
+   "id": "ECO-POP-035",
+   "replace": [
+    [
+     "繁殖つがい数がすぐに 3〜7 倍に増えた",
+     "繁殖つがい数が 3〜7.5 倍に増えた"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "ECO-CON-028",
+   "replace": [
+    [
+     "外来植物の天敵解放仮説・競争力増大仮説を",
+     "外来植物の防御低下の仮説・競争力増大仮説を"
+    ],
+    [
+     "天敵解放仮説：天敵のいない侵入先では，",
+     "防御低下の仮説：天敵のいない侵入先では，"
+    ],
+    [
+     "両方がそろって天敵解放仮説の予測を支持する",
+     "両方がそろって防御低下の仮説の予測を支持する"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 13,
+   "id": "RES-MUS-008",
+   "replace": [
+    [
+     "強縮（完全強縮）",
+     "強縮"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 6,
+   "id": "CEL-PRO-030",
+   "replace": [
+    [
+     "が必要で，ひもの DNA 自体や酵素以外の成分の作用ではない（対照実験）．",
+     "が必要で，皿の表面そのものや DNA 以外の成分の作用ではない（ひもの DNA 自体の作用でもないことは，DNA があっても伸展しない条件 1・2 からわかる）．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 1,
+   "id": "CEL-ENZ-030",
+   "replace": [
+    [
+     "① $30\\,^\\circ\\mathrm{C}$ 以下の低い温度では",
+     "① $20\\,^\\circ\\mathrm{C}$ 以下の低い温度では"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "DEV-FER-028",
+   "replace": [
+    [
+     "ウ　$\\mathrm{T}$ は卵巣液の成分をこわす．",
+     "ウ　$\\mathrm{T}$ は，卵巣液があるときにだけ，分裂の再開を妨げる．"
+    ],
+    [
+     "$\\mathrm{T}$ の作用は卵巣液をこわすことでは説明できず\\textbf{否定される}",
+     "卵巣液があるときにだけ作用するという考えは\\textbf{否定される}"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "DEV-FER-028",
+   "replace": [
+    [
+     "いずれも細胞膜を自由に通りぬけるものではない（$\\mathrm{T}$ だけは細胞膜を自由に通る）．",
+     "$\\mathrm{H}$ と卵巣液の成分は細胞膜を自由に通りぬけないが，$\\mathrm{T}$ は細胞膜を自由に通る．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 11,
+   "id": "ECO-VEG-032",
+   "replace": [
+    [
+     "b より 200〜330 m も高く",
+     "b より 210〜330 m も高く"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 2,
+   "id": "EVO-PHY-035",
+   "replace": [
+    [
+     "4 種が等しいと仮定した式でそのまま $K$ を求めると過大になる（(2) の 2.4 にも意味がない）",
+     "4 種が等しいと仮定した式でそのまま $K$ を求めると過小になる（違いの割合 72 \\% は，偏りを考えた上限の約 71 \\% に達しており，(2) の 2.4 にも意味がない）"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [
+  {
+   "finding": 14,
+   "id": "ECO-POP-035",
+   "decision": "no-change",
+   "why": "問題は「何と考えられるか」と聞いていて、餌をめぐる競争は妥当な推測なので変えない"
+  }
+ ],
+ "after_sha256": {
+  "CEL-CST-034": "1a74a48044053f094692f227a6ed601cd4d2e429151d0b62fbb8155235f2d1e5",
+  "CEL-MEM-035": "1b501142c8ba3e97e2c1cf517d85f95581026d2985415b778d0e803c5322b1f7",
+  "CEL-PRO-029": "a3f459320aa07bed2c5e794dad9a0fcb155684178ef97a1e08bdb6ad9951c0f0",
+  "CEL-ENZ-028": "fbff42cc6fd0df615972145b733ec8ac97b94bbaf860e979e18b7d3ea239687d",
+  "DEV-FER-027": "e8bbf59cde4bd28932af427126f6725393a9951bcb74d2c6aa516496a7892bb1",
+  "DEV-EMB-025": "be10d787f35e6d02b3afe0e14665f30be3963a97b7f58559b1be1ae4f99a3cf0",
+  "DEV-IND-036": "101f7eda30e789385b7d73e3a66de9db8d8886097dd8f6cb7fde5309aa1efa90",
+  "DEV-PDV-025": "2dc9c8350a78feeab030558841acc608f39ed069db787061ca8126d8ea95f8c5",
+  "ECO-VEG-031": "5a5f8fd96409629b65fd7693ad7cdbe99a7be9ace6ca4196b6f64d9428a56c52",
+  "ECO-POP-035": "ebab2b5fc157abbb1648229b641a645cc9a7feb899dbfa864723a1ffbfb4033b",
+  "ECO-CYC-034": "90b8d97845c1c5cfcf99cc5cddaaab653f7243548ddbc8474cf3b1c234b311a9",
+  "ECO-CON-028": "6eaddd829bc9b055799fca33241eda468d62d56b4504e422a31879ecbb3bf5e6",
+  "EVO-MEC-036": "787885bf3e13e6fc532d293e847448d5925a5a704dc7fdb2953f0dfc4ab9d9ad",
+  "EVO-PHY-022": "915177ec324ab46e16bc87976f1b2f40b237ab3932b75204b6dbc9f7658a72fe",
+  "GEN-DNA-028": "6dea72323b87a79a1a406a7b121409e243984291e2f6afe6a70ed8249d9373f4",
+  "GEN-MIT-008": "5bcc97586d32d6f2c9bedfb06a7000cb74e3b80494f5debe5ce8faa203bd9085",
+  "GEN-EXP-008": "aee79db34da92e38c736bb72a3f280929193a62c4306e3291681409d1c199277",
+  "GEN-REG-008": "be7001f4cc2da15c6111116a62fac7c25f7b5f065f32e0553f56ea10769e137b",
+  "GEN-BIO-008": "711ada83fb57c9fd115a92897240434b4529d4587936901e61f50d8058fe8327",
+  "GEN-MEI-008": "cdeaeab1daea1c3bd9c20653827bd62ff6987457413d3dba8830b75bcabb07ea",
+  "GEN-LNK-021": "f1eca5301721d8858e59004f449ae9994cc8b2f42c329526bcc145c3b7c10400",
+  "HOM-BLD-021": "c82f786d322036d13f2bfbad789c4c3c5583909d98aa525f9c0bab5f95345801",
+  "HOM-KID-013": "c8a4c990722245bc45a6090036d7c3eaff9628ed2f10598f4cb76f7e868013b9",
+  "HOM-HOR-008": "2cb2fbf1d8efcd2cd4622d0c1672730b63bbcffaeb731796e82edfa688871a04",
+  "HOM-GLU-008": "8aba15196b783ad4fc11d788beab8984575629c26bc82e2df5dd31c01b04a92f",
+  "HOM-IMM-033": "7b7350eee6af5c6c416e1062b9d46d96dd0a4170904ccace702c0afde4c57d22",
+  "MET-ATP-008": "7d0fe745b240f20a71db2c461b791c8e23750ed6801420920ebf7030203a45e8",
+  "MET-RSP-008": "2a46032359d620b1e611102e0c8df8a6d5fb1cf0d100d9e8bcc1fb509a8f5472",
+  "MET-PHS-008": "318e66b9ae8928c23c8df76e037c625e532f074fd604f0bdeddcba339a9b4ca1",
+  "PLA-PHM-008": "7b67dfda5ace30d1daaa75558c8aa708750fe15ea099e6a63b91bbb6b6c3d2e7",
+  "PLA-FLW-008": "cb7c7701b2446e21659a6a5e753364b0b7eec572b32d9e92c6fc7c194470d8df",
+  "RES-SEN-008": "2218bb67559171635bbc97de7b8afdd02d483bf4dbfe9e68ee831304e17bfae7",
+  "RES-NEU-008": "ace6ac4d8ae00a0da5692979207a62db572eceac05b67acefdf55ce1da804ccf",
+  "RES-MUS-008": "684bdbc2e3e2fed7e74ac4dda32b9bc28b37d1899fcb2fd4bc8d6a9f4a1a8f44",
+  "RES-BEH-028": "0eb498c1f8972f4e232f56a72bb0646cbeee491cdb7d0373a17df5a9dfad5021",
+  "CEL-CST-035": "9448ae901988edd88e7807948f31a55b9ba8a93392d64669f5fcb408cf28db5d",
+  "CEL-MEM-036": "a1e806c2096533959a44ef24688aa41324100cab0174d9586f9663f596903147",
+  "CEL-PRO-030": "9ca5336dbdea4012456506670ded2ca4a5493a398f461fc9504b286c7e8d3d14",
+  "CEL-ENZ-030": "0ef95fc30dae60c0e71ed173736b73db2bf071b51ee18efe4e2ae85278e760df",
+  "DEV-FER-028": "be0a4a59258efea14b6876dfa028b472356377efa6e340c324b6d6b2ee3ff1fc",
+  "DEV-EMB-026": "612bf360f0351208a95afee9b97d3e26ef605085f37eacb1835df5f4cc37a41a",
+  "DEV-IND-037": "bda4406c47116df3eb761fd82d93afbe1dfc62f17c8bd12b35b622dcdcdb9057",
+  "DEV-PDV-026": "ecb4d6967a54f566adb9da0e726829df134c2e49eeb231f784c6070e233bc7e0",
+  "ECO-VEG-032": "ac0d65021396fc3c61a95c8fc37d55c52c4df4b022a6bd53ac85b7c73c02d685",
+  "ECO-POP-037": "4ec7d72eac27dac8a60acf0b1e945e2f62a0d82b146c49ffd4726c3f2cba0f41",
+  "ECO-CYC-035": "0fd311db7f9a248ff8a32d1af48ad9ce11c5a2621d050b76e8241a910833d434",
+  "ECO-CON-029": "821c174a0f96e3aadeabee42bd8f2a04dfc65992c5c21140f97d0d4d18fee93e",
+  "EVO-MEC-037": "de5c5d29f57f98cd24331585524e42a744808b3e584249a9d76a77a214e56904",
+  "EVO-PHY-035": "ecf16b1f0039ec0d197e166deef3a7ac7068c943e94fdc663525ae89f0ab7a03",
+  "GEN-DNA-029": "765eee4245d7753a2aa87b58b2cef2a611c725a19532e4befcdfd8c9a8db3f2d"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-27）"
+}
