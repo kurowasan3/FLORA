@@ -1,0 +1,139 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 9,
+ "date": "2026-12-27",
+ "findings_sha256": "a5cdfcfc6d07d21218b7c46323f68d0338ab054897a13bc8f2d8a4dca7d7fbed",
+ "applied": [
+  {
+   "finding": 6,
+   "id": "ECO-VEG-033",
+   "replace": [
+    [
+     "$s=\\dfrac{1}{aT}$．$T=25$ では $s=0.2$．",
+     "$s=\\dfrac{1}{aT}$（$aT\\ge1.25$ のとき．$aT$ がそれより小さければ $s=0.8$）．$T=25$ では $s=0.2$．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "GEN-EXP-025",
+   "replace": [
+    [
+     "この細胞から，アミノ酸 103 個からなるタンパク質が見つかった．",
+     "この細胞から，正常な C 末端をもち，アミノ酸 103 個からなるタンパク質が見つかった．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "GEN-LNK-022",
+   "replace": [
+    [
+     "対立遺伝子 c，d はそれぞれ温度感受性の変異で，",
+     "対立遺伝子 c，d はそれぞれ C，D に対して潜性の，温度感受性の変異で，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 1,
+   "id": "CEL-ENZ-032",
+   "replace": [
+    [
+     "Q 型の酵素の 230 番目のアミノ酸（グリシン）を，ほかのアミノ酸に置きかえた酵素をつくった．P 型の 230 番目はロイシンである．",
+     "P 型の酵素の 230 番目のアミノ酸（ロイシン）を，ほかのアミノ酸に置きかえた酵素をつくり，もとの P 型の酵素とともに調べた．Q 型の 230 番目はグリシンである．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "DEV-FER-030",
+   "replace": [
+    [
+     "Tg をもたない胚は受精 26 時間後に蛍光を失う（",
+     "Tg をもたない胚は受精 26 時間後を過ぎると蛍光を失う（"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "ECO-CYC-037",
+   "replace": [
+    [
+     "$1.9\\,\\%$",
+     "$1.9\\,\\%$（丸める前の $0.877\\,\\%$ から計算．$0.88\\,\\%$ を使った $2.0\\,\\%$ も可）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 2,
+   "id": "GEN-REG-029",
+   "replace": [
+    [
+     "配列中の C は 5 個あり",
+     "配列中の C は 6 個あり"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [],
+ "after_sha256": {
+  "CEL-CST-036": "44221ce0af636527c84ac70881f13370000386e24eedf2c940ed406ab02db72c",
+  "CEL-MEM-037": "75ec9a1c46151bffaa8f1ed5c5292d39d3a4630f48ae066e63b58d7aff155b75",
+  "CEL-PRO-031": "42f11b297561608fb261e29d8b39dc1739e356997298383f285709a13c18ee73",
+  "CEL-ENZ-031": "ab64637e1daf2978d55cbe80cb660bb76dafdf86d9972e412826d440857c9492",
+  "DEV-FER-029": "106b2c614f6f8a5e8623fd8437fab8db03e42bc30c912a050a685c1fe8dbdcd4",
+  "DEV-EMB-027": "5138b21fb04ad0407ef025a4db355295ca0f5f70a4a0b611f2b7917cbb80861e",
+  "DEV-IND-038": "4f28750cc05f2541247a616983de83a15d0f95ca5f1b558bfe4c9adfae935e50",
+  "DEV-PDV-027": "33b1f38b6b7417dda2af12e01c36c735e38f5ebd3c471ec92bda609c37ae8f0e",
+  "ECO-VEG-033": "f8617050d6068fdc4f4248cac12644510a5159bec06eeecff57ce87144df6ae5",
+  "ECO-POP-038": "600859b35bb7d1b8dfdda65486fa35a38e7a188cab0a1403a66e6d8b25c80b5f",
+  "ECO-CYC-036": "70f02e9691f9883411d685c3fc64a4107661107a288c5da3a829425917221b28",
+  "EVO-MEC-039": "db031f6a8ef72e9daea86937b2c1b93c0779693067f55c61dc3b1bab18e1cf37",
+  "EVO-PHY-036": "bf829154042b40142b5edb88e415c2ef61962c89c9dd38a75929614d2deea0d7",
+  "GEN-DNA-030": "e3759b99abce942475845359f2821a2967f8af83c51edfba70f4303421333fa5",
+  "GEN-MIT-016": "5e7e0807f49eacf7862ae6cf8ea9c4ea15b6d9472211638beb30514c02a55c5c",
+  "GEN-EXP-025": "84cbedb65558fdf55b1eccbd7bf033ce38d0e56e082fe97485477b3fb018bef0",
+  "GEN-REG-028": "69969dedfefe2f978aad3f54468deed1db416b203fae500cddc4c1dee60e8762",
+  "GEN-BIO-029": "6ee4afb630bc92c3ce6bfe35dd1302e6c1b0c700627f0a4d3f2ce34b56563ff6",
+  "GEN-MEI-009": "c9c7fffb52917325020402c82d07392793823cdf4a7adffd4b60f281697c2873",
+  "GEN-LNK-022": "69b6370e5dcdbda89eeb51aed1084429b4112d6b2ced3fab6c328d462fc5cb1d",
+  "HOM-BLD-022": "adcc176b4df55456c6b6fd84cfbc27260e96ed4588ed66e87279ef0285c05fb2",
+  "HOM-KID-014": "fc3756a478495b9425123796f9d4927509f6db43ab59d8af11e1eb56d5c0f2ed",
+  "HOM-HOR-026": "d55c105f1c21434a91252c969cc306773abf61933a97a37e4d74cac17cdf578f",
+  "HOM-GLU-015": "d1db21b2774558896ebbb7ea51dc70259d9036157bfb76cbb8497c56686f8480",
+  "HOM-IMM-034": "f21a97baccc3281b81892abb6854940dc2e0eb0a420f533e031446086cdd2bf0",
+  "MET-ATP-014": "58083d0110aba230b78c0ad5c59f2db4cd7163c1de8207e5df04351151bdf584",
+  "MET-RSP-009": "5229b87779e102bbccfeb5f7e8e8c494f52d00114c8bf29093d787369b868fb6",
+  "MET-PHS-009": "0f739d5d89f7bf4299d22d13d1e00329e3ff78bec1d121c11842c5f38ef175db",
+  "PLA-PHM-009": "4fcab46aa727ea692e4a51668b97f99a0fff2a12580d6e90dd524175fafb503a",
+  "PLA-FLW-014": "7ceafe4837a5a7cb97bfc27c4dc002f20dc692dbd1079aaa9138291d3c3199f8",
+  "RES-SEN-021": "db78ac6cc3c6f8b842e027882870ff295cc6c906e504db8ba607afa1e8b4a2e6",
+  "RES-NEU-009": "41d44846dfc7f26e698592e1d957c2a492eac22bedd7f1ae7a810e159c38aaa7",
+  "RES-MUS-017": "744f2599e10a662350e2e34860b0fbb8109e735ed8385eda43405875a06ecc24",
+  "RES-BEH-029": "386799baa1377ee13b5a14b4224820308ad3af70509696ba8a55576e724fa74a",
+  "CEL-CST-037": "ba14c24d3836f23db8e29af781b5d65aebf596642f5529227c83febb86ad711c",
+  "CEL-MEM-038": "bf17ea361a616155515244e4b0c2cc13a0a3b341a025c91f02890d68896af9f9",
+  "CEL-PRO-032": "c4967167eac95a67db83c27e3e3c5db8ff2b697eff4c6c86f50c033accf31684",
+  "CEL-ENZ-032": "996a8c5ba3ae0de5f0f40784c7cff9214f58950069df553c1ba286f1ac09e38f",
+  "DEV-FER-030": "14fd734a93e4b066c64f1d4d139a5941d05d506330932255df9fb4a7df2d3a9f",
+  "DEV-EMB-028": "110eae8d811939abd5cf0242f43568d522414387553b0a68d55948e0b26e0eba",
+  "DEV-IND-039": "0c9cb8911d32f158f2fb149a6321c91d467884a3a6eb0f3b9253fc6a3c3f5b55",
+  "DEV-PDV-028": "61d37512e419ac79761ff777b5eea011835795ed276b585c4a1daaf2554afe0b",
+  "ECO-POP-039": "b0de74f1f355609e960877f739cffebda91422ef5a5a0a9364c44b7876525294",
+  "ECO-CYC-037": "9bb3624d7db66bf111bc3f2f62679c2ab3199f4d8190588e21f667978e65caa2",
+  "EVO-MEC-040": "7727ecb77d9d2a80fc9eeb3cac6e8711675624a7b6b4fb9cb0a86c82429dee28",
+  "EVO-PHY-039": "12eb5df3c936ff1caac5da464777c36e2543b0121fc5f34ec21f34fe43fa2f49",
+  "GEN-DNA-031": "d041e8712ed4f3f7eb2ea55e30aefc2f457be2df6d1643226a10d5f32a7b42cf",
+  "GEN-MIT-017": "6ec981b1eaf91a9b5df823e98be9d6d4fcf283a073bcf7f8c9a844830ea20ef2",
+  "GEN-EXP-027": "1a0d6fb620bdc4624f616fca69904debc6f92d86fe099f8bf85b70e49caae058",
+  "GEN-REG-029": "0aa32d7f8581cc05f5766006f84d7c41f1afd8b546908fda88963a6a3165aa03"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-27）"
+}

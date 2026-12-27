@@ -34,7 +34,7 @@
      },
      {
       "id": "4",
-      "tex": "この細胞から，アミノ酸 103 個からなるタンパク質が見つかった．これはどのエキソンの組合せの mRNA から翻訳されたか．また，その mRNA は全 mRNA の何 $\\%$ を占めるか．"
+      "tex": "この細胞から，正常な C 末端をもち，アミノ酸 103 個からなるタンパク質が見つかった．これはどのエキソンの組合せの mRNA から翻訳されたか．また，その mRNA は全 mRNA の何 $\\%$ を占めるか．"
      }
     ]
    }
@@ -93,7 +93,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-27",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 9 指摘 3（人の確認なし）",
+    "note": "γ を含む mRNA からできた短いタンパク質を除く条件がない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -117,7 +124,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-27",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-09/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }

@@ -69,7 +69,7 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "\\textbf{(1)} 配列中の C は 5 個あり，CG 配列の C は 3 番目と 10 番目の 2 個である．\n\\[\\begin{array}{c|ccccccccccccccc} \\text{もとの配列} & T&C&C&G&A&G&C&T&A&C&G&T&C&C&A\\\\ \\text{K（CG の C は }^{\\mathrm{m}}\\text{C）} & T&T&C&G&A&G&T&T&A&C&G&T&T&T&A\\\\ \\text{M（すべて C）} & T&T&T&G&A&G&T&T&A&T&G&T&T&T&A \\end{array}\\]\nK では CG 配列の C だけが C のまま残り，ほかの C は T になる．M ではすべての C が T になる．\n\n\\textbf{(2)} 処理が不完全だと，メチル化されていない C も C のまま残る．メチル化されないはずの C（CG 配列以外）がすべて T になっていれば変換は完全であり，C として残った CG 配列の C を\\textbf{メチル化によるもの}と判断できる（変換の効率を確かめる対照になる）．\n\n\\textbf{(3)} 1 分子は 1 つの細胞の 1 本の DNA に由来する．10 分子中 7 分子で C が残ったので，メチル化率は $\\dfrac{7}{10} \\times 100 = \\boldsymbol{70\\,\\%}$．\n\n\\textbf{(4)} 配列中の ACGT は 9〜12 番目にあり，その C は 2 つ目の CG 配列の C である．K ではメチル化されていて Q が結合できず，M では結合できる．よって \\textbf{M} で Q が転写を促進し，遺伝子 G がよく転写される．\\hfill$\\square$"
+     "tex": "\\textbf{(1)} 配列中の C は 6 個あり，CG 配列の C は 3 番目と 10 番目の 2 個である．\n\\[\\begin{array}{c|ccccccccccccccc} \\text{もとの配列} & T&C&C&G&A&G&C&T&A&C&G&T&C&C&A\\\\ \\text{K（CG の C は }^{\\mathrm{m}}\\text{C）} & T&T&C&G&A&G&T&T&A&C&G&T&T&T&A\\\\ \\text{M（すべて C）} & T&T&T&G&A&G&T&T&A&T&G&T&T&T&A \\end{array}\\]\nK では CG 配列の C だけが C のまま残り，ほかの C は T になる．M ではすべての C が T になる．\n\n\\textbf{(2)} 処理が不完全だと，メチル化されていない C も C のまま残る．メチル化されないはずの C（CG 配列以外）がすべて T になっていれば変換は完全であり，C として残った CG 配列の C を\\textbf{メチル化によるもの}と判断できる（変換の効率を確かめる対照になる）．\n\n\\textbf{(3)} 1 分子は 1 つの細胞の 1 本の DNA に由来する．10 分子中 7 分子で C が残ったので，メチル化率は $\\dfrac{7}{10} \\times 100 = \\boldsymbol{70\\,\\%}$．\n\n\\textbf{(4)} 配列中の ACGT は 9〜12 番目にあり，その C は 2 つ目の CG 配列の C である．K ではメチル化されていて Q が結合できず，M では結合できる．よって \\textbf{M} で Q が転写を促進し，遺伝子 G がよく転写される．\\hfill$\\square$"
     }
    ]
   }
@@ -93,7 +93,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-27",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 9 指摘 2（人の確認なし）",
+    "note": "配列中の C は 5 個ではなく 6 個"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -117,7 +124,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-27",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-09/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
