@@ -1,0 +1,219 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 5,
+ "date": "2026-12-27",
+ "findings_sha256": "cfe68b0992bad188d014373e07c5e7e51b81231abcdc270246129b4e44f6b954",
+ "applied": [
+  {
+   "finding": 6,
+   "id": "CEL-PRO-023",
+   "replace": [
+    [
+     "はじめの量の何分の 1 か．変異型と，変異型＋薬剤 P のそれぞれについて答えよ（変異型＋薬剤 P は小数第 2 位まで）．",
+     "はじめの量の何倍か．変異型は分数で，変異型＋薬剤 P は小数第 2 位まで答えよ．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "DEV-IND-029",
+   "replace": [
+    [
+     "その後は誘導する側がなくても分化が進むので，決定は\\textbf{不可逆}で，分化は決定の後に自律的に進行する．",
+     "いったん決まった運命は，誘導する側を取り除いても保たれ，分化は決定の後に\\textbf{自律的}に進行する．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "DEV-PDV-018",
+   "replace": [
+    [
+     "受粉・受精が起こらなかった胚珠では",
+     "受粉はしたが受精が起こらなかった胚珠では"
+    ],
+    [
+     "個体のめしべ（胚珠）に",
+     "個体の胚珠（トウモロコシではめしべの柱頭）に"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "ECO-VEG-025",
+   "replace": [
+    [
+     "定着しはじめる時期が早い順に並べ，理由を答えよ．",
+     "定着しはじめる時期が早い順に並べ，理由を答えよ（ほぼ同じ時期と考えられるものは，そのことを示せばよい）．"
+    ],
+    [
+     "イ → ウ → ア → エ．胞子は軽く風で遠くまで運ばれ，岩の上でも定着できる．海浜植物の種子は海流で運ばれるが，まず海岸に定着する．",
+     "イとウ（ほぼ同じ時期）→ ア → エ．胞子は軽く風で遠くまで運ばれ，岩の上でも定着できる．海浜植物の種子は海流で運ばれ，海岸に定着する．どちらも 3 年目に見られた．"
+    ],
+    [
+     "よって\\textbf{イ → ウ → ア → エ}．",
+     "イとウは，どちらも 3 年目の調査で見られたので，どちらが先かは決められない．\nよって\\textbf{イとウ（ほぼ同じ時期）→ ア → エ}．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 11,
+   "id": "EVO-MEC-009",
+   "replace": [
+    [
+     "語{びん首効果|ボトルネック効果}",
+     "語{びん首効果|瓶首効果|ボトルネック効果}"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 12,
+   "id": "GEN-REG-005",
+   "replace": [
+    [
+     "語{転写|RNA合成|RNAの合成|mRNAの合成}",
+     "語{転写|遺伝子の転写|RNA合成|RNAの合成|mRNA合成|mRNAの合成}"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 10,
+   "id": "HOM-BLD-005",
+   "replace": [
+    [
+     "約{68.75|2}",
+     "約{69|2}"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "PLA-PHM-005",
+   "replace": [
+    [
+     "胚乳のデンプンの分解はどうなるか。",
+     "胚乳のデンプンの分解は、処理をする前と比べてどうなるか。"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 1,
+   "id": "CEL-ENZ-022",
+   "replace": [
+    [
+     "$10\\,\\mathrm{mM}$ で $0.99$（$0.995$）",
+     "$10\\,\\mathrm{mM}$ で $1.0$（$0.995$）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 2,
+   "id": "DEV-IND-031",
+   "replace": [
+    [
+     "N の受容体をもたない（N を受け取れない）が N の拡散は妨げない細胞",
+     "N の受容体をもたず（N を受け取れず），仮説 2 で考える細胞から細胞への信号も受け渡せないが，N の拡散は妨げない細胞"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 8,
+   "id": "ECO-VEG-026",
+   "replace": [
+    [
+     "明るさや土壌の水分には，場所による差がなかった．",
+     "植物の上に届く光の強さや土壌の水分には，場所による差がなかった．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 9,
+   "id": "ECO-POP-029",
+   "replace": [
+    [
+     "区画 6 に植えた X の苗も同様に枯れた．",
+     "他の植物を取り除いた区画 6 に植えた X の苗も，1 年以内に枯れた．"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [
+  {
+   "finding": 13,
+   "id": "GEN-REG-005",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、content/choices_prefer.json に誤答を書いて直した"
+  },
+  {
+   "finding": 14,
+   "id": "MET-RSP-005",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、content/choices_prefer.json に誤答を書いて直した"
+  }
+ ],
+ "after_sha256": {
+  "CEL-CST-009": "81a4bb8414506fe75b0aad947caa19047a18eebdd838ac78d9762a89232aef1d",
+  "CEL-MEM-009": "99fbd74569b193c7ec5a24ea1c319695247f105813cb13257587eb68f9577be6",
+  "CEL-PRO-023": "cdb2e2315046f75eccfd9c7e599a62a150e09de890b27eeae2c0601826b5d80d",
+  "CEL-ENZ-009": "821aa4068fb4e580f51f568cbe66e2542c219ff2d37fe28a2e9075eb25fdbfeb",
+  "DEV-FER-019": "82769f9e305dc75a96aae05cf201e5495f97bef6a65ce4bd3cfb471fc79d2db0",
+  "DEV-EMB-018": "1e33bcf3d8eb3f8d2e40426d0fe6bee0af7c3dc90bad7a16eb9821f2da1106c9",
+  "DEV-IND-029": "77e741293ecf0a221622928608e68f63aabf9e0d996df9828bf9481e374aa2fa",
+  "DEV-PDV-018": "b2baf467efcb15cf0e4885dadfc38f13ec8ad21fb928b10069e0d1071bb33f8f",
+  "ECO-VEG-025": "02bd4763c6c0b16129f9396ea417f253a6e88ea07125e2ccbe50a071c48a7346",
+  "ECO-POP-028": "05ef8b0b6d9e612e7c2ff493d4094c453b206786f11084ebb0745bbda0eaa545",
+  "ECO-CYC-027": "ee8bded34dfa02e6311a342d42503b8069180dd92b4a928e1cc797de12be4614",
+  "ECO-CON-021": "bf0641af04ce883c4ae1cfa0bb583873c44b87d8c34a1ac1f1625408251fe903",
+  "EVO-HIS-015": "82f8be19695cee48028d84c842a1c1e767ecf2d7d77353293bcd67a29d590fd0",
+  "EVO-MEC-009": "1bc561a7d89d9256952079b9b21e27a3539da6d73869658d23e71d37dd3a9af2",
+  "EVO-PHY-005": "2d3d2fb455a4cb339d0e4dfab9ba3c7b074265903f42cbf836277abf4bd61b4b",
+  "GEN-DNA-005": "404aca5d0658cb4840d361a5cb6e5089f5bcf6d34a2a076790d2d98196e34c1c",
+  "GEN-MIT-005": "c8979293e22dc23e0b8dc3f528939d93d57eecab1450bec9c41c585c647aa058",
+  "GEN-EXP-005": "2e9cf3f0ef20fe8583715a04963dfd4dbb003552f221cb37b033749fc8996fb2",
+  "GEN-REG-005": "9ccc5e27456b2f3c3694680eebf2542bced4b709b59cdfaa9e4c42d84364776d",
+  "GEN-BIO-005": "e319c1f73f4ab9864197c4d3715d2b5c731cf6b91ef0ac0484df0b27322c18bc",
+  "GEN-MEI-005": "00e977ea4b35dfbb150ab53ad1cd0c8f0dc558dfcdc0b79f1deefb8469fd0a53",
+  "GEN-LNK-005": "dcfe6d6534087590e129b0af70016ef917bc6a9b46d3b17602bf9f117eda39c4",
+  "HOM-BLD-005": "ea70f9d387dbbc507f3cc9d6bfaa60eb29535869ccd44e54c6ba03bb1997f8f8",
+  "HOM-KID-005": "3dd89134161a2873ba9f991fd2c841bb71bce00c40af638b110d6468d8edd59a",
+  "HOM-HOR-005": "bcbbe8905f407b467be3465f509b7177a592ebdef8f1b8521fb022dc99bd599d",
+  "HOM-GLU-005": "3b07487db623f08284e8e7ce7685734e8d2a18db8793a7510f97043d092f0c56",
+  "HOM-IMM-005": "e9015c4ddccbecc554dab9fb9b89bba9b0b56dbaa96ef8450d0b087f9c1ddcf3",
+  "MET-ATP-005": "521426edfdc91bf49c44c55bff996934c703783eefb2461edd4262fdde83018a",
+  "MET-RSP-005": "76a76e43144447afee9f9b339223d935339dc473426ba5cbc2e3630d7ab440d7",
+  "MET-PHS-005": "9f97349c88e33d3e3150d6490c68ab95950e2e3dba7725100c1f448f59a57b75",
+  "PLA-PHM-005": "5fbb7452b839d82ef32ca750acfa305aca48728264548fe913d1d769059d9055",
+  "PLA-FLW-005": "15129bc44ef41439e6717c9cba0d9ead0d61f62c9a8fbcf99c5c64735799f3be",
+  "RES-SEN-005": "89a4b6b53d8a83807bd0a81bb5305da2ab85df0e1419fd8e50e56cd1dc7226c0",
+  "RES-NEU-005": "79442daf98d0ae7e216cd1d68a019018e46119eb248c762af44b5a4c250fd909",
+  "RES-MUS-005": "638910ec6b77f8bcb62c50848b0f4a58989a8e73745ecca99d8bba067c4f617a",
+  "RES-BEH-005": "7669f19839493a2109679822706b4e9852524ee4d76a1a9bedfa8593ede5c7b8",
+  "CEL-CST-010": "3985a29ae38472b0ba78558ca57bc208f17fae4e32cc45c174bcadfb9df027fe",
+  "CEL-MEM-027": "235c7dc3c521632cbe983eab9cbd619da8068c6ba59797c4b776ae21fd716855",
+  "CEL-PRO-024": "7f8d5af6e6ccac017f3645f8c4da6493bf2faaf58180284f564fb88e1683951c",
+  "CEL-ENZ-022": "04a7986d0100a693ee305cc73748a86e8a95e52e8f3280accf3305d050e603c3",
+  "DEV-FER-022": "3250a6ff2c6a32b9505fdf214dc58c5a43d567850464237eea3c57bf0d1c72df",
+  "DEV-EMB-019": "193659efd53674a9ff126be99d81ad9ac5b8a9cb781b4a53014d3d8d9fbe2b8f",
+  "DEV-IND-031": "326c8feeaf2eef01d26e232eec281f617079adb19b065527748778311ee08dc7",
+  "DEV-PDV-019": "873d6328e7cb26e2f7e6042bb2fb3b512286f1ab7ccd10c621e69198a072ec45",
+  "ECO-VEG-026": "532ed88b9c1b9dade9907cd9877205fa41d6c21b2095a70fae9ec67e0717e4b9",
+  "ECO-POP-029": "57c933e3e8e36aab6d060ec119f2d593e1d6a212dab589d8f634109735532085",
+  "ECO-CYC-029": "60b8b86c901a4eef939e54abd2b00655179549653115ac470aafd7a5fa3a2e0c",
+  "ECO-CON-022": "e33d8ce98afa7569d0a3879b8103fa884e2e156ea3739d43076414060ac05446",
+  "EVO-HIS-016": "4f9b0c1c92d841f3387e363404d61e74606eb632446f7b23b221017bce4f57bd",
+  "EVO-MEC-010": "82aa7c91a79bf66a9bf2ed66121be7c1638f0a9e1196c7a4a81b0ce2786287d9"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-27）"
+}
