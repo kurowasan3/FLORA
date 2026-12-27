@@ -16,7 +16,7 @@
   "blocks": [
    {
     "type": "text",
-    "tex": "落葉樹の葉では，秋に落葉する前にクロロフィルとそれに結合したタンパク質が分解され，そこに含まれていた窒素などが枝や幹に回収される．ある落葉樹の野生型 W と，クロロフィルを分解できず緑色のまま落葉する突然変異体 G について，葉1枚あたりの乾燥重量と窒素含量を調べた．\n\\[\\begin{array}{c|cc|cc}\n & \\text{夏の葉の乾燥重量}(\\mathrm{g}) & \\text{夏の葉の窒素}(\\mathrm{mg/g}) & \\text{落ち葉の乾燥重量}(\\mathrm{g}) & \\text{落ち葉の窒素}(\\mathrm{mg/g})\\\\\\hline\n\\mathrm{W} & 1.00 & 25 & 0.80 & 10\\\\\n\\mathrm{G} & 1.00 & 25 & 0.95 & 20\n\\end{array}\\]"
+    "tex": "落葉樹の葉では，秋に落葉する前にクロロフィルとそれに結合したタンパク質が分解され，おもにタンパク質に含まれていた窒素などが枝や幹に回収される．ある落葉樹の野生型 W と，クロロフィルを分解できず緑色のまま落葉する突然変異体 G について，葉1枚あたりの乾燥重量と窒素含量を調べた．\n\\[\\begin{array}{c|cc|cc}\n & \\text{夏の葉の乾燥重量}(\\mathrm{g}) & \\text{夏の葉の窒素}(\\mathrm{mg/g}) & \\text{落ち葉の乾燥重量}(\\mathrm{g}) & \\text{落ち葉の窒素}(\\mathrm{mg/g})\\\\\\hline\n\\mathrm{W} & 1.00 & 25 & 0.80 & 10\\\\\n\\mathrm{G} & 1.00 & 25 & 0.95 & 20\n\\end{array}\\]"
    },
    {
     "type": "parts",
@@ -92,7 +92,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-27",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 6 指摘 6（人の確認なし）",
+    "note": "クロロフィル自身の窒素も、枝や幹に回収されるように読める"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -116,7 +123,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-27",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-06/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
