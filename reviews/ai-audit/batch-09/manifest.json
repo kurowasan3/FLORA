@@ -110,5 +110,7 @@
   "GEN-MIT-017": "4392ebec8388628706a2e0d4d3496b0abb4b363ceb136c82b33b219e4a0460de",
   "GEN-EXP-027": "b61f3f61f048b3479f52f2a92e11fbd9721fd4208e628d420fc1aca02c2bffcf",
   "GEN-REG-029": "cebc03cf5a2e930fc285b7c359e3fd411fd370ffc03364a351b19c6c8e227314"
- }
+ },
+ "findings_sha256": "a5cdfcfc6d07d21218b7c46323f68d0338ab054897a13bc8f2d8a4dca7d7fbed",
+ "findings_sealed": "2026-12-27T23:02:14+09:00"
 }
