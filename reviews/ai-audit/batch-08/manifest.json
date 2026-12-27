@@ -110,5 +110,7 @@
   "EVO-MEC-037": "d772e202b2deac4112bb7607cdfcca4373c8e48614affea6c3ea85e0242d2bcf",
   "EVO-PHY-035": "8f86fd8fc0c5e577518215350c90a010ada07423d908398130857f2afd682dfa",
   "GEN-DNA-029": "cbe8f2a85ccdfb0f036baa4813b858ac637d038d1f564cb1c5e15bd5d866826b"
- }
+ },
+ "findings_sha256": "84c9eedb225f10f62af07c0b788ebf1718ee30072a295e58ef0c77a112dd5c31",
+ "findings_sealed": "2026-12-27T22:47:57+09:00"
 }
