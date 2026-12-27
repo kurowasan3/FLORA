@@ -31,7 +31,7 @@
      },
      {
       "id": "3",
-      "tex": "この細胞が $\\mathrm{K^+}$ を細胞内に取り込むしくみについて，濃度差に注目して，必要なものを説明せよ．"
+      "tex": "この細胞が $\\mathrm{K^+}$ を細胞内に取り込むしくみについて，濃度差だけに注目して（膜の内外の電位差は考えない），必要なものを説明せよ．"
      },
      {
       "id": "4",
@@ -92,7 +92,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-27",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 8 指摘 8（人の確認なし）",
+    "note": "K⁺ の移動の向きは、濃度差だけでなく膜の内外の電位差でも決まる"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -116,7 +123,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-27",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-08/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
