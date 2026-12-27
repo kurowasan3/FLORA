@@ -16,7 +16,7 @@
   "blocks": [
    {
     "type": "text",
-    "tex": "ピリミジンヌクレオチド（CTP など）を合成する反応系の最初の段階をはたらく酵素 E について，基質濃度と反応速度（相対値）の関係を，基質と酵素だけの場合（対照），最終産物の CTP を加えた場合，プリンヌクレオチドの ATP を加えた場合で調べた。\n\\[\\begin{array}{c|cccccc}\n\\text{基質濃度（mM）} & 1 & 2 & 5 & 10 & 20 & 40\\\\ \\hline\n\\text{対照} & 4 & 14 & 50 & 80 & 94 & 98\\\\\n\\text{CTP を加えた} & 1 & 4 & 20 & 50 & 80 & 94\\\\\n\\text{ATP を加えた} & 10 & 31 & 74 & 92 & 98 & 99\n\\end{array}\\]"
+    "tex": "ピリミジンヌクレオチド（CTP など）を合成する反応系の最初の段階ではたらく酵素 E について，基質濃度と反応速度（相対値）の関係を，基質と酵素だけの場合（対照），最終産物の CTP を加えた場合，プリンヌクレオチドの ATP を加えた場合で調べた。\n\\[\\begin{array}{c|cccccc}\n\\text{基質濃度（mM）} & 1 & 2 & 5 & 10 & 20 & 40\\\\ \\hline\n\\text{対照} & 4 & 14 & 50 & 80 & 94 & 98\\\\\n\\text{CTP を加えた} & 1 & 4 & 20 & 50 & 80 & 94\\\\\n\\text{ATP を加えた} & 10 & 31 & 74 & 92 & 98 & 99\n\\end{array}\\]"
    },
    {
     "type": "parts",
@@ -94,7 +94,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-27",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 7 指摘 12（人の確認なし）",
+    "note": "「最初の段階をはたらく」は助詞の誤り"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -118,7 +125,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-27",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-07/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }

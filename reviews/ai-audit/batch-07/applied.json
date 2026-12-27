@@ -1,0 +1,217 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 7,
+ "date": "2026-12-27",
+ "findings_sha256": "8642c02cf9bce0cc84cb21b45ee65a7d3096902e3090aef356cca367c59075c9",
+ "applied": [
+  {
+   "finding": 1,
+   "id": "CEL-MEM-033",
+   "replace": [
+    [
+     "核膜孔の構成成分に強く結合してその通り道をふさぐ抗体がある．",
+     "核膜孔の構成成分に強く結合して，蛍光 N が核膜孔に結合する場所と通り道の両方をふさぐ抗体がある．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 2,
+   "id": "CEL-MEM-033",
+   "replace": [
+    [
+     "細胞質抽出液は，別の細胞をすりつぶして得た細胞質基質の可溶性成分である．",
+     "細胞質抽出液は，別の細胞をすりつぶして得た細胞質基質の可溶性成分である．なお，実験3では，タンパク質分解酵素のはたらきを止めてから抽出液を加えた．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "ECO-POP-033",
+   "replace": [
+    [
+     "1 匹の雌が一生の間に残す娘のうち，",
+     "満 3 歳に達した 1 匹の雌が一生の間に残す娘のうち，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 8,
+   "id": "ECO-POP-033",
+   "replace": [
+    [
+     "卵の 99.7 % 以上が 1 年以内に死んでも，",
+     "卵の約 99.7 % が 1 年以内に死んでも，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 6,
+   "id": "ECO-CON-026",
+   "replace": [
+    [
+     "$L<1.4\\times10^2$（$0.5L<72$ より $L<144$）",
+     "$L\\le1.4\\times10^2$（$0.5L\\le72$ より $L\\le144$）"
+    ],
+    [
+     "沈水植物が定着できる：$L<72$．",
+     "沈水植物が定着できる：$L\\le72$．"
+    ],
+    [
+     "$0.5L<72$ より $\\boldsymbol{L<144}$",
+     "$0.5L\\le72$ より $\\boldsymbol{L\\le144}$"
+    ],
+    [
+     "定着の条件は $\\boldsymbol{L<72}$",
+     "定着の条件は $\\boldsymbol{L\\le72}$"
+    ],
+    [
+     "$72\\le L<144$ では",
+     "$72<L\\le144$ では"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 10,
+   "id": "HOM-KID-007",
+   "replace": [
+    [
+     "その後は血糖濃度に比例して尿中のグルコースが増えた。",
+     "その後は血糖濃度が上がるにつれて尿中のグルコースが直線的に増えた。"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 11,
+   "id": "PLA-PHM-007",
+   "replace": [
+    [
+     "下の寒天片（もとの先端側の寒天）には",
+     "下の寒天片（切片のもとの先端側の切り口にあてた寒天片）には"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 9,
+   "id": "CEL-PRO-028",
+   "replace": [
+    [
+     "酵素 P は 3 本，酵素 Q は 5 本，酵素 R は 2 本のバンドが，F 鎖だけのバンドと S 鎖だけのバンドの間に等間隔に並んで（R は両端の 2 本だけ）現れた．",
+     "F 鎖だけのバンドと S 鎖だけのバンドを両端として，両端を含めて酵素 P は 3 本，酵素 Q は 5 本，酵素 R は 2 本（両端だけ）のバンドが等間隔に並んで現れた．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 12,
+   "id": "CEL-ENZ-027",
+   "replace": [
+    [
+     "最初の段階をはたらく酵素 E",
+     "最初の段階ではたらく酵素 E"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "ECO-POP-034",
+   "replace": [
+    [
+     "発育できる日には途切れずに世代をくり返すものとする．",
+     "発育できる日には途切れずに世代をくり返すものとし，1 年間の世代数は 1 月 1 日に産みつけられた卵から数える．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "ECO-CON-027",
+   "replace": [
+    [
+     "生息地が減ると空いたすめるパッチが少なくなり，新しい個体群ができる速さ（定着）が下がるが，個体群が絶滅する速さは変わらないので，定着が絶滅を補えなくなるから。",
+     "占有されたパッチ 1 つあたりの新しい個体群ができる速さは $c(h - p)$ で，$h \\le 0.2$ ではすめるパッチがほとんど空いていても $ch \\le 0.1$ をこえず，1 つあたりの絶滅の速さ $e = 0.1$ を上回れないので，定着が絶滅を補えなくなるから。"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "ECO-CON-027",
+   "replace": [
+    [
+     "$h - p^* = \\frac{e}{c} = 0.2$ で，$h$ によらず一定である。",
+     "$h - p^* = \\frac{e}{c} = 0.2$ で，生物が存続できる範囲（$h > 0.2$）では $h$ によらず一定である。"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [
+  {
+   "finding": 13,
+   "id": "HOM-GLU-007",
+   "decision": "no-change",
+   "why": "数の幅を指定できる採点の書式がないので、今回は変えない。書式を足すかどうかは、記録だけ残す"
+  }
+ ],
+ "after_sha256": {
+  "CEL-CST-032": "bcca83ae080cbdaa0044d034859ca020ddda177db86f9a975b9549d9b604ee7f",
+  "CEL-MEM-033": "8eb1046c8345e45b1c72ff374093a90c54a4f79891539a0b56ada9cf1eede92a",
+  "CEL-PRO-027": "225f29cc978dd2fc44137be8be2e8d1725f1c9b5118dd1df6d5bfa0da30fe402",
+  "CEL-ENZ-026": "c495f4d6c1e6f45ee26c32988522a560bf33c412c6d753578de524614fc5762b",
+  "DEV-FER-025": "9b277fc35e79eee198a264b941df3b5cc76c4a47df11bbec547aec66e6da2767",
+  "DEV-EMB-022": "8893a96da5fbc404faea2628c3e03bfbc8ed00b8af9af54240eafb79e8e3d3e8",
+  "DEV-IND-034": "042bab116373a1ce33f005cd501f5bcae3a761838f36bbfc6b5ece9003b49f62",
+  "DEV-PDV-023": "c417a5f5c84fb3334cce9439b1a2a654bdaa3da374b5e605b001baf04a35c3b7",
+  "ECO-VEG-029": "50a7c5dd33ae374f7f0fb1961bf7ef84281e9be886d773960e0e95c7afb8b031",
+  "ECO-POP-033": "ccc7ba1134fbf7bf0afbb6438bec86e70ad92c8b58332d8bc5e9c2bca76ae9d3",
+  "ECO-CYC-032": "dd17202c4f62aacfa03552fef00a37d0d275bdf3210f3e859f10d970b95f847b",
+  "ECO-CON-026": "b76b2f94254f7a198054c9d9a3061209824baa4e74223144ac0c0d20b0db6c73",
+  "EVO-MEC-034": "b484d4ad30e02c1d4761f91230097628dc6a42a780e024d0917bf036b4c01dc1",
+  "EVO-PHY-008": "c6800532b3d9c68c039aa67f4e9639537c5c9597e11b115106cbccc8d63fa787",
+  "GEN-DNA-008": "6bd46aacfc93985e34947af30a6cefb280a1e27cd05c6c3bca13e5b91331ecd5",
+  "GEN-MIT-007": "cd92e1831604cd453c011149247a92735d686d59d1f83355ef1b49d9ec9b4f4f",
+  "GEN-EXP-007": "a17bdd8c5cc14ab0e861c7ba6398fc0012815ad34146483f03bcac5eed77a1a0",
+  "GEN-REG-007": "a7b0e02efa00f3b0089e6208f8baa7f1d86b5a02f0e7758ac25d77f7f7c09a6c",
+  "GEN-BIO-007": "fa62bba59c9f851d286510c93ae4157af36c99944c1ea5ac372f97fb1c38e561",
+  "GEN-MEI-007": "877a988ee1708ac9660ba082592c7cd6ae71a8e244d944dfa292d3a6ef93e03c",
+  "GEN-LNK-007": "ab97fa8ac98379bcd78ecf3ce656d1f6caa5fe030ab99ee8abdbc3587e58d37d",
+  "HOM-BLD-007": "f34904f81363b8e573d9d5916c451fd815167f7a0087d9a05927118f554c86bc",
+  "HOM-KID-007": "72d6d005fd4f3fa97ba64813ed6fa681714ec776a1bdd7e1e1d320964bcf2f6a",
+  "HOM-HOR-007": "06a92d0e6af803a7727c9f3f4924da95990b8eea6349aa58489dec9714ef77a2",
+  "HOM-GLU-007": "c2893162eacfb47f38506e760bff1272f56dcc22d500dd2677535ddada7d6f4a",
+  "HOM-IMM-007": "b1fc0fe7a9149f76664b1a7c7e7ae0c2628fc41d0308178b9adbcb95029fb50d",
+  "MET-ATP-007": "5c19a2963d275ebbe5677a29aa6dc487cf01d199c8f3968f64075620261b1cd0",
+  "MET-RSP-007": "4f5f7445069700a2cada383f456620f73a3a1629f461d0835cec623003b2f8d0",
+  "MET-PHS-007": "16b7406bcb25b4a07610c538b9a26ac0a3f77b2c4305640d78444d0d1407790f",
+  "PLA-PHM-007": "a255a604fa25aade56a454726d6e001b0f3d55413dc4cf1b9b9c9eaf3dc8497f",
+  "PLA-FLW-007": "b65b7bdb9024b2ec3ddf66217b2b0edef75f03394e83128766f413cd0c645ff8",
+  "RES-SEN-007": "e3b341474d7f602797fc2f87618599bbb2b53c6ce64ac1969768fbdb09703910",
+  "RES-NEU-007": "5c12d9ac3f9ec063340d7e14d978c0eaf59ed067d8d64ebeeed6556f47862da2",
+  "RES-MUS-007": "18ad7db0e601b9efe51f03d20b7655afb682099a69af08ad30fc3768ed073e87",
+  "RES-BEH-007": "6753955b5f012683b9344645566718de04750d00b9a2a2a235c4e70977b400b9",
+  "CEL-CST-033": "181b30b61693bbf830d8a9d8d540f7dc3a50ab39bc01316953af17fe3fa84a35",
+  "CEL-MEM-034": "7dbc4085a5a89999d857e547ddb4009e62e903be9c7c4b6e24757ee03a9eb175",
+  "CEL-PRO-028": "a8cbd850dc319c072f63a74eed8fc802d582975f76e85a116f7a506e37642524",
+  "CEL-ENZ-027": "878594a2aafaed1040447866eaef4b50016e99e67d46f14aabb1a136c93d38ad",
+  "DEV-FER-026": "ba48d66b3bf69dc45cd6713602adb46ca471f34ac0456540beae2f91a5beb543",
+  "DEV-EMB-024": "57c430e9e23be87608610e4645ebd88bb1879cc3ca5a0c9e133527ce1360df86",
+  "DEV-IND-035": "3f1d60f731c179d647e50f2e6072a8f6173cb1f7935d62dd113310aa673f984e",
+  "DEV-PDV-024": "e3e7d229e21b5de4d58173be0a2b8c56cd829ef465c4d5b6b05d6f664e2ae3db",
+  "ECO-VEG-030": "005c8fbf52b901732506a21ed18c01e7f3197d7cb4b893d1ce6be95c0d5a681d",
+  "ECO-POP-034": "0d6edf44a3109155f926fbab46b4f080fa8f03bf3fc2eb591852dcd0b4126225",
+  "ECO-CYC-033": "c6bae267ede6612ed904b4bf4c407d0ce181335cf1656a9f13a31ca2f68cb20d",
+  "ECO-CON-027": "2667377577afe45b0494fdc179f3d1fa18eb74197d6e01bf82e063ad2f626796",
+  "EVO-MEC-035": "62be75926f4cef8ecf09e968378010c6566929ee9fa04fc7d1fba1437441f169",
+  "EVO-PHY-009": "d35fe8f1bc79b1d0ae14b346cb3f791204f1503bc009a0360a182d4247487669",
+  "GEN-DNA-026": "d2e650212501feced912483cd33caff912b5c7f5eb35815b72c60d57e9a4411e"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-27）"
+}
