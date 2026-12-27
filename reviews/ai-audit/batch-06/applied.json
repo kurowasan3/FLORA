@@ -1,0 +1,179 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 6,
+ "date": "2026-12-27",
+ "findings_sha256": "e1fd88f94f24b548033d8eb5e1bb1d65aeb68829e3b9a98f490c03b61f346fe0",
+ "applied": [
+  {
+   "finding": 2,
+   "id": "CEL-CST-029",
+   "replace": [
+    [
+     "A〜C のそれぞれに，同じ mRNA と，翻訳に必要な物質（アミノ酸，ATP など）を等量ずつ加え，",
+     "B と C には同じ mRNA を加え，A ではミトコンドリアの内部にもとからある mRNA を翻訳させた．A〜C のそれぞれに，翻訳に必要な物質（アミノ酸，ATP など）を等量ずつ加え，"
+    ],
+    [
+     "なお，A の内部で起こる翻訳は，ミトコンドリアの膜の内側で行われる．",
+     "なお，A の翻訳はミトコンドリアの膜の内側で行われ，薬剤 P・Q はどちらもこの膜を通過できるものとする．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "CEL-MEM-029",
+   "replace": [
+    [
+     "仮説 1「エタノールは細胞壁を通過できず，細胞膜まで届かない」",
+     "仮説 1「水溶液 C は細胞壁を通過できず（水もエタノールも通れない），エタノールは細胞膜まで届かない」"
+    ],
+    [
+     "仮説 1：エタノールが細胞膜に届かなければ，細胞壁の内側には外液の浸透圧が及ばず，水が出ていかないから．",
+     "仮説 1：水溶液が細胞壁を通れなければ，細胞膜に接する液の浸透圧は変わらず，水も細胞の外へ出ていかないから．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "DEV-IND-032",
+   "replace": [
+    [
+     "「網膜から出る物質が，角膜の細胞を水晶体に変える」という仮説",
+     "「網膜のはたらきかけがあれば，眼の外でも角膜の細胞は水晶体に変わる」という仮説"
+    ],
+    [
+     "網膜から出るものが角膜の細胞を変えると言える．",
+     "網膜のはたらきかけが角膜の細胞を変えると言える（それが網膜から出る物質によるのか，細胞どうしの接触によるのかを区別するには，細胞を通さず物質だけを通す膜をはさむ実験が必要である）．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 1,
+   "id": "ECO-VEG-027",
+   "replace": [
+    [
+     "P 型は約 86 ％しか吸収できず，P 型では下のほうの葉が光補償点を下回りやすい．よって \\textbf{Q} が大きい．",
+     "P 型は約 86 ％しか吸収できない．葉面積指数が同じで，葉の呼吸量にも差がないとすると，吸収した光の量が多い \\textbf{Q} が大きい．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "HOM-BLD-006",
+   "replace": [
+    [
+     "語{洞房結節|ペースメーカー}",
+     "語{洞房結節|洞結節|ペースメーカー}"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 8,
+   "id": "PLA-PHM-006",
+   "replace": [
+    [
+     "語{アブシシン酸}",
+     "語{アブシシン酸|アブシジン酸|ABA}"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 6,
+   "id": "ECO-CYC-031",
+   "replace": [
+    [
+     "分解され，そこに含まれていた窒素などが枝や幹に回収される．",
+     "分解され，おもにタンパク質に含まれていた窒素などが枝や幹に回収される．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "ECO-CON-025",
+   "replace": [
+    [
+     "地点は約 $18\\,\\mathrm{km}$ 下流に",
+     "地点は約 $18.5\\,\\mathrm{km}$ 下流に"
+    ],
+    [
+     "1.85$ 日（約 $18\\,\\mathrm{km}$）",
+     "1.85$ 日（約 $18.5\\,\\mathrm{km}$）"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [
+  {
+   "finding": 10,
+   "id": "GEN-LNK-006",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、content/choices_prefer.json に誤答を書いて直した"
+  },
+  {
+   "finding": 9,
+   "id": "MET-RSP-006",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、content/choices_prefer.json に誤答を書いて直した"
+  }
+ ],
+ "after_sha256": {
+  "CEL-CST-029": "afd4dc68e4fe448c8425622341d807b2d5bdc350b2ad59b2c3b95374ffb86b7f",
+  "CEL-MEM-029": "268620ae1e99834db22964b042dfa951577ad857fefa414b8647de8241ace701",
+  "CEL-PRO-025": "be1426d47b380aca1f2fb29e8b6ce0391eb2141498e5b887615c9753b75d0e42",
+  "CEL-ENZ-024": "29bb43216b3b5ca12d30b3506faee37e0e7fdf7ace7cd82b44e9129f20ac9c1b",
+  "DEV-FER-023": "285fe0af1af3d91a4457ef75081b4bfaff0fce3a3a0a339c6efdefd60b5a514b",
+  "DEV-EMB-020": "78244e7853fd52dd4c5fe6f87e349cc448c11c0da3750e21010f566f15a8767d",
+  "DEV-IND-032": "1c21c1a466c9ba70dc3806d2fb4e713f949f45a58311d240a5ecc3b2bd1645d1",
+  "DEV-PDV-020": "f510824e54f4f27a9f258ae1cd9cf4b1a05abc78f54a5c334cccc962e85936f3",
+  "ECO-VEG-027": "8653adb9c172f63e04cf22b011dd5186072463513f9a022c31d7c2f806690fa6",
+  "ECO-POP-031": "a9e32f2f33162626289dcc7ef2e9aa5e860eb62e4589e9353d6b3ca845565388",
+  "ECO-CYC-030": "d7445190fcec5f0e2e8def1cd497109ac85c6ebbef4b01edcc127aa459ae0950",
+  "ECO-CON-024": "39e5f643c40fa1e2a63db264301c2ce3b2a7b37ed39197b86865f2e1355e0aeb",
+  "EVO-MEC-032": "5592e59df100cb809902262141ff708606ce818c2188f3206915f28e1300d3ee",
+  "EVO-PHY-006": "01948b513ddc2d48d053ee661e2762c1c6dc8468db54d7d15482f18779e060b5",
+  "GEN-DNA-006": "ca6d89e6ca9eb65fce987640b87819d783c9f178bdb6c0b5c2091116ef81e64d",
+  "GEN-MIT-006": "0d1be49693a7222acb0f7c7bf50394c3eab8fbe7c476e3b7f00deb5e094aadbd",
+  "GEN-EXP-006": "adbe66a758cbe5e34e3e1fef1780dce45c896e9eda4c3cf442d2b125aca98cf8",
+  "GEN-REG-006": "6c48cc68689429dc5e63c2c5c85bd77a3e527536c3ff7dc0d98ec3ffb10ba404",
+  "GEN-BIO-006": "c7a6ac8614b3f64265ddba0e771a9789463fdccb9e1a97187852574859d99a57",
+  "GEN-MEI-006": "6c114dde54450b401c1e8c49f560c9e5484d4b8311d30eea7b58ed118192619b",
+  "GEN-LNK-006": "5107fb04888ea9451aa28d2045113a4c89aa9fbd5d5af211cce5a839c42a88e3",
+  "HOM-BLD-006": "da2dc5a1ba42bdf5af536373871ac0d72ed79e02c371cdd40d2d74550a205558",
+  "HOM-KID-006": "92dd81c6541b9f6032ca29d1e1d896cd8e8c15b40759f4cb35d7c877bbb7ba03",
+  "HOM-HOR-006": "90c915e51da02fa84c5ac4fd4bb1bf80f2e12e67f48f1d997ccfe18ffae844fa",
+  "HOM-GLU-006": "23b9e6f932ac82cbf7195e23832a01919d50d55dfbde3d7000fbb470f17799ce",
+  "HOM-IMM-006": "322a255d2e5839de98ad4973ef33e9e1a7fda251796162c70c2d07af76e3a45d",
+  "MET-ATP-006": "558ddd657643ff7d804988a81ce667a786303157a344be3b7a81a34c80d2b65b",
+  "MET-RSP-006": "9dc785d45cf251cf7a18ca498db73f79b6d17fe7e8bf7efb861eaedf52d3cca1",
+  "MET-PHS-006": "c0c2b018265a24cdffdcfd0b97684b5a7a4dca697200f28c588ca367ee17772e",
+  "PLA-PHM-006": "8aca76178d62d5d173d9121cb7f7ed5432222e9b9922cde26f99b59b9a8b8588",
+  "PLA-FLW-006": "a5ea52362220e451b8882b75f9b123fea50eff0d295293dbf327dbcb788abb8e",
+  "RES-SEN-006": "024e4ff24a58b95e0db33c18a51e4e217070b2bb9a7e01b01c1d721bfa387a35",
+  "RES-NEU-006": "41ccea944c9a0973370d4d6f50856c51eeade9e12c57a6c6542d18f4a74ca553",
+  "RES-MUS-006": "3ecd3caa6e2c1f21bce0a2646cc296dd9b99f92e3703e82cc1fcafd06b1ec2a8",
+  "RES-BEH-006": "bdd6a1f070d1d4a10fe3365a48f5e0c9d88234e17d9e70ef4b4a7044b0f4caf2",
+  "CEL-CST-030": "35723fd61a8f9f930d1a9c4e817750f4dbd08c91bee686e091b5c434070a1d19",
+  "CEL-MEM-030": "97ea48f4aeeb328a4439d9c069f7377e91ceb4cbc5490502244acb59ffa484cd",
+  "CEL-PRO-026": "26aef874221b60e40380ea09c58c4d21035be4723fd88b15b28ba033e85107f3",
+  "CEL-ENZ-025": "79a9951e86a0abbc2facb50c143c7bad0359d6d7565a690419fe9c55a44c7d9e",
+  "DEV-FER-024": "cbd98900fbc7494224e11e01ed58cb3f50226eb0bf5067dca8bb8ac3b128b2e6",
+  "DEV-EMB-021": "56c48d6ca0c2bd48f53d93b958c38620dd1ed464f447ffbd95c5fa7b6ab66de3",
+  "DEV-IND-033": "fd8facf3a72cb8de3f9dfc95ad7c8806620439414c2d812727b4480e0c2aa9c9",
+  "DEV-PDV-021": "0fb83de805a012bac848f4e39e3be5b2818235e35aeba4c1fcfb22963e5025c5",
+  "ECO-VEG-028": "c55ae24bd00f54bb762c98392e9bf0716f74e6f2f43899f4c78bebf4ae826dfc",
+  "ECO-POP-032": "8794e45ee70c23f8c30746fcd7db57783dc47f8f6a86075cac48ef4d8dc1fe7e",
+  "ECO-CYC-031": "c85dd3d7ad6afc117ce081ad1fa4759abb3374b8e88f5d8f6e1f59c480ebc147",
+  "ECO-CON-025": "3a636787c3f3e3c3fcb9836c24cde83abec926345d8206776494cd52399c80f3",
+  "EVO-MEC-033": "5d2d5c65a4846176c6aadac56e712e7fa2cfff3348ed716a3543b4dbb6d74129",
+  "EVO-PHY-007": "cd6daf5f3dcf011ae62bf39ba1416a767b4ac60ad377fad77d292bab8547e5b7",
+  "GEN-DNA-007": "23fef8fbb5276cfdb2ac4e3c4e6e19442919f48d13ea81c6bc5de004b259ff76"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-27）"
+}
