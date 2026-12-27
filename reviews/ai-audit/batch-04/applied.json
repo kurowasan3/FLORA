@@ -1,0 +1,204 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 4,
+ "date": "2026-12-27",
+ "findings_sha256": "446cd78aa47854a04e757b277a20376d07e10bb2dc4f7a2c939eb55e59bc1633",
+ "applied": [
+  {
+   "finding": 2,
+   "id": "CEL-MEM-007",
+   "replace": [
+    [
+     "リン脂質を合成して膜を厚くする",
+     "リン脂質を分解して膜に穴をあけ、物質を通す"
+    ],
+    [
+     "膜に穴をあけて物質を通すことはしない。",
+     "リン脂質を分解して膜に穴をあけることはしない（チャネルでは、タンパク質自身がイオンなどの通り道をつくる）。"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "CEL-ENZ-007",
+   "replace": [
+    [
+     "語{フィードバック調節|フィードバック阻害|負のフィードバック}",
+     "語{フィードバック調節|フィードバック阻害|負のフィードバック|負のフィードバック調節}"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "DEV-EMB-007",
+   "replace": [
+    [
+     "発生の初期の過程は大きく変化しにくく、共通祖先の性質を残していると考えられる。",
+     "原口が口になるか肛門になるかという特徴は、それぞれのグループの共通祖先から受け継がれたと考えられる。"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 1,
+   "id": "HOM-KID-004",
+   "replace": [
+    [
+     "前問と同じ人で、尿素の濃度が血しょう中 0.3 mg/mL、尿中 20 mg/mL であった。",
+     "ある人の 1 分間につくられる原尿の量は 120 mL、尿量は 1 mL で、尿素の濃度は血しょう中 0.3 mg/mL、尿中 20 mg/mL であった。尿素は、血しょう中と同じ濃度で原尿にろ過されるものとする。"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 6,
+   "id": "HOM-HOR-004",
+   "replace": [
+    [
+     "語{負のフィードバック|フィードバック調節}",
+     "語{負のフィードバック|負のフィードバック調節|フィードバック調節}"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "DEV-FER-018",
+   "replace": [
+    [
+     "細胞質の因子が，取りこんだ細胞の核の遺伝子型にかかわらず，その細胞を生殖細胞のもとにする（\\textbf{十分}である）ことを示す．",
+     "後極の細胞質が，本来は生殖細胞のもとにならない前極の細胞を，生殖細胞のもとに似た細胞に変えたことになる．この細胞が本当に卵や精子になれば，後極の細胞質が\\textbf{十分}であるといえる（(4) で確かめる）．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "DEV-EMB-008",
+   "replace": [
+    [
+     "のちに退化して脊椎骨に置きかわる。",
+     "のちに退化し、体節からできる脊椎骨がからだを支えるようになる。"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [
+  {
+   "finding": 16,
+   "id": "CEL-ENZ-007",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "finding": 12,
+   "id": "ECO-POP-007",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "finding": 8,
+   "id": "ECO-CON-007",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、js/answer.js を直した（「万」「億」も読めるようにした）"
+  },
+  {
+   "finding": 10,
+   "id": "EVO-MEC-007",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "finding": 9,
+   "id": "GEN-DNA-004",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、js/answer.js で引用符の形をそろえた。小文字の塩基は正しい書き方ではないので、受けつけない"
+  },
+  {
+   "finding": 11,
+   "id": "HOM-HOR-004",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "finding": 14,
+   "id": "MET-ATP-004",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "finding": 17,
+   "id": "CEL-MEM-008",
+   "decision": "no-change",
+   "why": "単元 CEL-02 全体（公開中 51 問）が「生物基礎」なので、この 1 問だけは変えない。人が決める"
+  },
+  {
+   "finding": 15,
+   "id": "DEV-EMB-008",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "finding": 13,
+   "id": "ECO-CYC-008",
+   "decision": "no-change",
+   "why": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  }
+ ],
+ "after_sha256": {
+  "CEL-CST-007": "6ee620549a1639a9fb015e6a68e0035010b645f8fc6d7cc0496ab5e4233061cc",
+  "CEL-MEM-007": "c377d225f18a89214e82042aa5171993e4f17398e71ccceb1704a3b669048c71",
+  "CEL-PRO-007": "86883347cebd6f6a69e950e497766ad9d59dbca71fc4c3f8d76b8267ba7908b5",
+  "CEL-ENZ-007": "00d9a1a60627b59a8c2c6f26d35d3b523fc204eaed3e1a8cd29c831236b59328",
+  "DEV-FER-007": "b105e7ff712628af69310532d286ab6eb68792e84b6293540e82970617803e21",
+  "DEV-EMB-007": "3bfed4b6fa7e07b9d648975105b2f4d4fcabdc83666156efb3c7f4d7665e4439",
+  "DEV-IND-007": "2cc8911ed8aeb7ee28d0e8ba1f76693646e53ea385c259a26c52ede99fe4b1ea",
+  "DEV-PDV-007": "39de6bb56857a50f7249536243df6b9943f0c45be2aa33af4ab2a281270cf5b2",
+  "ECO-VEG-007": "81a4fc6d7932f0895856786179b20df161ce841d05f422a8e3df8972bbbf5b68",
+  "ECO-POP-007": "da7a91b3fde5774c197ae8dc72fca78d8fe7e603334553ac40f97d13cec32a86",
+  "ECO-CYC-007": "ea490528ca4f63a7e5453716bd2572e6eaf2a24ad2bb0805eae7aa832f18e2e3",
+  "ECO-CON-007": "a8fa59a2bdd2dcd7949e3b649c7c21573a37812738cd070f5ed7480babd772cd",
+  "EVO-HIS-007": "772b2a26a7e071e74eb538e1da91087738040d0d4959cc9a4f09264dd2754ba4",
+  "EVO-MEC-007": "679e291720179f387ffd0fb50d712a3bd4025b503c7b4b26263070cf20ea89fc",
+  "EVO-PHY-004": "33b24d04c3c33af7d56d04a53a62c9c55d991c8485f3002302cff54881cbcc89",
+  "GEN-DNA-004": "db6bf0feff70c99b252f15ad9437921ddfddd64cca478a5c495ea1ff9c161ef7",
+  "GEN-MIT-004": "11f889f7c3a6e9ca401a89b001b2a16acea7382fc2304e701c21c2ce90149e34",
+  "GEN-EXP-004": "5df1648cd7f093ff59f961c1a0f519e0101b37a48e6232100ba6ee1925d2aff9",
+  "GEN-REG-004": "f5eca3913e9266594d52be227d430156e9c57c4768a7c0246774886357742a1d",
+  "GEN-BIO-004": "94e2f13538a7ff5835c1c90b26a4d9888a0af4804a6b5f3194307ab0bccb1ece",
+  "GEN-MEI-004": "11272f0f0c925c21e52b15eec9212abea92f2d4403159176a5e5d89c0a188999",
+  "GEN-LNK-004": "6725d5e0686eb772b8d521fcf0f4edf30b828a197f75ea5946fe34fe171ee33c",
+  "HOM-BLD-004": "e50c485337eb52c738a371cf7ffca3dcf0c935c4e6b373a3679b68324c60316f",
+  "HOM-KID-004": "6c452afce5d3658c782c1dfb3ee277fb59213ece675704622cf9c44f0210b851",
+  "HOM-HOR-004": "da83ed8e49624288f6978f4bc03133dba4a8c093d5eb8bbe051380efa90b4f9b",
+  "HOM-GLU-004": "1fe06170744aaeb150749d1c214ee0f4afc4ea8ca33552f942630845d5a0ed77",
+  "HOM-IMM-004": "8d01bd18116a490a3f231d28a4f80611bad5bb41413b12cfc40e75f1ab859eb1",
+  "MET-ATP-004": "1ab3f7af7bcbf679db486a8a64bb4ec1f5f6ad9ece1af6e1e605ebaa7cb5a793",
+  "MET-RSP-004": "d7286b43c8a1f9f2f19dfaf97406d43529bc81f5f2cf83c6db834c8c2711369f",
+  "MET-PHS-004": "b6cd7648dbad7a4d655986e99c4b894692ab2b8ba3d9ec1b442268c5e94b6afe",
+  "PLA-PHM-004": "71b08eeb25fb7ffa01a3c0d517a952d560e119cd686e8a99788ad88f29dc4716",
+  "PLA-FLW-004": "f571edff65f07fd9e42ecdfbf726120a1e2f2356a13eb542bf429071200535bc",
+  "RES-SEN-004": "070f67d7ec9c505e78343600e9b5167cfe17f7889b426f5dad0e9dff4a58e0e9",
+  "RES-NEU-004": "0d1b0c345015cda590599abd294d498ca9287625d64de1e92bf377d04239b1f6",
+  "RES-MUS-004": "2289f8300d62bf5a8a066451a70b58c0b06e06048ad204d1836038f0329f7cdd",
+  "RES-BEH-004": "2269b2ac1b6da6793f3c31d3d70f823be9a50eccec37717b0037ab3050ae5e96",
+  "CEL-CST-008": "c407f816e6f2e16a8d945f8cf8b9cd3aee18a959948edf52c466bd85ba35547a",
+  "CEL-MEM-008": "cc2678e2a454a0d45e6e02065fede7020a4c25920396fcd3f9f99659301e9b63",
+  "CEL-PRO-022": "9761ab87df283867c543789d8444ed98a1311ea7317fa238052df7828667e401",
+  "CEL-ENZ-008": "a24acada9aaad671b06f091939c4d8fad2f65ed3aaf85a7662f22ba1b0517c6f",
+  "DEV-FER-018": "8ccfb5c03c9f04ce9cbc5f9d602dcd61ed9294366363c4fa65d3d0d7a642259c",
+  "DEV-EMB-008": "db1be361b11437c5348fdc94531682a2d6b25799d2187fb1100aa665cee35a95",
+  "DEV-IND-008": "f985082c90f07c92cd63f89582c67fc7948dbec6b2a528e5dca566eb8a51edc5",
+  "DEV-PDV-016": "a322462bb7f48ab28386399028511554d6962469d6965de1189c6e1cbf842bc0",
+  "ECO-VEG-008": "2f5533d268245e28b045ae99a3e08d240ba54797afc204793aacc9fb44dd22e8",
+  "ECO-POP-008": "bfc98a84e4d93156a8e39f7b68286aa7779fed9dd59f7b2de87ff101557e15ff",
+  "ECO-CYC-008": "12471fafa14a6cce6db0e8fdb7117c150c95e021f0c3e9020fbd882333c350a5",
+  "ECO-CON-008": "8f1109492f9a5e57676dd9eaea69ab106afab096456d69e913a5e0b51c8af583",
+  "EVO-HIS-008": "fa3de95a6f110664658f5d801593cb7934890f04446fa232c9256ddb071b72e4",
+  "EVO-MEC-008": "7cff91870e0b5beae231d3cd248dd84f45621a25c91230c0f86f2443835e9f39"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-27）"
+}

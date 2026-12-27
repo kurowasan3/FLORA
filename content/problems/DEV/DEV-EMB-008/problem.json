@@ -36,7 +36,7 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "神経胚の時期に形成される。神経管の下にある中胚葉の脊索は、のちに退化して脊椎骨に置きかわる。"
+     "tex": "神経胚の時期に形成される。神経管の下にある中胚葉の脊索は、のちに退化し、体節からできる脊椎骨がからだを支えるようになる。"
     }
    ]
   }
@@ -53,7 +53,14 @@
  ],
  "provenance": {
   "created": "2026-11-12",
-  "method": "FLORA 学ぶのデータをもとに作成（Claude）"
+  "method": "FLORA 学ぶのデータをもとに作成（Claude）",
+  "revisions": [
+   {
+    "date": "2026-12-27",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 4 指摘 4（人の確認なし）",
+    "note": "「脊索は、のちに退化して脊椎骨に置きかわる」は、脊索が脊椎骨に変わると誤解しやすい"
+   }
+  ]
  },
  "rights": {
   "origin": "original",
@@ -70,7 +77,13 @@
   "status": "published",
   "checks": {
    "schema": true,
-   "biology": true
+   "biology": true,
+   "ai": {
+    "date": "2026-12-27",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-04/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   }
  },
  "learn": {

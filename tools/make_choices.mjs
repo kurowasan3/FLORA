@@ -7,10 +7,11 @@
 //            語尾（〜細胞・〜体・〜酵素 など）や文字の種類・長さが近いものを選ぶ。
 //            正解の別の書き方（語{ } の | の後ろ）・用語カードの説明に正解の語が出てくるもの（言い換えのおそれ）は使わない。
 //   塩基配列（AUGCCU など）・遺伝子型（YyRr など）… 用語ではなく、同じ形の別の配列・遺伝子型を使う（用語が並ぶと、考えなくても正解が分かるため）。
-//   約{ }・数 … 値を 2倍・半分・10倍・1/10 などに変える（有効数字は正解と同じ）。正解が 100％ 以下の割合なら、100％ を超える値は使わない。
+//   約{ }・数 … 値を 2倍・半分・10倍・1/10 などに変える（有効数字は正解と同じ）。正解が 100％ 以下の割合なら 100％ を超える値、頻度・確率なら 1 を超える値は使わない。
 //   比     … 項の数をそろえて、よく出る別の比・項を入れ替えた比を使う。
 //   選ぶ・すべて選ぶ・並べる・記述 … もともと選ぶ形か自己採点なので作らない（null）。
 //   content/choices_exclude.json に書いた語は誤答に使わない（正解とも言える語など）。
+//   content/choices_prefer.json に書いた誤答は、作った誤答の代わりに使う（自動では種類のそろった誤答が選べない問題。欄ごとに 3 つ）。
 //   どの候補も、アプリの採点（js/answer.js の checkField）で「不正解」になることを確かめる。3つそろわない欄は null（入力式のまま）。
 //   誤概念の誤答 … content/misconceptions.json の distractors（{problem, field, value}）に書いた値は、必ず誤答の先頭に入れ、
 //            その誤答を選んだら誤概念として記録できるよう choices.json の mc に { 欄: { 値: 誤概念ID } } を書く。
@@ -44,6 +45,9 @@ const terms = read(path.join(content, 'bio', 'terms.json')).terms;
 // 誤答に使わない語：{ 問題ID: [{ field?, value, why }] }（正解とも言える・紛らわしい誤答。tools/ai_audit.py などが足す）
 const exPath = path.join(content, 'choices_exclude.json');
 const EXCLUDE = fs.existsSync(exPath) ? read(exPath).exclude : {};
+// 手で書いた誤答：{ 問題ID: [{ field, values: [3つ], why }] }
+const prPath = path.join(content, 'choices_prefer.json');
+const PREFER = fs.existsSync(prPath) ? read(prPath).prefer : {};
 // build_data.py の grading_spec と同じ：小問ごとに1行
 export function specOf(p) {
   const lines = p.answer.parts.filter(pt => pt.grading).map(pt => (pt.id === 'main' ? pt.grading : `(${pt.id}) ${pt.grading}`));
@@ -172,12 +176,14 @@ function numberChoices(p, f, k) {
   const tries = [];
   for (const m of shuffled([2, 0.5, 10, 0.1, 3, 1.5, 4, 0.25])) tries.push(m);
   const percent = /^[%％]$/.test(f.unit || '') && Number(correct) <= 100;   // 割合：100％ を超える値はすぐ誤りと分かる
+  const freq = !f.unit && Number(correct) <= 1 && /頻度|確率/.test(JSON.stringify(p.statement));   // 頻度・確率は 1 を超えない
   const out = [];
   const push = (m) => {
     const s = make(m);
     if (!s || s === correct || out.includes(s) || Number(s) === 0 || !Number.isFinite(Number(s.replace('×10^', 'e')))) return false;
     if (ok(f, s)) return false;
     if (percent && Number(s) > 100) return false;
+    if (freq && Number(s) > 1) return false;
     out.push(s); return true;
   };
   for (const m of tries) { if (out.length >= 2) break; push(m); }
@@ -227,6 +233,11 @@ for (const p of probs) {
     nField++;
     const others = fields.filter((g, j) => j !== k && g.kind === 'word').flatMap(g => g.accept);
     let c = f.kind === 'word' ? wordChoices(p, f, k, others) : f.kind === 'ratio' ? ratioChoices(p, f, k) : numberChoices(p, f, k);
+    const pf = (PREFER[p.id] || []).find(x => x.field === k);
+    if (pf) {
+      if (new Set(pf.values).size !== 3 || pf.values.some(v => ok(f, v))) { console.error(`${p.id} 欄${k + 1}：choices_prefer.json の誤答は、不正解になるものを 3 つ書いてください`); process.exitCode = 1; }
+      else c = [c ? c[0] : f.kind === 'word' ? f.accept[0] : f.src, ...pf.values];
+    }
     // 正解の選択肢は、入力したときにも正解になる書き方であること（選択式と記述式で採点が食い違わないように）
     if (c && !ok(f, c[0])) { console.error(`${p.id} 欄${k + 1}：正解の選択肢「${c[0]}」が採点で正解になりません`); c = null; }
     // 誤概念の誤答を先頭の誤答に入れる（採点で不正解になることを確かめる）
