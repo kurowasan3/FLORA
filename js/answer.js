@@ -126,6 +126,7 @@ export function normWord(s) {
   return String(s ?? '').normalize('NFKC')
     .replace(/[\u3041-\u3096]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60))
     .replace(/[\u2010-\u2015\u2212\uff0d]/g, '-')
+    .replace(/[\u2018\u2019\u2032]/g, "'")   // 5′・5’・5' は同じ
     .replace(/\$|\\ce|\\mathrm|\\text/g, '')
     .replace(/[\s^{}_・･]/g, '')
     .replace(/[。．.]+$/, '')
@@ -134,6 +135,7 @@ export function normWord(s) {
 // 数値（1.2e-3、1.2×10^-3、1.2*10^(-3)、6.02x10^23）
 export function numOf(src) {
   let t = String(src ?? '').normalize('NFKC').trim().replace(/[\s,]/g, '').replace(/[−–]/g, '-');
+  t = t.replace(/^(\d+(?:\.\d+)?)([万億])倍?$/, (m0, a, u) => `${a}*10^(${u === '万' ? 4 : 8})`);   // 50万
   t = t.replace(/(\d)[eE]([+-]?\d+)$/, '$1*10^($2)').replace(/[×xX]10\^?\(?([+-]?\d+)\)?$/, '*10^($1)').replace(/×/g, '*');
   t = t.replace(/\*?10\^([+-]?\d+)$/, (m0, k) => `*10^(${k})`).replace(/^\*/, '');
   t = stripUnit(t).s;
@@ -153,7 +155,7 @@ function sciTeX(v, sig) {
   const m = roundSig(v, sig) / 10 ** e;
   const ms = m.toFixed(Math.max(0, sig - 1));
   if (e >= -2 && e <= 3) return roundSig(v, sig).toFixed(Math.max(0, sig - 1 - e));
-  return `${ms}\times10^{${e}}`;
+  return `${ms}\\times10^{${e}}`;
 }
 function checkChem(field, input) {
   if (field.kind === 'word') {

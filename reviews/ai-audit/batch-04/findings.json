@@ -1,0 +1,305 @@
+{
+ "schema": "flora.ai-audit-findings/1",
+ "batch": 4,
+ "checked": [
+  "CEL-CST-007",
+  "CEL-MEM-007",
+  "CEL-PRO-007",
+  "CEL-ENZ-007",
+  "DEV-FER-007",
+  "DEV-EMB-007",
+  "DEV-IND-007",
+  "DEV-PDV-007",
+  "ECO-VEG-007",
+  "ECO-POP-007",
+  "ECO-CYC-007",
+  "ECO-CON-007",
+  "EVO-HIS-007",
+  "EVO-MEC-007",
+  "EVO-PHY-004",
+  "GEN-DNA-004",
+  "GEN-MIT-004",
+  "GEN-EXP-004",
+  "GEN-REG-004",
+  "GEN-BIO-004",
+  "GEN-MEI-004",
+  "GEN-LNK-004",
+  "HOM-BLD-004",
+  "HOM-KID-004",
+  "HOM-HOR-004",
+  "HOM-GLU-004",
+  "HOM-IMM-004",
+  "MET-ATP-004",
+  "MET-RSP-004",
+  "MET-PHS-004",
+  "PLA-PHM-004",
+  "PLA-FLW-004",
+  "RES-SEN-004",
+  "RES-NEU-004",
+  "RES-MUS-004",
+  "RES-BEH-004",
+  "CEL-CST-008",
+  "CEL-MEM-008",
+  "CEL-PRO-022",
+  "CEL-ENZ-008",
+  "DEV-FER-018",
+  "DEV-EMB-008",
+  "DEV-IND-008",
+  "DEV-PDV-016",
+  "ECO-VEG-008",
+  "ECO-POP-008",
+  "ECO-CYC-008",
+  "ECO-CON-008",
+  "EVO-HIS-008",
+  "EVO-MEC-008"
+ ],
+ "checked_at": "2026-12-27",
+ "model": "Claude（claude-opus-5-6）",
+ "notes": "50 問すべてを読んだ。別の AI が、答えを見ずに 50 問を先に解いてから照合した（登録された答えとの食い違いは 0。HOM-KID-004 は問題文だけでは解けなかった）。選択式の誤答と採点の書式も見た。図のある問題はなかった。",
+ "findings": [
+  {
+   "id": "HOM-KID-004",
+   "part": "問題文",
+   "kind": "条件不足・複数解釈",
+   "severity": "重大",
+   "summary": "「前問と同じ人で」とあるだけで、計算に要る原尿量と尿量が問題文にない",
+   "basis": "値は HOM-KID-003 にしかない。アプリは問題を 1 問ずつ、混ぜても出すので、前問が直前に出るとは限らない",
+   "confidence": "高",
+   "method": "点検した AI と、解答を見ずに解いた別の AI の両方が、問題文だけでは解けないことを確かめた",
+   "decision": "fix",
+   "verification": "補った値で計算し直した：0.3 mg/mL × 120 mL − 20 mg/mL × 1 mL = 36 − 20 = 16 mg。登録された答えと解説の式に一致する。「前問」を使うほかの公開問題は、同じ問題の中の小問を指していて問題ない",
+   "replace": [
+    [
+     "前問と同じ人で、尿素の濃度が血しょう中 0.3 mg/mL、尿中 20 mg/mL であった。",
+     "ある人の 1 分間につくられる原尿の量は 120 mL、尿量は 1 mL で、尿素の濃度は血しょう中 0.3 mg/mL、尿中 20 mg/mL であった。尿素は、血しょう中と同じ濃度で原尿にろ過されるものとする。"
+    ]
+   ]
+  },
+  {
+   "id": "CEL-MEM-007",
+   "part": "答えの文・解説",
+   "kind": "説明・表記",
+   "severity": "中",
+   "summary": "答えの文「リン脂質を合成して膜を厚くする」が、選択肢のどれとも一致しない。解説の「膜に穴をあけて物質を通すことはしない」も、チャネルが通り道をつくることと紛れる",
+   "basis": "正解の選択肢 5 は「リン脂質を分解して膜に穴をあけ、物質を通す」。採点の番号は正しい",
+   "confidence": "高",
+   "method": "答えの文と採点の書式の選択肢を突き合わせた（2 つの点検で一致）",
+   "decision": "fix",
+   "replace": [
+    [
+     "リン脂質を合成して膜を厚くする",
+     "リン脂質を分解して膜に穴をあけ、物質を通す"
+    ],
+    [
+     "膜に穴をあけて物質を通すことはしない。",
+     "リン脂質を分解して膜に穴をあけることはしない（チャネルでは、タンパク質自身がイオンなどの通り道をつくる）。"
+    ]
+   ]
+  },
+  {
+   "id": "DEV-FER-018",
+   "part": "解説 (3)",
+   "kind": "論理・根拠",
+   "severity": "中",
+   "summary": "実験 4 で分かるのは「似た細胞ができた」ことまでなのに、(3) の解説で「十分である」と断定している",
+   "basis": "本当に卵や精子になるかは (4) の実験で確かめる設定。調べた核も bb だけなので「遺伝子型にかかわらず」とも言えない",
+   "confidence": "高",
+   "method": "問題文の実験 4 と (4) の問いを読み合わせた",
+   "decision": "fix",
+   "replace": [
+    [
+     "細胞質の因子が，取りこんだ細胞の核の遺伝子型にかかわらず，その細胞を生殖細胞のもとにする（\\textbf{十分}である）ことを示す．",
+     "後極の細胞質が，本来は生殖細胞のもとにならない前極の細胞を，生殖細胞のもとに似た細胞に変えたことになる．この細胞が本当に卵や精子になれば，後極の細胞質が\\textbf{十分}であるといえる（(4) で確かめる）．"
+    ]
+   ]
+  },
+  {
+   "id": "DEV-EMB-008",
+   "part": "解説",
+   "kind": "説明・表記",
+   "severity": "軽微",
+   "summary": "「脊索は、のちに退化して脊椎骨に置きかわる」は、脊索が脊椎骨に変わると誤解しやすい",
+   "basis": "脊椎骨は体節からできる（用語カード t130・t131）",
+   "confidence": "高",
+   "method": "用語カードと読み合わせた",
+   "decision": "fix",
+   "replace": [
+    [
+     "のちに退化して脊椎骨に置きかわる。",
+     "のちに退化し、体節からできる脊椎骨がからだを支えるようになる。"
+    ]
+   ]
+  },
+  {
+   "id": "DEV-EMB-007",
+   "part": "解説",
+   "kind": "生物学の事実",
+   "severity": "軽微",
+   "summary": "「発生の初期の過程は大きく変化しにくく」は言い過ぎ",
+   "basis": "卵割や原腸形成は近縁種の間でも違いがあり、よく保存されるのはその後の時期だとする見方（砂時計モデル）がある",
+   "confidence": "中",
+   "method": "知識による（原典は確認していない）。直した文は、どちらの見方でも正しい書き方",
+   "decision": "fix",
+   "replace": [
+    [
+     "発生の初期の過程は大きく変化しにくく、共通祖先の性質を残していると考えられる。",
+     "原口が口になるか肛門になるかという特徴は、それぞれのグループの共通祖先から受け継がれたと考えられる。"
+    ]
+   ]
+  },
+  {
+   "id": "HOM-HOR-004",
+   "part": "採点の書式",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "正しい答え「負のフィードバック調節」が不正解になる",
+   "basis": "採点は書いてある語との一致で決まる",
+   "confidence": "高",
+   "method": "js/answer.js の checkField で確かめた",
+   "decision": "fix",
+   "replace": [
+    [
+     "語{負のフィードバック|フィードバック調節}",
+     "語{負のフィードバック|負のフィードバック調節|フィードバック調節}"
+    ]
+   ]
+  },
+  {
+   "id": "CEL-ENZ-007",
+   "part": "採点の書式",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "正しい答え「負のフィードバック調節」が不正解になる",
+   "basis": "採点は書いてある語との一致で決まる",
+   "confidence": "高",
+   "method": "js/answer.js の checkField で確かめた",
+   "decision": "fix",
+   "replace": [
+    [
+     "語{フィードバック調節|フィードバック阻害|負のフィードバック}",
+     "語{フィードバック調節|フィードバック阻害|負のフィードバック|負のフィードバック調節}"
+    ]
+   ]
+  },
+  {
+   "id": "ECO-CON-007",
+   "part": "正解の表示と採点",
+   "kind": "その他",
+   "severity": "中",
+   "summary": "採点後の正解が「5.0 imes10^5」のように崩れる。答えの表示どおり「50万」と入れると、数値として読めないと出る",
+   "basis": "js/answer.js の sciTeX で \\times の \\t がタブになっている。1 万以上か 0.01 未満の「約{ }」で起こる（公開中ではこの 1 問）",
+   "confidence": "高",
+   "method": "コードを読んで確かめた",
+   "decision": "no-change",
+   "decision_note": "問題のデータは直さず、js/answer.js を直した（「万」「億」も読めるようにした）"
+  },
+  {
+   "id": "GEN-DNA-004",
+   "part": "採点",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "曲がった引用符で「5’-TGGCAT-3’」と入れると不正解になる",
+   "basis": "入力環境によっては引用符が自動で置きかわる",
+   "confidence": "高",
+   "method": "checkField で確かめた",
+   "decision": "no-change",
+   "decision_note": "問題のデータは直さず、js/answer.js で引用符の形をそろえた。小文字の塩基は正しい書き方ではないので、受けつけない"
+  },
+  {
+   "id": "EVO-MEC-007",
+   "part": "選択式の誤答",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "頻度の誤答に「3.330」「1.332」があり、すぐ誤りと分かる",
+   "basis": "頻度は 1 を超えない",
+   "confidence": "高",
+   "method": "content/choices.json を読んで確かめた（2 つの点検で一致）",
+   "decision": "no-change",
+   "decision_note": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "id": "HOM-HOR-004",
+   "part": "選択式の誤答",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "「しくみ」を問うのに、誤答に種類の違う語（ろ胞刺激ホルモン・甲状腺刺激ホルモン・脂溶性ホルモン）が並び、考えなくても除ける",
+   "basis": "正解とは種類の違う語だから",
+   "confidence": "高",
+   "method": "content/choices.json を読んで確かめた",
+   "decision": "no-change",
+   "decision_note": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "id": "ECO-POP-007",
+   "part": "選択式の誤答",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "「現象」を問うのに、誤答に種類の違う語（生命表・老齢型・被食者）が並び、考えなくても除ける",
+   "basis": "正解とは種類の違う語だから",
+   "confidence": "高",
+   "method": "content/choices.json を読んで確かめた",
+   "decision": "no-change",
+   "decision_note": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "id": "ECO-CYC-008",
+   "part": "選択式の誤答",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "「はたらき」を問うのに、誤答に種類の違う語（水素細菌・純生産量）が並び、考えなくても除ける",
+   "basis": "正解とは種類の違う語だから",
+   "confidence": "高",
+   "method": "content/choices.json を読んで確かめた",
+   "decision": "no-change",
+   "decision_note": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "id": "MET-ATP-004",
+   "part": "選択式の誤答",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "「生物」を問うのに、誤答に種類の違う語（化学エネルギー・有機酸）が並び、考えなくても除ける",
+   "basis": "正解とは種類の違う語だから",
+   "confidence": "高",
+   "method": "content/choices.json を読んで確かめた",
+   "decision": "no-change",
+   "decision_note": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "id": "DEV-EMB-008",
+   "part": "選択式の誤答",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "「管」を問うのに、誤答に種類の違う語（端黄卵・等黄卵）が並び、考えなくても除ける",
+   "basis": "正解とは種類の違う語だから",
+   "confidence": "高",
+   "method": "content/choices.json を読んで確かめた",
+   "decision": "no-change",
+   "decision_note": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "id": "CEL-ENZ-007",
+   "part": "選択式の誤答",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "「しくみ」を問うのに、誤答に種類の違う語（アロステリック酵素・酵素-基質複合体）が並び、考えなくても除ける",
+   "basis": "正解とは種類の違う語だから",
+   "confidence": "高",
+   "method": "content/choices.json を読んで確かめた",
+   "decision": "no-change",
+   "decision_note": "問題のデータは直さず、選択肢を作る仕組み（tools/make_choices.mjs と content/choices_prefer.json）を直した"
+  },
+  {
+   "id": "CEL-MEM-008",
+   "part": "科目",
+   "kind": "その他",
+   "severity": "軽微",
+   "summary": "活動電位や能動輸送は、いまの課程では「生物」の内容だが、「生物基礎」になっている",
+   "basis": "学習指導要領の区分（教科書では確認していない）",
+   "confidence": "中",
+   "method": "知識による",
+   "decision": "no-change",
+   "decision_note": "単元 CEL-02 全体（公開中 51 問）が「生物基礎」なので、この 1 問だけは変えない。人が決める"
+  }
+ ]
+}

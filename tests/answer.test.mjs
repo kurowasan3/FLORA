@@ -1,4 +1,4 @@
-import { parseSpec, checkField, fieldTeX } from '../js/answer.js';
+import { parseSpec, checkField, fieldTeX, fieldAnswerHTML } from '../js/answer.js';
 // 自動採点（answer.js）の回帰テスト
 let passed = 0;
 const spec = parseSpec(`(1) 14/3
@@ -59,6 +59,12 @@ chem('並べる{HF|HCl|HBr}=3>2>1', { seq: [2, 1, 0] }, true); chem('並べる{H
 chem('約{2.24|2} [L]', '2.2', true); chem('約{2.24|2} [L]', '2.3', false); chem('約{2.24|3} [L]', '2.24', true); chem('約{2.24|3} [L]', '2.2', false);
 chem('約{0.0012|2}', '1.2e-3', true); chem('約{0.0012|2}', '1.2×10^-3', true); chem('約{0.0012|2}', '1.2*10^(-3)', true); chem('約{6.0e23|2}', '6.0×10^23', true);
 chem('約{-111|3}', '−111', true); chem('約{7|1}', '+7', true);
+chem('約{500000|2} [倍]', '50万', true); chem('約{500000|2} [倍]', '50 万倍', true); chem('約{500000|2} [倍]', '5万', false); chem('約{500000|2} [倍]', '500,000', true);
+chem("語{5′-TGG-3′}", '5’-TGG-3’', true); chem("語{5′-TGG-3′}", "5'-TGG-3'", true); chem("語{5′-TGG-3′}", '3’-TGG-5’', false);
+for (const [s, w] of [['約{500000|2} [倍]', '5.0\\times10^{5}'], ['約{0.0012|2}', '1.2\\times10^{-3}']]) {
+  const h = fieldAnswerHTML(parseSpec(s).parts[0].fields[0]);
+  if (!h.includes(w) || h.includes('\t')) { console.log('FAIL 正解の表示', s, JSON.stringify(h)); process.exitCode = 1; } else passed++;
+}
 let threw = false; try { parseSpec('選ぶ{A|B}=3'); } catch { threw = true; }
 if (!threw) { console.log('FAIL 範囲外の番号を読めてしまう'); process.exitCode = 1; } else passed++;
 if (!fieldTeX(P(7)[0]).includes('cases')) { console.log('FAIL fieldTeX'); process.exitCode = 1; }

@@ -117,6 +117,9 @@ ok(pc.length === 3 && pc[0].pid === cols[0].items[1].id, 'pickCollection は未�
   }
   for (const [id, c] of Object.entries(ch)) if (c.f.length === 1 && c.f[0] && /[[]%[\]]$/.test(c.spec) && +c.f[0][0] <= 100 && c.f[0].some(x => +x > 100)) over.push(id);
   ok(n >= 7 && !bad.length, `塩基配列・遺伝子型の選択肢は同じ形でそろう（違う：${bad}）`);
+  const p1 = JSON.parse(fs.readFileSync(new URL('../content/choices_prefer.json', import.meta.url), 'utf8')).prefer;
+  ok(Object.entries(p1).every(([id, l]) => l.every(x => x.values.every(v => ch[id].f[x.field].includes(v)))), '手で書いた誤答（choices_prefer.json）が選択肢に入っている');
+  ok(['EVO-MEC-002', 'EVO-MEC-007'].every(id => ch[id].f[0].every(x => +x <= 1)), '頻度の選択肢に 1 を超える値がない');
   ok(!over.length, `割合の選択肢に 100％ を超える値がない（ある：${over}）`);
 }
 
