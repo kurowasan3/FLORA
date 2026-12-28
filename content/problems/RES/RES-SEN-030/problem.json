@@ -16,7 +16,7 @@
   "blocks": [
    {
     "type": "text",
-    "tex": "ある昆虫の味覚感覚子に，4 種類の物質 X1〜X4 の水溶液を与えて味覚神経の反応を記録した．1 種類だけを与えると，X1・X2・X3 では反応があったが，X4 では反応がなかった．\n次に，1 つ目の物質（第 1 刺激）を与え続けて反応が消える（順応する）まで待ち，そのまま 2 つ目の物質（第 2 刺激）を加えて反応を調べた．順応は，第 1 刺激を受け取った受容体だけで起こるものとする．\n\\[\n\\begin{array}{c|c|c|c|c|c|c}\n\\text{第 1 刺激} & \\text{X1} & \\text{X1} & \\text{X1} & \\text{X3} & \\text{X3} & \\text{X3} \\\\ \\hline\n\\text{第 2 刺激} & \\text{X2} & \\text{X3} & \\text{X4} & \\text{X1} & \\text{X2} & \\text{X4} \\\\ \\hline\n\\text{反応} & \\text{なし} & \\text{あり} & \\text{なし} & \\text{あり} & \\text{あり} & \\text{なし}\n\\end{array}\n\\]"
+    "tex": "ある昆虫の味覚感覚子に，4 種類の物質 X1〜X4 の水溶液を与えて味覚神経の反応を記録した．1 種類だけを与えると，X1・X2・X3 では反応があったが，X4 では反応がなかった．\n次に，1 つ目の物質（第 1 刺激）を与え続けて反応が消える（順応する）まで待ち，そのまま 2 つ目の物質（第 2 刺激）を加えて反応を調べた．順応は，第 1 刺激を受け取った受容体だけで起こるものとし，1 つの物質は 1 種類の受容体だけで受け取られるものとする．\n\\[\n\\begin{array}{c|c|c|c|c|c|c}\n\\text{第 1 刺激} & \\text{X1} & \\text{X1} & \\text{X1} & \\text{X3} & \\text{X3} & \\text{X3} \\\\ \\hline\n\\text{第 2 刺激} & \\text{X2} & \\text{X3} & \\text{X4} & \\text{X1} & \\text{X2} & \\text{X4} \\\\ \\hline\n\\text{反応} & \\text{なし} & \\text{あり} & \\text{なし} & \\text{あり} & \\text{あり} & \\text{なし}\n\\end{array}\n\\]"
    },
    {
     "type": "parts",
@@ -91,7 +91,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-29",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 15 指摘 10（人の確認なし）",
+    "note": "1 つの物質を受け取る受容体が 1 種類だけという条件がない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -115,7 +122,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-29",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-15/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }

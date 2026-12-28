@@ -1,0 +1,275 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 15,
+ "date": "2026-12-29",
+ "findings_sha256": "0c574039b7eb9f86d6a4631cb0fdc5ca73ed010d5d10a80448459b8ed16b63fb",
+ "applied": [
+  {
+   "finding": 15,
+   "id": "GEN-MIT-031",
+   "replace": [
+    [
+     "(i)・(iii) は野生型と同じ．",
+     "(i) は野生型と同じで，(iii) もほぼ同じ．"
+    ],
+    [
+     "d は (i)・(ii) が照射前と同じで，",
+     "d は (i) が照射前と同じ，(ii) もほぼ照射前のままで，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 12,
+   "id": "MET-RSP-041",
+   "replace": [
+    [
+     "（取り込まれた脂肪酸がふたたび血液に戻ることはないとする）",
+     "（分解で生じた脂肪酸はすべて血液中に放出され，取り込まれた脂肪酸がふたたび血液に戻ることはないとする）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "MET-PHS-037",
+   "replace": [
+    [
+     "暗所から 710 nm の光を当てると，シトクロム f は酸化型が増えた．",
+     "暗所から 710 nm の光を当てると，シトクロム f は酸化型が増え，ほぼすべてが酸化型になった．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 14,
+   "id": "PLA-PHM-038",
+   "replace": [
+    [
+     "次の (a)〜(c) の茎は長くなるか短いままか，それぞれ答えよ．",
+     "次の (a)〜(c) の茎の長さは，野生型（無処理）と同じくらいか，それより短いか，それぞれ答えよ．"
+    ],
+    [
+     "(a) 短いまま　(b) 短くなる　(c) 長くなる",
+     "(a) 短い　(b) 短い　(c) 同じくらい"
+    ],
+    [
+     "BR を与えても応答できず\\textbf{短いまま}．",
+     "BR を与えても応答できず，野生型より\\textbf{短い}．"
+    ],
+    [
+     "$d1$ と同じく\\textbf{短くなる}．",
+     "$d1$ と同じく\\textbf{短い}．"
+    ],
+    [
+     "受容体が受け取るので\\textbf{長くなる}．",
+     "受容体が受け取るので，野生型と\\textbf{同じくらい}になる．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 10,
+   "id": "RES-SEN-030",
+   "replace": [
+    [
+     "順応は，第 1 刺激を受け取った受容体だけで起こるものとする．",
+     "順応は，第 1 刺激を受け取った受容体だけで起こるものとし，1 つの物質は 1 種類の受容体だけで受け取られるものとする．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "CEL-MEM-051",
+   "replace": [
+    [
+     "または液胞膜・小胞体膜の $\\mathrm{Ca^{2+}}$ チャネルの阻害剤 Y",
+     "または液胞膜の $\\mathrm{Ca^{2+}}$ チャネルの阻害剤 Y"
+    ],
+    [
+     "細胞小器官（液胞・小胞体）",
+     "細胞小器官（液胞）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 2,
+   "id": "DEV-IND-055",
+   "replace": [
+    [
+     "（実験 6 は全細胞で阻害しているので大割球自身に X が必要かどうかを分けられず，実験 7 は小割球についてしか調べていない）",
+     "（実験 7 は小割球についてしか調べていない．実験 6 は全細胞で阻害しているので，大割球に X が必要かどうかを直接には示せないが，小割球がなくても大割球は原腸をつくれるという実験 2 とあわせると，むしろ大割球自身にも X が必要だと推定される）"
+    ],
+    [
+     "「小割球の X がなく誘導がない」ことなのか区別できない．",
+     "「小割球の X がなく誘導がない」ことなのかを直接には示せない．ただし，実験 2 では小割球がなくても大割球が原腸をつくったので，誘導がないことだけでは実験 6 の結果を説明できず，むしろ大割球自身にも X が必要だと推定される．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "DEV-IND-055",
+   "replace": [
+    [
+     "中割球は X をもたず，",
+     "中割球の核には X がほとんどなく，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 13,
+   "id": "GEN-BIO-048",
+   "replace": [
+    [
+     "次の細胞 ア〜エ は RFP の蛍光を発するか．",
+     "次の細胞 ア〜エ（いずれも T 投与時から観察時まで分裂していない細胞とする）は RFP の蛍光を発するか．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 1,
+   "id": "MET-RSP-042",
+   "replace": [
+    [
+     "\\text{⑤} & \\text{ピルビン酸} & \\text{X} &",
+     "\\text{⑤} & \\text{ピルビン酸} & \\text{X と Y} &"
+    ],
+    [
+     "⑤（ピルビン酸＋X）",
+     "⑤（ピルビン酸＋X＋Y）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 11,
+   "id": "CEL-MEM-052",
+   "replace": [
+    [
+     "（$2.25$）は RNA を減らして節約できるリンの上限より大きく，",
+     "（$2.25$）は，すでに最小まで減らした RNA に残っているリン（$2.0$）より大きく，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "DEV-IND-056",
+   "replace": [
+    [
+     "最初に陥入する前方の内中胚葉だけを取り除く（または陥入を前方だけ妨げて，前方の外胚葉の下に入らないようにする）と，",
+     "最初に陥入する前方の内中胚葉を残したまま，前方の外胚葉の下に入らないように陥入を妨げる（または，前方の内中胚葉と外胚葉の間に物質を通さない薄い膜をはさむ）と，"
+    ],
+    [
+     "正常な胚で\\textbf{前方の内中胚葉だけを取り除く}（あるいは前方の陥入だけを妨げる）実験を行う．",
+     "正常な胚で，前方の内中胚葉を残したまま\\textbf{前方の陥入だけを妨げる}（あるいは外胚葉との間に物質を通さない薄い膜をはさむ）実験を行う．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 6,
+   "id": "DEV-IND-056",
+   "replace": [
+    [
+     "前方の内中胚葉で外胚葉を包んだ実験 4 で初めて F が発現したので，",
+     "前方の内中胚葉を外胚葉で包んだ実験 4 で初めて F が発現したので，"
+    ],
+    [
+     "前方の内中胚葉で外胚葉を包んだ実験 4 で初めて F が発現した．",
+     "前方の内中胚葉を外胚葉で包んだ実験 4 で初めて F が発現した．"
+    ],
+    [
+     "外胚葉を 2 枚の間に内中胚葉をはさむ",
+     "2 枚の外胚葉の間に内中胚葉をはさむ"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 8,
+   "id": "GEN-EXP-041",
+   "replace": [
+    [
+     "エ　粒子の中の酵素は，RNA を鋳型として RNA を合成する活性をもたない．",
+     "エ　この実験の条件では，処理粒子による RNA の合成は検出されない．"
+    ],
+    [
+     "リボヌクレオシド三リン酸を加えても RNA ポリメラーゼとしての合成は起こらなかった（実験 1）．",
+     "リボヌクレオシド三リン酸を加えても放射能は取り込まれなかった（実験 1）．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 9,
+   "id": "GEN-EXP-041",
+   "replace": [
+    [
+     "あらかじめ DNA 分解酵素で処理しても，取り込みは変わらなかった．",
+     "あらかじめ DNA 分解酵素で処理しても，取り込みは変わらなかった．なお，どちらの分解酵素も，合成を始める前に取り除いた．"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [],
+ "after_sha256": {
+  "CEL-MEM-050": "9a9bcf1696171770c208cd67db67fe243ba3da05d3bad22d2b70159f7869d1d5",
+  "DEV-IND-054": "03d847bc1dca0a8c3156be8e15295e27ad20612bfd1d294670e4c5a07ad4e926",
+  "ECO-POP-053": "70f8f8ef31722e0e871e8b638c9c4b226a9f7ea6818b7357ce0bc1c21377ae50",
+  "EVO-MEC-052": "47b68a8ae6e00b413633b7bdfc22bf7a3938f6275c1e3dbb900539a80b0f6e6d",
+  "GEN-MIT-031": "7889ec40a884f3f9b028e1583db50f5d2ad931abf03f29173dcf02ede37a0374",
+  "GEN-EXP-039": "5d79a99b882c0ff102dec97a98b149c704c1b48f2d10942daa17a28bc2d9cde7",
+  "GEN-REG-045": "d9dd5507e6b6cfadd6380916fabd8db4aa922dbf5ddccbc4376fa23c0ed0480e",
+  "GEN-BIO-047": "d871265904fde1dc86163f83388a0159aea57d4a7ca3f0b12a3ada3ff4423b10",
+  "GEN-MEI-045": "69daa1345344d9466f3b10f84eb3cb03bb532d51edc74f715c230795247bea26",
+  "GEN-LNK-033": "edd8bde87565603690612246121841d30225a51b36a95822686b2a6f4fa781c1",
+  "HOM-BLD-032": "4d06d7a3df22ddbd1736143319cdc12239b3988c5dacd355d05b742fb6e75f3a",
+  "HOM-HOR-037": "1d46275d769175abea4d67d8e54cd9fa55cd8baddc9ed987dcb966b7b4cb8a29",
+  "HOM-IMM-043": "3b64550971b6feb9217e17c4f5eb23e6afe6f61a92276e491c46739043c3f586",
+  "MET-RSP-041": "7dc8851092ececf0b256f345a654d0cf323edf6ed8ef365cab15623d743d70c9",
+  "MET-PHS-037": "000130d4bbcda585fb29f89c6e890893606912eef0ded37ec8496e13192663e3",
+  "PLA-PHM-038": "0e5aef77bf9f90378c89f2e45cd0f3de13f35848074b65b9fe30051e32406c83",
+  "PLA-FLW-022": "85b872e87ad5e4ef21f99bb466dea318b1ccd684759d06915f430587d38a21de",
+  "RES-SEN-030": "7f6797bb7819e856c4a5ab95205dfb3a24872a9238746c3e39a3a2eb4ea385c5",
+  "RES-NEU-041": "7eea79e7c31342202f3edb160d4e9013c283eed73b9d2fe4945c7383a1ea0740",
+  "RES-BEH-038": "e83c96d4b4fe086fa9d67d7839bbfc0ef5b4aa1664e274153a88ff44672a9655",
+  "CEL-MEM-051": "754723ebbd44558a25673d66ca92c0022117c5f503e9af3782dc0faea02960bf",
+  "DEV-IND-055": "8e4d373961e561ddc39382875cf071a18ca867c2b1841c7b2b4346b2785a638b",
+  "ECO-POP-054": "f2910a819fae3462f9dfef7a6bd3c3368c2dafdeed3aeba73941e19877ed9d89",
+  "EVO-MEC-053": "17e628f00ce1f338d0fd15ff618513e6168153c03f310184cd5f2e11aa9bef1e",
+  "GEN-MIT-034": "7f03cfadc8cb53e01f7a2447904c69eb6836435c443c493a5341d6bdcdba098e",
+  "GEN-EXP-040": "b9b98ae31cc96e287b19f01c85123bb6e5b1ab714076e0a51560b1eded973d47",
+  "GEN-REG-046": "3fc44b96c32eb8000f506b87c625e2f7dd4b26a0b3c8d60f60905acbf7d52f69",
+  "GEN-BIO-048": "7fca878999c0176dc0695367de2a7f39a1ff82b819734890489ee9a375da0e4e",
+  "GEN-MEI-046": "d6fe63e0bc4e45a0c323c14aba8d0e2eb723ca37ed97de7e6ed7640274e34c60",
+  "GEN-LNK-034": "03cf5c8f2a0653988378c380c8ccb8208882ad069f948a56a2c708118fe3e524",
+  "HOM-BLD-033": "94a76ab18af7e0a265f850e3d99dd2d305a365cfb827648eb22cc87308535076",
+  "HOM-HOR-039": "4cb42584db2ced96c83d56fd4e1560d9efe73ae81d470e32eefa7c4aac9f0a62",
+  "HOM-IMM-044": "e77e4f5db13f525e2e3cd227f85fcd6e071edd80e11f6c2f38409ea5fc613a47",
+  "MET-RSP-042": "f209ef39430ddc2c8d96049a5817126b93d119bcef618fd0a084e074bcbe356d",
+  "MET-PHS-038": "bea1696bcb18dc9ec13d95172d81017fe57e6c6c0fc0f8993a0b1666ca0fa1ec",
+  "PLA-PHM-039": "481815aaf686fcff19f3cca179a4bb341a861a328393f9d7452de9b7d2d7d985",
+  "PLA-FLW-023": "62172d7b609ba4f5e3cca5783a292c7765ef565ebd68d5a8181148a289b710c1",
+  "RES-SEN-032": "483d5fb9597037c1b5cd90a42856033e5b0ebc108ffa4e82ac20c54ffc7069b3",
+  "RES-NEU-042": "a323bf628e0fb31e0c76d9d868bbeb4ec8d9cbf7d0385248c8b23495735390c1",
+  "RES-BEH-039": "ffdeaa600d0e5c8a0cfecf5c6f31c6811bf6699a9f725561b4d9de6559b3628c",
+  "CEL-MEM-052": "91a3553f00caab5b37b482f6a35e5a107d24f5c93a31c082af493b669b633c81",
+  "DEV-IND-056": "625613586931c1b95b9f6a740317f043ba3b82ff62a69cbab2613367bf2cc8a1",
+  "ECO-POP-056": "01570817c5dcf0158c75dfc6038cd00e5225abd34739a37318dce36ca670e10c",
+  "EVO-MEC-054": "e810cd663a7c0692f2d06e5562b0c79b355eb3275a77bb346960885cb99b880e",
+  "GEN-EXP-041": "27d879ab395c560e4662b93a7c6705c0d01b480feca4563beed54705b909c504",
+  "GEN-REG-047": "dbf4fac54fbb01d24b5e909ce8bbf42b28ba22acae33322a01def831e22c034c",
+  "GEN-BIO-049": "e5d5af691356cf6176d0434bb7afdbfe0e1b09d9746d809dc415301584572a11",
+  "GEN-MEI-047": "b30a2eaf592f9e31d9840df9dd56a2ccb23d837f1e2b9df9681c687e3c8e33c4",
+  "GEN-LNK-035": "e6ab1d55b44eaf0582ea9d944c1538febf563621db9f8ea9faf9580faa7a7f99",
+  "HOM-BLD-034": "87e4473b2151f678c3f3fd37164cad1e1e8a474763faf60554d1934355012819"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-29）"
+}
