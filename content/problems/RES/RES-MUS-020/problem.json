@@ -54,7 +54,7 @@
    },
    {
     "id": "2",
-    "tex": "張力の発生には ATP の加水分解が必要である（N では $\\mathrm{Ca^{2+}}$ があっても張力が 20 にとどまり，収縮が起こらない）。また $\\mathrm{Ca^{2+}}$ も必要である。"
+    "tex": "張力の発生には ATP の加水分解が必要である（N では $\\mathrm{Ca^{2+}}$ があっても張力が 20 にとどまり，収縮が起こらない）。なお，$\\mathrm{Ca^{2+}}$ も必要であることは，実験 1 と実験 2 の比較からわかる。"
    },
    {
     "id": "3",
@@ -102,7 +102,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-29",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 12 指摘 10（人の確認なし）",
+    "note": "実験 2 と 4 の比較からは、Ca²⁺ の必要性はいえない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -126,7 +133,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-29",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-12/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }

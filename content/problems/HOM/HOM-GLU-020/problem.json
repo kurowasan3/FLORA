@@ -35,7 +35,7 @@
      },
      {
       "id": "4",
-      "tex": "$C_\\mathrm{max}=0.60\\,\\mathrm{W/^\\circ C}$ とする．熱産生量は基礎代謝のまま変わらないとして，(a) 蒸発による放熱なしで体温を保てる最も高い気温を求めよ．(b) 気温 $40\\,^\\circ\\mathrm{C}$ で体温を保つのに必要な蒸発による放熱量（W）と，そのために 1 時間に蒸発させる必要のある水の量（g，有効数字 2 桁）を求めよ．水 1 g の蒸発には $2.4\\,\\mathrm{kJ}$ の熱が必要とする．"
+      "tex": "$C_\\mathrm{max}=0.60\\,\\mathrm{W/^\\circ C}$ とする．熱産生量は基礎代謝のまま変わらないとして，(a) 蒸発による放熱なしで体温を保てる最も高い気温を求めよ．(b) $C=C_\\mathrm{max}$ のままであるとして，気温 $40\\,^\\circ\\mathrm{C}$ で体温を保つのに必要な蒸発による放熱量（W）と，そのために 1 時間に蒸発させる必要のある水の量（g，有効数字 2 桁）を求めよ．水 1 g の蒸発には $2.4\\,\\mathrm{kJ}$ の熱が必要とする．"
      },
      {
       "id": "5",
@@ -101,7 +101,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-29",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 12 指摘 3（人の確認なし）",
+    "note": "気温 40 ℃での C が決まっておらず、必要な蒸発量が 1 通りに決まらない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -125,7 +132,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-29",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-12/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
