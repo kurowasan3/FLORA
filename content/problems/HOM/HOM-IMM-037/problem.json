@@ -35,7 +35,7 @@
      },
      {
       "id": "4",
-      "tex": "この結果は，予防接種を 1 回で終えずに，間隔をおいて追加の接種を行うことの意味をどう説明するか．述べよ．"
+      "tex": "この結果と，一次応答・二次応答のしくみをもとに，予防接種を 1 回で終えずに，間隔をおいて追加の接種を行うことの意味を述べよ．"
      }
     ]
    }
@@ -93,7 +93,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-29",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 12 指摘 16（人の確認なし）",
+    "note": "1 回の接種と追加の接種を比べていないので、「この結果」だけでは追加接種の意味を説明できない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -117,7 +124,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-29",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-12/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
