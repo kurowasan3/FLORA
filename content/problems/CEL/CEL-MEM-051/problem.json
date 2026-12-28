@@ -16,7 +16,7 @@
   "blocks": [
    {
     "type": "text",
-    "tex": "$\\mathrm{Ca^{2+}}$ と結合すると発光するタンパク質を細胞質基質に発現させたタバコの芽生えに，4 種類の刺激（接触 T，風 W，低温 C，化学物質 Z）を与え，発光の最大値を調べた．\\\\\n\\textbf{実験 1}　細胞膜の $\\mathrm{Ca^{2+}}$ チャネルの阻害剤 X，または液胞膜・小胞体膜の $\\mathrm{Ca^{2+}}$ チャネルの阻害剤 Y で処理してから刺激した（無処理を 100 とした相対値）．\n\\[\\begin{array}{c|cccc}\n & \\text{T} & \\text{W} & \\text{C} & \\text{Z}\\\\ \\hline\n\\text{X} & 100 & 95 & 15 & 95\\\\\n\\text{Y} & 10 & 12 & 90 & 8\n\\end{array}\\]\n\\textbf{実験 2}　ある刺激（前刺激）を 10 秒おきに 5 回くり返し，その 10 秒後に別の刺激（試験刺激）を与えた．表は試験刺激への応答（前刺激なしの応答を 100 とした相対値）である．\n\\[\\begin{array}{c|cccc}\n\\text{前刺激} \\backslash \\text{試験刺激} & \\text{T} & \\text{W} & \\text{C} & \\text{Z}\\\\ \\hline\n\\text{T} & 20 & 25 & 100 & 95\\\\\n\\text{W} & 30 & 30 & 98 & -\\\\\n\\text{C} & 100 & 98 & 15 & -\n\\end{array}\\]\n\\textbf{実験 3}　T を 5 回くり返したあと 2 分間休ませてから T を与えると，応答は 90 にもどった．"
+    "tex": "$\\mathrm{Ca^{2+}}$ と結合すると発光するタンパク質を細胞質基質に発現させたタバコの芽生えに，4 種類の刺激（接触 T，風 W，低温 C，化学物質 Z）を与え，発光の最大値を調べた．\\\\\n\\textbf{実験 1}　細胞膜の $\\mathrm{Ca^{2+}}$ チャネルの阻害剤 X，または液胞膜の $\\mathrm{Ca^{2+}}$ チャネルの阻害剤 Y で処理してから刺激した（無処理を 100 とした相対値）．\n\\[\\begin{array}{c|cccc}\n & \\text{T} & \\text{W} & \\text{C} & \\text{Z}\\\\ \\hline\n\\text{X} & 100 & 95 & 15 & 95\\\\\n\\text{Y} & 10 & 12 & 90 & 8\n\\end{array}\\]\n\\textbf{実験 2}　ある刺激（前刺激）を 10 秒おきに 5 回くり返し，その 10 秒後に別の刺激（試験刺激）を与えた．表は試験刺激への応答（前刺激なしの応答を 100 とした相対値）である．\n\\[\\begin{array}{c|cccc}\n\\text{前刺激} \\backslash \\text{試験刺激} & \\text{T} & \\text{W} & \\text{C} & \\text{Z}\\\\ \\hline\n\\text{T} & 20 & 25 & 100 & 95\\\\\n\\text{W} & 30 & 30 & 98 & -\\\\\n\\text{C} & 100 & 98 & 15 & -\n\\end{array}\\]\n\\textbf{実験 3}　T を 5 回くり返したあと 2 分間休ませてから T を与えると，応答は 90 にもどった．"
    },
    {
     "type": "parts",
@@ -46,7 +46,7 @@
   "parts": [
    {
     "id": "1",
-    "tex": "T：細胞小器官（液胞・小胞体），W：細胞小器官，C：細胞外，Z：細胞小器官"
+    "tex": "T：細胞小器官（液胞），W：細胞小器官，C：細胞外，Z：細胞小器官"
    },
    {
     "id": "2",
@@ -94,7 +94,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-29",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 15 指摘 4（人の確認なし）",
+    "note": "仮説 2 を否定しきれない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -118,7 +125,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-29",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-15/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
