@@ -69,7 +69,7 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "\\textbf{(1)} マウス：$\\dfrac{2.7\\times10^{9}}{22000}\\fallingdotseq\\boldsymbol{1.2\\times10^{5}}$，トラフグ：$\\dfrac{3.9\\times10^{8}}{20000}\\fallingdotseq\\boldsymbol{2.0\\times10^{4}}$，大腸菌：$\\dfrac{4.6\\times10^{6}}{4300}\\fallingdotseq\\boldsymbol{1.1\\times10^{3}}$．\n\n\\textbf{(2)} (1) の値にコード領域の割合をかける．マウス：$1.23\\times10^{5}\\times0.013\\fallingdotseq\\boldsymbol{1.6\\times10^{3}}$，トラフグ：$1.95\\times10^{4}\\times0.077\\fallingdotseq\\boldsymbol{1.5\\times10^{3}}$，大腸菌：$1.07\\times10^{3}\\times0.88\\fallingdotseq\\boldsymbol{9.4\\times10^{2}}$．\nマウスのタンパク質：$1600\\div3\\fallingdotseq\\boldsymbol{530}$ アミノ酸．\n\n\\textbf{(3)} ア：マウスはトラフグとほぼ同じ遺伝子数で，ゲノムは約 7 倍あるので誤り．イ：コード領域の長さは 940〜1600 塩基対（ニワトリ約 1500，イネ約 1100，酵母約 1400）で，2 倍以内に収まるので誤り．\\textbf{ウ}：遺伝子 1 個あたりのコード領域はほぼ同じ（1.5〜1.6 千塩基対）なので，ゲノムの大きさの差はほとんど非コード領域による．正しい．\\textbf{エ}：遺伝子 1 個あたりの非コード領域は，マウス $1.2\\times10^{5}-1.6\\times10^{3}\\fallingdotseq1.2\\times10^{5}$，ニワトリ約 $6.3\\times10^{4}$，トラフグ約 $1.8\\times10^{4}$，イネ約 $1.0\\times10^{4}$，酵母約 $6\\times10^{2}$ で，ゲノムが大きいほど長い．正しい．オ：イネとマウスの 1 組の比較だけでは一般化できず，表からはいえない．\n\n\\textbf{(4)} 真核生物の遺伝子はイントロンで分断され，遺伝子の間にも長い調節領域や反復配列などの非コード領域がある．原核生物（大腸菌）の遺伝子にはイントロンがなく，遺伝子どうしの間隔も短く，オペロンとして並んでいるため，ゲノムの大部分がコード領域になる．\\hfill$\\square$"
+     "tex": "\\textbf{(1)} マウス：$\\dfrac{2.7\\times10^{9}}{22000}\\fallingdotseq\\boldsymbol{1.2\\times10^{5}}$，トラフグ：$\\dfrac{3.9\\times10^{8}}{20000}\\fallingdotseq\\boldsymbol{2.0\\times10^{4}}$，大腸菌：$\\dfrac{4.6\\times10^{6}}{4300}\\fallingdotseq\\boldsymbol{1.1\\times10^{3}}$．\n\n\\textbf{(2)} (1) の値にコード領域の割合をかける．マウス：$1.23\\times10^{5}\\times0.013\\fallingdotseq\\boldsymbol{1.6\\times10^{3}}$，トラフグ：$1.95\\times10^{4}\\times0.077\\fallingdotseq\\boldsymbol{1.5\\times10^{3}}$，大腸菌：$1.07\\times10^{3}\\times0.88\\fallingdotseq\\boldsymbol{9.4\\times10^{2}}$．\nマウスのタンパク質：$1600\\div3\\fallingdotseq\\boldsymbol{530}$ アミノ酸．\n\n\\textbf{(3)} ア：マウスはトラフグとほぼ同じ遺伝子数で，ゲノムは約 7 倍あるので誤り．イ：コード領域の長さは 940〜1600 塩基対（ニワトリ約 1500，イネ約 1100，酵母約 1400）で，2 倍以内に収まるので誤り．\\textbf{ウ}：遺伝子 1 個あたりのコード領域はほぼ同じ（1.5〜1.6 千塩基対）なので，ゲノムの大きさの差はほとんど非コード領域による．正しい．\\textbf{エ}：遺伝子 1 個あたりの非コード領域は，マウス $1.2\\times10^{5}-1.6\\times10^{3}\\fallingdotseq1.2\\times10^{5}$，ニワトリ約 $6.3\\times10^{4}$，トラフグ約 $1.8\\times10^{4}$，イネ約 $1.0\\times10^{4}$，酵母約 $6\\times10^{2}$ で，ゲノムが大きいほど長い．正しい．オ：表の植物はイネ 1 種だけなので一般化できず，表からはいえない．\n\n\\textbf{(4)} 真核生物の遺伝子はイントロンで分断され，遺伝子の間にも長い調節領域や反復配列などの非コード領域がある．原核生物（大腸菌）の遺伝子にはイントロンがなく，遺伝子どうしの間隔も短く，オペロンとして並んでいるため，ゲノムの大部分がコード領域になる．\\hfill$\\square$"
     }
    ]
   }
@@ -95,7 +95,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-29",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 11 指摘 23（人の確認なし）",
+    "note": "「イネとマウスの 1 組の比較」は、動物が 3 種ある表と合わない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -119,7 +126,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-29",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-11/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }

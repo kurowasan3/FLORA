@@ -39,7 +39,7 @@
      },
      {
       "id": "5",
-      "tex": "tRNA$^{\\mathrm{Z}}$ と Z を与えた細胞でも，50 番目までで翻訳が止まった短いタンパク質が一部できた．また，この細胞のほかのタンパク質の中に，本来より長いものが見つかった．それぞれの理由を述べよ．"
+      "tex": "tRNA$^{\\mathrm{Z}}$ と Z を与えた細胞でも，50 番目の UAG で翻訳が止まった短いタンパク質が一部できた．また，この細胞のほかのタンパク質の中に，本来より長いものが見つかった．それぞれの理由を述べよ．"
      }
     ]
    }
@@ -103,7 +103,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-29",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 11 指摘 24（人の確認なし）",
+    "note": "「50 番目までで翻訳が止まった」だと、50 アミノ酸のタンパク質に読める"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -127,7 +134,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-29",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-11/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
