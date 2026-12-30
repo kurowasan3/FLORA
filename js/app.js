@@ -1140,7 +1140,7 @@ function renderWritten(step, e) {
       <div class="solution fade-in">
         <div class="title">答</div>
         ${answerKey}
-        ${spec ? `<details class="orig"><summary>答えの表記（問題データ）</summary><div class="qhtml">${b.a}</div></details>` : ''}
+        ${spec ? `<details class="orig"${selfParts.length ? ' open' : ''}><summary>${selfParts.length ? '解答例' : '答えの表記（問題データ）'}</summary><div class="qhtml">${b.a}</div></details>` : ''}
       </div>
       ${spec && autoRes.some(r => !r.ok && !r.choice) ? '<p class="muted dispute-note">自分の答えも正しいはずなのに×のときは、欄の横の「判定がおかしい？」を押してください。記録に残り、テスト記録のCSVにも出ます。</p>' : ''}
       ${needSelf ? solutionHTML() : ''}
@@ -1168,7 +1168,7 @@ function renderWritten(step, e) {
 
   function specAnswerHTML() {
     return `<div class="anskey">${spec.parts.map(p => `<div class="akrow">${p.n ? `<span class="pn">(${esc(p.n)})</span>` : ''}<span>${p.fields.map(f => {
-      if (f.kind === 'self') return `<span class="muted">${esc(f.sub)}${f.text ? '：' + esc(f.text) : '（解説を参照）'}</span>`;
+      if (f.kind === 'self') return `<span class="muted">${esc(f.sub)}${f.text ? '：' + esc(f.text) : '（下の解答例を参照）'}</span>`;
       const lab = f.label ? `${labelHTML(f.label)} ＝ ` : '';
       const h = fieldAnswerHTML(f);
       if (h != null) return `<span class="akf">${f.label ? `${labelHTML(f.label)}：` : ''}${h}</span>`;

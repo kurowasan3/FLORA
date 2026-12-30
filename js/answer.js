@@ -478,7 +478,7 @@ export function fieldAnswerHTML(f) {
     case 'word': return chemOrText(f.accept[0]) + (f.accept.length > 1 ? `<span class="muted small">（${f.accept.slice(1).map(chemOrText).join('、')} も可）</span>` : '');
     case 'pick': return f.answer.map(i => f.options[i]).join('，');
     case 'order': return f.answer.map(i => f.options[i]).join(' ＞ ');
-    case 'approx': return `$${sciTeX(f.value, f.sig)}${f.unit ? `\\ \\mathrm{${f.unit}}` : ''}$`;
+    case 'approx': return `$${sciTeX(f.value, f.sig)}${f.unit ? `\\ \\mathrm{${f.unit.replace(/%/g, '\\%')}}` : ''}$`;
   }
   return null;
 }

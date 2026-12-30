@@ -61,7 +61,7 @@ chem('約{0.0012|2}', '1.2e-3', true); chem('約{0.0012|2}', '1.2×10^-3', true)
 chem('約{-111|3}', '−111', true); chem('約{7|1}', '+7', true);
 chem('約{500000|2} [倍]', '50万', true); chem('約{500000|2} [倍]', '50 万倍', true); chem('約{500000|2} [倍]', '5万', false); chem('約{500000|2} [倍]', '500,000', true);
 chem("語{5′-TGG-3′}", '5’-TGG-3’', true); chem("語{5′-TGG-3′}", "5'-TGG-3'", true); chem("語{5′-TGG-3′}", '3’-TGG-5’', false);
-for (const [s, w] of [['約{500000|2} [倍]', '5.0\\times10^{5}'], ['約{0.0012|2}', '1.2\\times10^{-3}']]) {
+for (const [s, w] of [['約{500000|2} [倍]', '5.0\\times10^{5}'], ['約{0.0012|2}', '1.2\\times10^{-3}'], ['約{40|2} [%]', '\\mathrm{\\%}']]) {
   const h = fieldAnswerHTML(parseSpec(s).parts[0].fields[0]);
   if (!h.includes(w) || h.includes('\t')) { console.log('FAIL 正解の表示', s, JSON.stringify(h)); process.exitCode = 1; } else passed++;
 }

@@ -729,8 +729,8 @@ figure.pfig .fig-plot { max-width: 520px; }
 .zk-prob { margin-top: 18px; }
 }
 .pf:has(> .field.short) { display: flex; flex-wrap: wrap; gap: 8px 14px; }
-.field.short { width: 120px; }
-.field.short .answer-input { width: 64px; min-width: 0; text-align: center; }
+.field.short { min-width: 120px; max-width: 100%; }
+.field.short .answer-input { flex: none; width: 92px; min-width: 0; text-align: center; }
 .field.short .preview { display: none; }
 .field.pick, .field.order { width: 100%; }
 .field.pick .opts.compact { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }

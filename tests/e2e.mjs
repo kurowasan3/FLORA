@@ -228,6 +228,18 @@ try {
     ok(await page.locator('#conf button').count() === 3, '学ぶから関連する問題を解ける');
     ok(page.errors.length === 0, `ページのエラーなし ${page.errors}`);
   }
+  // 2'. 名前つきの整数の欄：判定の印が付いても数字が隠れない
+  {
+    const page = await newPage();
+    await page.goto(U + '#today'); await page.waitForTimeout(1200);
+    await page.evaluate("__flora.open(['HOM-HOR-050'])"); await page.waitForTimeout(1000);
+    await conf(page);
+    const inp = page.locator('.field.short .answer-input');
+    for (const [i, v] of ['144', '1440', '145'].entries()) await inp.nth(i).fill(v);
+    for (let i = 0; i < 3; i++) await page.locator('.field.pick').nth(i).locator('.opt').nth(0).click();
+    await page.click('#judge'); await page.waitForTimeout(500);
+    ok(await page.locator('.field.short.is-ok').count() === 2 && await inp.evaluateAll(l => l.every(e => e.scrollWidth <= e.clientWidth)), '整数の欄：判定のあとも 4 桁の数字が見える');
+  }
   // 3. 自己採点を含む問題・法則・設定・定着度
   {
     const page = await newPage();
@@ -238,6 +250,7 @@ try {
     for (const t of ['粗面小胞体', 'ゴルジ体', '分泌小胞', '細胞外']) await page.locator(`.field.order .pool button:has-text("${t}")`).click();
     await page.click('#judge'); await page.waitForTimeout(600);
     ok(await page.locator('#self button').count() === 3 && await page.locator('#solbox').count() === 1, '記述の小問があると、解説を見てから自己採点');
+    ok(await page.locator('details.orig[open] summary').innerText() === '解答例', '記述の小問があると、解答例を開いて見せる');
     await page.locator('#self button').first().click(); await page.waitForTimeout(400);
     ok((await page.locator('.verdict').innerText()).includes('完答'), '自動採点と自己採点を合わせて完答');
     await page.goto(U + '#concepts'); await page.waitForTimeout(800);
