@@ -66,7 +66,7 @@
    },
    {
     "id": "5",
-    "tex": "R に X を補充（一定の割合で投与，または X を分泌する細胞を移植）して $\\ce{Ca^{2+}}$ を注射すると，回復の速さが N と同じ（$k \\fallingdotseq 1.0\\,/\\mathrm{h}$）に戻ることを示す．または，副甲状腺は傷つけずに甲状腺の偽手術をしたラットで，回復が N と同じであることを示す．"
+    "tex": "R に X を補充（N と同じ血中濃度の変化になるように投与，または X を分泌する細胞を移植）して $\\ce{Ca^{2+}}$ を注射すると，回復の速さが N と同じ（$k \\fallingdotseq 1.0\\,/\\mathrm{h}$）に戻ることを示す．または，X を分泌する細胞を残したまま副甲状腺だけを傷つけたラットで，回復が N と同じであることを示す．"
    }
   ]
  },
@@ -101,7 +101,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-30",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 16 指摘 3（人の確認なし）",
+    "note": "2 つ目の実験では、副甲状腺の傷が原因だという主張を否定できない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -125,7 +132,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-30",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-16/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
