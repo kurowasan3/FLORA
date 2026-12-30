@@ -27,7 +27,7 @@
      },
      {
       "id": "2",
-      "tex": "n1 の異常が「キ」ではないと判断できる根拠を述べよ．また，n3 と n5 は F レポーター以外の mRNA・タンパク質の結果が同じだが，異常の場所が異なると判断できる理由を述べよ．"
+      "tex": "n1 の異常が「キ」ではないと判断できる根拠を述べよ．また，n3 と n5 は P レポーター以外の結果がすべて同じだが，異常の場所が異なると判断できる理由を述べよ．"
      },
      {
       "id": "3",
@@ -95,7 +95,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-30",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 20 指摘 3（人の確認なし）",
+    "note": "n3 と n5 のちがいを「F レポーター以外が同じ」と書いているが、表でちがうのは P レポーターだけ"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -119,7 +126,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-30",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-20/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
