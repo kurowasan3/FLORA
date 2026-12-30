@@ -26,7 +26,7 @@
      },
      {
       "id": "2",
-      "tex": "F$_2$ の赤花の個体を無作為に 2 個体ずつ選んで組にし，組ごとに交配させた．F$_3$ に白花が現れる組は，全体の何分の 1 か．"
+      "tex": "F$_2$ の赤花の個体を無作為に 2 個体ずつ選んで組にし，組ごとに交配させた．F$_3$ に白花が現れうる組の割合を分数で答えよ．"
      },
      {
       "id": "3",
@@ -91,7 +91,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-30",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 19 指摘 4（人の確認なし）",
+    "note": "「何分の 1 か」と問うのに、答えは 4/9"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -115,7 +122,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-30",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-19/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
