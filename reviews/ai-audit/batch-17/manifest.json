@@ -110,5 +110,7 @@
   "PLA-PHM-045": "ba92ce597d17aab3183d220e5bbe6c11315340662e6b1b7933e3be342c6da5c5",
   "RES-NEU-049": "3b237dc706b9d9fb3486d2e7c7d3da98f5ea26160c7ec9d210a631f1373d2a5f",
   "RES-BEH-044": "eb97007756777921f4edb06db21a88b7276a9777e671d21dff23af829be809b9"
- }
+ },
+ "findings_sha256": "c694ac5559db81fbb09fe9ba1ef9a5276ed2fbd45e3fadbd2eeec869207c18e0",
+ "findings_sealed": "2026-12-30T19:34:57+09:00"
 }
