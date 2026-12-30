@@ -110,5 +110,7 @@
   "MET-PHS-048": "3ba0d497df37090339dd95119b6f41cb09ff46e1a21d10bb599047c6360183b5",
   "PLA-PHM-049": "70998a133e951bad926d58dc4e57a88d6aaee112a6107c0da2d582db253c5d2a",
   "RES-NEU-064": "1ef7fe41e92d3eaf5ece84dc14c57ecfbb53e0bb040dacc4f1adb224d87de9c3"
- }
+ },
+ "findings_sha256": "2f35787f8207cfccb14644e7a4cb4f7257632b099d1946b32b1a1a596cb42e7e",
+ "findings_sealed": "2026-12-30T20:06:48+09:00"
 }
