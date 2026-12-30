@@ -1,0 +1,162 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 20,
+ "date": "2026-12-30",
+ "findings_sha256": "129dae6e66b6868c0b91c0264714b13e96be0361c975eb2415ade7a706e69296",
+ "applied": [
+  {
+   "finding": 1,
+   "id": "EVO-MEC-073",
+   "replace": [
+    [
+     "・雄1匹が残す子の数は，",
+     "・息子の世代でも，雌雄の数は等しく，雄は L 型と S 型が半数ずつで，$p$ の値も同じとする。\n・雄1匹が残す子の数は，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "GEN-REG-069",
+   "replace": [
+    [
+     "C の中では父由来だった $k$ も，C の卵では母由来として子に渡るので発現しない．",
+     "C の中では父由来だった $k$ も，C の卵を通ると子では母由来になる．子で発現するのは母由来の対立遺伝子だけなので，それが $k$ なら，はたらく $K$ は 1 つも発現しない．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 6,
+   "id": "MET-PHS-055",
+   "replace": [
+    [
+     "その比例定数と呼吸速度は G と R で等しいとする．",
+     "その比例定数は G と R で等しいとする．呼吸速度も，(1)〜(4) では G と R で等しいとする．"
+    ],
+    [
+     "仮説 H2「呼吸速度が小さく光補償点が低いから」が考えられる．",
+     "仮説 H2「呼吸速度が小さく光補償点が低いから」が考えられる．H1 だけが正しい場合は，吸収する割合は表2のとおりで呼吸速度は等しく，H2 だけが正しい場合は，呼吸速度だけが違い，吸収する割合はどの色の光でも等しいとする．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "MET-PHS-055",
+   "replace": [
+    [
+     "(c) 差がないか G のほうがやや大きい．",
+     "(c) G のほうが大きい（青色光を吸収する割合は G 0.8，R 0.5）．"
+    ],
+    [
+     "から G $\\geq$ R（(c)）．",
+     "から G $>$ R（(c)）．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 8,
+   "id": "GEN-MEI-072",
+   "replace": [
+    [
+     "つながっていない動原体は張力を生まない．",
+     "つながっていない動原体は張力を生まない．ただし，この確認のしくみは完全ではなく，張力の生じない染色体が残ったまま分裂後期へ進むこともある．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 2,
+   "id": "PLA-PHM-062",
+   "replace": [
+    [
+     "また，A 区の果実を種子の数で分けると，",
+     "種子のある区の直径は，種子が 4 個できた果実の平均である．また，A 区の果実を種子の数で分けると，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "GEN-REG-075",
+   "replace": [
+    [
+     "n3 と n5 は F レポーター以外の mRNA・タンパク質の結果が同じだが，",
+     "n3 と n5 は P レポーター以外の結果がすべて同じだが，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "GEN-REG-076",
+   "replace": [
+    [
+     "これを次のモデルで表す．",
+     "これを次のモデルで表す（分子の数や速さは，すべて遺伝子 K 100 コピーあたりの合計で表す）．"
+    ],
+    [
+     "遺伝子 K 1 コピーあたりの $N_{\\mathrm{p}}$",
+     "遺伝子 K 100 コピーあたりの $N_{\\mathrm{p}}$"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [],
+ "after_sha256": {
+  "ECO-POP-076": "b019c36e21569221363cb1fbccf3407335e4d5506c931872e91b4a2d4507360b",
+  "EVO-MEC-073": "824703c8f2afae20f5bc24299d45c47556b69a8860f2995ecbae5148fd267431",
+  "GEN-REG-068": "12def90ba7aa5dc4870591d3ba74e49c739e7bf8baa12464f5f6ccfdf7f1b743",
+  "GEN-MEI-068": "18340ba36e46c863a5d914c3b176c9f36a669c04e2940b6e4b191b91b6d63285",
+  "HOM-IMM-060": "42cbf2713dc698ecfd017e5221f0a2f26aa5f15e2f3ca81b4791b877744e68ad",
+  "MET-PHS-054": "caf140ec34cb530cfff7983ae99c7f58a3b8a32693574c6a4a2fbaab0eaa7996",
+  "PLA-PHM-056": "76b98468839d962572fd4346342f452771197521dae46277b33c310148738b2f",
+  "RES-BEH-054": "d0589723107ede64e5b7c19db796ff2dac52af9b69d7923a1a284ed672c911e6",
+  "ECO-POP-077": "a51526b2c03caff4359c9bdbaf70e3b286bf0813ad3fc2452e03ef2ae6d90da9",
+  "EVO-MEC-074": "b28501361eb34b86a33f32ba95adc0abad22b68440de5d3c41e34586d91ec7de",
+  "GEN-REG-069": "5eda1b19de7e29e2128d0b7995e045f32301ea6074b66333d1fa37407ae4e1c2",
+  "GEN-MEI-069": "555d7c6fdd682033ffa5124ae39bfbd0655f64d2c13e9308de436f18b9d5cca7",
+  "HOM-IMM-061": "1dcf8ed6729c5e5a233fa810b4a899738855a40c21661650655468b3033f2c89",
+  "MET-PHS-055": "b2e6c7fda569f7fdd1d36cf306f595fc4aa05268651c0fddc44502dc9f26888d",
+  "PLA-PHM-057": "a2f105eb39dd97e8c26201d43b8842e5bd15c73ba66617ffd0a92e45bc44c674",
+  "RES-BEH-055": "1a4c341931749d400928f9f4fda8287fba40a37b830d9c7f10522efbe31ab604",
+  "EVO-MEC-075": "edab7e8bcb64d41e22e162357c63b9b5b9b1561363653d6b77d65e4bb5a1c75c",
+  "GEN-REG-070": "cea809a475eaf1dd661c1ccc2a7cfa1617eac7d2cf36f0a4395eedbcf5d93453",
+  "GEN-MEI-070": "45955f1e620ee87ee9321c807dbd9f741645d743da73c382ce5d201672af05bd",
+  "HOM-IMM-062": "b5411f68e8868161c7b92ffa5fb87c830ad54e3e58ae1b981d375725af8d703d",
+  "MET-PHS-056": "25061dd320392ecb849166f3ad7d998b774b9d81b6985d42592dab65c75d9437",
+  "PLA-PHM-058": "d0986187ea96b7ff6899654a702b584ac926afd5a77ecca102b27efd3183d0ba",
+  "EVO-MEC-076": "2ad41092cc80b51debf453d4db63c5f4c45a2efa15d1ef5f19dada52a510f7d0",
+  "GEN-REG-071": "f5495731b9da740777349848d8d62151a68cb571e66422866b10a6e1accd543a",
+  "GEN-MEI-071": "023f17a9265fc2fd6250b20e78695f1b8cd879761c7dc61aa73264bc32b8838e",
+  "HOM-IMM-063": "b2f50585cd8df90a0a921a9999fead6d0d8d3b9496fd6d4d89e8e9701d694172",
+  "MET-PHS-057": "10ca82a502586f6561ab1741d2eba0feeafc17966a366e365e6297cb258592c4",
+  "PLA-PHM-059": "cf5143b395057b243163b7e47b3ef9e3d3a1ec03a20c4a884df504f04bf31e3f",
+  "EVO-MEC-077": "297c41ba29306954192dcbd2f9a4075deae4ca04a58f307bae2a90d0d12bb64c",
+  "GEN-REG-072": "8f56affa9df288029b3407643a3a777bd7282d5703d4310cdcf22104b2f7275e",
+  "GEN-MEI-072": "de6c36e293c3f99ddc518be7630b484b46ffa88ed3c9c317631fe3b764b85674",
+  "MET-PHS-058": "1553879d98b3bebf1e2af61707cd3ef7ee638e68b2fc8e6edd95ba21f493be9b",
+  "PLA-PHM-060": "88ed3f5b5634f536363b4f04458283e5c11d2746907adf3c7e21b7c431b72f15",
+  "EVO-MEC-078": "df731a7c07c8c6fc1205db8c14cb2757c98b458ed21d66cc84e6abe3a98ed1bf",
+  "GEN-REG-073": "675ae27601a88d3174f97ee0766b1be8d851bf64cd53c7974ab3d034caba23ac",
+  "GEN-MEI-074": "1b106e9496125cee04e30fe275bcc08102c99702f2da567edccac9c9da150594",
+  "MET-PHS-059": "92f73e6519f6f631ba31837a07e8f0fe7e9df0a0bc49708f219bb8c412dcd1c7",
+  "PLA-PHM-061": "fe5d1beaa451a4f34886f4b9d5e7ba2f40755d134dfddb4422a671b9e6c233ec",
+  "EVO-MEC-079": "a0aa66e5003914d41a744c8003d81c3e11557c7fc5ddc524b30299c689164ec2",
+  "GEN-REG-074": "5d930969c6dc0599782e86de7135b7103c897deebd4f8cf57dbe8b34c49244a9",
+  "GEN-MEI-075": "f3f345ea2a5b104207de0c2936923d63a5e553a250c431cf0034e28a66f3880d",
+  "MET-PHS-060": "0750c768fea89a95d071758250ec33daf27889de21138509a696e978b970a7a6",
+  "PLA-PHM-062": "7f9d9beac38a2191e92819ce2edf237b1b76996bc6776423581c3204f57dbbc3",
+  "EVO-MEC-080": "6d7ac7a91005e2645dd67ce997c10e219f52914b956534cdfc337ec7813b9174",
+  "GEN-REG-075": "6bada00c3e44ce130882decfd17e24472f47214a063c44cd249fdaceddd2a6b8",
+  "GEN-MEI-077": "f31ff0a0832f527bd88851d2ff72718da4eb2ab220a85a4910f9ce89168650c8",
+  "MET-PHS-061": "393ca3a31a49fbe3ebc80756da333e3c44afedf5cd90111bd9bb109b398cc8ca",
+  "PLA-PHM-063": "6f9f6fbd03c6dad069b09260e92333a4f89e9144591ebfb2698d327afc3a9f37",
+  "EVO-MEC-081": "c6f08e81a8483d65fc1f3caaf54a69f8b10a7d0c49833280b085be0cb7b65b8a",
+  "GEN-REG-076": "ddb983dc1ade88343e7d1cd5857447789d55fa453da59b09e0a4e843f3a81bc6"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-30）"
+}

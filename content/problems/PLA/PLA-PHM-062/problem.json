@@ -16,7 +16,7 @@
   "blocks": [
    {
     "type": "text",
-    "tex": "ある果樹 V は，ふつう自家受粉して 1 つの果実に最大 4 個の種子をつくる．受粉しなかった花は開花後 7 日以内に落ちる．V を使って，ジベレリン（GA）と GA 合成阻害剤 U による処理を行い，次の結果を得た．除雄は開花前におしべを取り除いて受粉させない処理，U は開花後に果実に与え，果実全体（果肉と種子）での GA の合成を止める．\n\\[\\begin{array}{c|l|c|c|c}\n\\text{区} & \\text{処理} & \\text{結実率} & \\text{種子} & \\text{果実の直径}\\\\ \\hline\n\\text{A} & \\text{無処理（自家受粉）} & 90\\,\\% & \\text{あり} & 18\\,\\mathrm{mm}\\\\\n\\text{B} & \\text{除雄} & 3\\,\\% & - & -\\\\\n\\text{C} & \\text{除雄}+\\text{GA（開花前）} & 80\\,\\% & \\text{なし} & 10\\,\\mathrm{mm}\\\\\n\\text{D} & \\text{除雄}+\\text{GA（開花前）}+\\text{GA（開花 10 日後）} & 80\\,\\% & \\text{なし} & 18\\,\\mathrm{mm}\\\\\n\\text{E} & \\text{除雄}+\\text{GA（開花 10 日後のみ）} & 3\\,\\% & - & -\\\\\n\\text{F} & \\text{受粉}+\\text{GA（開花 10 日後）} & 90\\,\\% & \\text{あり} & 18\\,\\mathrm{mm}\\\\\n\\text{G} & \\text{受粉}+\\text{U} & 90\\,\\% & \\text{あり} & 11\\,\\mathrm{mm}\\\\\n\\text{H} & \\text{受粉}+\\text{U}+\\text{GA（開花 10 日後）} & 90\\,\\% & \\text{あり} & 18\\,\\mathrm{mm}\n\\end{array}\\]\nまた，A 区の果実を種子の数で分けると，種子 1・2・3・4 個の果実の直径の平均は，それぞれ 12・14・16・18 mm であった．"
+    "tex": "ある果樹 V は，ふつう自家受粉して 1 つの果実に最大 4 個の種子をつくる．受粉しなかった花は開花後 7 日以内に落ちる．V を使って，ジベレリン（GA）と GA 合成阻害剤 U による処理を行い，次の結果を得た．除雄は開花前におしべを取り除いて受粉させない処理，U は開花後に果実に与え，果実全体（果肉と種子）での GA の合成を止める．\n\\[\\begin{array}{c|l|c|c|c}\n\\text{区} & \\text{処理} & \\text{結実率} & \\text{種子} & \\text{果実の直径}\\\\ \\hline\n\\text{A} & \\text{無処理（自家受粉）} & 90\\,\\% & \\text{あり} & 18\\,\\mathrm{mm}\\\\\n\\text{B} & \\text{除雄} & 3\\,\\% & - & -\\\\\n\\text{C} & \\text{除雄}+\\text{GA（開花前）} & 80\\,\\% & \\text{なし} & 10\\,\\mathrm{mm}\\\\\n\\text{D} & \\text{除雄}+\\text{GA（開花前）}+\\text{GA（開花 10 日後）} & 80\\,\\% & \\text{なし} & 18\\,\\mathrm{mm}\\\\\n\\text{E} & \\text{除雄}+\\text{GA（開花 10 日後のみ）} & 3\\,\\% & - & -\\\\\n\\text{F} & \\text{受粉}+\\text{GA（開花 10 日後）} & 90\\,\\% & \\text{あり} & 18\\,\\mathrm{mm}\\\\\n\\text{G} & \\text{受粉}+\\text{U} & 90\\,\\% & \\text{あり} & 11\\,\\mathrm{mm}\\\\\n\\text{H} & \\text{受粉}+\\text{U}+\\text{GA（開花 10 日後）} & 90\\,\\% & \\text{あり} & 18\\,\\mathrm{mm}\n\\end{array}\\]\n種子のある区の直径は，種子が 4 個できた果実の平均である．また，A 区の果実を種子の数で分けると，種子 1・2・3・4 個の果実の直径の平均は，それぞれ 12・14・16・18 mm であった．"
    },
    {
     "type": "parts",
@@ -110,7 +110,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-30",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 20 指摘 2（人の確認なし）",
+    "note": "A 区の直径 18 mm と、種子の数で分けた 12・14・16・18 mm が合わない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -134,7 +141,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-30",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-20/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
