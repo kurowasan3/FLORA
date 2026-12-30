@@ -1,0 +1,207 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 17,
+ "date": "2026-12-30",
+ "findings_sha256": "c694ac5559db81fbb09fe9ba1ef9a5276ed2fbd45e3fadbd2eeec869207c18e0",
+ "applied": [
+  {
+   "finding": 5,
+   "id": "DEV-IND-060",
+   "replace": [
+    [
+     "（マウス鰓弓間充織・E13 間充織だけを培養して歯ができないことを確かめる）",
+     "（培養の前に，用いる間充織に上皮細胞に特有のタンパク質をもつ細胞がないことを調べる）"
+    ],
+    [
+     "また，マウスの間充織に混入したマウス上皮が歯をつくった可能性を，間充織だけの培養で否定しておく（問題文の「間充織だけでは歯ができない」がこれにあたる）。",
+     "また，マウスの間充織に混ざっていたマウスの上皮細胞がエナメル質をつくった可能性も調べておく。鰓弓の上皮には誘導能がない（組合せ 6）ので，間充織だけの培養で歯ができないことからは，上皮細胞が混ざっていなかったとはいえない。"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 6,
+   "id": "GEN-EXP-046",
+   "replace": [
+    [
+     "115〜129 番目の塩基配列",
+     "115〜130 番目の塩基配列"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "GEN-LNK-040",
+   "replace": [
+    [
+     "必要なら $\\log_{10}2=0.301$，$\\log_{10}3=0.477$，$\\log_{10}0.98=-0.00877$ を用いよ",
+     "必要なら $\\log_{10}2=0.3010$，$\\log_{10}3=0.4771$，$\\log_{10}0.98=-0.008774$ を用いよ"
+    ],
+    [
+     "$\\log_{10}12=2\\times0.301+0.477=1.079$．$t>\\dfrac{1.079}{0.00877}=123.0\\cdots$ より \\textbf{123 世代後}（$t=123$ で $0.98^{123}\\approx0.0832<0.0833$）．",
+     "$\\log_{10}12=2\\times0.3010+0.4771=1.0791$．$t>\\dfrac{1.0791}{0.008774}=122.98\\cdots$ より \\textbf{123 世代後}（$t=123$ で $D=0.12\\times0.98^{123}\\approx0.0099998$ と，わずかに $0.01$ を下回る）．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 1,
+   "id": "RES-NEU-047",
+   "replace": [
+    [
+     "ところが，P の 1 回目の刺激と同時に Q も 1 回刺激すると，活動電位は生じなかった．",
+     "ところが，P の 1 回目の刺激の $2$ ミリ秒後に Q も 1 回刺激すると，活動電位は生じなかった．"
+    ],
+    [
+     "（P と Q を同時に刺激する条件）",
+     "（P に加えて Q も刺激する条件）"
+    ],
+    [
+     "P を 4 回刺激するのと同時に Q を 1 回だけ刺激して",
+     "P を 4 回刺激するあいだに Q を 1 回だけ刺激して"
+    ],
+    [
+     "薬剤を加えても P による電位変化の大きさが変わらず，しかも同時刺激で活動電位が生じるようになったことから",
+     "薬剤を加えても P による電位変化の大きさが変わらず，しかも Q も刺激したときに活動電位が生じるようになったことから"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 2,
+   "id": "RES-NEU-047",
+   "replace": [
+    [
+     "もしそうなら薬剤によって P による電位変化の\\textbf{大きさ}が変わるはずだが，実際には変わらず，しかも薬剤があると同時刺激でも活動電位が生じた．したがって抑制は受容体 X を介していたと判断できる．",
+     "もし受容体 X を介さないシナプス前抑制が原因なら，薬剤を加えても，Q も刺激したときに活動電位は生じないはずである．実際には生じ，しかも P だけの刺激による電位変化は薬剤で変わらなかったので，薬剤が P からの伝達を強めたのでもない．したがって抑制は受容体 X を介していたと判断できる．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "HOM-BLD-040",
+   "replace": [
+    [
+     "区画ごとに両者の分圧が近づくが，平衡に達すると水と血液の分圧が等しくなり，$W=B$ なので等しくなる値は $(100+0)/2=50$．どの区画でも血液の分圧は水の分圧より高くなれず，それ以上は移動しないから",
+     "最初の区画を出るときに水と血液の分圧が等しくなる．$W=B$ なので等しくなる値は $(100+0)/2=50$．次の区画からは水と血液の分圧に差がなく，酸素はそれ以上移動しないから"
+    ],
+    [
+     "区画を増やしても平衡の値 50 に近づくだけで，それを超えない．",
+     "このモデルでは最初の区画で 50 に達し，その後は分圧の差がないので，区画を増やしても 50 のままである．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 10,
+   "id": "HOM-HOR-044",
+   "replace": [
+    [
+     "(a) $w=0$ なので $-2.0(C-9.5)=0$，$C=\\boldsymbol{9.5}$（低 $\\mathrm{Ca^{2+}}$）．(b) $k=0$ なので $2.0(10.5-C)=0$，$C=\\boldsymbol{10.5}$（高 $\\mathrm{Ca^{2+}}$）．",
+     "(a) $w=0$ なので $J=-1.0k$．$C$ は通常の $10.0$ から下がり，$k=0$ となる $C=\\boldsymbol{9.5}$ で止まる（低 $\\mathrm{Ca^{2+}}$）．(b) $k=0$ なので $J=0.50w$．$C$ は $10.0$ から上がり，$w=0$ となる $C=\\boldsymbol{10.5}$ で止まる（高 $\\mathrm{Ca^{2+}}$）．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "MET-PHS-043",
+   "replace": [
+    [
+     "(b) (a) と同じ強さだが赤色光の割合を大きく下げ遠赤色光を多くした光，",
+     "(b) (a) より弱く，しかも赤色光の割合を大きく下げて遠赤色光の割合を高くした光，"
+    ],
+    [
+     "の両方が変わりうるので",
+     "の両方が変わっているので"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 8,
+   "id": "RES-NEU-048",
+   "replace": [
+    [
+     "無髄 約 $4.1\\times10^{2}\\ \\mathrm{mm^2}$，有髄",
+     "無髄 約 $4.1\\times10^{2}\\ \\mathrm{mm^2}$（(2) の値を丸めずに使うと約 $4.0\\times10^{2}\\ \\mathrm{mm^2}$），有髄"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 9,
+   "id": "GEN-BIO-058",
+   "replace": [
+    [
+     "$G$ が1か所だけに入った創始個体（$G$ をヘテロにもつ）から，次の2つの系統 $\\mathrm{L1}$，$\\mathrm{L2}$ を立てた．",
+     "$G$ が1か所だけに入った創始個体（$G$ をヘテロにもつ）を独立に2匹得て，それぞれから系統 $\\mathrm{L1}$，$\\mathrm{L2}$ を立てた．"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [
+  {
+   "finding": 11,
+   "id": "HOM-HOR-043",
+   "decision": "no-change",
+   "why": "前提を問題文に書くと (2) の答えを教えることになる。結果は問題文に示されていて、答えは決まるので直さない。"
+  }
+ ],
+ "after_sha256": {
+  "DEV-IND-060": "bb8e6223a5e267c4d3eed1576390ea1ce8e0340577666957e44dc1247efadf8e",
+  "ECO-POP-060": "2062cdcef7c55463c7e253b624387341a495046739aa94bea66791a131e302a0",
+  "EVO-MEC-058": "c062ff666200aa98ad81de9da603fad9b5a0159f9b34a3d7d0b844419a100075",
+  "GEN-EXP-046": "55f5b96e546792afa8f44ea611ec39b2f23c159a276fa988960548136d4187c4",
+  "GEN-REG-051": "5a214cb10e923ab77c2c6009042549be8c7cab67b1eef5fc98fb59716ad686a8",
+  "GEN-BIO-054": "4612cf3c50e3dd0f62f0a771208f2666c2e741d6c52e6b9a39ee1de99eaf8d36",
+  "GEN-MEI-054": "d513b1dc5a6706bc94253074dbc40aabc75af240ead7d50cd646d9cd1d41d5c9",
+  "GEN-LNK-040": "6911513159f760ef9891c52be09dd74cd666bfa5d7c18d7a8951c70690cf5ef8",
+  "HOM-BLD-039": "89dccbb0018f4581cb179ee768d99b21714b2092e859e3d6434f5f3211a3ecbd",
+  "HOM-HOR-043": "8d0c8614a8a62ad6fa5459db67e64368d1c5b5c04feae5d146235cca76058fbb",
+  "HOM-IMM-048": "2f6e8e9c9ea105d691d7ef608864ea4e47974232d45d00598728d13e61e4ef84",
+  "MET-RSP-047": "b566783a3e29e0d121dac406b6ac70baa5dd18402d0dafe802760e188f3a9fa4",
+  "MET-PHS-042": "c9071402892add0364ba07b0aa463a784499f55ea3d2d690f8435b77cffec50a",
+  "PLA-PHM-043": "12b8610180cb3c6f51722e61c4ab3fdffd944ceca95332c27ea5c120b524f7d4",
+  "RES-SEN-036": "feeaf1e4c8c57e0922e5bc9f35c5a5dcd3ae08a67c1995ca73b9ddcfb18a4921",
+  "RES-NEU-047": "4a208d8bdb67a314dc5c96458c0c9db36bb0586be9e94d2f0a888f9fbf8c8467",
+  "RES-BEH-042": "7c471826634b449ffe7253e2abfd16fb86a5d4f548bf678e08105e5be011a878",
+  "DEV-IND-061": "cbaebce7e21d78598ec96394aa3b8364960d9433affb4fbe33dbec775c15db66",
+  "ECO-POP-061": "abd136cd1caee0441229234bc9e8d89b4c6a3cca340937f680fe771d008755a6",
+  "EVO-MEC-060": "2b20647e70c0049365881c7e4606b91c7c4609e6d03dffb8a4a86a54df4ae879",
+  "GEN-EXP-047": "ff13ac14b3c7d64c4096dc48ceb2ac4258c3a0944b71fc886a8e7fd0bd2de5e5",
+  "GEN-REG-052": "7af5759f4dc99f6b2a409ceb14e48304a3c98c2faf915c528e41c0ad2a8dc469",
+  "GEN-BIO-057": "45a061e5a683efe4cd32cd94b13558bcc68d7e210953ba3d6b9edb5016a8830b",
+  "GEN-MEI-055": "ac5f3eddfbb0ea48fcfa7cacd756b23beb8b2b519179bdb52e81ac7f8bbe276f",
+  "GEN-LNK-042": "c69c1600a7e3e42836fdb51a5eaf009570bec12aab160369328007f594a1aea6",
+  "HOM-BLD-040": "dbdca533c6d3f8d9834564edf6a974001161e861e0aa68aa46d9a3fcfe7bc6fb",
+  "HOM-HOR-044": "d924ce92df1b55418d2c512ffb00f65de2cab148bf88ec4dd6d7acae5c513290",
+  "HOM-IMM-049": "76ca2b83a2df8779e768f595ceec239f124a382c9f546b8aac0e31cf30837844",
+  "MET-RSP-048": "c046534938204037d17d373f0c1fea81019870fb5e336062e55001eabdb4c173",
+  "MET-PHS-043": "3ed6c6eebabdbeefbb654cde2899f0b507f9426d678969d8cfba1a38563571a2",
+  "PLA-PHM-044": "20e78ce4cca779a837a2183d9af76e06c9bda0a446b0df6bf9de70d15291b6c4",
+  "RES-SEN-037": "e66708418a87c8759c000fb1d2c5285288f77d39a7bc168431216bd18c6f6db6",
+  "RES-NEU-048": "53094657dd537715f3133844a378f06ba40335be71e2f30e14f2ab63ebcc1f2f",
+  "RES-BEH-043": "e99b7044028dfc281a9ba4be3e8032bd77f372c66a03bdb10a75ccad0eb8fdb9",
+  "DEV-IND-062": "3c88ae30e789f449dd0a5a6bc45f83fb9ac9632a39ac54e36ae47d5aa16c0d40",
+  "ECO-POP-062": "e856b0131d1bd2caaf40443ca45f0231c04d5330aec46fc7fcac838984d0e1c7",
+  "EVO-MEC-061": "a836fa71089bf71aeade3c6d95619c69ecb54ed536057fc40d27d4ada843ec0c",
+  "GEN-EXP-048": "537e37d8912488cd118c903961c08cd17c77895df2866ce5fb971205e767def2",
+  "GEN-REG-053": "a1b036f620a479d3d1c87b27856b2e6489b4ec82445b13b81f3966ec278b278c",
+  "GEN-BIO-058": "82520491ca83e0ec820e44cee8f82c029f92bc9f77b10fecb3bb634687272d28",
+  "GEN-MEI-056": "cb9504221a1ccb8f55c09d85d54fcb4f90026ec893695a5cdf587b8cd717628f",
+  "GEN-LNK-043": "83b33b1d2ecea840c109d808ea644dceab6d5f3884763df54e0fa12962edc446",
+  "HOM-BLD-041": "2c0f0429c274b81b13090989b12912521d8aa47c6501b3a6705996585f2fa2a3",
+  "HOM-HOR-046": "12095811b9471e977b58c15ca534458baacb9d5bdbfc47f67a59ed2acdb59fb2",
+  "HOM-IMM-050": "284c925be3dbf951b732beabeb4b6ca4ac51afbdea58ef9f4503071e98e9df3d",
+  "MET-RSP-049": "6b9348a666b3fb3a64b7c1585929124c79fc00163b5c48e395fd22bc493a94a7",
+  "MET-PHS-044": "4708fb5d7410c0196a6c34febf2844fafd3bd9158234f9c12a594b768436d71b",
+  "PLA-PHM-045": "a3ba00daa6a7fc2bd4cdc827f48f7ce624ab70e0cca7d5a1c56de8971f4ee685",
+  "RES-NEU-049": "88613b6abbafb4281f90f507a77a11f2ea243d8b9725b64539f725e497864112",
+  "RES-BEH-044": "879ee2d11ee3c287d732ac2799de53e735060ac8d64fc84bb96c4419a372eca6"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-30）"
+}

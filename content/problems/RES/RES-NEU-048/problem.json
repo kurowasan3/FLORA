@@ -58,7 +58,7 @@
    },
    {
     "id": "3",
-    "tex": "無髄 約 $4.1\\times10^{2}\\ \\mathrm{mm^2}$，有髄 約 $2.0\\times10^{-2}\\ \\mathrm{mm^2}$，約 $2\\times10^{4}$ 倍"
+    "tex": "無髄 約 $4.1\\times10^{2}\\ \\mathrm{mm^2}$（(2) の値を丸めずに使うと約 $4.0\\times10^{2}\\ \\mathrm{mm^2}$），有髄 約 $2.0\\times10^{-2}\\ \\mathrm{mm^2}$，約 $2\\times10^{4}$ 倍"
    },
    {
     "id": "4",
@@ -100,7 +100,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-30",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 17 指摘 8（人の確認なし）",
+    "note": "無髄の断面積が、(2) で丸めた値を使ったときだけ 4.1×10² になる"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -124,7 +131,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-30",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-17/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
