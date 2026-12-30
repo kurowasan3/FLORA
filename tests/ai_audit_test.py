@@ -37,6 +37,12 @@ try:
     A.load_knowledge = lambda: CL.load_knowledge(c)
     A.git_head = lambda: 'TEST'
     A.git_dirty_content = lambda: ''
+    # 公開中の問題がすべて点検済みでも試せるように、写しの 8 問だけを未点検に戻す（元の content/ は変えない）
+    back = [(x, p) for x, p in CL.load_problems(c) if p['quality']['status'] == 'published' and p['quality']['checks'].get('ai')][:8]
+    for _, p in back:
+        q = json.loads(A.files_by_id()[p['id']].read_text(encoding='utf-8'))
+        q['quality']['checks'].pop('ai')
+        A.files_by_id()[p['id']].write_text(json.dumps(q, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     A.prepare(99, 4)
     m = A.read(A.bdir(99) / 'manifest.json')
     ok(len(m['ids']) == 4 and len(set(m['ids'])) == 4, '対象を選ぶ（重複なし）')
@@ -86,7 +92,8 @@ try:
     ok([x['finding'] for x in ap['applied']] == [1] and sorted(x['decision'] for x in ap['not_applied']) == ['hold', 'no-change'], '提案と反映を区別して記録')
     # 次のバッチは点検済みの問題を選ばない
     A.prepare(100, 4)
-    ok(not set(A.read(A.bdir(100) / 'manifest.json')['ids']) & set(m['ids']), '次のバッチは点検済みの問題を選ばない')
+    nxt = A.read(A.bdir(100) / 'manifest.json')['ids']
+    ok(len(nxt) == 4 and not set(nxt) & set(m['ids']), '次のバッチは点検済みの問題を選ばない')
     # 図の修正（figure_replace）：この問題の図だけを、ちょうど 1 か所のときに直し、反映後の sha256 を残す
     pf = F['HOM-BLD-002']
     q = json.loads(pf.read_text(encoding='utf-8'))

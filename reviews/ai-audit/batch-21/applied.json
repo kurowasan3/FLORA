@@ -1,0 +1,264 @@
+{
+ "schema": "flora.ai-audit-applied/1",
+ "batch": 21,
+ "date": "2026-12-30",
+ "findings_sha256": "d18c833d4eeb40ac9766bcfe80cb2532866ddc431bf865bc0545581d269c6d10",
+ "applied": [
+  {
+   "finding": 9,
+   "id": "EVO-MEC-082",
+   "replace": [
+    [
+     "K2 の挿入は 1 回だけ起こったとする．",
+     "K2 の挿入は 1 回だけ起こったとする．また，家畜化の後に D と W の間で交雑は起こっていないとする．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 13,
+   "id": "EVO-MEC-082",
+   "replace": [
+    [
+     "2 番目の一塩基多型と挿入位置の間で乗換えが起きてできた",
+     "1 番目の一塩基多型と挿入位置の間で乗換えが起きてできた"
+    ],
+    [
+     "2 番目の一塩基多型と挿入位置の間に乗換えが起こると，K2 と T・A は残ったまま左側だけが A・C に入れ替わる",
+     "1 番目の一塩基多型と挿入位置の間に乗換えが起こると，K2 と T・A は残ったまま左側が A・C になる（2 番目はどちらの染色体も C である）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 14,
+   "id": "GEN-REG-077",
+   "replace": [
+    [
+     "G がなくても Z が S に近ければ転写が活性化されるので，",
+     "G による近接がなくても，Z が S に近ければ転写が活性化されるので，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 1,
+   "id": "PLA-PHM-064",
+   "replace": [
+    [
+     "Z は移動できる．前駆体は",
+     "Z は移動できる．台木と穂木の間を移動できる物質は，台木から穂木への向きにだけ移動するものとする．前駆体は"
+    ],
+    [
+     "\\text{b} & - & + & + & + \\\\",
+     "\\text{b} & - & + & + & (\\,\\mathrm{ii}\\,) \\\\"
+    ],
+    [
+     "\\text{c} & - & - & (\\,\\mathrm{ii}\\,) & +",
+     "\\text{c} & - & - & - & +"
+    ],
+    [
+     "(i) $+$　(ii) $-$",
+     "(i) $+$　(ii) $+$"
+    ],
+    [
+     "$(\\,\\mathrm{ii}\\,)$ 台木 c・穂木 b：台木 c は J をため，J が穂木へ移動し，穂木 b は酵素 C をもつので Z ができる．よって $\\boldsymbol{-}$．",
+     "$(\\,\\mathrm{ii}\\,)$ 台木 b・穂木 c：台木 b も J と Z をつくれず，穂木 c も Z をつくれないので $\\boldsymbol{+}$．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 6,
+   "id": "GEN-MEI-080",
+   "replace": [
+    [
+     "（仮説アの予想と同じ数なら U 由来の受精卵は約 160 個必要）",
+     "（受精能力が等しければ，U 由来の受精卵は約 160 個あったはず）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 8,
+   "id": "EVO-MEC-085",
+   "replace": [
+    [
+     "はじめの集団では $\\mu=0$ である．",
+     "はじめの集団では $\\mu=0$ である．選択を行っても $G$ と $E$ の分散は変わらないものとする．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 7,
+   "id": "GEN-MEI-084",
+   "replace": [
+    [
+     "YY の雄どうしの親を毎世代得られるので（子の一部をエストロゲンで処理すれば YY の雌も得られる），",
+     "子の一部をエストロゲンで処理すれば YY の雌も得られ，YY の雌と YY の雄の交配を毎世代続けられるので，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 4,
+   "id": "PLA-PHM-074",
+   "replace": [
+    [
+     "葉柄を取り出し，すぐに密閉容器に入れて 10 分間に",
+     "葉柄を取り出し，内部にたまっていた気体を抜き取って除いてから，すぐに密閉容器に入れて 10 分間に"
+    ],
+    [
+     "合成速度（取り出した直後の放出速度）",
+     "合成速度（たまっていた気体を除いた後の放出速度）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 5,
+   "id": "PLA-PHM-078",
+   "replace": [
+    [
+     "温度による差は光が弱いほど大きいので，",
+     "$10\\,^\\circ\\mathrm{C}$ の値は $30\\,^\\circ\\mathrm{C}$ の値の約 5 倍（弱い光）と約 1.1 倍（強い光）で，光が弱いほうが温度による違いの比が大きいので，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 11,
+   "id": "PLA-PHM-078",
+   "replace": [
+    [
+     "ただし，胚軸の伸長は Pfr 型の量が多いほど強く抑制されるものとする．",
+     "ただし，胚軸の伸長は Pfr 型の割合が 0.3 以上では強く抑制され，0.3 を下回ると抑制がはずれるものとする．"
+    ],
+    [
+     "野生型（$0.47$ と $0.091$）に比べて高温でも Pfr 型が多く残るので，高温での胚軸の伸長が抑えられ，",
+     "野生型（$0.47$ と $0.091$）は $30\\,^\\circ\\mathrm{C}$ で $0.3$ を下回って抑制がはずれるが，変異型は $30\\,^\\circ\\mathrm{C}$ でも $0.3$ 以上なので，高温でも胚軸の伸長が抑えられたままになり，"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 12,
+   "id": "PLA-PHM-078",
+   "replace": [
+    [
+     "$f^{*}=\\dfrac{0.010}{0.010+0.011}=\\boldsymbol{0.47}$（$10\\,^\\circ\\mathrm{C}$）",
+     "$f^{*}=\\dfrac{0.010}{0.010+0.0111}=\\boldsymbol{0.47}$（$10\\,^\\circ\\mathrm{C}$．$k=\\dfrac{1}{90}$ を使う．丸めた $0.011$ を使うと $0.48$ になる）"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 2,
+   "id": "GEN-MEI-095",
+   "replace": [
+    [
+     "系統 L の X 染色体には潜性の致死遺伝子があり，系統 L の雄では",
+     "系統 L の X 染色体には雄だけを死なせる（雌の生存には影響しない）致死遺伝子があり，系統 L の雄では"
+    ],
+    [
+     "系統 L の X を受け取るのは雌だけで，雌はもう 1 本の正常な X をもつので，潜性の致死遺伝子は表に出ない．",
+     "系統 L の X を受け取るのは雌だけで，この致死遺伝子は雌の生存には影響しない．"
+    ],
+    [
+     "父の X 上の潜性遺伝子がすぐに雄の表現型に現れる",
+     "父の X 上の遺伝子の影響がすぐに雄に現れる"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 10,
+   "id": "GEN-MEI-096",
+   "replace": [
+    [
+     "「m1 と m3 の $\\mathrm{F_1}$ が白い」ことだけでは，",
+     "「m1 と m3 の $\\mathrm{F_1}$ の花が野生型と同じ赤にもどらない」ことだけでは，"
+    ],
+    [
+     "したがって表現型（白・淡い赤）だけで判断すると誤る．",
+     "したがって野生型にもどらないことだけで判断すると誤る．"
+    ]
+   ],
+   "choices_exclude": []
+  },
+  {
+   "finding": 3,
+   "id": "GEN-MEI-100",
+   "replace": [
+    [
+     "正常な染色体（$+/+$）をもつハエに，",
+     "遺伝子 G をまったくもたない $d/d$ のハエに，"
+    ],
+    [
+     "（翅の小ささは $m$ 型と正常型の量の比で決まる）",
+     "（翅の小ささは $m$ 型の量だけでなく，正常型の量にも左右される）"
+    ],
+    [
+     "翅の小ささは $m$ 型と正常型の\\textbf{量の比}で決まる．",
+     "翅の小ささは $m$ 型の量だけでなく\\textbf{正常型の量}にも左右される．"
+    ]
+   ],
+   "choices_exclude": []
+  }
+ ],
+ "not_applied": [],
+ "after_sha256": {
+  "EVO-MEC-082": "f5aeb31ddd1be38fa7ee40924b69bbedc76f4f7225f7da8a1cf00e4b5d872bfe",
+  "GEN-REG-077": "e94c642d6cd718e08316ce4b4529febfe840e7d92013d8d7fd8ce553a69e12cf",
+  "GEN-MEI-078": "51a2701a786d33ed51faa37861190babb9db94b261f859f6196b2d258ee30cc4",
+  "MET-PHS-071": "7734d51a2e6c3d9ceeb7c2e9d2ed8e54f9343acb2475319ecb34828ddda8f9d1",
+  "PLA-PHM-064": "27237af6dab932bdb4997e4c183d825b90e73f21f9545319152668b94d9050b6",
+  "EVO-MEC-083": "f736df964dc574a78f51a25fb011082a2828e79260065716bfa15386fee578fe",
+  "GEN-REG-078": "14494edd7430ae71de4877e242f34981c97faeb78d58466fd031bb1f0e0ed53d",
+  "GEN-MEI-079": "32aa1d0b335973409c3e621d5ad570a38f633e7cfe3b804c99e7e9693e0dc14e",
+  "PLA-PHM-066": "4d3fa73ea3e1344248728463f7f53cf9735d3b720d7bfdd770ad41efe4ad5312",
+  "EVO-MEC-084": "a35d4950e78fe3425fef719927336021e49a9a784aa5e1b0a2aad0e678d60558",
+  "GEN-MEI-080": "8e8a512d8b0ef4825519482889fcbf5ec330ce7f8fbca07a31bc40e385ed3698",
+  "PLA-PHM-068": "d689989567e3968425b25030b9dcadd47bf3f63f97353987c10cc15552dc1457",
+  "EVO-MEC-085": "47b6e5c4bc47634331167a3eb16b54b0291f09108cb3722a97df237aabc1fac6",
+  "GEN-MEI-081": "389bdf173ba75ede8138bc426b44d01f54d4a5f075c3bb0d7675f8e4286b66d5",
+  "PLA-PHM-070": "56e7c46b151897da44947467d51b596979b7344ee64bd4688b15234f29ef0be6",
+  "EVO-MEC-086": "8ad79a588f7de922a4c1a8b77c1dc45fa98bef109b0589efecf1b9aa5d13780f",
+  "GEN-MEI-082": "f1c081c2dd5d7f125d78ece9c6de162dadededd15768d05399c5b381df98a2f0",
+  "PLA-PHM-071": "d08634310927270d5739062b64efef7c3ccbd7e048c55c120b9196edc0f13602",
+  "EVO-MEC-099": "46a9702d409c42db156e190bc12ebd589664200bcf46cea35f623d19b2009a65",
+  "GEN-MEI-083": "26fa6ab095ca7dcff40760f6c9a25d2cddc923aacf6123361ffe7ae18c319405",
+  "PLA-PHM-072": "ef095e9d71100e8d03c0b120f68d42274eda9f4d1519fd4266345ec3b8d40345",
+  "EVO-MEC-100": "439b5d3569b59586fb0f87cc21a27934f38c63ca0c3d0b130e1b4259db31dab5",
+  "GEN-MEI-084": "36968ff77b4ca2c71577d04a300ba582ee0fd45fde3a202de928d3a78174b34d",
+  "PLA-PHM-074": "2e95990bfd7c18d5e8933900d65c94c1f00acc1c2d8fa9876981da996f4299d1",
+  "EVO-MEC-101": "420435bd04757fc3298cc3b9495e2cf81585062268813cc302fa8fb4b4077e75",
+  "GEN-MEI-085": "cc4437545993624e8fdd29acea88e87b44fbe6071ba8f5de1d8403ce6c2c0c89",
+  "PLA-PHM-075": "68009d5b80276e57497d87882f566eeb16a34fec5c9827e1476812ca32eee992",
+  "EVO-MEC-102": "b4005ceeeb9f94539455447bbb5c33a9b79df5fa837c9b89a8f4ece86664b781",
+  "GEN-MEI-086": "b0d7c87df701ed22eae072cb1da2f875753ce597bbd5d79c88239dcafa96150a",
+  "PLA-PHM-076": "947b5edd85a9d525eff3c5918f04ad413029314df9351ff9aa03e944e0bc4682",
+  "GEN-MEI-087": "c495128324e1278261d84ea08de86dbf3770ed82f687e8d3c927491909dfddc4",
+  "PLA-PHM-077": "390597ad6b04a24266f4b39e665019597ead567d9fc2bad90a835ccfb26c169a",
+  "GEN-MEI-088": "3471e852eaf9088599660d7c111ed604b29ed529344c78efec6b754ab3255766",
+  "PLA-PHM-078": "ec57db703278268e377a3dafc4a6cfe1fe8b1877033d5a50a7f5db088eb09b0a",
+  "GEN-MEI-089": "f996d015b919f56caf86908d98ee6c874a2acfdd50d93426e3e12f510c31a2bc",
+  "PLA-PHM-079": "3665ef61b3581271f0e8155ada17e125c0c9d87ec58d9c7880c4c6f2d241bfaa",
+  "GEN-MEI-090": "0deb7ba8ce531fda68f9547b0baa2d2f1e4f1ee110cbf24aa6b40ad0ee895a56",
+  "PLA-PHM-080": "8c8b99b83a22e57d22d2f8c9dfdc763d5cba8b4e53d6a49cbc805e15f17726c7",
+  "GEN-MEI-091": "8011a59e009ba964cdeb99cfb937f0155a64645099ac1e575e640087ca32e686",
+  "GEN-MEI-092": "45c2d4af02777d907d952c77fafd9dd4f483e1f9d55e9101f8f70ced92485c75",
+  "GEN-MEI-093": "ee1e36682b7de37056256da8c214618f161836c121e7bc792210338726479b9d",
+  "GEN-MEI-094": "7bd9c3b60e20ddb5c2c9213740af93be918cd024ce0657e25e612f104c7ca1b2",
+  "GEN-MEI-095": "97556bc1c765fef19cc8a688b57e3fcb723c06832830e557940b2c4b04662ae5",
+  "GEN-MEI-096": "a3d293996afd1ed95649a39e41d34eac06cf9c24ace5adefa3f7d7433c2971e5",
+  "GEN-MEI-097": "f8eb84e87cc8486bd6cfa120f7f24317cb818acb5d0653a50e6331976207ce70",
+  "GEN-MEI-098": "d6a007cc07e4d8f39dd6cd1fe0b026d37cb75369c5ac42560785867e359dd9d3",
+  "GEN-MEI-099": "1294947c9070f4737671c1b617789319781d70689d49907dc25b7fd014696573",
+  "GEN-MEI-100": "262ff8ff8a3af5aa4ec824548a0a155fb290237c8a73b31ab0de4f20c74123ae",
+  "GEN-MEI-101": "1f657fc043b73641716db8a97ddbbcaa8e7ff6af8d49a429f24e496ed0b429a3",
+  "GEN-MEI-113": "4da3cee549ee84d272edb1dedec39c32ffb094e67cc4256c7d3e2ee5b17150d6"
+ },
+ "tests": "validate_content エラー 0・警告 0、node tests/run.mjs とブラウザのテスト 4 本が通過（2026-12-30）。run.mjs は、公開問題がすべて点検済みになって未点検の問題がなくなったため 1 度失敗し、tests/ai_audit_test.py の準備を直してから通過した"
+}

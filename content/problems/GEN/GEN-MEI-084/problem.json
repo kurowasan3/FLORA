@@ -66,7 +66,7 @@
    },
    {
     "id": "5",
-    "tex": "子はすべて YY（$\\mathrm{Y^GY^G}$，$\\mathrm{Y^GY^R}$，$\\mathrm{Y^RY^R}$）で雄．YY の雄どうしの親を毎世代得られるので（子の一部をエストロゲンで処理すれば YY の雌も得られる），XY の雌を性転換でつくり直したり後代検定をしたりせずに，すべて雄になる子を産ませる YY の雄を安定して供給できる．"
+    "tex": "子はすべて YY（$\\mathrm{Y^GY^G}$，$\\mathrm{Y^GY^R}$，$\\mathrm{Y^RY^R}$）で雄．子の一部をエストロゲンで処理すれば YY の雌も得られ，YY の雌と YY の雄の交配を毎世代続けられるので，XY の雌を性転換でつくり直したり後代検定をしたりせずに，すべて雄になる子を産ませる YY の雄を安定して供給できる．"
    }
   ]
  },
@@ -100,7 +100,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-30",
+    "by": "Claude（claude-opus-5-6）・AI の点検 バッチ 21 指摘 7（人の確認なし）",
+    "note": "「YY の雄どうしの親」では交配にならない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -124,7 +131,13 @@
    "units": false,
    "figures": false,
    "biology": true,
-   "human": false
+   "human": false,
+   "ai": {
+    "date": "2026-12-30",
+    "scope": "正確性（問題文・正答・解説・数値の整合・成立性）",
+    "record": "reviews/ai-audit/batch-21/findings.json",
+    "result": "指摘あり・修正済み"
+   }
   },
   "verified": false
  }
