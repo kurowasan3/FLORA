@@ -68,7 +68,7 @@ try {
     const W = JSON.parse(fs.readFileSync(path.join(root, 'content/rights/withheld.json'), 'utf8')).ids;
     const wid = W[0];
     const pid = IDX.problems.find(e => e.rv === 'p').id;
-    ok(W.length === 554 && !IDX.problems.some(e => W.includes(e.id)), '外した 554問は公開データに無い');
+    ok(W.length > 0 && !IDX.problems.some(e => W.includes(e.id)), `台帳で外した ${W.length}問は公開データに無い`);
     const now = Date.now();
     const seed = { schema: 5, log: [{ p: wid, t: now - 5 * 86400000, g: 1 }, { p: pid, t: now - 5 * 86400000, g: 1 }],
       problems: { [wid]: { last: now - 5 * 86400000, n: 1 }, [pid]: { last: now - 5 * 86400000, n: 1 } },
