@@ -66,9 +66,13 @@ try {
   // 1'. 権利の確認ができるまで外した問題（content/rights/withheld.json）：学習記録を残したまま、出題・検索・復習・定着度・同期が壊れない
   {
     const W = JSON.parse(fs.readFileSync(path.join(root, 'content/rights/withheld.json'), 'utf8')).ids;
-    const wid = W[0];
+    // 台帳が空のときは、公開データに入っていない問題（図待ちなどの非公開の問題）で同じことを確かめる
+    const pub = new Set(IDX.problems.map(e => e.id));
+    const pdir = path.join(root, 'content/problems');
+    const hidden = fs.readdirSync(pdir).flatMap(f => fs.readdirSync(path.join(pdir, f))).filter(id => !pub.has(id)).sort();
+    const wid = W[0] ?? hidden[0];
     const pid = IDX.problems.find(e => e.rv === 'p').id;
-    ok(W.length > 0 && !IDX.problems.some(e => W.includes(e.id)), `台帳で外した ${W.length}問は公開データに無い`);
+    ok(!W.some(id => pub.has(id)) && wid && !pub.has(wid), `台帳で外した ${W.length}問は公開データに無い（調べた非公開の問題 ${wid}）`);
     const now = Date.now();
     const seed = { schema: 5, log: [{ p: wid, t: now - 5 * 86400000, g: 1 }, { p: pid, t: now - 5 * 86400000, g: 1 }],
       problems: { [wid]: { last: now - 5 * 86400000, n: 1 }, [pid]: { last: now - 5 * 86400000, n: 1 } },
