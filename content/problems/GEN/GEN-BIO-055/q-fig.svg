@@ -1,0 +1,53 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<text x="16" y="22" class="ts tn">ベクター V（3000 bp）の E 部位の付近</text>
+<path d="M40 78L390 78" class="sk w2"/>
+<text x="30" y="82" class="te tn">…</text>
+<text x="398" y="82" class="ts tn">…</text>
+<rect x="60" y="69" width="52" height="18" class="sk b5"/>
+<text x="86" y="82" class="tk">Pr</text>
+<path d="M86 66L86 52L126 52" class="sk w2"/>
+<path d="M126 52L138 52" class="sk w2"/>
+<path d="M138 52L131.55 54.73L131.55 49.27Z" class="f0 nos"/>
+<text x="146" y="56" class="ts tk">転写の向き</text>
+<path d="M220 66L220 90" class="s2 w3"/>
+<text x="220" y="60" class="c2">E</text>
+<path d="M140 96L140 104" class="sk w2"/>
+<path d="M140 100L166 100" class="sk w2"/>
+<path d="M166 100L159.55 102.73L159.55 97.27Z" class="f0 nos"/>
+<text x="153" y="117" class="tn">vF</text>
+<path d="M340 96L340 104" class="sk w2"/>
+<path d="M340 100L314 100" class="sk w2"/>
+<path d="M314 100L320.45 97.27L320.45 102.73Z" class="f0 nos"/>
+<text x="327" y="117" class="tn">vR</text>
+<path d="M140 128L220 128" class="s0 w1"/>
+<path d="M140 124L140 132" class="s0 w1"/>
+<path d="M220 124L220 132" class="s0 w1"/>
+<text x="180" y="143" class="tk">100 bp</text>
+<path d="M220 128L340 128" class="s0 w1"/>
+<path d="M220 124L220 132" class="s0 w1"/>
+<path d="M340 124L340 132" class="s0 w1"/>
+<text x="280" y="143" class="tk">150 bp</text>
+<text x="16" y="174" class="ts tn">遺伝子 Z を含む断片（1200 bp．両端とも E で切った末端）</text>
+<rect x="60" y="217" width="300" height="18" class="sk b1"/>
+<path d="M80 226L340 226" class="sk w1"/>
+<path d="M340 226L334.47 228.34L334.47 223.66Z" class="f0 nos"/>
+<text x="210" y="212" class="tk">遺伝子 Z（翻訳の向き →）</text>
+<text x="54" y="230" class="te tn">端 a</text>
+<text x="366" y="230" class="ts tn">端 b</text>
+<path d="M135 244L135 252" class="sk w2"/>
+<path d="M135 248L161 248" class="sk w2"/>
+<path d="M161 248L154.55 250.73L154.55 245.27Z" class="f0 nos"/>
+<text x="148" y="265" class="tn">zF</text>
+<path d="M260 244L260 252" class="sk w2"/>
+<path d="M260 248L234 248" class="sk w2"/>
+<path d="M234 248L240.45 245.27L240.45 250.73Z" class="f0 nos"/>
+<text x="247" y="265" class="tn">zR</text>
+<path d="M60 274L135 274" class="s0 w1"/>
+<path d="M60 270L60 278" class="s0 w1"/>
+<path d="M135 270L135 278" class="s0 w1"/>
+<text x="97.5" y="289" class="tk">300 bp</text>
+<path d="M260 274L360 274" class="s0 w1"/>
+<path d="M260 270L260 278" class="s0 w1"/>
+<path d="M360 270L360 278" class="s0 w1"/>
+<text x="310" y="289" class="tk">400 bp</text>
+</svg>

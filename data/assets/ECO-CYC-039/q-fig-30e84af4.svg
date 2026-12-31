@@ -1,0 +1,20 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+<rect x="40" y="14" width="260" height="66" class="nos b1"/>
+<text x="170" y="52" class="tn">湖水（酸素を含む）</text>
+<rect x="40" y="80" width="260" height="34" class="nos b7"/>
+<text x="170" y="102" class="tn">酸化層（酸素あり）</text>
+<rect x="40" y="114" width="260" height="100" class="nos b11"/>
+<text x="170" y="168" class="tn">還元層（酸素なし）</text>
+<path d="M40 80L300 80" class="sk w2"/>
+<path d="M40 114L300 114" class="sk dash"/>
+<rect x="40" y="14" width="260" height="200" class="sk w1"/>
+<path d="M310 80L318 80" class="sk w1"/>
+<path d="M310 114L318 114" class="sk w1"/>
+<path d="M314 97L314 82" class="sk w1"/>
+<path d="M314 82L316.34 87.53L311.66 87.53Z" class="f0 nos"/>
+<path d="M314 97L314 112" class="sk w1"/>
+<path d="M314 112L311.66 106.47L316.34 106.47Z" class="f0 nos"/>
+<text x="324" y="102" class="ts tn">約 2 mm</text>
+<text x="324" y="70" class="ts tn tk">堆積物の表面</text>
+<text x="310" y="190" class="ts tn">堆積物</text>
+</svg>

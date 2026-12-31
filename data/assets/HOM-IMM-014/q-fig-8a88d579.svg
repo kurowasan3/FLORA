@@ -1,0 +1,76 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 252">
+<circle cx="30" cy="70" r="7" class="sk b5"/>
+<path d="M37 70L41 70" class="sk w1"/>
+<path d="M34.95 74.95L37.78 77.78" class="sk w1"/>
+<path d="M30 77L30 81" class="sk w1"/>
+<path d="M25.05 74.95L22.22 77.78" class="sk w1"/>
+<path d="M23 70L19 70" class="sk w1"/>
+<path d="M25.05 65.05L22.22 62.22" class="sk w1"/>
+<path d="M30 63L30 59" class="sk w1"/>
+<path d="M34.95 65.05L37.78 62.22" class="sk w1"/>
+<circle cx="48" cy="92" r="7" class="sk b5"/>
+<path d="M55 92L59 92" class="sk w1"/>
+<path d="M52.95 96.95L55.78 99.78" class="sk w1"/>
+<path d="M48 99L48 103" class="sk w1"/>
+<path d="M43.05 96.95L40.22 99.78" class="sk w1"/>
+<path d="M41 92L37 92" class="sk w1"/>
+<path d="M43.05 87.05L40.22 84.22" class="sk w1"/>
+<path d="M48 85L48 81" class="sk w1"/>
+<path d="M52.95 87.05L55.78 84.22" class="sk w1"/>
+<text x="38" y="126" class="tn">病原体</text>
+<path d="M136 80L123.86 85.74L128.38 98.38L115.74 93.86L110 106L104.26 93.86L91.62 98.38L96.14 85.74L84 80L96.14 74.26L91.62 61.62L104.26 66.14L110 54L115.74 66.14L128.38 61.62L123.86 74.26Z" class="sk b3"/>
+<circle cx="110" cy="80" r="7" class="s0 w1 b8"/>
+<text x="110" y="46" class="tl">ア</text>
+<path d="M62 82L84 82" class="sk"/>
+<path d="M84 82L76.63 85.12L76.63 78.88Z" class="f0 nos"/>
+<circle cx="210" cy="80" r="20" class="sk b10"/>
+<circle cx="210" cy="80" r="9" class="s0 w1 b8"/>
+<text x="210" y="52" class="tl">イ</text>
+<path d="M138 80L186 80" class="sk"/>
+<path d="M186 80L178.63 83.12L178.63 76.88Z" class="f0 nos"/>
+<circle cx="300" cy="40" r="17" class="sk b1"/>
+<circle cx="300" cy="40" r="7.65" class="s0 w1 b8"/>
+<text x="300" y="15" class="tl">ウ</text>
+<path d="M228 70L281 46" class="sk"/>
+<path d="M281 46L275.57 51.88L273 46.2Z" class="f0 nos"/>
+<ellipse cx="380" cy="40" rx="24" ry="19" class="sk b4"/>
+<path d="M366 33L394 33" class="s0 w1"/>
+<path d="M366 40L394 40" class="s0 w1"/>
+<path d="M366 47L394 47" class="s0 w1"/>
+<text x="380" y="12" class="tl">エ</text>
+<path d="M318 40L354 40" class="sk"/>
+<path d="M354 40L346.63 43.12L346.63 36.88Z" class="f0 nos"/>
+<path d="M360 101.0 L360 92 L354.0 85.0 M360 92 L366.0 85.0" class="sk w2"/>
+<path d="M380 109.0 L380 100 L374.0 93.0 M380 100 L386.0 93.0" class="sk w2"/>
+<path d="M400 101.0 L400 92 L394.0 85.0 M400 92 L406.0 85.0" class="sk w2"/>
+<path d="M380 60L380 82" class="sk"/>
+<path d="M380 82L376.88 74.63L383.12 74.63Z" class="f0 nos"/>
+<text x="380" y="128" class="tn">抗体</text>
+<circle cx="300" cy="190" r="17" class="sk b2"/>
+<circle cx="300" cy="190" r="7.65" class="s0 w1 b8"/>
+<text x="300" y="165" class="tl">オ</text>
+<path d="M226 94L284 176" class="sk"/>
+<path d="M284 176L277.2 171.78L282.29 168.19Z" class="f0 nos"/>
+<ellipse cx="380" cy="200" rx="26" ry="22" class="sk b11"/>
+<circle cx="373" cy="194" r="5" class="sk b5"/>
+<path d="M378 194L382 194" class="sk w1"/>
+<path d="M376.54 197.54L379.36 200.36" class="sk w1"/>
+<path d="M373 199L373 203" class="sk w1"/>
+<path d="M369.46 197.54L366.64 200.36" class="sk w1"/>
+<path d="M368 194L364 194" class="sk w1"/>
+<path d="M369.46 190.46L366.64 187.64" class="sk w1"/>
+<path d="M373 189L373 185" class="sk w1"/>
+<path d="M376.54 190.46L379.36 187.64" class="sk w1"/>
+<circle cx="388" cy="206" r="5" class="sk b5"/>
+<path d="M393 206L397 206" class="sk w1"/>
+<path d="M391.54 209.54L394.36 212.36" class="sk w1"/>
+<path d="M388 211L388 215" class="sk w1"/>
+<path d="M384.46 209.54L381.64 212.36" class="sk w1"/>
+<path d="M383 206L379 206" class="sk w1"/>
+<path d="M384.46 202.46L381.64 199.64" class="sk w1"/>
+<path d="M388 201L388 197" class="sk w1"/>
+<path d="M391.54 202.46L394.36 199.64" class="sk w1"/>
+<text x="380" y="240" class="tn">感染細胞</text>
+<path d="M318 192L352 196" class="sk"/>
+<path d="M352 196L344.32 198.23L345.05 192.05Z" class="f0 nos"/>
+</svg>

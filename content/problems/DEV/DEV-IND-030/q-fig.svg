@@ -1,0 +1,26 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250">
+<text x="105" y="22" class="tn">右眼の網膜</text>
+<circle cx="105" cy="130" r="66" class="sk w2 b10"/>
+<path d="M39 130L171 130" class="sk w1"/>
+<path d="M105 64L105 196" class="sk w1"/>
+<text x="77" y="108" class="tl">a</text>
+<text x="133" y="108" class="tl">b</text>
+<text x="77" y="164" class="tl">c</text>
+<text x="133" y="164" class="tl">d</text>
+<text x="105" y="56" class="tn tk">背側（上）</text>
+<text x="105" y="214" class="tn tk">腹側（下）</text>
+<text x="33" y="134" class="te tn tk">鼻側</text>
+<text x="177" y="134" class="ts tn tk">耳側</text>
+<text x="320" y="22" class="tn">左側の視蓋</text>
+<ellipse cx="320" cy="130" rx="56" ry="70" class="sk w2 b9"/>
+<path d="M264 130L376 130" class="sk w1"/>
+<path d="M320 60L320 200" class="sk w1"/>
+<text x="296" y="106" class="tl">P</text>
+<text x="344" y="106" class="tl">R</text>
+<text x="296" y="166" class="tl">Q</text>
+<text x="344" y="166" class="tl">S</text>
+<text x="320" y="52" class="tn tk">前部</text>
+<text x="320" y="218" class="tn tk">後部</text>
+<text x="258" y="134" class="te tn tk">内側</text>
+<text x="382" y="134" class="ts tn tk">外側</text>
+</svg>

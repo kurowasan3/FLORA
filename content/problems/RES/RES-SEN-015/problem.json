@@ -18,6 +18,11 @@
     "tex": "図は，ヒトの網膜にある 3 種類の錐体細胞が，それぞれの波長の光をどの程度吸収するかを示したものである．脳は，3 種類の錐体細胞がそれぞれどの程度興奮したかの割合をもとに色を判断している．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -40,7 +45,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "横軸に光の波長（400〜700 nm）、縦軸に吸収の割合（相対値、0〜1.0）をとったグラフ。青錐体細胞の曲線は 430 nm 付近、緑錐体細胞は 530 nm 付近、赤錐体細胞は 560 nm 付近で最大になる山形で、緑と赤の曲線は大きく重なっている",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -91,7 +106,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：3 種類の錐体細胞の吸収曲線（最大は約 430・530・560 nm）を、580 nm で赤約 0.9・緑約 0.5・青ほぼ 0 と読めるように目盛り線付きで描いたグラフ"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -103,17 +125,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

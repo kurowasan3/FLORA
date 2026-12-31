@@ -1,0 +1,49 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 270">
+<rect x="119.6" y="48.8" width="124.8" height="177.6" class="s0 b8"/>
+<path d="M119.6 56.4L127.2 48.8" class="s0 w1"/>
+<path d="M119.6 66.4L137.2 48.8" class="s0 w1"/>
+<path d="M119.6 76.4L147.2 48.8" class="s0 w1"/>
+<path d="M119.6 86.4L157.2 48.8" class="s0 w1"/>
+<path d="M119.6 96.4L167.2 48.8" class="s0 w1"/>
+<path d="M119.6 106.4L177.2 48.8" class="s0 w1"/>
+<path d="M119.6 116.4L187.2 48.8" class="s0 w1"/>
+<path d="M119.6 126.4L197.2 48.8" class="s0 w1"/>
+<path d="M119.6 136.4L207.2 48.8" class="s0 w1"/>
+<path d="M119.6 146.4L217.2 48.8" class="s0 w1"/>
+<path d="M119.6 156.4L227.2 48.8" class="s0 w1"/>
+<path d="M119.6 166.4L237.2 48.8" class="s0 w1"/>
+<path d="M119.6 176.4L244.4 51.6" class="s0 w1"/>
+<path d="M119.6 186.4L244.4 61.6" class="s0 w1"/>
+<path d="M119.6 196.4L244.4 71.6" class="s0 w1"/>
+<path d="M119.6 206.4L244.4 81.6" class="s0 w1"/>
+<path d="M119.6 216.4L244.4 91.6" class="s0 w1"/>
+<path d="M119.6 226.4L244.4 101.6" class="s0 w1"/>
+<path d="M129.6 226.4L244.4 111.6" class="s0 w1"/>
+<path d="M139.6 226.4L244.4 121.6" class="s0 w1"/>
+<path d="M149.6 226.4L244.4 131.6" class="s0 w1"/>
+<path d="M159.6 226.4L244.4 141.6" class="s0 w1"/>
+<path d="M169.6 226.4L244.4 151.6" class="s0 w1"/>
+<path d="M179.6 226.4L244.4 161.6" class="s0 w1"/>
+<path d="M189.6 226.4L244.4 171.6" class="s0 w1"/>
+<path d="M199.6 226.4L244.4 181.6" class="s0 w1"/>
+<path d="M209.6 226.4L244.4 191.6" class="s0 w1"/>
+<path d="M219.6 226.4L244.4 201.6" class="s0 w1"/>
+<path d="M229.6 226.4L244.4 211.6" class="s0 w1"/>
+<path d="M239.6 226.4L244.4 221.6" class="s0 w1"/>
+<rect x="160" y="125.6" width="44" height="22" rx="3" class="fw nos"/>
+<text x="182" y="142.6" class="tn">崖</text>
+<path d="M110 236L252 236" class="s1 w2"/>
+<path d="M252 236L244.63 239.12L244.63 232.88Z" class="f1 nos"/>
+<path d="M254 236L254 48" class="s1 w2"/>
+<path d="M254 48L257.12 55.37L250.88 55.37Z" class="f1 nos"/>
+<text x="182" y="254" class="tn c1">東へ 600 m</text>
+<text x="262" y="144" class="ts tn c1">北へ</text>
+<text x="262" y="162" class="ts tn c1">800 m</text>
+<rect x="103" y="229" width="14" height="14" class="sk f0"/>
+<text x="98" y="241" class="te tn">巣箱 H</text>
+<circle cx="254" cy="44" r="6" class="sk b2"/>
+<text x="264" y="49" class="ts tn">えさ場 F</text>
+<path d="M40 70L40 24" class="sk w2"/>
+<path d="M40 24L43.5 32.29L36.5 32.29Z" class="f0 nos"/>
+<text x="40" y="18" class="tn">北</text>
+</svg>

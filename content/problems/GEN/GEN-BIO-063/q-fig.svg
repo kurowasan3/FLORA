@@ -1,0 +1,35 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150">
+<rect x="30" y="87" width="370" height="10" class="sk b8"/>
+<text x="215" y="42" class="tn">遺伝子 G の領域</text>
+<path d="M40 75L74 75" class="sk w2"/>
+<path d="M74 75L67.55 77.73L67.55 72.27Z" class="f0 nos"/>
+<path d="M40 70L40 80" class="sk w2"/>
+<text x="57" y="66">P1</text>
+<path d="M185.83 75L219.83 75" class="sk w2"/>
+<path d="M219.83 75L213.39 77.73L213.39 72.27Z" class="f0 nos"/>
+<path d="M185.83 70L185.83 80" class="sk w2"/>
+<text x="202.83" y="66">P3</text>
+<path d="M273.33 75L239.33 75" class="sk w2"/>
+<path d="M239.33 75L245.78 72.27L245.78 77.73Z" class="f0 nos"/>
+<path d="M273.33 70L273.33 80" class="sk w2"/>
+<text x="256.33" y="66">P4</text>
+<path d="M390 75L356 75" class="sk w2"/>
+<path d="M356 75L362.45 72.27L362.45 77.73Z" class="f0 nos"/>
+<path d="M390 70L390 80" class="sk w2"/>
+<text x="373" y="66">P2</text>
+<path d="M40 100L40 105" class="ax"/>
+<text x="40" y="120" class="tk">0</text>
+<path d="M98.33 100L98.33 105" class="ax"/>
+<text x="98.33" y="120" class="tk">200</text>
+<path d="M156.67 100L156.67 105" class="ax"/>
+<text x="156.67" y="120" class="tk">400</text>
+<path d="M215 100L215 105" class="ax"/>
+<text x="215" y="120" class="tk">600</text>
+<path d="M273.33 100L273.33 105" class="ax"/>
+<text x="273.33" y="120" class="tk">800</text>
+<path d="M331.67 100L331.67 105" class="ax"/>
+<text x="331.67" y="120" class="tk">1000</text>
+<path d="M390 100L390 105" class="ax"/>
+<text x="390" y="120" class="tk">1200</text>
+<text x="392" y="138" class="te tn">位置（塩基対）</text>
+</svg>

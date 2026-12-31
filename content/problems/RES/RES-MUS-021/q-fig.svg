@@ -1,0 +1,70 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<path d="M50 214L400 214" class="grid"/>
+<path d="M50 181.27L400 181.27" class="grid"/>
+<path d="M50 148.55L400 148.55" class="grid"/>
+<path d="M50 115.82L400 115.82" class="grid"/>
+<path d="M50 83.09L400 83.09" class="grid"/>
+<path d="M50 50.36L400 50.36" class="grid"/>
+<path d="M50 34L50 214" class="grid"/>
+<path d="M73.33 34L73.33 214" class="grid"/>
+<path d="M96.67 34L96.67 214" class="grid"/>
+<path d="M120 34L120 214" class="grid"/>
+<path d="M143.33 34L143.33 214" class="grid"/>
+<path d="M166.67 34L166.67 214" class="grid"/>
+<path d="M190 34L190 214" class="grid"/>
+<path d="M213.33 34L213.33 214" class="grid"/>
+<path d="M236.67 34L236.67 214" class="grid"/>
+<path d="M260 34L260 214" class="grid"/>
+<path d="M283.33 34L283.33 214" class="grid"/>
+<path d="M306.67 34L306.67 214" class="grid"/>
+<path d="M330 34L330 214" class="grid"/>
+<path d="M353.33 34L353.33 214" class="grid"/>
+<path d="M376.67 34L376.67 214" class="grid"/>
+<path d="M400 34L400 214" class="grid"/>
+<path d="M50 214L400 214" class="ax"/>
+<path d="M50 214L50 34" class="ax"/>
+<path d="M50 214L50 218" class="ax"/>
+<text x="50" y="231" class="tk">1.0</text>
+<path d="M73.33 214L73.33 218" class="ax"/>
+<path d="M96.67 214L96.67 218" class="ax"/>
+<text x="96.67" y="231" class="tk">1.4</text>
+<path d="M120 214L120 218" class="ax"/>
+<path d="M143.33 214L143.33 218" class="ax"/>
+<text x="143.33" y="231" class="tk">1.8</text>
+<path d="M166.67 214L166.67 218" class="ax"/>
+<path d="M190 214L190 218" class="ax"/>
+<text x="190" y="231" class="tk">2.2</text>
+<path d="M213.33 214L213.33 218" class="ax"/>
+<path d="M236.67 214L236.67 218" class="ax"/>
+<text x="236.67" y="231" class="tk">2.6</text>
+<path d="M260 214L260 218" class="ax"/>
+<path d="M283.33 214L283.33 218" class="ax"/>
+<text x="283.33" y="231" class="tk">3.0</text>
+<path d="M306.67 214L306.67 218" class="ax"/>
+<path d="M330 214L330 218" class="ax"/>
+<text x="330" y="231" class="tk">3.4</text>
+<path d="M353.33 214L353.33 218" class="ax"/>
+<path d="M376.67 214L376.67 218" class="ax"/>
+<text x="376.67" y="231" class="tk">3.8</text>
+<path d="M400 214L400 218" class="ax"/>
+<path d="M46 214L50 214" class="ax"/>
+<text x="43" y="218" class="tk te">0</text>
+<path d="M46 181.27L50 181.27" class="ax"/>
+<text x="43" y="185.27" class="tk te">20</text>
+<path d="M46 148.55L50 148.55" class="ax"/>
+<text x="43" y="152.55" class="tk te">40</text>
+<path d="M46 115.82L50 115.82" class="ax"/>
+<text x="43" y="119.82" class="tk te">60</text>
+<path d="M46 83.09L50 83.09" class="ax"/>
+<text x="43" y="87.09" class="tk te">80</text>
+<path d="M46 50.36L50 50.36" class="ax"/>
+<text x="43" y="54.36" class="tk te">100</text>
+<text x="225" y="250" class="tn">サルコメアの長さ（µm）</text>
+<text x="44" y="26" class="ts tn">張力（%）</text>
+<path d="M73.33 214L120 83.09L190 50.36L213.33 50.36L376.67 214" class="s1 w3"/>
+<circle cx="73.33" cy="214" r="3.5" class="s1 f1"/>
+<circle cx="120" cy="83.09" r="3.5" class="s1 f1"/>
+<circle cx="190" cy="50.36" r="3.5" class="s1 f1"/>
+<circle cx="213.33" cy="50.36" r="3.5" class="s1 f1"/>
+<circle cx="376.67" cy="214" r="3.5" class="s1 f1"/>
+</svg>

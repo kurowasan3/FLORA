@@ -37,7 +37,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "scheme",
+   "alt": "解答の系統樹。P と Q が最も新しく分かれ（違い 12），その外側で R が（平均の違い 32），いちばん根元で S が（平均の違い 60）分かれる。分岐点の横の位置は違いの値の半分に比例する",
+   "width": 380,
+   "format": "svg",
+   "src": "a-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -61,7 +71,16 @@
    "blocks": [
     {
      "type": "text",
-     "tex": "\\textbf{(1)} 表で最も小さい値は P–Q の 12 なので，まず \\textbf{P と Q} をまとめる。グループ（PQ）とほかの種との違いは\n\\[ d(\\mathrm{PQ},\\mathrm{R})=\\frac{30+34}{2}=32,\\qquad d(\\mathrm{PQ},\\mathrm{S})=\\frac{60+62}{2}=61,\\qquad d(\\mathrm{R},\\mathrm{S})=58 \\]\n最小は 32 なので，次に \\textbf{PQ と R} をまとめる。最後に（PQR）と S の違いは $\\dfrac{60+62+58}{3}=60$。\n\n\\textbf{(2)} まとめた順の逆が分かれた順になる。系統樹は ((P，Q)，R)，S の形で，最初に分かれたのは \\textbf{S}，最後に分かれたのは \\textbf{P と Q}（解答図）。\n\n\\textbf{(3)} 2つの系統がそれぞれ変化するので，分かれてからの時間は違いの数の半分に比例する。S の分岐は $60\\div2=30$，P と Q の分岐は $12\\div2=6$ にあたるので\n\\[ 9000\\ \\text{万年} \\times \\frac{6}{30} = 1800\\ \\text{万年} \\]\n\\textbf{1800 万年前}。\\hfill$\\square$"
+     "tex": "\\textbf{(1)} 表で最も小さい値は P–Q の 12 なので，まず \\textbf{P と Q} をまとめる。グループ（PQ）とほかの種との違いは\n\\[ d(\\mathrm{PQ},\\mathrm{R})=\\frac{30+34}{2}=32,\\qquad d(\\mathrm{PQ},\\mathrm{S})=\\frac{60+62}{2}=61,\\qquad d(\\mathrm{R},\\mathrm{S})=58 \\]\n最小は 32 なので，次に \\textbf{PQ と R} をまとめる。最後に（PQR）と S の違いは $\\dfrac{60+62+58}{3}=60$。\n\n\\textbf{(2)} まとめた順の逆が分かれた順になる。系統樹は ((P，Q)，R)，S の形で，最初に分かれたのは \\textbf{S}，最後に分かれたのは \\textbf{P と Q}（解答図）。"
+    },
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
+    },
+    {
+     "type": "text",
+     "tex": "\\textbf{(3)} 2つの系統がそれぞれ変化するので，分かれてからの時間は違いの数の半分に比例する。S の分岐は $60\\div2=30$，P と Q の分岐は $12\\div2=6$ にあたるので\n\\[ 9000\\ \\text{万年} \\times \\frac{6}{30} = 1800\\ \\text{万年} \\]\n\\textbf{1800 万年前}。\\hfill$\\square$"
     }
    ]
   }
@@ -85,7 +104,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：解答図として ((P,Q),R),S の系統樹を，分岐点の位置を違いの値の半分に比例させて描き，各分岐点にまとめたときの違いの値を記した。解説の文は変えず，解説が参照している解答図を (2) の説明の直後に差し込むため，解説の段落を 2 つのブロックに分けた"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -97,17 +123,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

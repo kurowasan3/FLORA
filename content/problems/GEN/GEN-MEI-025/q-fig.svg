@@ -1,0 +1,32 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330">
+<path d="M58 126L378 126" class="ax"/>
+<path d="M58 126L58 26" class="ax"/>
+<path d="M54 104.26L58 104.26" class="ax"/>
+<text x="51" y="108.26" class="tk te">1</text>
+<path d="M54 82.52L58 82.52" class="ax"/>
+<text x="51" y="86.52" class="tk te">2</text>
+<path d="M54 39.04L58 39.04" class="ax"/>
+<text x="51" y="43.04" class="tk te">4</text>
+<text x="384" y="130" class="ts tn">時間</text>
+<text x="52" y="18" class="ts tn">細胞 1 個あたりの DNA 量（相対値）</text>
+<path d="M58 82.52L84.67 82.52L138 39.04L191.33 39.04L191.33 82.52L244.67 82.52L298 39.04L351.33 39.04L351.33 82.52L378 82.52" class="s1 w2"/>
+<text x="378" y="34" class="te">細胞 P</text>
+<path d="M58 286L378 286" class="ax"/>
+<path d="M58 286L58 186" class="ax"/>
+<path d="M54 264.26L58 264.26" class="ax"/>
+<text x="51" y="268.26" class="tk te">1</text>
+<path d="M54 242.52L58 242.52" class="ax"/>
+<text x="51" y="246.52" class="tk te">2</text>
+<path d="M54 199.04L58 199.04" class="ax"/>
+<text x="51" y="203.04" class="tk te">4</text>
+<text x="384" y="290" class="ts tn">時間</text>
+<text x="52" y="178" class="ts tn">細胞 1 個あたりの DNA 量（相対値）</text>
+<path d="M58 242.52L84.67 242.52L138 199.04L231.33 199.04L231.33 242.52L284.67 242.52L284.67 264.26L378 264.26" class="s2 w2"/>
+<text x="378" y="194" class="te">細胞 Q</text>
+<path d="M231.33 300L231.33 238.17" class="sk w1"/>
+<path d="M231.33 238.17L234.45 245.54L228.22 245.54Z" class="f0 nos"/>
+<text x="231.33" y="316">ア</text>
+<path d="M284.67 300L284.67 238.17" class="sk w1"/>
+<path d="M284.67 238.17L287.78 245.54L281.55 245.54Z" class="f0 nos"/>
+<text x="284.67" y="316">イ</text>
+</svg>

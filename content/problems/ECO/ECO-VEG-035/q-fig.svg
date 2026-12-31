@@ -1,0 +1,39 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect x="113.33" y="59" width="86.67" height="40" class="b5 s0 w1"/>
+<text x="14" y="84" class="ts tn">第 1 層</text>
+<rect x="70" y="105" width="130" height="40" class="b5 s0 w1"/>
+<text x="14" y="130" class="ts tn">第 2 層</text>
+<path d="M60 102L360 102" class="grid"/>
+<rect x="70" y="151" width="130" height="40" class="b5 s0 w1"/>
+<text x="14" y="176" class="ts tn">第 3 層</text>
+<path d="M60 148L360 148" class="grid"/>
+<rect x="113.33" y="197" width="86.67" height="40" class="b5 s0 w1"/>
+<text x="14" y="222" class="ts tn">第 4 層</text>
+<path d="M60 194L360 194" class="grid"/>
+<path d="M350 56L350 102L275 102L275 148L230 148L230 194L207.5 194L207.5 240" class="sk w2 dash"/>
+<text x="356" y="84" class="ts tn tk">100％</text>
+<text x="281" y="130" class="ts tn tk">50％</text>
+<text x="236" y="176" class="ts tn tk">20％</text>
+<text x="213.5" y="222" class="ts tn tk">5％</text>
+<path d="M200 240L200 50" class="ax"/>
+<path d="M60 240L200 240" class="ax"/>
+<path d="M200 240L200 244" class="ax"/>
+<text x="200" y="257" class="tk">0</text>
+<path d="M156.67 240L156.67 244" class="ax"/>
+<text x="156.67" y="257" class="tk">30</text>
+<path d="M113.33 240L113.33 244" class="ax"/>
+<text x="113.33" y="257" class="tk">60</text>
+<path d="M70 240L70 244" class="ax"/>
+<text x="70" y="257" class="tk">90</text>
+<text x="135" y="276" class="tn tk">葉の乾燥重量（g/m<tspan baseline-shift="super" font-size="75%">2</tspan>）</text>
+<path d="M200 50L350 50" class="ax"/>
+<path d="M200 50L200 46" class="ax"/>
+<text x="200" y="42" class="tk">0</text>
+<path d="M275 50L275 46" class="ax"/>
+<text x="275" y="42" class="tk">50</text>
+<path d="M350 50L350 46" class="ax"/>
+<text x="350" y="42" class="tk">100</text>
+<text x="275" y="24" class="tn tk">相対照度（％）</text>
+<path d="M200 240L360 240" class="s0 w1"/>
+<text x="355" y="257" class="te tn tk">地面</text>
+</svg>

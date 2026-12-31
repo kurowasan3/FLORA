@@ -1,0 +1,114 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300">
+<path d="M54 250L344 250" class="grid"/>
+<path d="M54 237.5L344 237.5" class="grid"/>
+<path d="M54 225L344 225" class="grid"/>
+<path d="M54 212.5L344 212.5" class="grid"/>
+<path d="M54 200L344 200" class="grid"/>
+<path d="M54 187.5L344 187.5" class="grid"/>
+<path d="M54 175L344 175" class="grid"/>
+<path d="M54 162.5L344 162.5" class="grid"/>
+<path d="M54 150L344 150" class="grid"/>
+<path d="M54 137.5L344 137.5" class="grid"/>
+<path d="M54 125L344 125" class="grid"/>
+<path d="M54 112.5L344 112.5" class="grid"/>
+<path d="M54 100L344 100" class="grid"/>
+<path d="M54 87.5L344 87.5" class="grid"/>
+<path d="M54 75L344 75" class="grid"/>
+<path d="M54 62.5L344 62.5" class="grid"/>
+<path d="M83 40L83 250" class="grid"/>
+<path d="M141 40L141 250" class="grid"/>
+<path d="M199 40L199 250" class="grid"/>
+<path d="M228 40L228 250" class="grid"/>
+<path d="M315 40L315 250" class="grid"/>
+<path d="M54 250L344 250" class="ax"/>
+<path d="M54 250L54 40" class="ax"/>
+<path d="M83 250L83 254" class="ax"/>
+<text x="83" y="267" class="tk">8</text>
+<path d="M141 250L141 254" class="ax"/>
+<text x="141" y="267" class="tk">10</text>
+<path d="M199 250L199 254" class="ax"/>
+<text x="199" y="267" class="tk">12</text>
+<path d="M228 250L228 254" class="ax"/>
+<text x="228" y="267" class="tk">13</text>
+<path d="M315 250L315 254" class="ax"/>
+<text x="315" y="267" class="tk">16</text>
+<path d="M50 250L54 250" class="ax"/>
+<text x="47" y="254" class="tk te">0</text>
+<path d="M50 237.5L54 237.5" class="ax"/>
+<path d="M50 225L54 225" class="ax"/>
+<path d="M50 212.5L54 212.5" class="ax"/>
+<text x="47" y="216.5" class="tk te">30</text>
+<path d="M50 200L54 200" class="ax"/>
+<path d="M50 187.5L54 187.5" class="ax"/>
+<path d="M50 175L54 175" class="ax"/>
+<text x="47" y="179" class="tk te">60</text>
+<path d="M50 162.5L54 162.5" class="ax"/>
+<path d="M50 150L54 150" class="ax"/>
+<path d="M50 137.5L54 137.5" class="ax"/>
+<text x="47" y="141.5" class="tk te">90</text>
+<path d="M50 125L54 125" class="ax"/>
+<path d="M50 112.5L54 112.5" class="ax"/>
+<path d="M50 100L54 100" class="ax"/>
+<text x="47" y="104" class="tk te">120</text>
+<path d="M50 87.5L54 87.5" class="ax"/>
+<path d="M50 75L54 75" class="ax"/>
+<path d="M50 62.5L54 62.5" class="ax"/>
+<text x="47" y="66.5" class="tk te">150</text>
+<text x="199" y="286" class="tn">1 日の明期の長さ（時間）</text>
+<text x="48" y="32" class="ts tn">花芽を形成するまでの日数（日）</text>
+<path d="M83 212.5L141 207.5L199 197.5" class="s1 w2"/>
+<circle cx="83" cy="212.5" r="4" class="s1 f1"/>
+<circle cx="141" cy="207.5" r="4" class="s1 f1"/>
+<circle cx="199" cy="197.5" r="4" class="s1 f1"/>
+<path d="M224 46L232 54" class="s1 w2"/>
+<path d="M224 54L232 46" class="s1 w2"/>
+<text x="236" y="54" class="ts tk">P</text>
+<path d="M311 46L319 54" class="s1 w2"/>
+<path d="M311 54L319 46" class="s1 w2"/>
+<text x="323" y="54" class="ts tk">P</text>
+<path d="M83 180L141 172.5L199 165L228 157.5L315 137.5" class="s2 w2 dash"/>
+<rect x="79" y="176" width="8" height="8" class="s2 fw"/>
+<rect x="137" y="168.5" width="8" height="8" class="s2 fw"/>
+<rect x="195" y="161" width="8" height="8" class="s2 fw"/>
+<rect x="224" y="153.5" width="8" height="8" class="s2 fw"/>
+<rect x="311" y="133.5" width="8" height="8" class="s2 fw"/>
+<path d="M83 187.5L141 187.5L199 187.5L228 187.5L315 187.5" class="s0 w2"/>
+<path d="M83 182.3L87 187.5L83 192.7L79 187.5Z" class="s0 fl"/>
+<path d="M141 182.3L145 187.5L141 192.7L137 187.5Z" class="s0 fl"/>
+<path d="M199 182.3L203 187.5L199 192.7L195 187.5Z" class="s0 fl"/>
+<path d="M228 182.3L232 187.5L228 192.7L224 187.5Z" class="s0 fl"/>
+<path d="M315 182.3L319 187.5L315 192.7L311 187.5Z" class="s0 fl"/>
+<path d="M83 100L141 125L199 150L228 170L315 212.5" class="s3 w2 dash"/>
+<path d="M83 95.2L87.4 103.2L78.6 103.2Z" class="s3 f3"/>
+<path d="M141 120.2L145.4 128.2L136.6 128.2Z" class="s3 f3"/>
+<path d="M199 145.2L203.4 153.2L194.6 153.2Z" class="s3 f3"/>
+<path d="M228 165.2L232.4 173.2L223.6 173.2Z" class="s3 f3"/>
+<path d="M315 207.7L319.4 215.7L310.6 215.7Z" class="s3 f3"/>
+<path d="M228 145L315 202.5" class="s4 w2 dot2"/>
+<path d="M228 149.8L232.4 141.8L223.6 141.8Z" class="s4 fw"/>
+<path d="M315 207.3L319.4 199.3L310.6 199.3Z" class="s4 fw"/>
+<path d="M79 46L87 54" class="s4 w2"/>
+<path d="M79 54L87 46" class="s4 w2"/>
+<text x="91" y="54" class="ts tk">T</text>
+<path d="M137 46L145 54" class="s4 w2"/>
+<path d="M137 54L145 46" class="s4 w2"/>
+<text x="149" y="54" class="ts tk">T</text>
+<path d="M195 46L203 54" class="s4 w2"/>
+<path d="M195 54L203 46" class="s4 w2"/>
+<text x="207" y="54" class="ts tk">T</text>
+<path d="M368 70L392 70" class="s1 w2"/>
+<circle cx="380" cy="70" r="4.5" class="s1 f1"/>
+<text x="398" y="74" class="ts tn">P</text>
+<path d="M368 94L392 94" class="s2 w2 dash"/>
+<rect x="375.5" y="89.5" width="9" height="9" class="s2 fw"/>
+<text x="398" y="98" class="ts tn">Q</text>
+<path d="M368 118L392 118" class="s0 w2"/>
+<path d="M380 112.15L384.5 118L380 123.85L375.5 118Z" class="s0 fl"/>
+<text x="398" y="122" class="ts tn">R</text>
+<path d="M368 142L392 142" class="s3 w2 dash"/>
+<path d="M380 136.6L384.95 145.6L375.05 145.6Z" class="s3 f3"/>
+<text x="398" y="146" class="ts tn">S</text>
+<path d="M368 166L392 166" class="s4 w2 dot2"/>
+<path d="M380 171.4L384.95 162.4L375.05 162.4Z" class="s4 fw"/>
+<text x="398" y="170" class="ts tn">T</text>
+</svg>

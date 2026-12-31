@@ -1,0 +1,96 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<text x="14" y="22" class="ts">系統樹 X</text>
+<path d="M30 52.25L30 118.75" class="sk w2"/>
+<path d="M20 85.5L30 85.5" class="sk w2"/>
+<path d="M73.33 38L73.33 66.5" class="sk w2"/>
+<path d="M30 52.25L73.33 52.25" class="sk w2"/>
+<path d="M73.33 38L160 38" class="sk w2"/>
+<path d="M116.67 57L116.67 76" class="sk w2"/>
+<path d="M73.33 66.5L116.67 66.5" class="sk w2"/>
+<path d="M116.67 57L160 57" class="sk w2"/>
+<path d="M116.67 76L160 76" class="sk w2"/>
+<path d="M73.33 104.5L73.33 133" class="sk w2"/>
+<path d="M30 118.75L73.33 118.75" class="sk w2"/>
+<path d="M116.67 95L116.67 114" class="sk w2"/>
+<path d="M73.33 104.5L116.67 104.5" class="sk w2"/>
+<path d="M116.67 95L160 95" class="sk w2"/>
+<path d="M116.67 114L160 114" class="sk w2"/>
+<path d="M73.33 133L160 133" class="sk w2"/>
+<text x="168" y="43" class="ts">P</text>
+<text x="168" y="62" class="ts">Q</text>
+<text x="168" y="81" class="ts">R</text>
+<text x="168" y="100" class="ts">S</text>
+<text x="168" y="119" class="ts">T</text>
+<text x="168" y="138" class="ts">U</text>
+<text x="226" y="22" class="ts">ア</text>
+<path d="M242 52.25L242 118.75" class="sk w2"/>
+<path d="M232 85.5L242 85.5" class="sk w2"/>
+<path d="M285.33 38L285.33 66.5" class="sk w2"/>
+<path d="M242 52.25L285.33 52.25" class="sk w2"/>
+<path d="M285.33 38L372 38" class="sk w2"/>
+<path d="M328.67 57L328.67 76" class="sk w2"/>
+<path d="M285.33 66.5L328.67 66.5" class="sk w2"/>
+<path d="M328.67 57L372 57" class="sk w2"/>
+<path d="M328.67 76L372 76" class="sk w2"/>
+<path d="M285.33 104.5L285.33 133" class="sk w2"/>
+<path d="M242 118.75L285.33 118.75" class="sk w2"/>
+<path d="M328.67 95L328.67 114" class="sk w2"/>
+<path d="M285.33 104.5L328.67 104.5" class="sk w2"/>
+<path d="M328.67 95L372 95" class="sk w2"/>
+<path d="M328.67 114L372 114" class="sk w2"/>
+<path d="M285.33 133L372 133" class="sk w2"/>
+<text x="380" y="43" class="ts">U</text>
+<text x="380" y="62" class="ts">T</text>
+<text x="380" y="81" class="ts">S</text>
+<text x="380" y="100" class="ts">R</text>
+<text x="380" y="119" class="ts">Q</text>
+<text x="380" y="138" class="ts">P</text>
+<text x="14" y="172" class="ts">イ</text>
+<path d="M30 228.38L30 283" class="sk w2"/>
+<path d="M20 255.69L30 255.69" class="sk w2"/>
+<path d="M62.5 202.25L62.5 254.5" class="sk w2"/>
+<path d="M30 228.38L62.5 228.38" class="sk w2"/>
+<path d="M95 188L95 216.5" class="sk w2"/>
+<path d="M62.5 202.25L95 202.25" class="sk w2"/>
+<path d="M95 188L160 188" class="sk w2"/>
+<path d="M127.5 207L127.5 226" class="sk w2"/>
+<path d="M95 216.5L127.5 216.5" class="sk w2"/>
+<path d="M127.5 207L160 207" class="sk w2"/>
+<path d="M127.5 226L160 226" class="sk w2"/>
+<path d="M127.5 245L127.5 264" class="sk w2"/>
+<path d="M62.5 254.5L127.5 254.5" class="sk w2"/>
+<path d="M127.5 245L160 245" class="sk w2"/>
+<path d="M127.5 264L160 264" class="sk w2"/>
+<path d="M30 283L160 283" class="sk w2"/>
+<text x="168" y="193" class="ts">P</text>
+<text x="168" y="212" class="ts">Q</text>
+<text x="168" y="231" class="ts">R</text>
+<text x="168" y="250" class="ts">S</text>
+<text x="168" y="269" class="ts">T</text>
+<text x="168" y="288" class="ts">U</text>
+<text x="226" y="172" class="ts">ウ</text>
+<path d="M242 211.75L242 268.75" class="sk w2"/>
+<path d="M232 240.25L242 240.25" class="sk w2"/>
+<path d="M285.33 197.5L285.33 226" class="sk w2"/>
+<path d="M242 211.75L285.33 211.75" class="sk w2"/>
+<path d="M328.67 188L328.67 207" class="sk w2"/>
+<path d="M285.33 197.5L328.67 197.5" class="sk w2"/>
+<path d="M328.67 188L372 188" class="sk w2"/>
+<path d="M328.67 207L372 207" class="sk w2"/>
+<path d="M285.33 226L372 226" class="sk w2"/>
+<path d="M285.33 254.5L285.33 283" class="sk w2"/>
+<path d="M242 268.75L285.33 268.75" class="sk w2"/>
+<path d="M328.67 245L328.67 264" class="sk w2"/>
+<path d="M285.33 254.5L328.67 254.5" class="sk w2"/>
+<path d="M328.67 245L372 245" class="sk w2"/>
+<path d="M328.67 264L372 264" class="sk w2"/>
+<path d="M285.33 283L372 283" class="sk w2"/>
+<text x="380" y="193" class="ts">R</text>
+<text x="380" y="212" class="ts">Q</text>
+<text x="380" y="231" class="ts">P</text>
+<text x="380" y="250" class="ts">T</text>
+<text x="380" y="269" class="ts">S</text>
+<text x="380" y="288" class="ts">U</text>
+<path d="M206 10L206 290" class="s0 dot2"/>
+<path d="M10 146L410 146" class="s0 dot2"/>
+</svg>

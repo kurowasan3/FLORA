@@ -1,0 +1,70 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350">
+<rect x="40" y="62" width="156" height="234" class="sk b10"/>
+<path d="M43 62 L43 48 Q47 42 51 48 L51 62" class="sk b10"/>
+<path d="M56 62 L56 48 Q60 42 64 48 L64 62" class="sk b10"/>
+<path d="M69 62 L69 48 Q73 42 77 48 L77 62" class="sk b10"/>
+<path d="M82 62 L82 48 Q86 42 90 48 L90 62" class="sk b10"/>
+<path d="M95 62 L95 48 Q99 42 103 48 L103 62" class="sk b10"/>
+<path d="M108 62 L108 48 Q112 42 116 48 L116 62" class="sk b10"/>
+<path d="M121 62 L121 48 Q125 42 129 48 L129 62" class="sk b10"/>
+<path d="M134 62 L134 48 Q138 42 142 48 L142 62" class="sk b10"/>
+<path d="M147 62 L147 48 Q151 42 155 48 L155 62" class="sk b10"/>
+<path d="M160 62 L160 48 Q164 42 168 48 L168 62" class="sk b10"/>
+<path d="M173 62 L173 48 Q177 42 181 48 L181 62" class="sk b10"/>
+<ellipse cx="118" cy="200" rx="26" ry="30" class="sk b4"/>
+<rect x="206" y="62" width="124" height="234" class="sk b10"/>
+<path d="M209 62 L209 48 Q213 42 217 48 L217 62" class="sk b10"/>
+<path d="M222 62 L222 48 Q226 42 230 48 L230 62" class="sk b10"/>
+<path d="M235 62 L235 48 Q239 42 243 48 L243 62" class="sk b10"/>
+<path d="M248 62 L248 48 Q252 42 256 48 L256 62" class="sk b10"/>
+<path d="M261 62 L261 48 Q265 42 269 48 L269 62" class="sk b10"/>
+<path d="M274 62 L274 48 Q278 42 282 48 L282 62" class="sk b10"/>
+<path d="M287 62 L287 48 Q291 42 295 48 L295 62" class="sk b10"/>
+<path d="M300 62 L300 48 Q304 42 308 48 L308 62" class="sk b10"/>
+<path d="M313 62 L313 48 Q317 42 321 48 L321 62" class="sk b10"/>
+<ellipse cx="268" cy="200" rx="26" ry="30" class="sk b4"/>
+<rect x="26" y="302" width="318" height="7" class="sk b8"/>
+<text x="26" y="326" class="ts tn tk">基底膜</text>
+<text x="186" y="26" class="tn">腸管側</text>
+<path d="M196 68L206 68" class="sk w2"/>
+<path d="M196 73L206 73" class="sk w2"/>
+<path d="M196 78L206 78" class="sk w2"/>
+<path d="M196 92L206 92" class="sk w1"/>
+<path d="M196 97L206 97" class="sk w1"/>
+<path d="M196 102L206 102" class="sk w1"/>
+<path d="M156 91L196 91" class="s1 w2"/>
+<path d="M156 97L196 97" class="s1 w2"/>
+<path d="M156 103L196 103" class="s1 w2"/>
+<path d="M206 91L246 91" class="s1 w2"/>
+<path d="M206 97L246 97" class="s1 w2"/>
+<path d="M206 103L246 103" class="s1 w2"/>
+<rect x="192" y="124" width="4" height="22" class="f0 nos"/>
+<rect x="206" y="124" width="4" height="22" class="f0 nos"/>
+<path d="M196 128L206 128" class="sk w1"/>
+<path d="M196 135L206 135" class="sk w1"/>
+<path d="M196 142L206 142" class="sk w1"/>
+<path d="M192 126 C174 110 174 160 192 144" class="s2 w1"/>
+<path d="M192 129 C164 114 164 156 192 141" class="s2 w1"/>
+<path d="M210 126 C228 110 228 160 210 144" class="s2 w1"/>
+<path d="M210 129 C238 114 238 156 210 141" class="s2 w1"/>
+<rect x="194" y="249.5" width="14" height="5" class="sk fw"/>
+<rect x="194" y="257.5" width="14" height="5" class="sk fw"/>
+<rect x="194" y="265.5" width="14" height="5" class="sk fw"/>
+<rect x="250" y="292" width="34" height="4" class="f0 nos"/>
+<path d="M254 292 C250 272 284 272 280 292" class="s2 w1"/>
+<path d="M258 292 C254 262 280 262 276 292" class="s2 w1"/>
+<path d="M256 296L256 302" class="sk w1"/>
+<path d="M264 296L264 302" class="sk w1"/>
+<path d="M272 296L272 302" class="sk w1"/>
+<path d="M280 296L280 302" class="sk w1"/>
+<path d="M201 73L350 66" class="s0 w1"/>
+<text x="356" y="71" class="ts">ア</text>
+<path d="M201 97L350 98" class="s0 w1"/>
+<text x="356" y="103" class="ts">イ</text>
+<path d="M201 135L350 132" class="s0 w1"/>
+<text x="356" y="137" class="ts">ウ</text>
+<path d="M201 260L350 262" class="s0 w1"/>
+<text x="356" y="267" class="ts">エ</text>
+<path d="M286 294L350 294" class="s0 w1"/>
+<text x="356" y="299" class="ts">オ</text>
+</svg>

@@ -19,6 +19,11 @@
     "tex": "図は，イネ科のある系統の 6 つの属 A〜F と外群 O の系統関係（正しいと仮定する）と，それぞれの光合成の型（C$_3$ か C$_4$ か）を示したものである．図の (a)〜(l) は枝を表す．共通祖先は C$_3$ であったとし，枝の上で起こった形質の変化を「C$_4$ の獲得」「C$_4$ の喪失（C$_3$ への逆戻り）」として数える．最節約法では，変化の合計（重みをつける場合は重みの合計）が最も小さい筋書きを選ぶ．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -45,7 +50,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "scheme",
+   "alt": "外群 O と 6 属 A〜F の系統樹と光合成の型。根から外群 O への枝 (a) と内群への枝 (b) が出る。枝 (b) の先で A への枝 (c) と B〜F への枝 (d) に分かれる。枝 (d) の先で B と C の共通の枝 (e) と D〜F の共通の枝 (f) に分かれ，(e) の先は B への枝 (g) と C への枝 (h)，(f) の先は D への枝 (i) と E・F の共通の枝 (j)，(j) の先は E への枝 (k) と F への枝 (l)。C4 は B・C・E，C3 は O・A・D・F",
+   "width": 400,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -100,7 +115,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：外群 O と 6 属 A〜F の系統樹（O,(A,((B,C),(D,(E,F)))))）に枝 (a)〜(l) を記し，右端に各属の光合成の型（C3・C4）を示した図"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -112,17 +134,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

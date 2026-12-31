@@ -1,0 +1,96 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 288">
+<path d="M66 220L186 220" class="ax"/>
+<path d="M66 220L66 40" class="ax"/>
+<path d="M78 220L78 224" class="ax"/>
+<text x="78" y="237" class="tk">なし</text>
+<path d="M174 220L174 224" class="ax"/>
+<text x="174" y="237" class="tk">あり</text>
+<path d="M62 220L66 220" class="ax"/>
+<text x="59" y="224" class="tk te">400</text>
+<path d="M62 187.27L66 187.27" class="ax"/>
+<text x="59" y="191.27" class="tk te">500</text>
+<path d="M62 154.55L66 154.55" class="ax"/>
+<text x="59" y="158.55" class="tk te">600</text>
+<path d="M62 121.82L66 121.82" class="ax"/>
+<text x="59" y="125.82" class="tk te">700</text>
+<path d="M62 89.09L66 89.09" class="ax"/>
+<text x="59" y="93.09" class="tk te">800</text>
+<path d="M62 56.36L66 56.36" class="ax"/>
+<text x="59" y="60.36" class="tk te">900</text>
+<text x="60" y="32" class="ts tn">殻の厚さ（μm）</text>
+<path d="M66 203.64L186 203.64" class="grid"/>
+<path d="M66 187.27L186 187.27" class="grid"/>
+<path d="M66 170.91L186 170.91" class="grid"/>
+<path d="M66 154.55L186 154.55" class="grid"/>
+<path d="M66 138.18L186 138.18" class="grid"/>
+<path d="M66 121.82L186 121.82" class="grid"/>
+<path d="M66 105.45L186 105.45" class="grid"/>
+<path d="M66 89.09L186 89.09" class="grid"/>
+<path d="M66 72.73L186 72.73" class="grid"/>
+<path d="M66 56.36L186 56.36" class="grid"/>
+<path d="M66 40L186 40" class="grid"/>
+<path d="M78 203.64L174 121.82" class="s1 w2"/>
+<circle cx="78" cy="203.64" r="3.6" class="s1 fw"/>
+<circle cx="174" cy="121.82" r="3.6" class="s1 fw"/>
+<text x="183" y="125.82" class="ts tn tk">E1</text>
+<path d="M78 187.27L174 72.73" class="s1 w2"/>
+<rect x="74.4" y="183.67" width="7.2" height="7.2" class="s1 fw"/>
+<rect x="170.4" y="69.13" width="7.2" height="7.2" class="s1 fw"/>
+<text x="183" y="76.73" class="ts tn tk">E2</text>
+<path d="M78 170.91L174 56.36" class="s1 w2"/>
+<path d="M78 166.59L81.96 173.79L74.04 173.79Z" class="s1 fw"/>
+<path d="M174 52.04L177.96 59.24L170.04 59.24Z" class="s1 fw"/>
+<text x="183" y="60.36" class="ts tn tk">E3</text>
+<path d="M78 187.27L174 105.45" class="s1 w2"/>
+<path d="M78 182.59L81.6 187.27L78 191.95L74.4 187.27Z" class="s1 fw"/>
+<path d="M174 100.77L177.6 105.45L174 110.13L170.4 105.45Z" class="s1 fw"/>
+<text x="183" y="109.45" class="ts tn tk">E4</text>
+<text x="126" y="258">池 E</text>
+<path d="M266 220L386 220" class="ax"/>
+<path d="M266 220L266 40" class="ax"/>
+<path d="M278 220L278 224" class="ax"/>
+<text x="278" y="237" class="tk">なし</text>
+<path d="M374 220L374 224" class="ax"/>
+<text x="374" y="237" class="tk">あり</text>
+<path d="M262 220L266 220" class="ax"/>
+<text x="259" y="224" class="tk te">400</text>
+<path d="M262 187.27L266 187.27" class="ax"/>
+<text x="259" y="191.27" class="tk te">500</text>
+<path d="M262 154.55L266 154.55" class="ax"/>
+<text x="259" y="158.55" class="tk te">600</text>
+<path d="M262 121.82L266 121.82" class="ax"/>
+<text x="259" y="125.82" class="tk te">700</text>
+<path d="M262 89.09L266 89.09" class="ax"/>
+<text x="259" y="93.09" class="tk te">800</text>
+<path d="M262 56.36L266 56.36" class="ax"/>
+<text x="259" y="60.36" class="tk te">900</text>
+<path d="M266 203.64L386 203.64" class="grid"/>
+<path d="M266 187.27L386 187.27" class="grid"/>
+<path d="M266 170.91L386 170.91" class="grid"/>
+<path d="M266 154.55L386 154.55" class="grid"/>
+<path d="M266 138.18L386 138.18" class="grid"/>
+<path d="M266 121.82L386 121.82" class="grid"/>
+<path d="M266 105.45L386 105.45" class="grid"/>
+<path d="M266 89.09L386 89.09" class="grid"/>
+<path d="M266 72.73L386 72.73" class="grid"/>
+<path d="M266 56.36L386 56.36" class="grid"/>
+<path d="M266 40L386 40" class="grid"/>
+<path d="M278 187.27L374 170.91" class="s2 w2"/>
+<circle cx="278" cy="187.27" r="3.6" class="s2 fw"/>
+<circle cx="374" cy="170.91" r="3.6" class="s2 fw"/>
+<text x="383" y="174.91" class="ts tn tk">F1</text>
+<path d="M278 203.64L374 154.55" class="s2 w2"/>
+<rect x="274.4" y="200.04" width="7.2" height="7.2" class="s2 fw"/>
+<rect x="370.4" y="150.95" width="7.2" height="7.2" class="s2 fw"/>
+<text x="383" y="158.55" class="ts tn tk">F2</text>
+<path d="M278 170.91L374 187.27" class="s2 w2"/>
+<path d="M278 166.59L281.96 173.79L274.04 173.79Z" class="s2 fw"/>
+<path d="M374 182.95L377.96 190.15L370.04 190.15Z" class="s2 fw"/>
+<text x="383" y="191.27" class="ts tn tk">F3</text>
+<path d="M278 187.27L374 203.64" class="s2 w2"/>
+<path d="M278 182.59L281.6 187.27L278 191.95L274.4 187.27Z" class="s2 fw"/>
+<path d="M374 198.96L377.6 203.64L374 208.32L370.4 203.64Z" class="s2 fw"/>
+<text x="383" y="207.64" class="ts tn tk">F4</text>
+<text x="326" y="258">池 F</text>
+<text x="210" y="281" class="tn tk">横軸：ザリガニの化学物質</text>
+</svg>

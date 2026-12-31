@@ -1,0 +1,49 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 262">
+<path d="M36 82.25L36 189.5" class="sk w2"/>
+<path d="M22 135.88L36 135.88" class="sk w2"/>
+<path d="M82 53L82 111.5" class="sk w2"/>
+<path d="M36 82.25L82 82.25" class="sk w2"/>
+<path d="M174 40L174 66" class="sk w2"/>
+<path d="M82 53L174 53" class="sk w2"/>
+<path d="M174 40L220 40" class="sk w2"/>
+<path d="M174 66L220 66" class="sk w2"/>
+<path d="M128 92L128 131" class="sk w2"/>
+<path d="M82 111.5L128 111.5" class="sk w2"/>
+<path d="M128 92L220 92" class="sk w2"/>
+<path d="M174 118L174 144" class="sk w2"/>
+<path d="M128 131L174 131" class="sk w2"/>
+<path d="M174 118L220 118" class="sk w2"/>
+<path d="M174 144L220 144" class="sk w2"/>
+<path d="M128 170L128 209" class="sk w2"/>
+<path d="M36 189.5L128 189.5" class="sk w2"/>
+<path d="M128 170L220 170" class="sk w2"/>
+<path d="M174 196L174 222" class="sk w2"/>
+<path d="M128 209L174 209" class="sk w2"/>
+<path d="M174 196L220 196" class="sk w2"/>
+<path d="M174 222L220 222" class="sk w2"/>
+<text x="296" y="20" class="tn">発光器</text>
+<text x="228" y="45" class="ts tn">種1</text>
+<circle cx="282" cy="40" r="5" class="sk f0"/>
+<text x="292" y="45" class="ts tn">あり</text>
+<text x="228" y="71" class="ts tn">種2</text>
+<circle cx="282" cy="66" r="5" class="sk fw"/>
+<text x="292" y="71" class="ts tn">なし</text>
+<text x="228" y="97" class="ts tn">種3</text>
+<circle cx="282" cy="92" r="5" class="sk f0"/>
+<text x="292" y="97" class="ts tn">あり</text>
+<text x="228" y="123" class="ts tn">種4</text>
+<circle cx="282" cy="118" r="5" class="sk fw"/>
+<text x="292" y="123" class="ts tn">なし</text>
+<text x="228" y="149" class="ts tn">種5</text>
+<circle cx="282" cy="144" r="5" class="sk f0"/>
+<text x="292" y="149" class="ts tn">あり</text>
+<text x="228" y="175" class="ts tn">種6</text>
+<circle cx="282" cy="170" r="5" class="sk fw"/>
+<text x="292" y="175" class="ts tn">なし</text>
+<text x="228" y="201" class="ts tn">種7</text>
+<circle cx="282" cy="196" r="5" class="sk f0"/>
+<text x="292" y="201" class="ts tn">あり</text>
+<text x="228" y="227" class="ts tn">種8</text>
+<circle cx="282" cy="222" r="5" class="sk f0"/>
+<text x="292" y="227" class="ts tn">あり</text>
+</svg>

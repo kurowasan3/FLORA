@@ -1,0 +1,84 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+<path d="M54 220L384 220" class="grid"/>
+<path d="M54 192.86L384 192.86" class="grid"/>
+<path d="M54 165.71L384 165.71" class="grid"/>
+<path d="M54 138.57L384 138.57" class="grid"/>
+<path d="M54 111.43L384 111.43" class="grid"/>
+<path d="M54 84.29L384 84.29" class="grid"/>
+<path d="M54 57.14L384 57.14" class="grid"/>
+<path d="M54 30L384 30" class="grid"/>
+<path d="M54 30L54 220" class="grid"/>
+<path d="M109 30L109 220" class="grid"/>
+<path d="M164 30L164 220" class="grid"/>
+<path d="M219 30L219 220" class="grid"/>
+<path d="M274 30L274 220" class="grid"/>
+<path d="M329 30L329 220" class="grid"/>
+<path d="M384 30L384 220" class="grid"/>
+<path d="M54 220L384 220" class="ax"/>
+<path d="M54 220L54 30" class="ax"/>
+<path d="M54 220L54 224" class="ax"/>
+<text x="54" y="237" class="tk">0</text>
+<path d="M109 220L109 224" class="ax"/>
+<text x="109" y="237" class="tk">1</text>
+<path d="M164 220L164 224" class="ax"/>
+<text x="164" y="237" class="tk">2</text>
+<path d="M219 220L219 224" class="ax"/>
+<text x="219" y="237" class="tk">3</text>
+<path d="M274 220L274 224" class="ax"/>
+<text x="274" y="237" class="tk">4</text>
+<path d="M329 220L329 224" class="ax"/>
+<text x="329" y="237" class="tk">5</text>
+<path d="M384 220L384 224" class="ax"/>
+<text x="384" y="237" class="tk">6</text>
+<path d="M50 220L54 220" class="ax"/>
+<text x="47" y="224" class="tk te">0</text>
+<path d="M50 192.86L54 192.86" class="ax"/>
+<text x="47" y="196.86" class="tk te">10</text>
+<path d="M50 165.71L54 165.71" class="ax"/>
+<text x="47" y="169.71" class="tk te">20</text>
+<path d="M50 138.57L54 138.57" class="ax"/>
+<text x="47" y="142.57" class="tk te">30</text>
+<path d="M50 111.43L54 111.43" class="ax"/>
+<text x="47" y="115.43" class="tk te">40</text>
+<path d="M50 84.29L54 84.29" class="ax"/>
+<text x="47" y="88.29" class="tk te">50</text>
+<path d="M50 57.14L54 57.14" class="ax"/>
+<text x="47" y="61.14" class="tk te">60</text>
+<path d="M50 30L54 30" class="ax"/>
+<text x="47" y="34" class="tk te">70</text>
+<text x="219" y="256" class="tn">水平に置いてからの時間（時間）</text>
+<text x="48" y="22" class="ts tn">屈曲角度（度）</text>
+<path d="M54 220L109 171.14L164 122.29L219 84.29L274 62.57L329 51.71L384 49" class="s1 w2"/>
+<circle cx="54" cy="220" r="4" class="s1 f1"/>
+<circle cx="109" cy="171.14" r="4" class="s1 f1"/>
+<circle cx="164" cy="122.29" r="4" class="s1 f1"/>
+<circle cx="219" cy="84.29" r="4" class="s1 f1"/>
+<circle cx="274" cy="62.57" r="4" class="s1 f1"/>
+<circle cx="329" cy="51.71" r="4" class="s1 f1"/>
+<circle cx="384" cy="49" r="4" class="s1 f1"/>
+<path d="M54 220L109 176.57L164 130.43L219 92.43L274 70.71L329 57.14L384 51.71" class="s2 w2 dash"/>
+<rect x="50" y="216" width="8" height="8" class="s2 fw"/>
+<rect x="105" y="172.57" width="8" height="8" class="s2 fw"/>
+<rect x="160" y="126.43" width="8" height="8" class="s2 fw"/>
+<rect x="215" y="88.43" width="8" height="8" class="s2 fw"/>
+<rect x="270" y="66.71" width="8" height="8" class="s2 fw"/>
+<rect x="325" y="53.14" width="8" height="8" class="s2 fw"/>
+<rect x="380" y="47.71" width="8" height="8" class="s2 fw"/>
+<path d="M54 220L109 217.29L164 214.57L219 214.57L274 211.86L329 211.86L384 211.86" class="s4 w2"/>
+<path d="M54 215.2L58.4 223.2L49.6 223.2Z" class="s4 f4"/>
+<path d="M109 212.49L113.4 220.49L104.6 220.49Z" class="s4 f4"/>
+<path d="M164 209.77L168.4 217.77L159.6 217.77Z" class="s4 f4"/>
+<path d="M219 209.77L223.4 217.77L214.6 217.77Z" class="s4 f4"/>
+<path d="M274 207.06L278.4 215.06L269.6 215.06Z" class="s4 f4"/>
+<path d="M329 207.06L333.4 215.06L324.6 215.06Z" class="s4 f4"/>
+<path d="M384 207.06L388.4 215.06L379.6 215.06Z" class="s4 f4"/>
+<path d="M270 140L296 140" class="s1 w2"/>
+<circle cx="283" cy="140" r="4.5" class="s1 f1"/>
+<text x="302" y="144" class="ts tn">群 A</text>
+<path d="M270 160L296 160" class="s2 w2 dash"/>
+<rect x="278.5" y="155.5" width="9" height="9" class="s2 fw"/>
+<text x="302" y="164" class="ts tn">群 C</text>
+<path d="M270 180L296 180" class="s4 w2"/>
+<path d="M283 174.6L287.95 183.6L278.05 183.6Z" class="s4 f4"/>
+<text x="302" y="184" class="ts tn">群 B</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200">
+<circle cx="40" cy="60" r="18" class="sk b9"/>
+<text x="40" y="65" class="tk">（あ）</text>
+<circle cx="40" cy="170" r="18" class="sk b9"/>
+<text x="40" y="175" class="tk">（い）</text>
+<circle cx="220" cy="60" r="18" class="sk b9"/>
+<text x="220" y="65" class="tk">（う）</text>
+<circle cx="220" cy="170" r="18" class="sk b9"/>
+<text x="220" y="175" class="tk">（お）</text>
+<circle cx="370" cy="60" r="18" class="sk b9"/>
+<text x="370" y="65" class="tk">（え）</text>
+<path d="M58 60L196 60" class="sk w2"/>
+<circle cx="196" cy="60" r="5" class="sk f0"/>
+<path d="M120.1 56L120.1 38" class="s1 w2"/>
+<text x="120.1" y="32" class="tn c1">a</text>
+<path d="M58 170L110 170" class="sk w2"/>
+<path d="M64 166L64 146" class="s1 w2"/>
+<text x="64" y="140" class="tn c1">b</text>
+<path d="M110 170L198 72" class="sk w2"/>
+<circle cx="198" cy="72" r="5" class="sk f0"/>
+<path d="M110 170L196 170" class="sk w2"/>
+<circle cx="196" cy="170" r="5" class="sk f0"/>
+<path d="M238 60L346 60" class="sk w2"/>
+<circle cx="346" cy="60" r="5" class="sk f0"/>
+<path d="M286.6 56L286.6 38" class="s1 w2"/>
+<text x="286.6" y="32" class="tn c1">c</text>
+<path d="M370 78L370 140" class="sk w2"/>
+<path d="M366 108L346 108" class="s1 w2"/>
+<text x="338" y="112" class="te tn c1">d</text>
+<path d="M238 170L330 170" class="sk w2"/>
+<path d="M286 166L286 146" class="s1 w2"/>
+<text x="286" y="140" class="tn c1">e</text>
+</svg>

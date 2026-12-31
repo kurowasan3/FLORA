@@ -1,0 +1,37 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330">
+<path d="M58 112L378 112" class="ax"/>
+<path d="M58 112L58 30" class="ax"/>
+<path d="M118 112L118 116" class="ax"/>
+<text x="118" y="129" class="tk">2</text>
+<path d="M218 112L218 116" class="ax"/>
+<text x="218" y="129" class="tk">3</text>
+<path d="M318 112L318 116" class="ax"/>
+<text x="318" y="129" class="tk">4</text>
+<text x="218" y="148" class="tn">細胞 1 個あたりの DNA 量（相対値）</text>
+<text x="52" y="22" class="ts tn">細胞数の割合</text>
+<rect x="105" y="43.67" width="26" height="68.33" class="s0 w1 b1"/>
+<rect x="138" y="105.17" width="26" height="6.83" class="s0 w1 b1"/>
+<rect x="172" y="105.17" width="26" height="6.83" class="s0 w1 b1"/>
+<rect x="205" y="105.17" width="26" height="6.83" class="s0 w1 b1"/>
+<rect x="238" y="105.17" width="26" height="6.83" class="s0 w1 b1"/>
+<rect x="272" y="105.17" width="26" height="6.83" class="s0 w1 b1"/>
+<rect x="305" y="77.83" width="26" height="34.17" class="s0 w1 b1"/>
+<text x="378" y="22" class="te tl">集団 P</text>
+<path d="M58 272L378 272" class="ax"/>
+<path d="M58 272L58 190" class="ax"/>
+<path d="M118 272L118 276" class="ax"/>
+<text x="118" y="289" class="tk">2</text>
+<path d="M218 272L218 276" class="ax"/>
+<text x="218" y="289" class="tk">3</text>
+<path d="M318 272L318 276" class="ax"/>
+<text x="318" y="289" class="tk">4</text>
+<text x="218" y="308" class="tn">細胞 1 個あたりの DNA 量（相対値）</text>
+<text x="52" y="182" class="ts tn">細胞数の割合</text>
+<rect x="138" y="253.69" width="26" height="18.31" class="s0 w1 b1"/>
+<rect x="172" y="253.69" width="26" height="18.31" class="s0 w1 b1"/>
+<rect x="205" y="253.69" width="26" height="18.31" class="s0 w1 b1"/>
+<rect x="238" y="253.69" width="26" height="18.31" class="s0 w1 b1"/>
+<rect x="272" y="253.69" width="26" height="18.31" class="s0 w1 b1"/>
+<rect x="305" y="226.9" width="26" height="45.1" class="s0 w1 b1"/>
+<text x="378" y="182" class="te tl">集団 Q</text>
+</svg>

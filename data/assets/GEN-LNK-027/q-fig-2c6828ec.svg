@@ -1,0 +1,46 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<path d="M56 226L356 226" class="grid"/>
+<path d="M56 179.5L356 179.5" class="grid"/>
+<path d="M56 133L356 133" class="grid"/>
+<path d="M56 86.5L356 86.5" class="grid"/>
+<path d="M56 40L356 40" class="grid"/>
+<path d="M112.25 40L112.25 226" class="grid"/>
+<path d="M206 40L206 226" class="grid"/>
+<path d="M299.75 40L299.75 226" class="grid"/>
+<path d="M56 226L356 226" class="ax"/>
+<path d="M56 226L56 40" class="ax"/>
+<path d="M112.25 226L112.25 230" class="ax"/>
+<text x="112.25" y="243" class="tk">M₁M₁</text>
+<path d="M206 226L206 230" class="ax"/>
+<text x="206" y="243" class="tk">M₁M₂</text>
+<path d="M299.75 226L299.75 230" class="ax"/>
+<text x="299.75" y="243" class="tk">M₂M₂</text>
+<path d="M52 226L56 226" class="ax"/>
+<text x="49" y="230" class="tk te">0</text>
+<path d="M52 179.5L56 179.5" class="ax"/>
+<text x="49" y="183.5" class="tk te">50</text>
+<path d="M52 133L56 133" class="ax"/>
+<text x="49" y="137" class="tk te">100</text>
+<path d="M52 86.5L56 86.5" class="ax"/>
+<text x="49" y="90.5" class="tk te">150</text>
+<path d="M52 40L56 40" class="ax"/>
+<text x="49" y="44" class="tk te">200</text>
+<text x="206" y="262" class="tn">マーカー M の型</text>
+<text x="50" y="32" class="ts tn">個体数</text>
+<rect x="77.56" y="134.86" width="33.75" height="91.14" class="sk b2"/>
+<rect x="171.31" y="54.88" width="33.75" height="171.12" class="sk b2"/>
+<rect x="265.06" y="209.26" width="33.75" height="16.74" class="sk b2"/>
+<rect x="113.19" y="225.07" width="33.75" height="0.93" class="sk fw"/>
+<rect x="206.94" y="209.26" width="33.75" height="16.74" class="sk fw"/>
+<rect x="300.69" y="150.67" width="33.75" height="75.33" class="sk fw"/>
+<text x="94.44" y="128.86" class="tk">98</text>
+<text x="130.06" y="219.07" class="tk">1</text>
+<text x="188.19" y="48.88" class="tk">184</text>
+<text x="223.81" y="203.26" class="tk">18</text>
+<text x="281.94" y="203.26" class="tk">18</text>
+<text x="317.56" y="144.67" class="tk">81</text>
+<rect x="270" y="14" width="14" height="12" class="sk b2"/>
+<text x="290" y="25" class="ts tn">赤花</text>
+<rect x="330" y="14" width="14" height="12" class="sk fw"/>
+<text x="350" y="25" class="ts tn">白花</text>
+</svg>

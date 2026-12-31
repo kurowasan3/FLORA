@@ -19,6 +19,11 @@
     "tex": "図は，ある暖温帯の地域に生育する樹木 A，B の幼木について，光の強さと葉の面積あたりの $\\ce{CO2}$ 吸収速度（見かけの光合成速度，相対値）の関係を調べたものである．光が弱い範囲では，A，B のグラフはどちらも傾き $0.5$ の直線である（横軸の細い目盛りは $2\\,\\mathrm{klx}$ ごと）．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -41,7 +46,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "横軸に光の強さ（0〜50 klx，細い目盛りは 2 klx ごと），縦軸に CO2 吸収速度（相対値，−4〜18）をとったグラフ。A（実線）は光の強さ 0 で −3 から傾き 0.5 の直線で上がり，40 klx で 17 に達してそれより強い光では一定。B（破線）は光の強さ 0 で −1 から傾き 0.5 の直線で上がり，12 klx で 5 に達してそれより強い光では一定",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -95,7 +110,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：樹木 A（実線，縦軸の切片 −3，40 klx で 17 に飽和）と B（破線，切片 −1，12 klx で 5 に飽和）の光-光合成曲線（弱光域は傾き 0.5 の直線，方眼つき）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -107,17 +129,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

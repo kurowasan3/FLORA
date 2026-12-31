@@ -1,0 +1,44 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230">
+<rect x="18" y="26" width="120" height="128" rx="4" class="sk w1 b6"/>
+<rect x="22" y="30" width="112" height="120" rx="4" class="sk w1 b5"/>
+<circle cx="50" cy="30" r="5" class="sk fw"/>
+<circle cx="106" cy="30" r="5" class="sk fw"/>
+<circle cx="50" cy="150" r="5" class="sk fw"/>
+<circle cx="106" cy="150" r="5" class="sk fw"/>
+<circle cx="22" cy="60" r="5" class="sk fw"/>
+<circle cx="22" cy="120" r="5" class="sk fw"/>
+<circle cx="134" cy="90" r="5" class="sk fw"/>
+<rect x="129" y="47" width="10" height="10" class="sk f0"/>
+<rect x="129" y="123" width="10" height="10" class="sk f0"/>
+<text x="78" y="95" class="tn">細胞 1</text>
+<rect x="144" y="26" width="120" height="128" rx="4" class="sk w1 b6"/>
+<rect x="148" y="30" width="112" height="120" rx="4" class="sk w1 b5"/>
+<circle cx="176" cy="30" r="5" class="sk fw"/>
+<circle cx="232" cy="30" r="5" class="sk fw"/>
+<circle cx="176" cy="150" r="5" class="sk fw"/>
+<circle cx="232" cy="150" r="5" class="sk fw"/>
+<circle cx="148" cy="60" r="5" class="sk fw"/>
+<circle cx="148" cy="120" r="5" class="sk fw"/>
+<circle cx="260" cy="90" r="5" class="sk fw"/>
+<rect x="255" y="47" width="10" height="10" class="sk f0"/>
+<rect x="255" y="123" width="10" height="10" class="sk f0"/>
+<text x="204" y="95" class="tn">細胞 2</text>
+<rect x="270" y="26" width="120" height="128" rx="4" class="sk w1 b6"/>
+<rect x="274" y="30" width="112" height="120" rx="4" class="sk w1 b5"/>
+<circle cx="302" cy="30" r="5" class="sk fw"/>
+<circle cx="358" cy="30" r="5" class="sk fw"/>
+<circle cx="302" cy="150" r="5" class="sk fw"/>
+<circle cx="358" cy="150" r="5" class="sk fw"/>
+<circle cx="274" cy="60" r="5" class="sk fw"/>
+<circle cx="274" cy="120" r="5" class="sk fw"/>
+<circle cx="386" cy="90" r="5" class="sk fw"/>
+<rect x="381" y="47" width="10" height="10" class="sk f0"/>
+<rect x="381" y="123" width="10" height="10" class="sk f0"/>
+<text x="330" y="95" class="tn">細胞 3</text>
+<text x="14" y="170" class="ts tn">左</text>
+<text x="406" y="170" class="te tn">右</text>
+<circle cx="90" cy="200" r="5" class="sk fw"/>
+<text x="100" y="205" class="ts tn">取り込み輸送体</text>
+<rect x="245" y="195" width="10" height="10" class="sk f0"/>
+<text x="262" y="205" class="ts tn">排出輸送体</text>
+</svg>

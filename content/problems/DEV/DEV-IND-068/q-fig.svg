@@ -1,0 +1,25 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230">
+<text x="80" y="24" class="tn">実験 1</text>
+<circle cx="80" cy="118" r="46" class="sk w2 b7"/>
+<path d="M80 62L80 174" class="s0 w1 dot2"/>
+<text x="210" y="24" class="tn">実験 2</text>
+<circle cx="210" cy="118" r="46" class="sk w2 b7"/>
+<path d="M210 62L210 174" class="s0 w1 dot2"/>
+<text x="340" y="24" class="tn">実験 3</text>
+<circle cx="340" cy="118" r="46" class="sk w2 b7"/>
+<path d="M340 62L340 174" class="s0 w1 dot2"/>
+<text x="80" y="56" class="tn tk">動物極</text>
+<text x="80" y="190" class="tn tk">植物極</text>
+<text x="210" y="56" class="tn tk">動物極</text>
+<text x="210" y="190" class="tn tk">植物極</text>
+<text x="340" y="56" class="tn tk">動物極</text>
+<text x="340" y="190" class="tn tk">植物極</text>
+<path d="M80 68L80 168" class="s2 w3 dash"/>
+<path d="M158 118L262 118" class="s2 w3 dash"/>
+<path d="M340 68L340 168" class="s2 w3 dash"/>
+<path d="M340 118L392 118" class="s2 w3 dash"/>
+<path d="M16 212L40 212" class="s2 w3 dash"/>
+<text x="46" y="216" class="ts tn tk">切断面</text>
+<path d="M130 212L154 212" class="s0 w1 dot2"/>
+<text x="160" y="216" class="ts tn tk">卵軸</text>
+</svg>

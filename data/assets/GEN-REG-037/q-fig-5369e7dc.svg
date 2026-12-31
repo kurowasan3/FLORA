@@ -1,0 +1,43 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 228">
+<path d="M26 52L364 52" class="sk w1"/>
+<rect x="40" y="40" width="44" height="24" class="sk w1 b1"/>
+<text x="62" y="56" class="tk">1</text>
+<rect x="110" y="40" width="34" height="24" class="sk w1 b8"/>
+<text x="127" y="56" class="tk">2</text>
+<rect x="170" y="40" width="34" height="24" class="sk w1 b8"/>
+<text x="187" y="56" class="tk">3</text>
+<rect x="230" y="40" width="34" height="24" class="sk w1 b2"/>
+<text x="247" y="56" class="tk">4</text>
+<rect x="290" y="40" width="60" height="24" class="sk w1 b8"/>
+<text x="320" y="56" class="tk">5</text>
+<text x="62" y="26" class="tk tn">移行シグナル</text>
+<path d="M62 30L62 40" class="sk w1 dot2"/>
+<text x="247" y="26" class="tk tn">膜貫通領域</text>
+<path d="M247 30L247 40" class="sk w1 dot2"/>
+<text x="354" y="26" class="te tk tn">終止コドン</text>
+<path d="M336 30L336 40" class="sk w1 dot2"/>
+<text x="8" y="78" class="ts tk tn">遺伝子 M</text>
+<path d="M120 68L120 104" class="sk w1"/>
+<path d="M120 104L116.88 96.63L123.12 96.63Z" class="f0 nos"/>
+<text x="130" y="88" class="ts tk tn">スプライシング</text>
+<rect x="40" y="118" width="44" height="24" class="sk w1 b1"/>
+<text x="62" y="134" class="tk">1</text>
+<rect x="84" y="118" width="34" height="24" class="sk w1 b8"/>
+<text x="101" y="134" class="tk">2</text>
+<rect x="118" y="118" width="34" height="24" class="sk w1 b8"/>
+<text x="135" y="134" class="tk">3</text>
+<rect x="152" y="118" width="34" height="24" class="sk w1 b2"/>
+<text x="169" y="134" class="tk">4</text>
+<rect x="186" y="118" width="60" height="24" class="sk w1 b8"/>
+<text x="216" y="134" class="tk">5</text>
+<text x="256" y="134" class="ts tk tn">型 a の mRNA</text>
+<rect x="40" y="178" width="44" height="24" class="sk w1 b1"/>
+<text x="62" y="194" class="tk">1</text>
+<rect x="84" y="178" width="34" height="24" class="sk w1 b8"/>
+<text x="101" y="194" class="tk">2</text>
+<rect x="118" y="178" width="34" height="24" class="sk w1 b8"/>
+<text x="135" y="194" class="tk">3</text>
+<rect x="152" y="178" width="60" height="24" class="sk w1 b8"/>
+<text x="182" y="194" class="tk">5</text>
+<text x="222" y="194" class="ts tk tn">型 b の mRNA</text>
+</svg>

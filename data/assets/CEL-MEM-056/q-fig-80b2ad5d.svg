@@ -1,0 +1,76 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 300">
+<path d="M50 240L300 240" class="grid"/>
+<path d="M50 219.4L300 219.4" class="grid"/>
+<path d="M50 198.8L300 198.8" class="grid"/>
+<path d="M50 178.2L300 178.2" class="grid"/>
+<path d="M50 157.6L300 157.6" class="grid"/>
+<path d="M50 137L300 137" class="grid"/>
+<path d="M50 116.4L300 116.4" class="grid"/>
+<path d="M50 95.8L300 95.8" class="grid"/>
+<path d="M50 75.2L300 75.2" class="grid"/>
+<path d="M50 54.6L300 54.6" class="grid"/>
+<path d="M50 34L300 34" class="grid"/>
+<path d="M50 34L50 240" class="grid"/>
+<path d="M100 34L100 240" class="grid"/>
+<path d="M150 34L150 240" class="grid"/>
+<path d="M200 34L200 240" class="grid"/>
+<path d="M250 34L250 240" class="grid"/>
+<path d="M300 34L300 240" class="grid"/>
+<path d="M50 240L300 240" class="ax"/>
+<path d="M50 240L50 34" class="ax"/>
+<path d="M50 240L50 244" class="ax"/>
+<text x="50" y="257" class="tk">0</text>
+<path d="M100 240L100 244" class="ax"/>
+<text x="100" y="257" class="tk">2</text>
+<path d="M150 240L150 244" class="ax"/>
+<text x="150" y="257" class="tk">4</text>
+<path d="M200 240L200 244" class="ax"/>
+<text x="200" y="257" class="tk">6</text>
+<path d="M250 240L250 244" class="ax"/>
+<text x="250" y="257" class="tk">8</text>
+<path d="M300 240L300 244" class="ax"/>
+<text x="300" y="257" class="tk">10</text>
+<path d="M46 240L50 240" class="ax"/>
+<text x="43" y="244" class="tk te">0.0</text>
+<path d="M46 219.4L50 219.4" class="ax"/>
+<path d="M46 198.8L50 198.8" class="ax"/>
+<text x="43" y="202.8" class="tk te">0.4</text>
+<path d="M46 178.2L50 178.2" class="ax"/>
+<path d="M46 157.6L50 157.6" class="ax"/>
+<text x="43" y="161.6" class="tk te">0.8</text>
+<path d="M46 137L50 137" class="ax"/>
+<path d="M46 116.4L50 116.4" class="ax"/>
+<text x="43" y="120.4" class="tk te">1.2</text>
+<path d="M46 95.8L50 95.8" class="ax"/>
+<path d="M46 75.2L50 75.2" class="ax"/>
+<text x="43" y="79.2" class="tk te">1.6</text>
+<path d="M46 54.6L50 54.6" class="ax"/>
+<path d="M46 34L50 34" class="ax"/>
+<text x="43" y="38" class="tk te">2.0</text>
+<text x="175" y="276" class="tn">ATP を加えてからの時間（分）</text>
+<text x="44" y="26" class="ts tn">物質量（μmol）</text>
+<path d="M50 240L300 54.6" class="s1 w2"/>
+<circle cx="50" cy="240" r="4" class="s1 f1"/>
+<circle cx="100" cy="202.92" r="4" class="s1 f1"/>
+<circle cx="150" cy="165.84" r="4" class="s1 f1"/>
+<circle cx="200" cy="128.76" r="4" class="s1 f1"/>
+<circle cx="250" cy="91.68" r="4" class="s1 f1"/>
+<circle cx="300" cy="54.6" r="4" class="s1 f1"/>
+<text x="310" y="58.6" class="ts tn tk c1">小胞に入った Na⁺</text>
+<path d="M50 240L300 116.4" class="s2 w2 dash"/>
+<rect x="46" y="236" width="8" height="8" class="s2 f2"/>
+<rect x="96" y="211.28" width="8" height="8" class="s2 f2"/>
+<rect x="146" y="186.56" width="8" height="8" class="s2 f2"/>
+<rect x="196" y="161.84" width="8" height="8" class="s2 f2"/>
+<rect x="246" y="137.12" width="8" height="8" class="s2 f2"/>
+<rect x="296" y="112.4" width="8" height="8" class="s2 f2"/>
+<text x="310" y="120.4" class="ts tn tk c2">小胞から出た K⁺</text>
+<path d="M50 240L300 178.2" class="s3 w2 dot2"/>
+<path d="M50 235.2L54.4 243.2L45.6 243.2Z" class="s3 fw"/>
+<path d="M100 222.84L104.4 230.84L95.6 230.84Z" class="s3 fw"/>
+<path d="M150 210.48L154.4 218.48L145.6 218.48Z" class="s3 fw"/>
+<path d="M200 198.12L204.4 206.12L195.6 206.12Z" class="s3 fw"/>
+<path d="M250 185.76L254.4 193.76L245.6 193.76Z" class="s3 fw"/>
+<path d="M300 173.4L304.4 181.4L295.6 181.4Z" class="s3 fw"/>
+<text x="310" y="182.2" class="ts tn tk c3">分解された ATP</text>
+</svg>

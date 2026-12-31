@@ -1,0 +1,61 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<path d="M62 238L392 238" class="grid"/>
+<path d="M62 197.2L392 197.2" class="grid"/>
+<path d="M62 156.4L392 156.4" class="grid"/>
+<path d="M62 115.6L392 115.6" class="grid"/>
+<path d="M62 74.8L392 74.8" class="grid"/>
+<path d="M62 34L392 34" class="grid"/>
+<path d="M62 34L62 238" class="grid"/>
+<path d="M117 34L117 238" class="grid"/>
+<path d="M172 34L172 238" class="grid"/>
+<path d="M227 34L227 238" class="grid"/>
+<path d="M282 34L282 238" class="grid"/>
+<path d="M337 34L337 238" class="grid"/>
+<path d="M392 34L392 238" class="grid"/>
+<path d="M62 238L392 238" class="ax"/>
+<path d="M62 238L62 34" class="ax"/>
+<path d="M62 238L62 242" class="ax"/>
+<text x="62" y="255" class="tk">0</text>
+<path d="M117 238L117 242" class="ax"/>
+<text x="117" y="255" class="tk">400</text>
+<path d="M172 238L172 242" class="ax"/>
+<text x="172" y="255" class="tk">800</text>
+<path d="M227 238L227 242" class="ax"/>
+<text x="227" y="255" class="tk">1200</text>
+<path d="M282 238L282 242" class="ax"/>
+<text x="282" y="255" class="tk">1600</text>
+<path d="M337 238L337 242" class="ax"/>
+<text x="337" y="255" class="tk">2000</text>
+<path d="M392 238L392 242" class="ax"/>
+<text x="392" y="255" class="tk">2400</text>
+<path d="M58 238L62 238" class="ax"/>
+<text x="55" y="242" class="tk te">0</text>
+<path d="M58 197.2L62 197.2" class="ax"/>
+<text x="55" y="201.2" class="tk te">400</text>
+<path d="M58 156.4L62 156.4" class="ax"/>
+<text x="55" y="160.4" class="tk te">800</text>
+<path d="M58 115.6L62 115.6" class="ax"/>
+<text x="55" y="119.6" class="tk te">1200</text>
+<path d="M58 74.8L62 74.8" class="ax"/>
+<text x="55" y="78.8" class="tk te">1600</text>
+<path d="M58 34L62 34" class="ax"/>
+<text x="55" y="38" class="tk te">2000</text>
+<text x="227" y="274" class="tn">端 L からの距離（bp）</text>
+<text x="56" y="26" class="ts tn">mRNA の長さ（塩基）</text>
+<path d="M89.5 238L89.5 34" class="grid"/>
+<path d="M144.5 238L144.5 34" class="grid"/>
+<path d="M199.5 238L199.5 34" class="grid"/>
+<path d="M254.5 238L254.5 34" class="grid"/>
+<path d="M309.5 238L309.5 34" class="grid"/>
+<path d="M364.5 238L364.5 34" class="grid"/>
+<path d="M62 217.6L392 217.6" class="grid"/>
+<path d="M62 176.8L392 176.8" class="grid"/>
+<path d="M62 136L392 136" class="grid"/>
+<path d="M62 95.2L392 95.2" class="grid"/>
+<path d="M62 54.4L392 54.4" class="grid"/>
+<circle cx="117" cy="217.6" r="5" class="s1 f1"/>
+<circle cx="172" cy="176.8" r="5" class="s1 f1"/>
+<circle cx="227" cy="136" r="5" class="s1 f1"/>
+<circle cx="282" cy="95.2" r="5" class="s1 f1"/>
+<circle cx="337" cy="54.4" r="5" class="s1 f1"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270">
+<path d="M50 220L370 220" class="ax"/>
+<path d="M50 220L50 40" class="ax"/>
+<path d="M103.33 220L103.33 224" class="ax"/>
+<text x="103.33" y="237" class="tk">A が固定</text>
+<path d="M210 220L210 224" class="ax"/>
+<text x="210" y="237" class="tk">A が消失</text>
+<path d="M316.67 220L316.67 224" class="ax"/>
+<text x="316.67" y="237" class="tk">両方が残る</text>
+<path d="M46 220L50 220" class="ax"/>
+<text x="43" y="224" class="tk te">0</text>
+<path d="M46 184L50 184" class="ax"/>
+<text x="43" y="188" class="tk te">20</text>
+<path d="M46 148L50 148" class="ax"/>
+<text x="43" y="152" class="tk te">40</text>
+<path d="M46 112L50 112" class="ax"/>
+<text x="43" y="116" class="tk te">60</text>
+<path d="M46 76L50 76" class="ax"/>
+<text x="43" y="80" class="tk te">80</text>
+<path d="M46 40L50 40" class="ax"/>
+<text x="43" y="44" class="tk te">100</text>
+<text x="44" y="32" class="ts tn">集団の数</text>
+<path d="M50 184L370 184" class="grid"/>
+<path d="M50 148L370 148" class="grid"/>
+<path d="M50 112L370 112" class="grid"/>
+<path d="M50 76L370 76" class="grid"/>
+<path d="M50 40L370 40" class="grid"/>
+<rect x="70.27" y="167.8" width="32" height="52.2" class="s1 w1 b1"/>
+<rect x="104.4" y="207.4" width="32" height="12.6" class="s2 w1 fw"/>
+<text x="86.27" y="162.8" class="tk">29</text>
+<text x="120.4" y="202.4" class="tk">7</text>
+<rect x="176.93" y="99.4" width="32" height="120.6" class="s1 w1 b1"/>
+<rect x="211.07" y="182.2" width="32" height="37.8" class="s2 w1 fw"/>
+<text x="192.93" y="94.4" class="tk">67</text>
+<text x="227.07" y="177.2" class="tk">21</text>
+<rect x="283.6" y="212.8" width="32" height="7.2" class="s1 w1 b1"/>
+<rect x="317.73" y="90.4" width="32" height="129.6" class="s2 w1 fw"/>
+<text x="299.6" y="207.8" class="tk">4</text>
+<text x="333.73" y="85.4" class="tk">72</text>
+<rect x="250" y="14" width="16" height="11" class="b1 s1 w1"/>
+<text x="271" y="24" class="ts tn tk">N = 10</text>
+<rect x="320" y="14" width="16" height="11" class="fw s2 w1"/>
+<text x="341" y="24" class="ts tn tk">N = 50</text>
+<text x="210" y="262" class="tn">30 世代目の状態</text>
+</svg>

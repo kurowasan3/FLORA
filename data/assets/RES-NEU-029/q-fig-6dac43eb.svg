@@ -1,0 +1,57 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<path d="M52 226L372 226" class="grid"/>
+<path d="M52 188.8L372 188.8" class="grid"/>
+<path d="M52 151.6L372 151.6" class="grid"/>
+<path d="M52 114.4L372 114.4" class="grid"/>
+<path d="M52 77.2L372 77.2" class="grid"/>
+<path d="M52 40L372 40" class="grid"/>
+<path d="M97.71 40L97.71 226" class="grid"/>
+<path d="M173.9 40L173.9 226" class="grid"/>
+<path d="M250.1 40L250.1 226" class="grid"/>
+<path d="M326.29 40L326.29 226" class="grid"/>
+<path d="M52 226L372 226" class="ax"/>
+<path d="M52 226L52 40" class="ax"/>
+<path d="M97.71 226L97.71 230" class="ax"/>
+<text x="97.71" y="243" class="tk">a</text>
+<path d="M173.9 226L173.9 230" class="ax"/>
+<text x="173.9" y="243" class="tk">b</text>
+<path d="M250.1 226L250.1 230" class="ax"/>
+<text x="250.1" y="243" class="tk">c</text>
+<path d="M326.29 226L326.29 230" class="ax"/>
+<text x="326.29" y="243" class="tk">d</text>
+<path d="M48 226L52 226" class="ax"/>
+<text x="45" y="230" class="tk te">0</text>
+<path d="M48 188.8L52 188.8" class="ax"/>
+<text x="45" y="192.8" class="tk te">20</text>
+<path d="M48 151.6L52 151.6" class="ax"/>
+<text x="45" y="155.6" class="tk te">40</text>
+<path d="M48 114.4L52 114.4" class="ax"/>
+<text x="45" y="118.4" class="tk te">60</text>
+<path d="M48 77.2L52 77.2" class="ax"/>
+<text x="45" y="81.2" class="tk te">80</text>
+<path d="M48 40L52 40" class="ax"/>
+<text x="45" y="44" class="tk te">100</text>
+<text x="212" y="262" class="tn">加えたもの</text>
+<text x="46" y="32" class="ts tn">崩壊率（%）</text>
+<rect x="74.86" y="211.12" width="22.86" height="14.88" class="sk b1"/>
+<rect x="151.05" y="205.54" width="22.86" height="20.46" class="sk b1"/>
+<rect x="227.24" y="84.64" width="22.86" height="141.36" class="sk b1"/>
+<rect x="303.43" y="207.4" width="22.86" height="18.6" class="sk b1"/>
+<rect x="97.71" y="212.98" width="22.86" height="13.02" class="sk fw"/>
+<rect x="173.9" y="209.26" width="22.86" height="16.74" class="sk fw"/>
+<rect x="250.1" y="201.82" width="22.86" height="24.18" class="sk fw"/>
+<rect x="326.29" y="211.12" width="22.86" height="14.88" class="sk fw"/>
+<text x="86.29" y="206.12" class="tk">8</text>
+<text x="109.14" y="207.98" class="tk">7</text>
+<text x="162.48" y="200.54" class="tk">11</text>
+<text x="185.33" y="204.26" class="tk">9</text>
+<text x="238.67" y="79.64" class="tk">76</text>
+<text x="261.52" y="196.82" class="tk">13</text>
+<text x="314.86" y="202.4" class="tk">10</text>
+<text x="337.71" y="206.12" class="tk">8</text>
+<rect x="59.62" y="45.58" width="124" height="46" class="fw nos"/>
+<rect x="63.43" y="45.16" width="14" height="12" class="sk b1"/>
+<text x="83.43" y="56.16" class="ts tn">耳側の軸索</text>
+<rect x="63.43" y="65.62" width="14" height="12" class="sk fw"/>
+<text x="83.43" y="76.62" class="ts tn">鼻側の軸索</text>
+</svg>

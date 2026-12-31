@@ -19,6 +19,11 @@
     "tex": "大腸菌の環状の染色体 DNA（全長 $4.6\\,\\mathrm{Mb}$，$1\\,\\mathrm{Mb}=10^6$ 塩基対）上にある 8 つの遺伝子 P〜W の位置（地図上の位置，$0\\sim4.6\\,\\mathrm{Mb}$）と，世代時間 $\\tau=20$ 分で指数関数的に増殖している集団から取り出した DNA に含まれる各遺伝子のコピー数（遺伝子 T を 1 とした相対値）を表に示す。図はこれらの遺伝子の位置を染色体上に示したものである。\n\n\\[ \\begin{array}{c|cccccccc} \\text{遺伝子} & \\mathrm{P} & \\mathrm{Q} & \\mathrm{R} & \\mathrm{S} & \\mathrm{T} & \\mathrm{U} & \\mathrm{V} & \\mathrm{W} \\\\ \\hline \\text{位置}\\ (\\mathrm{Mb}) & 3.9 & 4.5 & 0.5 & 1.2 & 1.6 & 2.0 & 2.7 & 3.3 \\\\ \\text{コピー数} & 4.0 & 2.8 & 1.9 & 1.3 & 1.0 & 1.3 & 1.9 & 2.8 \\end{array} \\]\n\n複製は 1 か所の複製起点から始まって終結点で終わり，複製フォークの進む速さは一定とする。指数関数的に増殖している集団では，複製が始まってから時間 $t$ 後に複製フォークが通過する遺伝子の平均コピー数は，$2^{-t/\\tau}$ に比例することが知られている（複製起点にある遺伝子は $t=0$）。"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -45,7 +50,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "大腸菌の環状染色体を円で表し，真上を位置 0（4.6）として時計回りに地図上の位置をとった図。遺伝子 R は 0.5，S は 1.2，T は 1.6，U は 2.0，V は 2.7，W は 3.3，P は 3.9，Q は 4.5 Mb の位置にある。",
+   "width": 400,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -101,7 +116,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：環状染色体を円で表し、位置 0 を真上・時計回りに遺伝子 P〜W を表の位置（Mb）どおりに配置した図（コピー数は書いていない）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -113,17 +135,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

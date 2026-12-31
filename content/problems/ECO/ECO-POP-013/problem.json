@@ -19,6 +19,11 @@
     "tex": "ある鳥は群れで採食する。1羽が1日に「周囲を警戒する時間」は群れが大きいほど短くなり，「食物をめぐって仲間と争う時間」は群れが大きいほど長くなる。図はその関係を模式的に示したもので，両者の和が最小になる群れの大きさを最適な群れの大きさとする。"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -37,7 +42,16 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "横軸に群れの大きさ、縦軸に1羽が1日に費やす時間をとったグラフ。警戒の時間は群れが大きいほど減り、争いの時間は群れが大きいほど増え、両者の和は谷形の曲線になる",
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -84,7 +98,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：警戒の時間・争いの時間・両者の和の3本の曲線を模式的に描いたグラフ（数値の目盛りなし）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -96,17 +117,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：B 要注意。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

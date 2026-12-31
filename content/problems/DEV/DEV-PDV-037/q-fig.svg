@@ -1,0 +1,40 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360">
+<text x="92" y="22" class="tn">茎の横断面</text>
+<circle cx="92" cy="110" r="72" class="sk w2 b5"/>
+<circle cx="92" cy="110" r="66" class="s0 w1 dot2"/>
+<g transform="rotate(0.0 138.0 110.0)"><path d="M138.0 102.0A11 8 0 0 0 138.0 118.0Z" class="sk w1 fw"/><path d="M138.0 102.0A9 8 0 0 1 138.0 118.0Z" class="sk w1 fw"/></g>
+<g transform="rotate(45.0 124.5 142.5)"><path d="M124.5 134.5A11 8 0 0 0 124.5 150.5Z" class="sk w1 fw"/><path d="M124.5 134.5A9 8 0 0 1 124.5 150.5Z" class="sk w1 fw"/></g>
+<g transform="rotate(90.0 92.0 156.0)"><path d="M92.0 148.0A11 8 0 0 0 92.0 164.0Z" class="sk w1 fw"/><path d="M92.0 148.0A9 8 0 0 1 92.0 164.0Z" class="sk w1 fw"/></g>
+<g transform="rotate(135.0 59.5 142.5)"><path d="M59.5 134.5A11 8 0 0 0 59.5 150.5Z" class="sk w1 fw"/><path d="M59.5 134.5A9 8 0 0 1 59.5 150.5Z" class="sk w1 fw"/></g>
+<g transform="rotate(180.0 46.0 110.0)"><path d="M46.0 102.0A11 8 0 0 0 46.0 118.0Z" class="sk w1 fw"/><path d="M46.0 102.0A9 8 0 0 1 46.0 118.0Z" class="sk w1 fw"/></g>
+<g transform="rotate(225.0 59.5 77.5)"><path d="M59.5 69.5A11 8 0 0 0 59.5 85.5Z" class="sk w1 fw"/><path d="M59.5 69.5A9 8 0 0 1 59.5 85.5Z" class="sk w1 fw"/></g>
+<g transform="rotate(270.0 92.0 64.0)"><path d="M92.0 56.0A11 8 0 0 0 92.0 72.0Z" class="sk w1 fw"/><path d="M92.0 56.0A9 8 0 0 1 92.0 72.0Z" class="sk w1 fw"/></g>
+<g transform="rotate(315.0 124.5 77.5)"><path d="M124.5 69.5A11 8 0 0 0 124.5 85.5Z" class="sk w1 fw"/><path d="M124.5 69.5A9 8 0 0 1 124.5 85.5Z" class="sk w1 fw"/></g>
+<circle cx="138" cy="110" r="15" class="sk w1 dash"/>
+<path d="M153 106L236 76" class="s0 w1"/>
+<path d="M153 114L236 144" class="s0 w1"/>
+<text x="320" y="22" class="tn">維管束（拡大）</text>
+<path d="M320 76A80 34 0 0 0 320 144Z" class="sk w2 fw"/>
+<path d="M320 76A62 34 0 0 1 320 144Z" class="sk w2 fw"/>
+<path d="M320 70L320 150" class="sk w3"/>
+<text x="280" y="115" class="tl">ア</text>
+<text x="352" y="115" class="tl">イ</text>
+<path d="M320 70L334 58" class="sk w1"/>
+<text x="338" y="60" class="ts tl">ウ</text>
+<path d="M290 162L236 162" class="sk w1"/>
+<path d="M236 162L241.53 159.66L241.53 164.34Z" class="f0 nos"/>
+<text x="264" y="180" class="tn tk">茎の中心側</text>
+<path d="M350 162L396 162" class="sk w1"/>
+<path d="M396 162L390.47 164.34L390.47 159.66Z" class="f0 nos"/>
+<text x="372" y="180" class="tn tk">表面側</text>
+<text x="210" y="222" class="tn">葉の横断面（中央の葉脈の部分）</text>
+<path d="M30 263L170 263Q210 259 250 263L390 263L390 281L258 281Q240 318 210 320Q180 318 162 281L30 281Z" class="sk w2 b5"/>
+<path d="M188 284A22 16 0 0 1 232 284Z" class="sk w1 fw"/>
+<path d="M188 284A22 13 0 0 0 232 284Z" class="sk w1 fw"/>
+<path d="M220 276L300 242" class="s0 w1"/>
+<text x="304" y="246" class="ts tl">エ</text>
+<path d="M220 291L300 312" class="s0 w1"/>
+<text x="304" y="317" class="ts tl">オ</text>
+<text x="60" y="254" class="ts tn tk">表側（上面）</text>
+<text x="60" y="298" class="ts tn tk">裏側（下面）</text>
+</svg>

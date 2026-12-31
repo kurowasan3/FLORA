@@ -19,6 +19,11 @@
     "tex": "植物細胞が吸水して体積を増やすとき，どの方向に大きくなるかは，細胞壁のセルロース繊維の並ぶ向きで決まる．図の細胞 P では，セルロース繊維が細胞の長軸に垂直な向き（細胞をとり巻く向き）に，細胞 Q では長軸に平行な向きに並んでいる．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -37,7 +42,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "縦に長い 2 つの植物細胞の模式図。細胞 P では細胞壁のセルロース繊維を表す線が長軸に垂直な横向きに並び，細胞 Q では長軸に平行な縦向きに並んでいる",
+   "width": 380,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -86,7 +101,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：縦長の細胞 P（セルロース繊維が長軸に垂直）と細胞 Q（長軸に平行）を並べた模式図。吸水後の形は描いていない"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -98,17 +120,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

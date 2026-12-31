@@ -1,0 +1,24 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<path d="M100 240L180 240L172 284L108 284Z" class="s0 b11"/>
+<path d="M96 240L184 240" class="s0 w2"/>
+<path d="M140 240L140 170A70 70 0 0 1 156.4 125.0L178.2 99.0" class="s0 w3"/>
+<path d="M140 240L140 170A70 70 0 0 1 156.4 125.0L178.2 99.0" class="b5 nos" style="fill:none"/>
+<ellipse cx="172.23" cy="96.96" rx="11" ry="5" class="s0 b5"/>
+<ellipse cx="186.23" cy="104.96" rx="11" ry="5" class="s0 b5"/>
+<path d="M156.38 125L215.51 54.53" class="sk w1 dash"/>
+<path d="M156.38 125L156.38 33" class="sk w1 dash"/>
+<path d="M156.37688898167153 75.00486732194224A50 50 0 0 1 188.5 86.7" class="sk w1"/>
+<text x="172.38" y="69" class="tn">φ</text>
+<text x="156.38" y="27" class="tn tk">鉛直上向き</text>
+<text x="219.51" y="48.53" class="ts tn tk">先端部の向き</text>
+<path d="M378 130L300 130" class="s3 w2"/>
+<path d="M300 130L307.37 126.88L307.37 133.12Z" class="f3 nos"/>
+<path d="M378 158L300 158" class="s3 w2"/>
+<path d="M300 158L307.37 154.88L307.37 161.12Z" class="f3 nos"/>
+<path d="M378 186L300 186" class="s3 w2"/>
+<path d="M300 186L307.37 182.88L307.37 189.12Z" class="f3 nos"/>
+<text x="372" y="116" class="tn">光</text>
+<path d="M44 160L44 220" class="sk w2"/>
+<path d="M44 220L40.5 211.71L47.5 211.71Z" class="f0 nos"/>
+<text x="44" y="152" class="tn">重力</text>
+</svg>

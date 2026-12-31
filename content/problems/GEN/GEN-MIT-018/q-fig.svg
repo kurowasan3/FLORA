@@ -1,0 +1,41 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+<path d="M58 206L384 206" class="ax"/>
+<path d="M58 206L58 26" class="ax"/>
+<path d="M58 206L58 210" class="ax"/>
+<text x="58" y="223" class="tk">0</text>
+<path d="M98.75 206L98.75 210" class="ax"/>
+<text x="98.75" y="223" class="tk">3</text>
+<path d="M139.5 206L139.5 210" class="ax"/>
+<text x="139.5" y="223" class="tk">6</text>
+<path d="M180.25 206L180.25 210" class="ax"/>
+<text x="180.25" y="223" class="tk">9</text>
+<path d="M221 206L221 210" class="ax"/>
+<text x="221" y="223" class="tk">12</text>
+<path d="M261.75 206L261.75 210" class="ax"/>
+<text x="261.75" y="223" class="tk">15</text>
+<path d="M302.5 206L302.5 210" class="ax"/>
+<text x="302.5" y="223" class="tk">18</text>
+<path d="M343.25 206L343.25 210" class="ax"/>
+<text x="343.25" y="223" class="tk">21</text>
+<path d="M384 206L384 210" class="ax"/>
+<text x="384" y="223" class="tk">24</text>
+<path d="M54 206L58 206" class="ax"/>
+<text x="51" y="210" class="tk te">0</text>
+<path d="M54 161L58 161" class="ax"/>
+<text x="51" y="165" class="tk te">25</text>
+<path d="M54 116L58 116" class="ax"/>
+<text x="51" y="120" class="tk te">50</text>
+<path d="M54 71L58 71" class="ax"/>
+<text x="51" y="75" class="tk te">75</text>
+<path d="M54 26L58 26" class="ax"/>
+<text x="51" y="30" class="tk te">100</text>
+<text x="221" y="242" class="tn">標識チミジンに浸してからの時間（時間）</text>
+<text x="52" y="18" class="ts tn">標識細胞の割合（%）</text>
+<path d="M58 161L302.5 26L384 26" class="s1 w2"/>
+<circle cx="58" cy="161" r="3.4" class="s1 f1"/>
+<circle cx="139.5" cy="116" r="3.4" class="s1 f1"/>
+<circle cx="221" cy="71" r="3.4" class="s1 f1"/>
+<circle cx="302.5" cy="26" r="3.4" class="s1 f1"/>
+<circle cx="343.25" cy="26" r="3.4" class="s1 f1"/>
+<circle cx="384" cy="26" r="3.4" class="s1 f1"/>
+</svg>

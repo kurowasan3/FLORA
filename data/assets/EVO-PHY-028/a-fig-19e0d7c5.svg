@@ -1,0 +1,25 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 180">
+<path d="M42.41 61.5L42.41 129" class="sk w2"/>
+<path d="M28.41 95.25L42.41 95.25" class="sk w2"/>
+<path d="M141.11 39L141.11 84" class="sk w2"/>
+<path d="M42.41 61.5L141.11 61.5" class="sk w2"/>
+<path d="M242.22 24L242.22 54" class="sk w2"/>
+<path d="M141.11 39L242.22 39" class="sk w2"/>
+<path d="M242.22 24L300 24" class="sk w2"/>
+<path d="M242.22 54L300 54" class="sk w2"/>
+<path d="M141.11 84L300 84" class="sk w2"/>
+<path d="M213.33 114L213.33 144" class="sk w2"/>
+<path d="M42.41 129L213.33 129" class="sk w2"/>
+<path d="M213.33 114L300 114" class="sk w2"/>
+<path d="M213.33 144L300 144" class="sk w2"/>
+<text x="310" y="29" class="ts">P</text>
+<text x="310" y="59" class="ts">Q</text>
+<text x="310" y="89" class="ts">R</text>
+<text x="310" y="119" class="ts">S</text>
+<text x="310" y="149" class="ts">T</text>
+<text x="237.22" y="33" class="te tn c1">4</text>
+<text x="208.33" y="123" class="te tn c1">6</text>
+<text x="136.11" y="55.5" class="te tn c1">11</text>
+<text x="37.41" y="89.25" class="te tn c1">17.8</text>
+<text x="20" y="170" class="ts tn tk">数字：まとめたときの違いの数（グループどうしは平均）</text>
+</svg>

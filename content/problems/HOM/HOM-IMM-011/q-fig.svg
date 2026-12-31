@@ -1,0 +1,14 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250">
+<circle cx="150" cy="125" r="108" class="s0 b7"/>
+<path d="M129.1 98.2 A34 34 0 1 1 129.1 151.8" class="sk w3"/>
+<circle cx="150" cy="125" r="14" class="sk fw"/>
+<text x="150" y="130" class="tn">C</text>
+<circle cx="150" cy="59" r="14" class="sk fw"/>
+<text x="150" y="64" class="tn">1</text>
+<circle cx="216" cy="125" r="14" class="sk fw"/>
+<text x="216" y="130" class="tn">2</text>
+<circle cx="150" cy="191" r="14" class="sk fw"/>
+<text x="150" y="196" class="tn">4</text>
+<circle cx="84" cy="125" r="14" class="sk fw"/>
+<text x="84" y="130" class="tn">3</text>
+</svg>

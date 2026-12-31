@@ -1,0 +1,30 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220">
+<ellipse cx="200" cy="104" rx="150" ry="70" class="sk w2 b9"/>
+<ellipse cx="304" cy="86" rx="16" ry="16" class="sk w1 b8"/>
+<circle cx="304" cy="86" r="4" class="sk f0"/>
+<ellipse cx="304" cy="122" rx="16" ry="16" class="sk w1 b8"/>
+<circle cx="304" cy="122" r="4" class="sk f0"/>
+<ellipse cx="324" cy="104" rx="16" ry="16" class="sk w1 b8"/>
+<circle cx="324" cy="104" r="4" class="sk f0"/>
+<circle cx="196" cy="98" r="7" class="sk w1 fw"/>
+<circle cx="212" cy="110" r="7" class="sk w1 fw"/>
+<ellipse cx="96" cy="86" rx="32" ry="16" class="sk w1 b10"/>
+<circle cx="82" cy="86" r="4" class="sk f0"/>
+<ellipse cx="96" cy="122" rx="32" ry="16" class="sk w1 b10"/>
+<circle cx="82" cy="122" r="4" class="sk f0"/>
+<ellipse cx="136" cy="104" rx="26" ry="19" class="sk w1 b5"/>
+<circle cx="144" cy="104" r="5" class="sk f0"/>
+<path d="M96 70L84 30" class="s0 w1"/>
+<text x="84" y="24" class="tn tk">助細胞</text>
+<path d="M96 138L84 184" class="s0 w1"/>
+<text x="84" y="198" class="tn tk">助細胞</text>
+<path d="M140 122L150 184" class="s0 w1"/>
+<text x="150" y="198" class="tn tk">卵細胞</text>
+<path d="M204 118L230 184" class="s0 w1"/>
+<text x="234" y="198" class="tn tk">中央細胞（極核 2 個）</text>
+<path d="M312 74L350 30" class="s0 w1"/>
+<text x="350" y="24" class="tn tk">反足細胞</text>
+<path d="M40 104L52 104" class="sk w1"/>
+<path d="M52 104L46.47 106.34L46.47 101.66Z" class="f0 nos"/>
+<text x="34" y="108" class="te tn tk">珠孔側</text>
+</svg>

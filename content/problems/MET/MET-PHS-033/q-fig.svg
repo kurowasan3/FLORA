@@ -1,0 +1,79 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">
+<rect x="104" y="30" width="92" height="14" rx="2" class="sk f0"/>
+<rect x="110" y="44" width="80" height="74" class="nos b1"/>
+<rect x="110" y="118" width="80" height="182" class="nos b11"/>
+<rect x="110" y="118" width="80" height="18" class="nos b5"/>
+<rect x="110" y="168" width="80" height="18" class="nos b4"/>
+<rect x="110" y="186" width="80" height="18" class="nos b6"/>
+<rect x="110" y="236" width="80" height="64" class="nos b8"/>
+<path d="M110 248L116 242" class="sk w1"/>
+<path d="M122 248L128 242" class="sk w1"/>
+<path d="M134 248L140 242" class="sk w1"/>
+<path d="M146 248L152 242" class="sk w1"/>
+<path d="M158 248L164 242" class="sk w1"/>
+<path d="M170 248L176 242" class="sk w1"/>
+<path d="M182 248L188 242" class="sk w1"/>
+<path d="M110 257L116 251" class="sk w1"/>
+<path d="M122 257L128 251" class="sk w1"/>
+<path d="M134 257L140 251" class="sk w1"/>
+<path d="M146 257L152 251" class="sk w1"/>
+<path d="M158 257L164 251" class="sk w1"/>
+<path d="M170 257L176 251" class="sk w1"/>
+<path d="M182 257L188 251" class="sk w1"/>
+<path d="M110 266L116 260" class="sk w1"/>
+<path d="M122 266L128 260" class="sk w1"/>
+<path d="M134 266L140 260" class="sk w1"/>
+<path d="M146 266L152 260" class="sk w1"/>
+<path d="M158 266L164 260" class="sk w1"/>
+<path d="M170 266L176 260" class="sk w1"/>
+<path d="M182 266L188 260" class="sk w1"/>
+<path d="M110 275L116 269" class="sk w1"/>
+<path d="M122 275L128 269" class="sk w1"/>
+<path d="M134 275L140 269" class="sk w1"/>
+<path d="M146 275L152 269" class="sk w1"/>
+<path d="M158 275L164 269" class="sk w1"/>
+<path d="M170 275L176 269" class="sk w1"/>
+<path d="M182 275L188 269" class="sk w1"/>
+<path d="M110 284L116 278" class="sk w1"/>
+<path d="M122 284L128 278" class="sk w1"/>
+<path d="M134 284L140 278" class="sk w1"/>
+<path d="M146 284L152 278" class="sk w1"/>
+<path d="M158 284L164 278" class="sk w1"/>
+<path d="M170 284L176 278" class="sk w1"/>
+<path d="M182 284L188 278" class="sk w1"/>
+<path d="M110 293L116 287" class="sk w1"/>
+<path d="M122 293L128 287" class="sk w1"/>
+<path d="M134 293L140 287" class="sk w1"/>
+<path d="M146 293L152 287" class="sk w1"/>
+<path d="M158 293L164 287" class="sk w1"/>
+<path d="M170 293L176 287" class="sk w1"/>
+<path d="M182 293L188 287" class="sk w1"/>
+<path d="M110 302L116 296" class="sk w1"/>
+<path d="M122 302L128 296" class="sk w1"/>
+<path d="M134 302L140 296" class="sk w1"/>
+<path d="M146 302L152 296" class="sk w1"/>
+<path d="M158 302L164 296" class="sk w1"/>
+<path d="M170 302L176 296" class="sk w1"/>
+<path d="M182 302L188 296" class="sk w1"/>
+<path d="M110 44L190 44" class="s1 w1"/>
+<path d="M110 44L110 292Q110 300 118 300L182 300Q190 300 190 292L190 44" class="sk w2"/>
+<path d="M194 80L212 80" class="sk w1"/>
+<text x="216" y="84" class="ts tn">池の水</text>
+<path d="M194 127L212 127" class="sk w1"/>
+<text x="216" y="131" class="ts tn">層 a（薄い緑色）</text>
+<path d="M194 177L212 170" class="sk w1"/>
+<text x="216" y="174" class="ts tn">層 b（赤紫色）</text>
+<path d="M194 195L212 200" class="sk w1"/>
+<text x="216" y="204" class="ts tn">層 c（濃い緑色）</text>
+<path d="M194 268L212 268" class="sk w1"/>
+<text x="216" y="272" class="ts tn">黒い泥 d</text>
+<path d="M106 220L88 220" class="sk w1"/>
+<text x="84" y="224" class="te tn">泥</text>
+<path d="M24 70L64 70" class="s3 w2"/>
+<path d="M64 70L56.63 73.12L56.63 66.88Z" class="f3 nos"/>
+<path d="M24 115L64 115" class="s3 w2"/>
+<path d="M64 115L56.63 118.12L56.63 111.88Z" class="f3 nos"/>
+<path d="M24 160L64 160" class="s3 w2"/>
+<path d="M64 160L56.63 163.12L56.63 156.88Z" class="f3 nos"/>
+<text x="40" y="52" class="tn">光（窓）</text>
+</svg>

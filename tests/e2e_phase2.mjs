@@ -66,11 +66,11 @@ try {
   // 1'. 権利の確認ができるまで外した問題（content/rights/withheld.json）：学習記録を残したまま、出題・検索・復習・定着度・同期が壊れない
   {
     const W = JSON.parse(fs.readFileSync(path.join(root, 'content/rights/withheld.json'), 'utf8')).ids;
-    // 台帳が空のときは、公開データに入っていない問題（図待ちなどの非公開の問題）で同じことを確かめる
+    // 台帳が空のときは、公開データに入っていない問題（非公開の問題、それもなければ公開データにない ID）で同じことを確かめる
     const pub = new Set(IDX.problems.map(e => e.id));
     const pdir = path.join(root, 'content/problems');
     const hidden = fs.readdirSync(pdir).flatMap(f => fs.readdirSync(path.join(pdir, f))).filter(id => !pub.has(id)).sort();
-    const wid = W[0] ?? hidden[0];
+    const wid = W[0] ?? hidden[0] ?? 'GEN-ZZZ-999';   // 非公開の問題もないときは、公開データにない ID の記録で確かめる（取り下げた問題の記録と同じ扱い）
     const pid = IDX.problems.find(e => e.rv === 'p').id;
     ok(!W.some(id => pub.has(id)) && wid && !pub.has(wid), `台帳で外した ${W.length}問は公開データに無い（調べた非公開の問題 ${wid}）`);
     const now = Date.now();

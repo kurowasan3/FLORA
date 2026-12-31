@@ -19,6 +19,11 @@
     "tex": "図の家系図で，■で示した III-1 の男性は，ミトコンドリア DNA に変異をもつことがわかった．□は男性，○は女性を表し，形質（発症）の有無についての情報はないものとする．ミトコンドリアは細胞質にあり，受精卵のミトコンドリアはすべて卵に由来する（精子のミトコンドリアは受精卵に残らない）ものとし，家系内で新たな変異は生じないものとする．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -37,7 +42,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "4 世代の家系図。第 I 世代は I-1 と I-2 の夫婦，および I-3 と I-4 の夫婦。I-1・I-2 の子は男性 II-3 と女性 II-1。I-3・I-4 の子は男性 II-2 と男性 II-5。II-3 は女性 II-4 と結婚して女性 III-4 と男性 III-5 をもうけ，II-1 は II-2 と結婚して男性 III-1（■，ミトコンドリア DNA に変異をもつ），女性 III-2，男性 III-3 をもうけた。III-1 は女性 III-7 と結婚して子 IV-3 をもうけ，III-2 は男性 III-6 と結婚して女性 IV-1 と男性 IV-2 をもうけた",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -84,7 +99,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：4 世代の家系図（III-1 を■で示す）。母系をたどれる配置で，II-1 の母が I-2，III-2 の子が IV-1・IV-2，IV-3 の母が III-7 となるように描いた"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -96,17 +118,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：B 要注意。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

@@ -1,0 +1,44 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+<rect x="74" y="38" width="274" height="246" rx="4" class="b8 nos"/>
+<text x="66" y="50" class="tl te">−</text>
+<text x="66" y="284" class="te">＋</text>
+<text x="101" y="30">M</text>
+<rect x="88" y="42" width="26" height="6" class="fw s0 w1"/>
+<rect x="86" y="253.93" width="30" height="4" class="f0 nos"/>
+<rect x="86" y="187.65" width="30" height="4" class="f0 nos"/>
+<rect x="86" y="148.88" width="30" height="4" class="f0 nos"/>
+<rect x="86" y="121.37" width="30" height="4" class="f0 nos"/>
+<rect x="86" y="100.04" width="30" height="4" class="f0 nos"/>
+<rect x="86" y="82.6" width="30" height="4" class="f0 nos"/>
+<rect x="86" y="67.86" width="30" height="4" class="f0 nos"/>
+<text x="145" y="30">1</text>
+<rect x="132" y="42" width="26" height="6" class="fw s0 w1"/>
+<rect x="130" y="82.6" width="30" height="4" class="f0 nos"/>
+<rect x="130" y="121.37" width="30" height="4" class="f0 nos"/>
+<rect x="130" y="187.65" width="30" height="4" class="f0 nos"/>
+<text x="189" y="30">2</text>
+<rect x="176" y="42" width="26" height="6" class="fw s0 w1"/>
+<rect x="174" y="82.6" width="30" height="4" class="f0 nos"/>
+<rect x="174" y="121.37" width="30" height="4" class="f0 nos"/>
+<rect x="174" y="187.65" width="30" height="4" class="f0 nos"/>
+<text x="233" y="30">3</text>
+<rect x="220" y="42" width="26" height="6" class="fw s0 w1"/>
+<rect x="218" y="121.37" width="30" height="4" class="f0 nos"/>
+<rect x="218" y="187.65" width="30" height="4" class="f0 nos"/>
+<text x="277" y="30">4</text>
+<rect x="264" y="42" width="26" height="6" class="fw s0 w1"/>
+<rect x="262" y="82.6" width="30" height="4" class="f0 nos"/>
+<text x="321" y="30">5</text>
+<rect x="308" y="42" width="26" height="6" class="fw s0 w1"/>
+<rect x="306" y="82.6" width="30" height="4" class="f0 nos"/>
+<rect x="306" y="121.37" width="30" height="4" class="f0 nos"/>
+<rect x="306" y="187.65" width="30" height="4" class="f0 nos"/>
+<text x="60" y="259.93" class="tk te">100</text>
+<text x="60" y="193.65" class="tk te">200</text>
+<text x="60" y="154.88" class="tk te">300</text>
+<text x="60" y="127.37" class="tk te">400</text>
+<text x="60" y="106.04" class="tk te">500</text>
+<text x="60" y="88.6" class="tk te">600</text>
+<text x="60" y="73.86" class="tk te">700</text>
+<text x="52" y="24" class="tk te">（塩基対）</text>
+</svg>

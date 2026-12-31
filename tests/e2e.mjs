@@ -241,6 +241,28 @@ try {
     await page.click('#judge'); await page.waitForTimeout(500);
     ok(await page.locator('.field.short.is-ok').count() === 2 && await inp.evaluateAll(l => l.every(e => e.scrollWidth <= e.clientWidth)), '整数の欄：判定のあとも 4 桁の数字が見える');
   }
+  // 2''. tools/figlib.py で描いた図：ダークでもテーマの色で読める。「黒塗り」の図（pp）は白い紙の上に描く。下付き文字に線がかからない
+  {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark', serviceWorkers: 'block' });
+    const page = await ctx.newPage();
+    page.errors = [];
+    page.on('pageerror', e => page.errors.push(String(e)));
+    await page.goto(U + '#today'); await page.waitForTimeout(1200);
+    await page.evaluate("__flora.open(['ECO-POP-013'])"); await page.waitForTimeout(1500);
+    const fig = page.locator('.question figure.pfig');
+    ok(await fig.locator('svg.dg.ch').count() === 1 && await fig.locator('.fig-body.paper').count() === 0, '描いた図：テーマに合わせて塗る（白い紙にしない）');
+    const ink = await fig.locator('svg.dg.ch text').first().evaluate(e => getComputedStyle(e).fill);
+    ok(/rgb\((2[0-9]{2}), (2[0-9]{2}), (2[0-9]{2})\)/.test(ink), `描いた図：ダークでは文字が明るい色 ${ink}`);
+    await page.evaluate("__flora.open(['GEN-LNK-041'])"); await page.waitForTimeout(1500);
+    const pp = page.locator('.question figure.pfig svg.dg.pp');
+    ok(await pp.count() === 1 && await pp.evaluate(e => getComputedStyle(e).backgroundColor) === 'rgb(255, 255, 255)', '「黒塗り」の家系図：ダークでも白い紙の上に描く');
+    ok(await pp.locator('rect.f0').first().evaluate(e => getComputedStyle(e).fill) === 'rgb(28, 29, 33)', '「黒塗り」の家系図：発症者はダークでも黒');
+    await page.evaluate("__flora.open(['MET-PHS-066'])"); await page.waitForTimeout(1500);
+    const ts = page.locator('.question figure.pfig svg tspan');
+    ok(await ts.count() > 0 && await ts.first().evaluate(e => getComputedStyle(e).stroke === 'none' && getComputedStyle(e).fill !== 'none'), '描いた図：下付き文字は線なしで文字の色');
+    ok(page.errors.length === 0, `ページのエラーなし ${page.errors}`);
+    await ctx.close();
+  }
   // 3. 自己採点を含む問題・法則・設定・定着度
   {
     const page = await newPage();

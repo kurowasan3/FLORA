@@ -1,0 +1,105 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<path d="M56 242L396 242" class="grid"/>
+<path d="M56 224L396 224" class="grid"/>
+<path d="M56 206L396 206" class="grid"/>
+<path d="M56 188L396 188" class="grid"/>
+<path d="M56 170L396 170" class="grid"/>
+<path d="M56 152L396 152" class="grid"/>
+<path d="M56 134L396 134" class="grid"/>
+<path d="M56 116L396 116" class="grid"/>
+<path d="M56 98L396 98" class="grid"/>
+<path d="M56 80L396 80" class="grid"/>
+<path d="M56 62L396 62" class="grid"/>
+<path d="M56 62L56 242" class="grid"/>
+<path d="M84.33 62L84.33 242" class="grid"/>
+<path d="M112.67 62L112.67 242" class="grid"/>
+<path d="M141 62L141 242" class="grid"/>
+<path d="M169.33 62L169.33 242" class="grid"/>
+<path d="M197.67 62L197.67 242" class="grid"/>
+<path d="M226 62L226 242" class="grid"/>
+<path d="M254.33 62L254.33 242" class="grid"/>
+<path d="M282.67 62L282.67 242" class="grid"/>
+<path d="M311 62L311 242" class="grid"/>
+<path d="M339.33 62L339.33 242" class="grid"/>
+<path d="M367.67 62L367.67 242" class="grid"/>
+<path d="M396 62L396 242" class="grid"/>
+<path d="M56 242L396 242" class="ax"/>
+<path d="M56 242L56 62" class="ax"/>
+<path d="M56 242L56 246" class="ax"/>
+<text x="56" y="259" class="tk">0</text>
+<path d="M84.33 242L84.33 246" class="ax"/>
+<path d="M112.67 242L112.67 246" class="ax"/>
+<text x="112.67" y="259" class="tk">4</text>
+<path d="M141 242L141 246" class="ax"/>
+<path d="M169.33 242L169.33 246" class="ax"/>
+<text x="169.33" y="259" class="tk">8</text>
+<path d="M197.67 242L197.67 246" class="ax"/>
+<path d="M226 242L226 246" class="ax"/>
+<text x="226" y="259" class="tk">12</text>
+<path d="M254.33 242L254.33 246" class="ax"/>
+<path d="M282.67 242L282.67 246" class="ax"/>
+<text x="282.67" y="259" class="tk">16</text>
+<path d="M311 242L311 246" class="ax"/>
+<path d="M339.33 242L339.33 246" class="ax"/>
+<text x="339.33" y="259" class="tk">20</text>
+<path d="M367.67 242L367.67 246" class="ax"/>
+<path d="M396 242L396 246" class="ax"/>
+<text x="396" y="259" class="tk">24</text>
+<path d="M52 242L56 242" class="ax"/>
+<text x="49" y="246" class="tk te">0</text>
+<path d="M52 224L56 224" class="ax"/>
+<path d="M52 206L56 206" class="ax"/>
+<text x="49" y="210" class="tk te">20</text>
+<path d="M52 188L56 188" class="ax"/>
+<path d="M52 170L56 170" class="ax"/>
+<text x="49" y="174" class="tk te">40</text>
+<path d="M52 152L56 152" class="ax"/>
+<path d="M52 134L56 134" class="ax"/>
+<text x="49" y="138" class="tk te">60</text>
+<path d="M52 116L56 116" class="ax"/>
+<path d="M52 98L56 98" class="ax"/>
+<text x="49" y="102" class="tk te">80</text>
+<path d="M52 80L56 80" class="ax"/>
+<path d="M52 62L56 62" class="ax"/>
+<text x="49" y="66" class="tk te">100</text>
+<text x="226" y="278" class="tn">明期の開始からの時間（時）</text>
+<text x="50" y="54" class="ts tn">防御物質の量（相対値）</text>
+<path d="M56 188C60.72 185 74.89 178.4 84.33 170C93.78 161.6 103.22 147.2 112.67 137.6C122.11 128 131.56 119 141 112.4C150.44 105.8 159.89 99.2 169.33 98C178.78 96.8 188.22 101 197.67 105.2C207.11 109.4 216.56 116.9 226 123.2C235.44 129.5 244.89 135.8 254.33 143C263.78 150.2 273.22 158.9 282.67 166.4C292.11 173.9 301.56 181.4 311 188C320.44 194.6 329.89 203.6 339.33 206C348.78 208.4 358.22 205.4 367.67 202.4C377.11 199.4 391.28 190.4 396 188" class="s1 w2"/>
+<circle cx="56" cy="188" r="3.5" class="s1 f1"/>
+<circle cx="84.33" cy="170" r="3.5" class="s1 f1"/>
+<circle cx="112.67" cy="137.6" r="3.5" class="s1 f1"/>
+<circle cx="141" cy="112.4" r="3.5" class="s1 f1"/>
+<circle cx="169.33" cy="98" r="3.5" class="s1 f1"/>
+<circle cx="197.67" cy="105.2" r="3.5" class="s1 f1"/>
+<circle cx="226" cy="123.2" r="3.5" class="s1 f1"/>
+<circle cx="254.33" cy="143" r="3.5" class="s1 f1"/>
+<circle cx="282.67" cy="166.4" r="3.5" class="s1 f1"/>
+<circle cx="311" cy="188" r="3.5" class="s1 f1"/>
+<circle cx="339.33" cy="206" r="3.5" class="s1 f1"/>
+<circle cx="367.67" cy="202.4" r="3.5" class="s1 f1"/>
+<circle cx="396" cy="188" r="3.5" class="s1 f1"/>
+<path d="M56 152L84.33 152L112.67 152L141 152L169.33 152L197.67 152L226 152L254.33 152L282.67 152L311 152L339.33 152L367.67 152L396 152" class="s2 w2 dash"/>
+<rect x="52.8" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="81.13" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="109.47" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="137.8" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="166.13" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="194.47" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="222.8" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="251.13" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="279.47" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="307.8" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="336.13" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="364.47" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<rect x="392.8" y="148.8" width="6.4" height="6.4" class="s2 fw"/>
+<path d="M275.58 74.6L297.58 74.6" class="s1 w2"/>
+<circle cx="286.58" cy="74.6" r="4.5" class="s1 f1"/>
+<text x="303.58" y="78.6" class="ts tn">野生型</text>
+<path d="M275.58 98.6L297.58 98.6" class="s2 w2 dash"/>
+<rect x="282.08" y="94.1" width="9" height="9" class="s2 fw"/>
+<text x="303.58" y="102.6" class="ts tn">変異体 m</text>
+<rect x="56" y="26" width="170" height="10" class="sk b7"/>
+<rect x="226" y="26" width="170" height="10" class="sk fl"/>
+<text x="141" y="22" class="tk">明期</text>
+<text x="311" y="22" class="tk">暗期</text>
+</svg>

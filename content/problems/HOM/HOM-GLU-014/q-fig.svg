@@ -1,0 +1,24 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290">
+<path d="M48 230L378 230" class="ax"/>
+<path d="M48 230L48 40" class="ax"/>
+<path d="M48 230L48 234" class="ax"/>
+<text x="48" y="247" class="tk">0</text>
+<path d="M130.5 230L130.5 234" class="ax"/>
+<text x="130.5" y="247" class="tk">10</text>
+<path d="M213 230L213 234" class="ax"/>
+<text x="213" y="247" class="tk">20</text>
+<path d="M295.5 230L295.5 234" class="ax"/>
+<text x="295.5" y="247" class="tk">30</text>
+<path d="M378 230L378 234" class="ax"/>
+<text x="378" y="247" class="tk">40</text>
+<text x="213" y="266" class="tn">気温（℃）</text>
+<text x="42" y="32" class="ts tn">熱産生量（相対値）</text>
+<path d="M48 66.6L89.25 91.3L130.5 116L171.75 140.7L213 165.4" class="sk w2"/>
+<path d="M213 165.4L295.5 165.4" class="sk w2"/>
+<path d="M295.5 165.4C299.62 164.93 312 164.29 320.25 162.55C328.5 160.81 335.38 158.27 345 154.95C354.62 151.62 372.5 144.66 378 142.6" class="sk w2"/>
+<path d="M213 230L213 40" class="s0 w1 dash"/>
+<path d="M295.5 230L295.5 40" class="s0 w1 dash"/>
+<text x="130.5" y="47.6" class="tl">A</text>
+<text x="254.25" y="47.6" class="tl">B</text>
+<text x="336.75" y="47.6" class="tl">C</text>
+</svg>

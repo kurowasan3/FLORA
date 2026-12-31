@@ -1,0 +1,47 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+<path d="M30 60.75L30 192" class="sk w2"/>
+<path d="M78 24L78 97.5" class="sk w2"/>
+<path d="M30 60.75L78 60.75" class="sk w2"/>
+<path d="M78 24L270 24" class="sk w2"/>
+<path d="M126 66L126 129" class="sk w2"/>
+<path d="M78 97.5L126 97.5" class="sk w2"/>
+<path d="M222 52L222 80" class="sk w2"/>
+<path d="M126 66L222 66" class="sk w2"/>
+<path d="M222 52L270 52" class="sk w2"/>
+<path d="M222 80L270 80" class="sk w2"/>
+<path d="M174 108L174 150" class="sk w2"/>
+<path d="M126 129L174 129" class="sk w2"/>
+<path d="M174 108L270 108" class="sk w2"/>
+<path d="M222 136L222 164" class="sk w2"/>
+<path d="M174 150L222 150" class="sk w2"/>
+<path d="M222 136L270 136" class="sk w2"/>
+<path d="M222 164L270 164" class="sk w2"/>
+<path d="M30 192L270 192" class="sk w2"/>
+<text x="54" y="55.75" class="tk c1">(b)</text>
+<text x="174" y="19" class="tk c1">(c)</text>
+<text x="102" y="92.5" class="tk c1">(d)</text>
+<text x="174" y="61" class="tk c1">(e)</text>
+<text x="246" y="47" class="tk c1">(g)</text>
+<text x="246" y="75" class="tk c1">(h)</text>
+<text x="150" y="124" class="tk c1">(f)</text>
+<text x="222" y="103" class="tk c1">(i)</text>
+<text x="198" y="145" class="tk c1">(j)</text>
+<text x="246" y="131" class="tk c1">(k)</text>
+<text x="246" y="159" class="tk c1">(l)</text>
+<text x="150" y="187" class="tk c1">(a)</text>
+<text x="278" y="29" class="ts">A</text>
+<text x="350" y="29" class="tn">C<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+<text x="278" y="57" class="ts">B</text>
+<text x="350" y="57" class="tn">C<tspan baseline-shift="sub" font-size="75%">4</tspan></text>
+<text x="278" y="85" class="ts">C</text>
+<text x="350" y="85" class="tn">C<tspan baseline-shift="sub" font-size="75%">4</tspan></text>
+<text x="278" y="113" class="ts">D</text>
+<text x="350" y="113" class="tn">C<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+<text x="278" y="141" class="ts">E</text>
+<text x="350" y="141" class="tn">C<tspan baseline-shift="sub" font-size="75%">4</tspan></text>
+<text x="278" y="169" class="ts">F</text>
+<text x="350" y="169" class="tn">C<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+<text x="278" y="197" class="ts">O（外群）</text>
+<text x="350" y="197" class="tn">C<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+<text x="350" y="10" class="tk">光合成の型</text>
+</svg>

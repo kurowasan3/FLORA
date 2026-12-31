@@ -1,0 +1,32 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+<path d="M54 206L384 206" class="ax"/>
+<path d="M54 206L54 26" class="ax"/>
+<path d="M50 206L54 206" class="ax"/>
+<text x="47" y="210" class="tk te">0</text>
+<path d="M50 170L54 170" class="ax"/>
+<text x="47" y="174" class="tk te">2</text>
+<path d="M50 134L54 134" class="ax"/>
+<text x="47" y="138" class="tk te">4</text>
+<path d="M50 98L54 98" class="ax"/>
+<text x="47" y="102" class="tk te">6</text>
+<path d="M50 62L54 62" class="ax"/>
+<text x="47" y="66" class="tk te">8</text>
+<path d="M50 26L54 26" class="ax"/>
+<text x="47" y="30" class="tk te">10</text>
+<text x="48" y="18" class="ts tn">種子の個数（個）</text>
+<rect x="72.73" y="134" width="24.97" height="72" class="s0 w1 b1"/>
+<text x="85.22" y="230" class="tk">B<tspan baseline-shift="sub" font-size="75%">1</tspan>B<tspan baseline-shift="sub" font-size="75%">1</tspan></text>
+<rect x="117.32" y="62" width="24.97" height="144" class="s0 w1 b1"/>
+<text x="129.81" y="230" class="tk">B<tspan baseline-shift="sub" font-size="75%">1</tspan>B<tspan baseline-shift="sub" font-size="75%">2</tspan></text>
+<rect x="161.92" y="134" width="24.97" height="72" class="s0 w1 b1"/>
+<text x="174.41" y="230" class="tk">B<tspan baseline-shift="sub" font-size="75%">2</tspan>B<tspan baseline-shift="sub" font-size="75%">2</tspan></text>
+<rect x="206.51" y="98" width="24.97" height="108" class="s0 w1 b1"/>
+<text x="219" y="230" class="tk">B<tspan baseline-shift="sub" font-size="75%">1</tspan>B<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+<rect x="251.11" y="98" width="24.97" height="108" class="s0 w1 b1"/>
+<text x="263.59" y="230" class="tk">B<tspan baseline-shift="sub" font-size="75%">1</tspan>B<tspan baseline-shift="sub" font-size="75%">4</tspan></text>
+<rect x="295.7" y="98" width="24.97" height="108" class="s0 w1 b1"/>
+<text x="308.19" y="230" class="tk">B<tspan baseline-shift="sub" font-size="75%">2</tspan>B<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+<rect x="340.3" y="98" width="24.97" height="108" class="s0 w1 b1"/>
+<text x="352.78" y="230" class="tk">B<tspan baseline-shift="sub" font-size="75%">2</tspan>B<tspan baseline-shift="sub" font-size="75%">4</tspan></text>
+<text x="219" y="262" class="tn">種子の遺伝子型</text>
+</svg>

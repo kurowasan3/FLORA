@@ -1,0 +1,37 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 380">
+<rect x="74" y="34" width="310" height="300" class="sk b8"/>
+<rect x="84.83" y="40" width="30" height="6" class="sk fw"/>
+<rect x="84.83" y="176.28" width="30" height="5" class="f0 nos"/>
+<text x="99.83" y="352" class="tn">1</text>
+<rect x="136.5" y="40" width="30" height="6" class="sk fw"/>
+<rect x="136.5" y="176.28" width="30" height="5" class="f0 nos"/>
+<text x="151.5" y="352" class="tn">2</text>
+<rect x="188.17" y="40" width="30" height="6" class="sk fw"/>
+<rect x="188.17" y="83.4" width="30" height="5" class="f0 nos"/>
+<text x="203.17" y="352" class="tn">3</text>
+<rect x="239.83" y="40" width="30" height="6" class="sk fw"/>
+<rect x="239.83" y="256.4" width="30" height="5" class="f0 nos"/>
+<rect x="239.83" y="283.29" width="30" height="5" class="f0 nos"/>
+<text x="254.83" y="352" class="tn">4</text>
+<rect x="291.5" y="40" width="30" height="6" class="sk fw"/>
+<rect x="291.5" y="176.28" width="30" height="5" class="f0 nos"/>
+<text x="306.5" y="352" class="tn">5</text>
+<rect x="343.17" y="40" width="30" height="6" class="sk fw"/>
+<rect x="343.17" y="190.4" width="30" height="5" class="f0 nos"/>
+<rect x="343.17" y="256.4" width="30" height="5" class="f0 nos"/>
+<text x="358.17" y="352" class="tn">6</text>
+<path d="M69 85.9L74 85.9" class="sk"/>
+<text x="66" y="89.9" class="tk te">24000</text>
+<path d="M69 178.78L74 178.78" class="sk"/>
+<text x="66" y="182.78" class="tk te">12000</text>
+<path d="M69 192.9L74 192.9" class="sk"/>
+<text x="66" y="196.9" class="tk te">10800</text>
+<path d="M69 258.9L74 258.9" class="sk"/>
+<text x="66" y="262.9" class="tk te">6600</text>
+<path d="M69 285.79L74 285.79" class="sk"/>
+<text x="66" y="289.79" class="tk te">5400</text>
+<text x="30" y="24" class="tn tk">分子量</text>
+<text x="390" y="48" class="ts tn">−</text>
+<text x="390" y="332" class="ts tn">+</text>
+<text x="229" y="372" class="tn tk">レーンの番号</text>
+</svg>

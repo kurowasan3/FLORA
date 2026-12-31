@@ -1,0 +1,76 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 300">
+<path d="M48 235L388 235" class="ax"/>
+<path d="M48 235L48 30" class="ax"/>
+<path d="M72.95 235L72.95 239" class="ax"/>
+<text x="72.95" y="252" class="tk">海面</text>
+<path d="M122.86 235L122.86 239" class="ax"/>
+<text x="122.86" y="252" class="tk">0</text>
+<path d="M154.06 235L154.06 239" class="ax"/>
+<text x="154.06" y="252" class="tk">1</text>
+<path d="M185.25 235L185.25 239" class="ax"/>
+<text x="185.25" y="252" class="tk">2</text>
+<path d="M216.44 235L216.44 239" class="ax"/>
+<text x="216.44" y="252" class="tk">3</text>
+<path d="M247.63 235L247.63 239" class="ax"/>
+<text x="247.63" y="252" class="tk">4</text>
+<path d="M278.83 235L278.83 239" class="ax"/>
+<text x="278.83" y="252" class="tk">5</text>
+<path d="M310.02 235L310.02 239" class="ax"/>
+<text x="310.02" y="252" class="tk">6</text>
+<path d="M341.21 235L341.21 239" class="ax"/>
+<text x="341.21" y="252" class="tk">7</text>
+<path d="M372.4 235L372.4 239" class="ax"/>
+<text x="372.4" y="252" class="tk">8</text>
+<path d="M44 235L48 235" class="ax"/>
+<text x="41" y="239" class="tk te">0</text>
+<path d="M44 217.92L48 217.92" class="ax"/>
+<path d="M44 200.83L48 200.83" class="ax"/>
+<text x="41" y="204.83" class="tk te">2</text>
+<path d="M44 183.75L48 183.75" class="ax"/>
+<path d="M44 166.67L48 166.67" class="ax"/>
+<text x="41" y="170.67" class="tk te">4</text>
+<path d="M44 149.58L48 149.58" class="ax"/>
+<path d="M44 132.5L48 132.5" class="ax"/>
+<text x="41" y="136.5" class="tk te">6</text>
+<path d="M44 115.42L48 115.42" class="ax"/>
+<path d="M44 98.33L48 98.33" class="ax"/>
+<text x="41" y="102.33" class="tk te">8</text>
+<path d="M44 81.25L48 81.25" class="ax"/>
+<path d="M44 64.17L48 64.17" class="ax"/>
+<text x="41" y="68.17" class="tk te">10</text>
+<path d="M44 47.08L48 47.08" class="ax"/>
+<path d="M44 30L48 30" class="ax"/>
+<text x="41" y="34" class="tk te">12</text>
+<text x="218" y="271" class="tn">高地に着いてからの日数（日）</text>
+<text x="42" y="22" class="ts tn">肺胞換気量 V<tspan style="fill:inherit;stroke:none" baseline-shift="sub" font-size="75%">A</tspan>（L/分）</text>
+<path d="M48 217.92L388 217.92" class="grid"/>
+<path d="M48 200.83L388 200.83" class="grid"/>
+<path d="M48 183.75L388 183.75" class="grid"/>
+<path d="M48 166.67L388 166.67" class="grid"/>
+<path d="M48 149.58L388 149.58" class="grid"/>
+<path d="M48 132.5L388 132.5" class="grid"/>
+<path d="M48 115.42L388 115.42" class="grid"/>
+<path d="M48 98.33L388 98.33" class="grid"/>
+<path d="M48 81.25L388 81.25" class="grid"/>
+<path d="M48 64.17L388 64.17" class="grid"/>
+<path d="M48 47.08L388 47.08" class="grid"/>
+<path d="M48 30L388 30" class="grid"/>
+<path d="M97.91 235L97.91 30" class="s0 w1 dash"/>
+<path d="M122.86 132.5L154.06 115.42L185.25 98.33L216.44 84.67L247.63 74.42L278.83 67.58L310.02 64.17L341.21 64.17L372.4 64.17" class="s1 w2"/>
+<circle cx="122.86" cy="132.5" r="4" class="s1 f1"/>
+<circle cx="154.06" cy="115.42" r="4" class="s1 f1"/>
+<circle cx="185.25" cy="98.33" r="4" class="s1 f1"/>
+<circle cx="216.44" cy="84.67" r="4" class="s1 f1"/>
+<circle cx="247.63" cy="74.42" r="4" class="s1 f1"/>
+<circle cx="278.83" cy="67.58" r="4" class="s1 f1"/>
+<circle cx="310.02" cy="64.17" r="4" class="s1 f1"/>
+<circle cx="341.21" cy="64.17" r="4" class="s1 f1"/>
+<circle cx="372.4" cy="64.17" r="4" class="s1 f1"/>
+<circle cx="72.95" cy="149.58" r="4" class="s1 f1"/>
+<rect x="305.52" y="110.92" width="9" height="9" class="s2 fw"/>
+<rect x="226" y="184" width="158" height="44" class="fw nos"/>
+<circle cx="240" cy="196" r="4" class="s1 f1"/>
+<text x="252" y="200" class="ts tn">空気を吸ったとき</text>
+<rect x="235.5" y="211.5" width="9" height="9" class="s2 fw"/>
+<text x="252" y="220" class="ts tn">酸素を加えた気体</text>
+</svg>

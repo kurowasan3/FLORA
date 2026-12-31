@@ -1,0 +1,40 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+<path d="M240 88L240 120" class="sk w2"/>
+<path d="M240 88L300 88" class="sk w2"/>
+<path d="M240 120L300 120" class="sk w2"/>
+<path d="M170 56L170 104" class="sk w2"/>
+<path d="M170 56L300 56" class="sk w2"/>
+<path d="M170 104L240 104" class="sk w2"/>
+<path d="M240 184L240 216" class="sk w2"/>
+<path d="M240 184L300 184" class="sk w2"/>
+<path d="M240 216L300 216" class="sk w2"/>
+<path d="M170 152L170 200" class="sk w2"/>
+<path d="M170 152L300 152" class="sk w2"/>
+<path d="M170 200L240 200" class="sk w2"/>
+<path d="M100 80L100 176" class="sk w2"/>
+<path d="M100 80L170 80" class="sk w2"/>
+<path d="M100 176L170 176" class="sk w2"/>
+<path d="M40 24L40 128" class="sk w2"/>
+<path d="M40 24L300 24" class="sk w2"/>
+<path d="M40 128L100 128" class="sk w2"/>
+<path d="M24 76L40 76" class="sk w2"/>
+<text x="308" y="29" class="ts tn">カエル P</text>
+<text x="308" y="61" class="ts tn">ニワトリ P</text>
+<text x="308" y="93" class="ts tn">ヒト P</text>
+<text x="308" y="125" class="ts tn">マウス P</text>
+<text x="308" y="157" class="ts tn">ニワトリ Q</text>
+<text x="308" y="189" class="ts tn">ヒト Q</text>
+<text x="308" y="221" class="ts tn">マウス Q</text>
+<circle cx="240" cy="104" r="3.5" class="f0 nos"/>
+<text x="234" y="98" class="te">e</text>
+<circle cx="170" cy="80" r="3.5" class="f0 nos"/>
+<text x="164" y="74" class="te">c</text>
+<circle cx="240" cy="200" r="3.5" class="f0 nos"/>
+<text x="234" y="194" class="te">f</text>
+<circle cx="170" cy="176" r="3.5" class="f0 nos"/>
+<text x="164" y="170" class="te">d</text>
+<circle cx="100" cy="128" r="3.5" class="f0 nos"/>
+<text x="94" y="122" class="te">b</text>
+<circle cx="40" cy="76" r="3.5" class="f0 nos"/>
+<text x="34" y="70" class="te">a</text>
+</svg>

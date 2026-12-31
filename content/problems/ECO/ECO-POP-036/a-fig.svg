@@ -1,0 +1,65 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<path d="M60 236L390 236" class="ax"/>
+<path d="M60 236L60 46" class="ax"/>
+<path d="M60 236L60 240" class="ax"/>
+<text x="60" y="253" class="tk">0</text>
+<path d="M93 236L93 240" class="ax"/>
+<text x="93" y="253" class="tk">4</text>
+<path d="M126 236L126 240" class="ax"/>
+<text x="126" y="253" class="tk">8</text>
+<path d="M159 236L159 240" class="ax"/>
+<text x="159" y="253" class="tk">12</text>
+<path d="M192 236L192 240" class="ax"/>
+<text x="192" y="253" class="tk">16</text>
+<path d="M225 236L225 240" class="ax"/>
+<text x="225" y="253" class="tk">20</text>
+<path d="M258 236L258 240" class="ax"/>
+<text x="258" y="253" class="tk">24</text>
+<path d="M291 236L291 240" class="ax"/>
+<text x="291" y="253" class="tk">28</text>
+<path d="M324 236L324 240" class="ax"/>
+<text x="324" y="253" class="tk">32</text>
+<path d="M357 236L357 240" class="ax"/>
+<text x="357" y="253" class="tk">36</text>
+<path d="M390 236L390 240" class="ax"/>
+<text x="390" y="253" class="tk">40</text>
+<path d="M56 236L60 236" class="ax"/>
+<text x="53" y="240" class="tk te">50</text>
+<path d="M56 192.04L60 192.04" class="ax"/>
+<text x="53" y="196.04" class="tk te">100</text>
+<path d="M56 148.08L60 148.08" class="ax"/>
+<text x="53" y="152.08" class="tk te">200</text>
+<path d="M56 89.96L60 89.96" class="ax"/>
+<text x="53" y="93.96" class="tk te">500</text>
+<path d="M56 46L60 46" class="ax"/>
+<text x="53" y="50" class="tk te">1000</text>
+<text x="225" y="272" class="tn">産卵からの日数</text>
+<text x="54" y="38" class="ts tn">生存個体数（対数目盛）</text>
+<path d="M57.5 224.44L60 224.44" class="ax"/>
+<path d="M57.5 214.66L60 214.66" class="ax"/>
+<path d="M57.5 206.19L60 206.19" class="ax"/>
+<path d="M57.5 198.72L60 198.72" class="ax"/>
+<path d="M57.5 122.36L60 122.36" class="ax"/>
+<path d="M57.5 104.11L60 104.11" class="ax"/>
+<path d="M57.5 78.4L60 78.4" class="ax"/>
+<path d="M57.5 68.62L60 68.62" class="ax"/>
+<path d="M57.5 60.15L60 60.15" class="ax"/>
+<path d="M57.5 52.68L60 52.68" class="ax"/>
+<path d="M109.5 46L109.5 202" class="s0 dot2"/>
+<text x="84.75" y="230" class="tk tn">卵</text>
+<path d="M126 46L126 202" class="s0 dot2"/>
+<text x="117.75" y="216" class="tk tn">1齢</text>
+<path d="M159 46L159 202" class="s0 dot2"/>
+<text x="142.5" y="230" class="tk tn">2齢</text>
+<path d="M225 46L225 202" class="s0 dot2"/>
+<text x="192" y="216" class="tk tn">3齢</text>
+<path d="M390 46L390 202" class="s0 dot2"/>
+<text x="307.5" y="230" class="tk tn">蛹</text>
+<path d="M60 46L109.5 89.96L126 122.36L159 136.51L225 154.76L390 205.4" class="s1 w2"/>
+<circle cx="60" cy="46" r="3.5" class="s1 f1"/>
+<circle cx="109.5" cy="89.96" r="3.5" class="s1 f1"/>
+<circle cx="126" cy="122.36" r="3.5" class="s1 f1"/>
+<circle cx="159" cy="136.51" r="3.5" class="s1 f1"/>
+<circle cx="225" cy="154.76" r="3.5" class="s1 f1"/>
+<circle cx="390" cy="205.4" r="3.5" class="s1 f1"/>
+</svg>

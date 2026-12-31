@@ -1,0 +1,60 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 290">
+<path d="M50 230L380 230" class="grid"/>
+<path d="M50 206.25L380 206.25" class="grid"/>
+<path d="M50 182.5L380 182.5" class="grid"/>
+<path d="M50 158.75L380 158.75" class="grid"/>
+<path d="M50 135L380 135" class="grid"/>
+<path d="M50 111.25L380 111.25" class="grid"/>
+<path d="M50 87.5L380 87.5" class="grid"/>
+<path d="M50 63.75L380 63.75" class="grid"/>
+<path d="M50 40L380 40" class="grid"/>
+<path d="M50 40L50 230" class="grid"/>
+<path d="M105 40L105 230" class="grid"/>
+<path d="M160 40L160 230" class="grid"/>
+<path d="M215 40L215 230" class="grid"/>
+<path d="M270 40L270 230" class="grid"/>
+<path d="M325 40L325 230" class="grid"/>
+<path d="M380 40L380 230" class="grid"/>
+<path d="M50 230L380 230" class="ax"/>
+<path d="M50 230L50 40" class="ax"/>
+<path d="M50 230L50 234" class="ax"/>
+<text x="50" y="247" class="tk">0</text>
+<path d="M105 230L105 234" class="ax"/>
+<text x="105" y="247" class="tk">5</text>
+<path d="M160 230L160 234" class="ax"/>
+<text x="160" y="247" class="tk">10</text>
+<path d="M215 230L215 234" class="ax"/>
+<text x="215" y="247" class="tk">15</text>
+<path d="M270 230L270 234" class="ax"/>
+<text x="270" y="247" class="tk">20</text>
+<path d="M325 230L325 234" class="ax"/>
+<text x="325" y="247" class="tk">25</text>
+<path d="M380 230L380 234" class="ax"/>
+<text x="380" y="247" class="tk">30</text>
+<path d="M46 230L50 230" class="ax"/>
+<text x="43" y="234" class="tk te">0</text>
+<path d="M46 206.25L50 206.25" class="ax"/>
+<text x="43" y="210.25" class="tk te">1</text>
+<path d="M46 182.5L50 182.5" class="ax"/>
+<text x="43" y="186.5" class="tk te">2</text>
+<path d="M46 158.75L50 158.75" class="ax"/>
+<text x="43" y="162.75" class="tk te">3</text>
+<path d="M46 135L50 135" class="ax"/>
+<text x="43" y="139" class="tk te">4</text>
+<path d="M46 111.25L50 111.25" class="ax"/>
+<text x="43" y="115.25" class="tk te">5</text>
+<path d="M46 87.5L50 87.5" class="ax"/>
+<text x="43" y="91.5" class="tk te">6</text>
+<path d="M46 63.75L50 63.75" class="ax"/>
+<text x="43" y="67.75" class="tk te">7</text>
+<path d="M46 40L50 40" class="ax"/>
+<text x="43" y="44" class="tk te">8</text>
+<text x="215" y="266" class="tn">暗室に入ってからの時間 t（分）</text>
+<text x="44" y="32" class="ts tn">L（見える最小の強さの常用対数）</text>
+<path d="M50 111.25L105 158.75L380 158.75" class="s2 w2"/>
+<path d="M50 63.75L215 206.25L380 206.25" class="s1 w2 dash"/>
+<text x="292" y="150.75" class="tn c2">錐体細胞</text>
+<text x="292" y="198.25" class="tn c1">桿体細胞</text>
+<rect x="54.4" y="42.37" width="118" height="22" class="fw nos"/>
+<text x="56.6" y="57.37" class="ts tn">波長 500 nm</text>
+</svg>

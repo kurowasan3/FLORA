@@ -18,6 +18,16 @@
     "tex": "図1のように，1本の神経繊維の表面の2点P，Qに電極を置き，Qを基準としたPの電位を記録する．なお，興奮している部位の細胞膜の外側は，静止している部位に対して負（$-$）になる．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig1",
+    "placement": "block"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig2",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -36,7 +46,28 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig1",
+   "role": "question",
+   "kind": "apparatus",
+   "alt": "図1。左端 S から右端 T までの 1 本の神経繊維の表面の 2 点に電極があり、左が P、右が Q。2 つの電極は記録計につながり、Q を基準とした P の電位を記録する",
+   "caption": "図1",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig1.svg"
+  },
+  {
+   "id": "q-fig2",
+   "role": "question",
+   "kind": "graph",
+   "alt": "図2。横軸を時間、縦軸を電位（上が＋、下が−）とした 4 つの記録。ア：はじめに下向き、続いて上向きに振れる。イ：はじめに上向き、続いて下向きに振れる。ウ：下向きに 1 回だけ振れる。エ：上向きに 1 回だけ振れる",
+   "caption": "図2",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig2.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -83,7 +114,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：図1は神経繊維上の S・P・Q・T と記録計の配置，図2は二相性（下→上・上→下）と一相性（下のみ・上のみ）の 4 つの記録ア〜エ（答えア・ウ・イと一致）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -95,17 +133,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

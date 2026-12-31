@@ -1,0 +1,19 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+<path d="M340.52 83L318 96L295.48 83L295.48 57L318 44L340.52 57Z" class="sk b5"/>
+<path d="M255.47 70L270.76 48.97L295.48 57L295.48 83L270.76 91.03Z" class="sk b5"/>
+<path d="M200 120L228.53 140.73L217.63 174.27L182.37 174.27L171.47 140.73Z" class="sk b7"/>
+<path d="M270.76 91.03L228.53 140.73" class="sk w2"/>
+<path d="M171.47 140.73L149.47 120.73" class="sk w2"/>
+<path d="M149.47 120.73L131.47 120.73" class="sk w2"/>
+<path d="M99.47 120.73L81.47 120.73" class="sk w2"/>
+<path d="M49.47 120.73L31.47 120.73" class="sk w2"/>
+<circle cx="115.47" cy="120.73" r="16" class="sk b3"/>
+<circle cx="65.47" cy="120.73" r="16" class="sk b3"/>
+<circle cx="15.47" cy="120.73" r="16" class="sk b3"/>
+<path d="M344 60L370 30" class="sk w1"/>
+<text x="382" y="30" class="tl">ア</text>
+<path d="M222 164L270 196" class="sk w1"/>
+<text x="282" y="202" class="tl">イ</text>
+<path d="M15.47 136.73L25.47 196" class="sk w1"/>
+<text x="25.47" y="214" class="tl">ウ</text>
+</svg>

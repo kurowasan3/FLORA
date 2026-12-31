@@ -1,0 +1,49 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330">
+<text x="20" y="24" class="ts">系統樹 1</text>
+<path d="M110 47.75L110 95" class="sk w2"/>
+<path d="M98 71.38L110 71.38" class="sk w2"/>
+<path d="M156.67 32L156.67 63.5" class="sk w2"/>
+<path d="M110 47.75L156.67 47.75" class="sk w2"/>
+<path d="M156.67 32L250 32" class="sk w2"/>
+<path d="M203.33 53L203.33 74" class="sk w2"/>
+<path d="M156.67 63.5L203.33 63.5" class="sk w2"/>
+<path d="M203.33 53L250 53" class="sk w2"/>
+<path d="M203.33 74L250 74" class="sk w2"/>
+<path d="M110 95L250 95" class="sk w2"/>
+<text x="258" y="37" class="ts tn">群体</text>
+<text x="258" y="58" class="ts tn">群体</text>
+<text x="258" y="79" class="ts tn">多細胞</text>
+<text x="258" y="100" class="ts tn">外群（単細胞）</text>
+<path d="M20 116L380 116" class="s0 dot2"/>
+<text x="20" y="132" class="ts">系統樹 2</text>
+<path d="M110 155.75L110 203" class="sk w2"/>
+<path d="M98 179.38L110 179.38" class="sk w2"/>
+<path d="M156.67 140L156.67 171.5" class="sk w2"/>
+<path d="M110 155.75L156.67 155.75" class="sk w2"/>
+<path d="M156.67 140L250 140" class="sk w2"/>
+<path d="M203.33 161L203.33 182" class="sk w2"/>
+<path d="M156.67 171.5L203.33 171.5" class="sk w2"/>
+<path d="M203.33 161L250 161" class="sk w2"/>
+<path d="M203.33 182L250 182" class="sk w2"/>
+<path d="M110 203L250 203" class="sk w2"/>
+<text x="258" y="145" class="ts tn">群体</text>
+<text x="258" y="166" class="ts tn">単細胞</text>
+<text x="258" y="187" class="ts tn">多細胞</text>
+<text x="258" y="208" class="ts tn">外群（単細胞）</text>
+<path d="M20 224L380 224" class="s0 dot2"/>
+<text x="20" y="240" class="ts">系統樹 3</text>
+<path d="M110 263.75L110 311" class="sk w2"/>
+<path d="M98 287.38L110 287.38" class="sk w2"/>
+<path d="M156.67 248L156.67 279.5" class="sk w2"/>
+<path d="M110 263.75L156.67 263.75" class="sk w2"/>
+<path d="M156.67 248L250 248" class="sk w2"/>
+<path d="M203.33 269L203.33 290" class="sk w2"/>
+<path d="M156.67 279.5L203.33 279.5" class="sk w2"/>
+<path d="M203.33 269L250 269" class="sk w2"/>
+<path d="M203.33 290L250 290" class="sk w2"/>
+<path d="M110 311L250 311" class="sk w2"/>
+<text x="258" y="253" class="ts tn">単細胞</text>
+<text x="258" y="274" class="ts tn">群体</text>
+<text x="258" y="295" class="ts tn">多細胞</text>
+<text x="258" y="316" class="ts tn">外群（単細胞）</text>
+</svg>

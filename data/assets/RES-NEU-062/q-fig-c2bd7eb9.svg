@@ -1,0 +1,52 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230">
+<rect x="16" y="63" width="392" height="14" rx="7" class="sk b9"/>
+<text x="400" y="56" class="te tn">神経</text>
+<path d="M44 77L44 112" class="sk w2"/>
+<circle cx="44" cy="77" r="2.5" class="sk f0"/>
+<text x="44" y="30">E1</text>
+<path d="M44 36L44 61" class="s0 w1 dot2"/>
+<path d="M84 77L84 112" class="sk w2"/>
+<circle cx="84" cy="77" r="2.5" class="sk f0"/>
+<text x="84" y="30">E2</text>
+<path d="M84 36L84 61" class="s0 w1 dot2"/>
+<path d="M244 77L244 112" class="sk w2"/>
+<circle cx="244" cy="77" r="2.5" class="sk f0"/>
+<text x="244" y="30">R1</text>
+<path d="M244 36L244 61" class="s0 w1 dot2"/>
+<path d="M364 77L364 112" class="sk w2"/>
+<circle cx="364" cy="77" r="2.5" class="sk f0"/>
+<text x="364" y="30">R2</text>
+<path d="M364 36L364 61" class="s0 w1 dot2"/>
+<rect x="38" y="124" width="52" height="30" rx="4" class="sk b7"/>
+<text x="64" y="144" class="tn">刺激</text>
+<path d="M44 112L44 124" class="sk w2"/>
+<path d="M84 112L84 124" class="sk w2"/>
+<rect x="220" y="124" width="48" height="30" rx="4" class="sk b10"/>
+<text x="244" y="144" class="tn">記録</text>
+<path d="M244 112L244 124" class="sk w2"/>
+<rect x="340" y="124" width="48" height="30" rx="4" class="sk b10"/>
+<text x="364" y="144" class="tn">記録</text>
+<path d="M364 112L364 124" class="sk w2"/>
+<path d="M44 186L404 186" class="sk w1"/>
+<path d="M44 182L44 186" class="sk w1"/>
+<text x="44" y="202" class="tk">0</text>
+<path d="M84 182L84 186" class="sk w1"/>
+<text x="84" y="202" class="tk">10</text>
+<path d="M124 182L124 186" class="sk w1"/>
+<text x="124" y="202" class="tk">20</text>
+<path d="M164 182L164 186" class="sk w1"/>
+<text x="164" y="202" class="tk">30</text>
+<path d="M204 182L204 186" class="sk w1"/>
+<text x="204" y="202" class="tk">40</text>
+<path d="M244 182L244 186" class="sk w1"/>
+<text x="244" y="202" class="tk">50</text>
+<path d="M284 182L284 186" class="sk w1"/>
+<text x="284" y="202" class="tk">60</text>
+<path d="M324 182L324 186" class="sk w1"/>
+<text x="324" y="202" class="tk">70</text>
+<path d="M364 182L364 186" class="sk w1"/>
+<text x="364" y="202" class="tk">80</text>
+<path d="M404 182L404 186" class="sk w1"/>
+<text x="404" y="202" class="tk">90</text>
+<text x="404" y="220" class="te tk">（mm）</text>
+</svg>

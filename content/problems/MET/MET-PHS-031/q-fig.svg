@@ -1,0 +1,72 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 280">
+<path d="M52 226L382 226" class="grid"/>
+<path d="M52 209.67L382 209.67" class="grid"/>
+<path d="M52 193.33L382 193.33" class="grid"/>
+<path d="M52 177L382 177" class="grid"/>
+<path d="M52 160.67L382 160.67" class="grid"/>
+<path d="M52 144.33L382 144.33" class="grid"/>
+<path d="M52 128L382 128" class="grid"/>
+<path d="M52 111.67L382 111.67" class="grid"/>
+<path d="M52 95.33L382 95.33" class="grid"/>
+<path d="M52 79L382 79" class="grid"/>
+<path d="M52 62.67L382 62.67" class="grid"/>
+<path d="M52 46.33L382 46.33" class="grid"/>
+<path d="M52 30L382 30" class="grid"/>
+<path d="M52 30L52 226" class="grid"/>
+<path d="M85 30L85 226" class="grid"/>
+<path d="M118 30L118 226" class="grid"/>
+<path d="M151 30L151 226" class="grid"/>
+<path d="M184 30L184 226" class="grid"/>
+<path d="M217 30L217 226" class="grid"/>
+<path d="M250 30L250 226" class="grid"/>
+<path d="M283 30L283 226" class="grid"/>
+<path d="M316 30L316 226" class="grid"/>
+<path d="M349 30L349 226" class="grid"/>
+<path d="M382 30L382 226" class="grid"/>
+<path d="M52 226L382 226" class="ax"/>
+<path d="M52 226L52 30" class="ax"/>
+<path d="M52 226L52 230" class="ax"/>
+<text x="52" y="243" class="tk">0</text>
+<path d="M85 226L85 230" class="ax"/>
+<path d="M118 226L118 230" class="ax"/>
+<text x="118" y="243" class="tk">2</text>
+<path d="M151 226L151 230" class="ax"/>
+<path d="M184 226L184 230" class="ax"/>
+<text x="184" y="243" class="tk">4</text>
+<path d="M217 226L217 230" class="ax"/>
+<path d="M250 226L250 230" class="ax"/>
+<text x="250" y="243" class="tk">6</text>
+<path d="M283 226L283 230" class="ax"/>
+<path d="M316 226L316 230" class="ax"/>
+<text x="316" y="243" class="tk">8</text>
+<path d="M349 226L349 230" class="ax"/>
+<path d="M382 226L382 230" class="ax"/>
+<text x="382" y="243" class="tk">10</text>
+<path d="M48 226L52 226" class="ax"/>
+<text x="45" y="230" class="tk te">-4</text>
+<path d="M48 209.67L52 209.67" class="ax"/>
+<path d="M48 193.33L52 193.33" class="ax"/>
+<text x="45" y="197.33" class="tk te">0</text>
+<path d="M48 177L52 177" class="ax"/>
+<path d="M48 160.67L52 160.67" class="ax"/>
+<text x="45" y="164.67" class="tk te">4</text>
+<path d="M48 144.33L52 144.33" class="ax"/>
+<path d="M48 128L52 128" class="ax"/>
+<text x="45" y="132" class="tk te">8</text>
+<path d="M48 111.67L52 111.67" class="ax"/>
+<path d="M48 95.33L52 95.33" class="ax"/>
+<text x="45" y="99.33" class="tk te">12</text>
+<path d="M48 79L52 79" class="ax"/>
+<path d="M48 62.67L52 62.67" class="ax"/>
+<text x="45" y="66.67" class="tk te">16</text>
+<path d="M48 46.33L52 46.33" class="ax"/>
+<path d="M48 30L52 30" class="ax"/>
+<text x="45" y="34" class="tk te">20</text>
+<text x="217" y="262" class="tn">光の強さ（klx）</text>
+<text x="46" y="22" class="ts tn">CO<tspan baseline-shift="sub" font-size="75%">2</tspan> 吸収速度（mg/(100 cm<tspan baseline-shift="super" font-size="75%">2</tspan>・時)）</text>
+<path d="M52 193.33L382 193.33" class="sk w1"/>
+<path d="M52 209.67L217 46.33L382 46.33" class="s2 w2"/>
+<path d="M52 198.23L101.5 149.23L382 149.23" class="s1 w2 dash"/>
+<text x="332.5" y="38.33" class="tn c2">A（陽葉）</text>
+<text x="332.5" y="141.23" class="tn c1">B（陰葉）</text>
+</svg>

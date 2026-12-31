@@ -1,0 +1,41 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170">
+<ellipse cx="36" cy="70" rx="22" ry="16" class="sk b7"/>
+<text x="36" y="75" class="tn">A</text>
+<path d="M58 70L256 70" class="sk w2"/>
+<ellipse cx="287" cy="70" rx="22" ry="16" class="sk b9"/>
+<text x="287" y="75" class="tn">B</text>
+<circle cx="260" cy="70" r="5" class="sk b7"/>
+<path d="M309 70L412 70" class="sk w2"/>
+<circle cx="64" cy="70" r="3.5" class="sk f0"/>
+<text x="64" y="60" class="tn">S</text>
+<circle cx="148" cy="70" r="3.5" class="sk f0"/>
+<text x="148" y="60" class="tn">X</text>
+<circle cx="204" cy="70" r="3.5" class="sk f0"/>
+<text x="204" y="60" class="tn">Z</text>
+<text x="256" y="48" class="te tn tk">神経終末</text>
+<path d="M258 64L250 52" class="s0 w1"/>
+<circle cx="393" cy="70" r="3.5" class="sk f0"/>
+<text x="393" y="92" class="tn">Y</text>
+<path d="M64 102L148 102" class="s0 w1"/>
+<path d="M148 102L143.39 103.95L143.39 100.05Z" class="fl nos"/>
+<path d="M64 102L68.61 100.05L68.61 103.95Z" class="fl nos"/>
+<text x="154" y="106" class="ts tn tk">6 cm</text>
+<path d="M64 122L204 122" class="s0 w1"/>
+<path d="M204 122L199.39 123.95L199.39 120.05Z" class="fl nos"/>
+<path d="M64 122L68.61 120.05L68.61 123.95Z" class="fl nos"/>
+<text x="210" y="126" class="ts tn tk">10 cm</text>
+<path d="M64 142L260 142" class="s0 w1"/>
+<path d="M260 142L255.39 143.95L255.39 140.05Z" class="fl nos"/>
+<path d="M64 142L68.61 140.05L68.61 143.95Z" class="fl nos"/>
+<text x="266" y="146" class="ts tn tk">14 cm</text>
+<path d="M64 76L64 146" class="s0 w1 dash"/>
+<path d="M148 76L148 146" class="s0 w1 dash"/>
+<path d="M204 76L204 146" class="s0 w1 dash"/>
+<path d="M260 76L260 146" class="s0 w1 dash"/>
+<path d="M309 38L393 38" class="s0 w1"/>
+<path d="M393 38L388.39 39.95L388.39 36.05Z" class="fl nos"/>
+<path d="M309 38L313.61 36.05L313.61 39.95Z" class="fl nos"/>
+<path d="M309 34L309 52" class="s0 w1 dash"/>
+<path d="M393 34L393 64" class="s0 w1 dash"/>
+<text x="351" y="30" class="tn tk">6 cm</text>
+</svg>

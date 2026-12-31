@@ -1,0 +1,42 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 250">
+<text x="14" y="22" class="ts tn">回路 P</text>
+<path d="M66 110L172 110" class="s1 w2"/>
+<path d="M172 110L164.63 113.12L164.63 106.88Z" class="f1 nos"/>
+<text x="119" y="100" class="tk">2 ms</text>
+<path d="M61.31 121.31L107.27 167.27" class="s1 w2"/>
+<path d="M107.27 167.27L99.86 164.26L104.26 159.86Z" class="f1 nos"/>
+<text x="68.39" y="158.19" class="tk">1 ms</text>
+<path d="M131.31 168.69L177.27 122.73" class="s2 w2 dash"/>
+<path d="M182.22 127.68L172.32 117.78" class="s2 w3"/>
+<text x="172.19" y="159.61" class="tk">2 ms</text>
+<circle cx="50" cy="110" r="16" class="sk b8"/>
+<text x="50" y="115">S</text>
+<circle cx="190" cy="110" r="16" class="sk b8"/>
+<text x="190" y="115">O</text>
+<circle cx="120" cy="180" r="16" class="sk b8"/>
+<text x="120" y="185">I</text>
+<text x="250" y="22" class="ts tn">回路 Q</text>
+<path d="M286.62 84.57L322.55 163.61" class="s1 w2"/>
+<path d="M322.55 163.61L316.67 158.19L322.34 155.62Z" class="f1 nos"/>
+<text x="281.84" y="133.88" class="tk">3 ms</text>
+<path d="M373.38 84.57L337.45 163.61" class="s1 w2"/>
+<path d="M337.45 163.61L337.66 155.62L343.33 158.19Z" class="f1 nos"/>
+<text x="378.16" y="133.88" class="tk">1 ms</text>
+<circle cx="280" cy="70" r="16" class="sk b8"/>
+<text x="280" y="75">a</text>
+<circle cx="380" cy="70" r="16" class="sk b8"/>
+<text x="380" y="75">b</text>
+<circle cx="330" cy="180" r="16" class="sk b8"/>
+<text x="330" y="185">D</text>
+<path d="M280 40L380 40" class="s0 w1"/>
+<path d="M280 36L280 44" class="s0 w1"/>
+<path d="M380 36L380 44" class="s0 w1"/>
+<text x="330" y="34" class="tk">0.4 mm</text>
+<path d="M40 230L74 230" class="s1 w2"/>
+<path d="M74 230L66.63 233.12L66.63 226.88Z" class="f1 nos"/>
+<text x="82" y="235" class="ts tn">興奮性</text>
+<path d="M170 230L204 230" class="s2 w2 dash"/>
+<path d="M204 223L204 237" class="s2 w3"/>
+<text x="212" y="235" class="ts tn">抑制性</text>
+<text x="300" y="235" class="ts tk">数字は伝わる時間</text>
+</svg>

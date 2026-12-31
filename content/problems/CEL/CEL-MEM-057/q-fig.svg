@@ -1,0 +1,39 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240">
+<rect x="56" y="60" width="334" height="112" class="b11 nos"/>
+<rect x="59" y="67" width="34" height="46" rx="6" class="sk b5"/>
+<rect x="59" y="119" width="34" height="46" rx="6" class="sk b5"/>
+<rect x="99" y="67" width="44" height="46" rx="6" class="sk b5"/>
+<rect x="99" y="119" width="44" height="46" rx="6" class="sk b5"/>
+<rect x="149" y="67" width="44" height="46" rx="6" class="sk b5"/>
+<rect x="149" y="119" width="44" height="46" rx="6" class="sk b5"/>
+<rect x="199" y="67" width="44" height="46" rx="6" class="sk b5"/>
+<rect x="199" y="119" width="44" height="46" rx="6" class="sk b5"/>
+<rect x="249" y="67" width="34" height="46" rx="6" class="sk b5"/>
+<rect x="249" y="119" width="34" height="46" rx="6" class="sk b5"/>
+<rect x="289" y="67" width="42" height="46" rx="6" class="sk b5"/>
+<rect x="289" y="119" width="42" height="46" rx="6" class="sk b5"/>
+<rect x="337" y="67" width="50" height="46" rx="6" class="sk w3 fw"/>
+<rect x="337" y="119" width="50" height="46" rx="6" class="sk w3 fw"/>
+<rect x="258" y="60" width="16" height="4" class="f0 nos"/>
+<rect x="258" y="114" width="16" height="4" class="f0 nos"/>
+<rect x="258" y="168" width="16" height="4" class="f0 nos"/>
+<path d="M258 61L216 34" class="s0 w1"/>
+<text x="212" y="36" class="te tn tk">カスパリー線</text>
+<path d="M146 84L120 36" class="s0 w1"/>
+<text x="116" y="38" class="te tn tk">細胞壁</text>
+<path d="M362 60L362 40" class="s0 w1"/>
+<text x="362" y="34" class="tn tk">道管</text>
+<path d="M58 182L94 182" class="sk w1"/>
+<text x="76" y="200" class="tn">表皮</text>
+<path d="M98 182L244 182" class="sk w1"/>
+<text x="171" y="200" class="tn">皮層</text>
+<path d="M248 182L284 182" class="sk w1"/>
+<text x="266" y="200" class="tn">内皮</text>
+<path d="M288 182L388 182" class="sk w1"/>
+<text x="338" y="200" class="tn">中心柱</text>
+<text x="30" y="121" class="tn">土</text>
+<path d="M70 222L330 222" class="s0 w1"/>
+<path d="M330 222L324.47 224.34L324.47 219.66Z" class="fl nos"/>
+<text x="66" y="226" class="te tn tk">外側</text>
+<text x="336" y="226" class="ts tn tk">中心</text>
+</svg>

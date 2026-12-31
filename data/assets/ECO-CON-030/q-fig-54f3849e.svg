@@ -1,0 +1,33 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330">
+<rect x="150" y="23" width="120" height="34" rx="6" class="sk fw"/>
+<text x="210" y="45" class="tn">捕食魚 P（外来）</text>
+<rect x="30" y="123" width="120" height="34" rx="6" class="sk fw"/>
+<text x="90" y="145" class="tn">小魚 S（在来）</text>
+<rect x="270" y="123" width="120" height="34" rx="6" class="sk fw"/>
+<text x="330" y="145" class="tn">甲殻類 C（外来）</text>
+<rect x="20" y="228" width="120" height="34" rx="6" class="sk fw"/>
+<text x="80" y="250" class="tn">トンボ幼虫 D</text>
+<rect x="280" y="228" width="120" height="34" rx="6" class="sk fw"/>
+<text x="340" y="250" class="tn">水草 W</text>
+<path d="M114 120L186 60" class="sk w2"/>
+<path d="M186 60L181.88 68L177.39 62.61Z" class="f0 nos"/>
+<path d="M306 120L234 60" class="sk w2"/>
+<path d="M234 60L242.61 62.61L238.12 68Z" class="f0 nos"/>
+<path d="M92.68 225L197.32 60" class="sk w2"/>
+<path d="M197.32 60L195.84 68.88L189.92 65.12Z" class="f0 nos"/>
+<path d="M81.9 225L88.1 160" class="sk w2"/>
+<path d="M88.1 160L90.8 168.58L83.82 167.92Z" class="f0 nos"/>
+<path d="M127.62 225L282.38 160" class="sk w2"/>
+<path d="M282.38 160L276.1 166.44L273.38 159.98Z" class="f0 nos"/>
+<path d="M338.1 225L331.9 160" class="sk w2"/>
+<path d="M331.9 160L336.18 167.92L329.2 168.58Z" class="f0 nos"/>
+<path d="M277 245L143 245" class="s1 w2 dash"/>
+<path d="M143 245L151.29 241.5L151.29 248.5Z" class="f0 nos"/>
+<text x="210" y="262" class="tn tk c1">隠れ家</text>
+<path d="M20 298L56 298" class="sk w2"/>
+<path d="M56 298L48.63 301.12L48.63 294.88Z" class="f0 nos"/>
+<text x="62" y="302" class="ts tn tk">食べられる側 → 食べる側</text>
+<path d="M230 298L266 298" class="s1 w2 dash"/>
+<path d="M266 298L258.63 301.12L258.63 294.88Z" class="f1 nos"/>
+<text x="272" y="302" class="ts tn tk">隠れ家を与える</text>
+</svg>

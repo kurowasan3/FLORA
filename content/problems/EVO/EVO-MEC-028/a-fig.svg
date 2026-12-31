@@ -1,0 +1,70 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<path d="M50 214L380 214" class="ax"/>
+<path d="M50 214L50 34" class="ax"/>
+<path d="M50 214L50 218" class="ax"/>
+<text x="50" y="231" class="tk">0</text>
+<path d="M83 214L83 218" class="ax"/>
+<text x="83" y="231" class="tk">1</text>
+<path d="M116 214L116 218" class="ax"/>
+<text x="116" y="231" class="tk">2</text>
+<path d="M149 214L149 218" class="ax"/>
+<text x="149" y="231" class="tk">3</text>
+<path d="M182 214L182 218" class="ax"/>
+<text x="182" y="231" class="tk">4</text>
+<path d="M215 214L215 218" class="ax"/>
+<text x="215" y="231" class="tk">5</text>
+<path d="M248 214L248 218" class="ax"/>
+<text x="248" y="231" class="tk">6</text>
+<path d="M281 214L281 218" class="ax"/>
+<text x="281" y="231" class="tk">7</text>
+<path d="M314 214L314 218" class="ax"/>
+<text x="314" y="231" class="tk">8</text>
+<path d="M347 214L347 218" class="ax"/>
+<text x="347" y="231" class="tk">9</text>
+<path d="M380 214L380 218" class="ax"/>
+<text x="380" y="231" class="tk">10</text>
+<path d="M46 214L50 214" class="ax"/>
+<text x="43" y="218" class="tk te">0</text>
+<path d="M46 169L50 169" class="ax"/>
+<text x="43" y="173" class="tk te">0.25</text>
+<path d="M46 124L50 124" class="ax"/>
+<text x="43" y="128" class="tk te">0.5</text>
+<path d="M46 79L50 79" class="ax"/>
+<text x="43" y="83" class="tk te">0.75</text>
+<path d="M46 34L50 34" class="ax"/>
+<text x="43" y="38" class="tk te">1</text>
+<text x="215" y="250" class="tn">世代 t</text>
+<text x="44" y="26" class="ts tn">w の割合</text>
+<path d="M50 154L380 154" class="s0 dash w1"/>
+<text x="386" y="158" class="ts tk">1/3</text>
+<path d="M50 34L83 214L116 124L149 169L182 146.5L215 157.75L248 152.12L281 154.94L314 153.53L347 154.23L380 153.88" class="s1 w2"/>
+<circle cx="50" cy="34" r="4" class="s1 f1"/>
+<circle cx="83" cy="214" r="4" class="s1 f1"/>
+<circle cx="116" cy="124" r="4" class="s1 f1"/>
+<circle cx="149" cy="169" r="4" class="s1 f1"/>
+<circle cx="182" cy="146.5" r="4" class="s1 f1"/>
+<circle cx="215" cy="157.75" r="4" class="s1 f1"/>
+<circle cx="248" cy="152.12" r="4" class="s1 f1"/>
+<circle cx="281" cy="154.94" r="4" class="s1 f1"/>
+<circle cx="314" cy="153.53" r="4" class="s1 f1"/>
+<circle cx="347" cy="154.23" r="4" class="s1 f1"/>
+<circle cx="380" cy="153.88" r="4" class="s1 f1"/>
+<path d="M50 214L83 124L116 169L149 146.5L182 157.75L215 152.12L248 154.94L281 153.53L314 154.23L347 153.88L380 154.06" class="s2 w2 dash"/>
+<rect x="46.5" y="210.5" width="7" height="7" class="s2 fw"/>
+<rect x="79.5" y="120.5" width="7" height="7" class="s2 fw"/>
+<rect x="112.5" y="165.5" width="7" height="7" class="s2 fw"/>
+<rect x="145.5" y="143" width="7" height="7" class="s2 fw"/>
+<rect x="178.5" y="154.25" width="7" height="7" class="s2 fw"/>
+<rect x="211.5" y="148.62" width="7" height="7" class="s2 fw"/>
+<rect x="244.5" y="151.44" width="7" height="7" class="s2 fw"/>
+<rect x="277.5" y="150.03" width="7" height="7" class="s2 fw"/>
+<rect x="310.5" y="150.73" width="7" height="7" class="s2 fw"/>
+<rect x="343.5" y="150.38" width="7" height="7" class="s2 fw"/>
+<rect x="376.5" y="150.56" width="7" height="7" class="s2 fw"/>
+<path d="M250 28L276 28" class="s1 w2"/>
+<circle cx="263" cy="28" r="4.5" class="s1 f1"/>
+<text x="282" y="32" class="ts tn">雄 q<tspan baseline-shift="sub" font-size="75%">m</tspan></text>
+<path d="M250 46L276 46" class="s2 w2 dash"/>
+<rect x="258.5" y="41.5" width="9" height="9" class="s2 fw"/>
+<text x="282" y="50" class="ts tn">雌 q<tspan baseline-shift="sub" font-size="75%">f</tspan></text>
+</svg>

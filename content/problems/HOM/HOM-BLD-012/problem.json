@@ -19,6 +19,11 @@
     "tex": "低地にすむ哺乳類 L と，高地にすむ近縁の種 H について，ヘモグロビンの酸素解離曲線は図のようであり，おもな値は表のとおりである．二酸化炭素濃度の影響は考えず，血液中のヘモグロビンの量は L と H で等しいとする．\\\\\n\\begin{tabular}{|c|c|c|c|c|}\n\\hline\n酸素濃度（相対値） & 15 & 30 & 40 & 100 \\\\\n\\hline\nL & 9 ％ & 40 ％ & 59 ％ & 94 ％ \\\\\nH & 20 ％ & 62 ％ & 78 ％ & 98 ％ \\\\\n\\hline\n\\end{tabular}\\\\\n平地では肺胞の酸素濃度が 100，組織が 30 であり，高地では肺胞が 40，組織が 15 であるとする．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -41,7 +46,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "横軸に酸素濃度（相対値 0〜100），縦軸に酸素ヘモグロビンの割合（％）をとった酸素解離曲線．L（破線・白抜きの丸）と H（実線・塗りつぶした四角）はどちらも S 字形で，H の曲線は L より左にある．印は表の酸素濃度 15，30，40，100 の値を示す",
+   "width": 400,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -93,7 +108,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：低地の種 L と高地の種 H の酸素解離曲線（S 字形，H が左にずれる）を表の値を通るように描いたグラフ"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -105,17 +127,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

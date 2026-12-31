@@ -19,6 +19,11 @@
     "tex": "図は，ヒトの気管の上皮細胞の繊毛を，根もとから少し離れた位置で輪切りにして電子顕微鏡で観察したときの模式図である。精子のべん毛の断面も，これと同じつくりをしている。"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -45,7 +50,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "structure",
+   "alt": "繊毛の横断面の模式図。外側を膜エが囲み，その内側に，2本が合わさった構造アが9組，環状に並ぶ。中央には2本の構造イがあり，各アからは隣のアの方へ腕ウが突き出ている。アと中央の間は細い線でつながっている",
+   "width": 400,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -101,7 +116,14 @@
  ],
  "provenance": {
   "created": "2026-11-23",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：繊毛の 9+2 構造の横断面（周囲の二連の繊維ア 9 組・中央の 2 本イ・隣へ突き出る腕ウ・外側の膜エ）の模式図"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -113,17 +135,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

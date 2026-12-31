@@ -1,0 +1,30 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<path d="M52 240L372 240" class="ax"/>
+<path d="M52 240L52 30" class="ax"/>
+<text x="212" y="276" class="tn">左心室の容積</text>
+<text x="46" y="22" class="ts tn">左心室の内圧</text>
+<path d="M72 240L175.33 36.56" class="s2 w2 dash"/>
+<path d="M312 240L112 43.12" class="s1 w2 dot2"/>
+<path d="M152 232.12C158.67 232.56 177 234.75 192 234.75C207 234.75 227 233 242 232.12C257 231.25 270.33 230.59 282 229.5C293.67 228.41 307 226.22 312 225.56" class="sk w2"/>
+<path d="M312 225.56L312 132.38" class="sk w2"/>
+<path d="M312 132.38C311.33 129.09 311 118.81 308 112.69C305 106.56 301.33 100.66 294 95.62C286.67 90.59 275.67 85.67 264 82.5C252.33 79.33 237.33 77.36 224 76.59C210.67 75.83 196 76.92 184 77.91C172 78.89 157.33 81.73 152 82.5" class="sk w2"/>
+<path d="M152 82.5L152 232.12" class="sk w2"/>
+<path d="M228 231.86L240 231.34" class="sk"/>
+<path d="M240 231.34L230.97 235.63L230.63 227.85Z" class="f0 nos"/>
+<path d="M312 187.5L312 174.38" class="sk"/>
+<path d="M312 174.38L315.89 183.59L308.11 183.59Z" class="f0 nos"/>
+<path d="M212 76.46L200 76.72" class="sk"/>
+<path d="M200 76.72L209.12 72.63L209.29 80.42Z" class="f0 nos"/>
+<path d="M152 148.12L152 161.25" class="sk"/>
+<path d="M152 161.25L148.11 152.04L155.89 152.04Z" class="f0 nos"/>
+<circle cx="152" cy="82.5" r="4" class="sk f0"/>
+<path d="M152 240L152 232.12" class="s0 w1 dash"/>
+<text x="152" y="257" class="tn">ESV</text>
+<text x="312" y="257" class="tn">EDV</text>
+<text x="72" y="257" class="tn">V<tspan style="fill:inherit;stroke:none" baseline-shift="sub" font-size="75%">0</tspan></text>
+<path d="M52 82.5L152 82.5" class="s0 w1 dash"/>
+<text x="46" y="87.5" class="te tn">P<tspan style="fill:inherit;stroke:none" baseline-shift="sub" font-size="75%">es</tspan></text>
+<text x="181.33" y="40.56" class="ts tn c2">心筋側の直線（傾き E<tspan style="fill:inherit;stroke:none" baseline-shift="sub" font-size="75%">es</tspan>）</text>
+<text x="230" y="153.38" class="ts tn c1">動脈側の直線</text>
+<text x="230" y="169.38" class="ts tn c1">（傾き −E<tspan style="fill:inherit;stroke:none" baseline-shift="sub" font-size="75%">a</tspan>）</text>
+</svg>

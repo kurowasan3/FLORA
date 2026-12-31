@@ -1,0 +1,49 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250">
+<path d="M56 180L382 180" class="grid"/>
+<path d="M56 126.43L382 126.43" class="grid"/>
+<path d="M56 72.86L382 72.86" class="grid"/>
+<path d="M56 30L56 180" class="grid"/>
+<path d="M88.6 30L88.6 180" class="grid"/>
+<path d="M121.2 30L121.2 180" class="grid"/>
+<path d="M153.8 30L153.8 180" class="grid"/>
+<path d="M186.4 30L186.4 180" class="grid"/>
+<path d="M219 30L219 180" class="grid"/>
+<path d="M251.6 30L251.6 180" class="grid"/>
+<path d="M284.2 30L284.2 180" class="grid"/>
+<path d="M316.8 30L316.8 180" class="grid"/>
+<path d="M349.4 30L349.4 180" class="grid"/>
+<path d="M382 30L382 180" class="grid"/>
+<path d="M56 180L382 180" class="ax"/>
+<path d="M56 180L56 30" class="ax"/>
+<path d="M56 180L56 184" class="ax"/>
+<text x="56" y="197" class="tk">0</text>
+<path d="M88.6 180L88.6 184" class="ax"/>
+<text x="88.6" y="197" class="tk">2</text>
+<path d="M121.2 180L121.2 184" class="ax"/>
+<text x="121.2" y="197" class="tk">4</text>
+<path d="M153.8 180L153.8 184" class="ax"/>
+<text x="153.8" y="197" class="tk">6</text>
+<path d="M186.4 180L186.4 184" class="ax"/>
+<text x="186.4" y="197" class="tk">8</text>
+<path d="M219 180L219 184" class="ax"/>
+<text x="219" y="197" class="tk">10</text>
+<path d="M251.6 180L251.6 184" class="ax"/>
+<text x="251.6" y="197" class="tk">12</text>
+<path d="M284.2 180L284.2 184" class="ax"/>
+<text x="284.2" y="197" class="tk">14</text>
+<path d="M316.8 180L316.8 184" class="ax"/>
+<text x="316.8" y="197" class="tk">16</text>
+<path d="M349.4 180L349.4 184" class="ax"/>
+<text x="349.4" y="197" class="tk">18</text>
+<path d="M382 180L382 184" class="ax"/>
+<text x="382" y="197" class="tk">20</text>
+<path d="M52 180L56 180" class="ax"/>
+<text x="49" y="184" class="tk te">0</text>
+<path d="M52 126.43L56 126.43" class="ax"/>
+<text x="49" y="130.43" class="tk te">0.5</text>
+<path d="M52 72.86L56 72.86" class="ax"/>
+<text x="49" y="76.86" class="tk te">1</text>
+<text x="219" y="216" class="tn">時間（分）</text>
+<text x="50" y="22" class="ts tn">転写の強さ（相対値）</text>
+<path d="M56 180L88.6 180L88.6 72.86L121.2 72.86L121.2 180L170.1 180L170.1 72.86L202.7 72.86L202.7 180L251.6 180L251.6 72.86L284.2 72.86L284.2 180L333.1 180L333.1 72.86L365.7 72.86L365.7 180L382 180" class="s1 w2"/>
+</svg>

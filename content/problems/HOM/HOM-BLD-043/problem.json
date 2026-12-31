@@ -19,6 +19,11 @@
     "tex": "図は，安静時のヒトの左心室について，1 回の拍動の間の容積（横軸）と内圧（縦軸）の変化を記録したもの（圧－容積曲線）である．曲線は矢印の向きに 1 周する．点 A〜D の値は次のとおりである．\nA（$50\\,\\mathrm{mL}$，$6\\,\\mathrm{mmHg}$），B（$120\\,\\mathrm{mL}$，$10\\,\\mathrm{mmHg}$），C（$120\\,\\mathrm{mL}$，$80\\,\\mathrm{mmHg}$），D（$50\\,\\mathrm{mL}$，$100\\,\\mathrm{mmHg}$）\n左心室の入口には左心房との間の房室弁が，出口には大動脈弁があり，弁は両側の圧力の差で開閉する．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -45,7 +50,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "横軸に左心室の容積（mL），縦軸に左心室の内圧（mmHg）をとった圧－容積曲線．A（左下）から内圧が低いまま右の B へ進み，B から容積一定のまま真上の C へ上がり，C から容積が減りながら内圧が山なりに変わって左上の D へ進み，D から容積一定のまま真下の A へ戻る．矢印は A→B→C→D→A の向き",
+   "width": 400,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -101,7 +116,14 @@
  ],
  "provenance": {
   "created": "2026-11-23",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：点 A〜D の値を通り，A→B→C→D→A の向きに 1 周する左心室の圧－容積曲線"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -113,17 +135,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

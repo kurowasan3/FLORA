@@ -1,0 +1,28 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 230">
+<path d="M220 58L220 92" class="sk w2"/>
+<path d="M220 58L262 58" class="sk w2"/>
+<path d="M220 92L262 92" class="sk w2"/>
+<path d="M160 24L160 75" class="sk w2"/>
+<path d="M160 24L262 24" class="sk w2"/>
+<path d="M160 75L220 75" class="sk w2"/>
+<path d="M220 160L220 194" class="sk w2"/>
+<path d="M220 160L262 160" class="sk w2"/>
+<path d="M220 194L262 194" class="sk w2"/>
+<path d="M160 126L160 177" class="sk w2"/>
+<path d="M160 126L262 126" class="sk w2"/>
+<path d="M160 177L220 177" class="sk w2"/>
+<path d="M92 49.5L92 151.5" class="sk w2"/>
+<path d="M92 49.5L160 49.5" class="sk w2"/>
+<path d="M92 151.5L160 151.5" class="sk w2"/>
+<path d="M68 100.5L92 100.5" class="sk w2"/>
+<text x="270" y="29" class="ts">A</text>
+<text x="270" y="63" class="ts">Q</text>
+<text x="285" y="63" class="ts tn tk">（ミトコンドリアなし）</text>
+<text x="270" y="97" class="ts">B</text>
+<text x="270" y="131" class="ts">C</text>
+<text x="270" y="165" class="ts">R</text>
+<text x="285" y="165" class="ts tn tk">（ミトコンドリアなし）</text>
+<text x="270" y="199" class="ts">D</text>
+<text x="62" y="97.5" class="te tn tk">真核生物の</text>
+<text x="62" y="112.5" class="te tn tk">共通祖先</text>
+</svg>

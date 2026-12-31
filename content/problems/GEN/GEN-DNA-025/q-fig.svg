@@ -1,0 +1,32 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+<circle cx="200" cy="162" r="108" class="sk w2"/>
+<circle cx="200" cy="162" r="96" class="s1 w2"/>
+<path d="M200 76L200 44" class="s0 w1"/>
+<text x="250.51" y="45.05">R1</text>
+<path d="M260.81 101.19L283.44 78.56" class="s0 w1"/>
+<text x="321.95" y="116.49">R2</text>
+<path d="M286 162L318 162" class="s0 w1"/>
+<text x="321.95" y="217.51">R3</text>
+<path d="M260.81 222.81L283.44 245.44" class="s0 w1"/>
+<text x="250.51" y="288.95">R4</text>
+<path d="M200 248L200 280" class="s0 w1"/>
+<text x="149.49" y="288.95">R5</text>
+<path d="M139.19 222.81L116.56 245.44" class="s0 w1"/>
+<text x="78.05" y="217.51">R6</text>
+<path d="M114 162L82 162" class="s0 w1"/>
+<text x="78.05" y="116.49">R7</text>
+<path d="M139.19 101.19L116.56 78.56" class="s0 w1"/>
+<text x="149.49" y="45.05">R8</text>
+<path d="M223.38 56.56L258.03 70.91" class="sk w3"/>
+<path d="M258.03 70.91L246.03 71L249.61 62.37Z" class="f0 nos"/>
+<path d="M251.58 81.03L220.78 68.28" class="s1 w3"/>
+<path d="M220.78 68.28L232.78 68.19L229.2 76.82Z" class="f1 nos"/>
+<path d="M176.62 267.44L141.97 253.09" class="sk w3"/>
+<path d="M141.97 253.09L153.97 253L150.39 261.63Z" class="f0 nos"/>
+<path d="M148.42 242.97L179.22 255.72" class="s1 w3"/>
+<path d="M179.22 255.72L167.22 255.81L170.8 247.18Z" class="f1 nos"/>
+<text x="200" y="140" class="tn">外側：W 鎖</text>
+<text x="200" y="158" class="tn">（5′→3′ が時計回り）</text>
+<text x="200" y="184" class="tn c1">内側：C 鎖</text>
+<text x="200" y="202" class="tn c1">（5′→3′ が反時計回り）</text>
+</svg>

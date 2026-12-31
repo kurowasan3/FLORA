@@ -1,0 +1,57 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330">
+<text x="16" y="22" class="ts">(a) 種の系統樹</text>
+<path d="M60 67.5L60 106" class="sk w2"/>
+<path d="M46 86.75L60 86.75" class="sk w2"/>
+<path d="M116.67 51L116.67 84" class="sk w2"/>
+<path d="M60 67.5L116.67 67.5" class="sk w2"/>
+<path d="M173.33 40L173.33 62" class="sk w2"/>
+<path d="M116.67 51L173.33 51" class="sk w2"/>
+<path d="M173.33 40L230 40" class="sk w2"/>
+<path d="M173.33 62L230 62" class="sk w2"/>
+<path d="M116.67 84L230 84" class="sk w2"/>
+<path d="M60 106L230 106" class="sk w2"/>
+<text x="238" y="45" class="ts tn">種 A</text>
+<text x="238" y="67" class="ts tn">種 B</text>
+<text x="238" y="89" class="ts tn">種 C</text>
+<text x="238" y="111" class="ts tn">種 D</text>
+<path d="M16 122L384 122" class="s0 dot2"/>
+<text x="16" y="146" class="ts">(b) 遺伝子ファミリー F の遺伝子系統樹</text>
+<path d="M60 226L60 310" class="sk w2"/>
+<path d="M46 268L60 268" class="sk w2"/>
+<path d="M110 196L110 256" class="sk w2"/>
+<path d="M60 226L110 226" class="sk w2"/>
+<path d="M160 178L160 214" class="sk w2"/>
+<path d="M110 196L160 196" class="sk w2"/>
+<path d="M210 166L210 190" class="sk w2"/>
+<path d="M160 178L210 178" class="sk w2"/>
+<path d="M210 166L260 166" class="sk w2"/>
+<path d="M210 190L260 190" class="sk w2"/>
+<path d="M160 214L260 214" class="sk w2"/>
+<path d="M160 238L160 274" class="sk w2"/>
+<path d="M110 256L160 256" class="sk w2"/>
+<path d="M160 238L260 238" class="sk w2"/>
+<path d="M210 262L210 286" class="sk w2"/>
+<path d="M160 274L210 274" class="sk w2"/>
+<path d="M210 262L260 262" class="sk w2"/>
+<path d="M210 286L260 286" class="sk w2"/>
+<path d="M60 310L260 310" class="sk w2"/>
+<circle cx="60" cy="268" r="3.5" class="f0 nos"/>
+<text x="54" y="262" class="te tn c1">①</text>
+<circle cx="110" cy="226" r="3.5" class="f0 nos"/>
+<text x="104" y="220" class="te tn c1">②</text>
+<circle cx="160" cy="196" r="3.5" class="f0 nos"/>
+<text x="154" y="190" class="te tn c1">③</text>
+<circle cx="210" cy="178" r="3.5" class="f0 nos"/>
+<text x="204" y="172" class="te tn c1">④</text>
+<circle cx="160" cy="256" r="3.5" class="f0 nos"/>
+<text x="154" y="250" class="te tn c1">⑤</text>
+<circle cx="210" cy="274" r="3.5" class="f0 nos"/>
+<text x="204" y="268" class="te tn c1">⑥</text>
+<text x="268" y="171" class="ts">A1</text>
+<text x="268" y="195" class="ts">B1</text>
+<text x="268" y="219" class="ts">C1</text>
+<text x="268" y="243" class="ts">A2</text>
+<text x="268" y="267" class="ts">B2a</text>
+<text x="268" y="291" class="ts">B2b</text>
+<text x="268" y="315" class="ts">D1</text>
+</svg>

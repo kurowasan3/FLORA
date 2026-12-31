@@ -1,0 +1,29 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180">
+<circle cx="36" cy="90" r="17" class="sk fw"/>
+<text x="36" y="95" class="tl">S</text>
+<circle cx="140" cy="90" r="17" class="sk fw"/>
+<text x="140" y="95" class="tl">B</text>
+<circle cx="240" cy="46" r="17" class="sk fw"/>
+<text x="240" y="51" class="tl">C</text>
+<circle cx="350" cy="46" r="17" class="sk b7"/>
+<text x="350" y="51" class="tl">P</text>
+<circle cx="240" cy="134" r="17" class="sk fw"/>
+<text x="240" y="139" class="tl">D</text>
+<circle cx="350" cy="134" r="17" class="sk b7"/>
+<text x="350" y="139" class="tl">Q</text>
+<path d="M56 90L119 90" class="sk w2"/>
+<path d="M119 90L111.63 93.12L111.63 86.88Z" class="f0 nos"/>
+<text x="88" y="81" class="tn tk">酵素 1</text>
+<path d="M260 46L329 46" class="sk w2"/>
+<path d="M329 46L321.63 49.12L321.63 42.88Z" class="f0 nos"/>
+<text x="295" y="37" class="tn tk">酵素 3</text>
+<path d="M260 134L329 134" class="sk w2"/>
+<path d="M329 134L321.63 137.12L321.63 130.88Z" class="f0 nos"/>
+<text x="295" y="154" class="tn tk">酵素 5</text>
+<path d="M154 78L223 52" class="sk w2"/>
+<path d="M223 52L217.2 57.51L215.01 51.68Z" class="f0 nos"/>
+<text x="170" y="52" class="tn tk">酵素 2</text>
+<path d="M154 102L223 128" class="sk w2"/>
+<path d="M223 128L215.01 128.32L217.2 122.49Z" class="f0 nos"/>
+<text x="170" y="140" class="tn tk">酵素 4</text>
+</svg>

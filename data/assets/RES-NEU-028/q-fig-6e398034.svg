@@ -1,0 +1,53 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<rect x="100" y="30" width="220" height="245" rx="14" class="s0 b8"/>
+<path d="M210 34L210 271" class="s0 w1 dash"/>
+<text x="155" y="22" class="tl">左</text>
+<text x="265" y="22" class="tl">右</text>
+<text x="210" y="292" class="tn tk">脊髄（正中は破線）</text>
+<path d="M414 52L246 52L246 219" class="sk w2"/>
+<text x="414" y="44" class="te tn tk">右後肢の皮膚から</text>
+<text x="258" y="44" class="tn">S</text>
+<circle cx="272" cy="96" r="11" class="sk b7"/>
+<text x="272" y="100" class="tn">ア</text>
+<circle cx="272" cy="160" r="11" class="sk b7"/>
+<text x="272" y="164" class="tn">イ</text>
+<circle cx="246" cy="240" r="11" class="sk b7"/>
+<text x="246" y="244" class="tn">ウ</text>
+<path d="M246 96L257 96" class="sk w2"/>
+<circle cx="259" cy="96" r="4" class="sk f0"/>
+<path d="M246 160L257 160" class="sk w2"/>
+<circle cx="259" cy="160" r="4" class="sk f0"/>
+<circle cx="246" cy="224" r="4" class="sk f0"/>
+<circle cx="300" cy="128" r="13" class="sk b9"/>
+<text x="300" y="132" class="tk">屈</text>
+<circle cx="300" cy="192" r="13" class="sk b9"/>
+<text x="300" y="196" class="tk">伸</text>
+<path d="M283 96L300 96L300 111" class="sk w2"/>
+<circle cx="300" cy="113" r="4" class="sk f0"/>
+<path d="M283 160L300 160L300 175" class="sk w2"/>
+<circle cx="300" cy="177" r="4" class="sk f0"/>
+<path d="M313 128L340 128" class="sk w2"/>
+<path d="M340 128L333.55 130.73L333.55 125.27Z" class="f0 nos"/>
+<text x="344" y="132" class="ts tn tk">右の屈筋へ</text>
+<path d="M313 192L340 192" class="sk w2"/>
+<path d="M340 192L333.55 194.73L333.55 189.27Z" class="f0 nos"/>
+<text x="344" y="196" class="ts tn tk">右の伸筋へ</text>
+<path d="M235 240L176 240L176 112" class="sk w2"/>
+<path d="M176 192L135 192" class="sk w2"/>
+<circle cx="133" cy="192" r="4" class="sk f0"/>
+<circle cx="176" cy="110" r="4" class="sk f0"/>
+<circle cx="176" cy="96" r="11" class="sk b7"/>
+<text x="176" y="100" class="tn">エ</text>
+<path d="M165 96L120 96L120 111" class="sk w2"/>
+<circle cx="120" cy="113" r="4" class="sk f0"/>
+<circle cx="120" cy="128" r="13" class="sk b9"/>
+<text x="120" y="132" class="tk">屈</text>
+<circle cx="120" cy="192" r="13" class="sk b9"/>
+<text x="120" y="196" class="tk">伸</text>
+<path d="M107 128L80 128" class="sk w2"/>
+<path d="M80 128L86.45 125.27L86.45 130.73Z" class="f0 nos"/>
+<text x="76" y="132" class="te tn tk">左の屈筋へ</text>
+<path d="M107 192L80 192" class="sk w2"/>
+<path d="M80 192L86.45 189.27L86.45 194.73Z" class="f0 nos"/>
+<text x="76" y="196" class="te tn tk">左の伸筋へ</text>
+</svg>

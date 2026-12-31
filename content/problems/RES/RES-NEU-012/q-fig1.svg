@@ -1,0 +1,18 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190">
+<rect x="40" y="111" width="340" height="18" rx="9" class="s0 b7"/>
+<text x="52" y="154" class="tn">S</text>
+<text x="368" y="154" class="tn">T</text>
+<path d="M52 130L52 140" class="sk w1"/>
+<path d="M368 130L368 140" class="sk w1"/>
+<text x="210" y="170" class="tn">神経繊維</text>
+<path d="M160 111L160 54" class="sk w2"/>
+<text x="148" y="102" class="tn">P</text>
+<path d="M270 111L270 54" class="sk w2"/>
+<text x="258" y="102" class="tn">Q</text>
+<path d="M160 54L185 54" class="sk w2"/>
+<path d="M270 54L235 54" class="sk w2"/>
+<circle cx="210" cy="46" r="24" class="sk fw"/>
+<path d="M196 52 A16 16 0 0 1 224 52" class="sk w1"/>
+<path d="M210 56L218 38" class="sk w2"/>
+<text x="210" y="14" class="tn tk">記録計（Q を基準とした P の電位）</text>
+</svg>

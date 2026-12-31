@@ -1,0 +1,83 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230">
+<path d="M40 170L144 170" class="ax"/>
+<path d="M40 170L40 40" class="ax"/>
+<path d="M40 170L40 174" class="ax"/>
+<text x="40" y="187" class="tk">0</text>
+<path d="M74.67 170L74.67 174" class="ax"/>
+<text x="74.67" y="187" class="tk">100</text>
+<path d="M109.33 170L109.33 174" class="ax"/>
+<text x="109.33" y="187" class="tk">200</text>
+<path d="M144 170L144 174" class="ax"/>
+<text x="144" y="187" class="tk">300</text>
+<path d="M36 170L40 170" class="ax"/>
+<text x="33" y="174" class="tk te">0</text>
+<path d="M36 137.5L40 137.5" class="ax"/>
+<text x="33" y="141.5" class="tk te">10</text>
+<path d="M36 105L40 105" class="ax"/>
+<text x="33" y="109" class="tk te">20</text>
+<path d="M36 72.5L40 72.5" class="ax"/>
+<text x="33" y="76.5" class="tk te">30</text>
+<path d="M36 40L40 40" class="ax"/>
+<text x="33" y="44" class="tk te">40</text>
+<path d="M40 137.5L144 137.5" class="grid"/>
+<path d="M40 105L144 105" class="grid"/>
+<path d="M40 72.5L144 72.5" class="grid"/>
+<path d="M40 40L144 40" class="grid"/>
+<path d="M40 170C42.89 161.88 51.56 134.79 57.33 121.25C63.11 107.71 68.89 95.79 74.67 88.75C80.44 81.71 86.22 78.46 92 79C97.78 79.54 103.56 87.12 109.33 92C115.11 96.88 120.89 103.38 126.67 108.25C132.44 113.12 141.11 119.08 144 121.25" class="s1 w2"/>
+<text x="92" y="22" class="tl">ア</text>
+<path d="M180 170L284 170" class="ax"/>
+<path d="M180 170L180 40" class="ax"/>
+<path d="M180 170L180 174" class="ax"/>
+<text x="180" y="187" class="tk">0</text>
+<path d="M214.67 170L214.67 174" class="ax"/>
+<text x="214.67" y="187" class="tk">100</text>
+<path d="M249.33 170L249.33 174" class="ax"/>
+<text x="249.33" y="187" class="tk">200</text>
+<path d="M284 170L284 174" class="ax"/>
+<text x="284" y="187" class="tk">300</text>
+<path d="M176 170L180 170" class="ax"/>
+<text x="173" y="174" class="tk te">0</text>
+<path d="M176 137.5L180 137.5" class="ax"/>
+<text x="173" y="141.5" class="tk te">10</text>
+<path d="M176 105L180 105" class="ax"/>
+<text x="173" y="109" class="tk te">20</text>
+<path d="M176 72.5L180 72.5" class="ax"/>
+<text x="173" y="76.5" class="tk te">30</text>
+<path d="M176 40L180 40" class="ax"/>
+<text x="173" y="44" class="tk te">40</text>
+<path d="M180 137.5L284 137.5" class="grid"/>
+<path d="M180 105L284 105" class="grid"/>
+<path d="M180 72.5L284 72.5" class="grid"/>
+<path d="M180 40L284 40" class="grid"/>
+<path d="M180 170C182.89 168.92 191.56 167.29 197.33 163.5C203.11 159.71 208.89 154.83 214.67 147.25C220.44 139.67 226.22 127.75 232 118C237.78 108.25 243.56 95.79 249.33 88.75C255.11 81.71 260.89 78.46 266.67 75.75C272.44 73.04 281.11 73.04 284 72.5" class="s1 w2"/>
+<text x="232" y="22" class="tl">イ</text>
+<path d="M320 170L424 170" class="ax"/>
+<path d="M320 170L320 40" class="ax"/>
+<path d="M320 170L320 174" class="ax"/>
+<text x="320" y="187" class="tk">0</text>
+<path d="M354.67 170L354.67 174" class="ax"/>
+<text x="354.67" y="187" class="tk">100</text>
+<path d="M389.33 170L389.33 174" class="ax"/>
+<text x="389.33" y="187" class="tk">200</text>
+<path d="M424 170L424 174" class="ax"/>
+<text x="424" y="187" class="tk">300</text>
+<path d="M316 170L320 170" class="ax"/>
+<text x="313" y="174" class="tk te">0</text>
+<path d="M316 137.5L320 137.5" class="ax"/>
+<text x="313" y="141.5" class="tk te">10</text>
+<path d="M316 105L320 105" class="ax"/>
+<text x="313" y="109" class="tk te">20</text>
+<path d="M316 72.5L320 72.5" class="ax"/>
+<text x="313" y="76.5" class="tk te">30</text>
+<path d="M316 40L320 40" class="ax"/>
+<text x="313" y="44" class="tk te">40</text>
+<path d="M320 137.5L424 137.5" class="grid"/>
+<path d="M320 105L424 105" class="grid"/>
+<path d="M320 72.5L424 72.5" class="grid"/>
+<path d="M320 40L424 40" class="grid"/>
+<path d="M320 170C322.89 161.88 331.56 134.79 337.33 121.25C343.11 107.71 348.89 96.33 354.67 88.75C360.44 81.17 366.22 78.46 372 75.75C377.78 73.04 383.56 73.04 389.33 72.5C395.11 71.96 400.89 72.5 406.67 72.5C412.44 72.5 421.11 72.5 424 72.5" class="s1 w2"/>
+<text x="372" y="22" class="tl">ウ</text>
+<text x="4" y="16" class="ts tn tk">現存量</text>
+<text x="2" y="30" class="ts tn tk">（kg/m<tspan baseline-shift="super" font-size="75%">2</tspan>）</text>
+<text x="220" y="212" class="tn">遷移開始からの年数（年）</text>
+</svg>

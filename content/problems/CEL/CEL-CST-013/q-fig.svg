@@ -1,0 +1,35 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150">
+<path d="M22 100L408 100" class="ax"/>
+<path d="M30 94L30 106" class="ax"/>
+<text x="30" y="124" class="tk">1 nm</text>
+<path d="M82.86 94L82.86 106" class="ax"/>
+<text x="82.86" y="124" class="tk">10 nm</text>
+<path d="M135.71 94L135.71 106" class="ax"/>
+<text x="135.71" y="124" class="tk">100 nm</text>
+<path d="M188.57 94L188.57 106" class="ax"/>
+<text x="188.57" y="124" class="tk">1 μm</text>
+<path d="M241.43 94L241.43 106" class="ax"/>
+<text x="241.43" y="124" class="tk">10 μm</text>
+<path d="M294.29 94L294.29 106" class="ax"/>
+<text x="294.29" y="124" class="tk">100 μm</text>
+<path d="M347.14 94L347.14 106" class="ax"/>
+<text x="347.14" y="124" class="tk">1 mm</text>
+<path d="M400 94L400 106" class="ax"/>
+<text x="400" y="124" class="tk">1 cm</text>
+<path d="M98.77 52L98.77 97" class="sk w1"/>
+<path d="M98.77 97L96.04 90.55L101.49 90.55Z" class="f0 nos"/>
+<text x="98.77" y="46">ア</text>
+<path d="M151.63 52L151.63 97" class="sk w1"/>
+<path d="M151.63 97L148.9 90.55L154.35 90.55Z" class="f0 nos"/>
+<text x="151.63" y="46">イ</text>
+<path d="M204.48 52L204.48 97" class="sk w1"/>
+<path d="M204.48 97L201.76 90.55L207.21 90.55Z" class="f0 nos"/>
+<text x="204.48" y="46">ウ</text>
+<path d="M282.56 52L282.56 97" class="sk w1"/>
+<path d="M282.56 97L279.83 90.55L285.29 90.55Z" class="f0 nos"/>
+<text x="282.56" y="46">エ</text>
+<path d="M363.05 52L363.05 97" class="sk w1"/>
+<path d="M363.05 97L360.33 90.55L365.78 90.55Z" class="f0 nos"/>
+<text x="363.05" y="46">オ</text>
+<text x="408" y="144" class="tk te">（1 目盛りで 10 倍）</text>
+</svg>

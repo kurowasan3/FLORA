@@ -1,0 +1,23 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+<path d="M50 194L370 194" class="ax"/>
+<path d="M50 194L50 34" class="ax"/>
+<path d="M50 194L50 198" class="ax"/>
+<text x="50" y="211" class="tk">0</text>
+<path d="M103.33 194L103.33 198" class="ax"/>
+<text x="103.33" y="211" class="tk">4</text>
+<path d="M156.67 194L156.67 198" class="ax"/>
+<text x="156.67" y="211" class="tk">8</text>
+<path d="M210 194L210 198" class="ax"/>
+<text x="210" y="211" class="tk">12</text>
+<path d="M263.33 194L263.33 198" class="ax"/>
+<text x="263.33" y="211" class="tk">16</text>
+<path d="M316.67 194L316.67 198" class="ax"/>
+<text x="316.67" y="211" class="tk">20</text>
+<path d="M370 194L370 198" class="ax"/>
+<text x="370" y="211" class="tk">24</text>
+<text x="210" y="230" class="tn">明期の開始からの時間（時）</text>
+<text x="44" y="26" class="ts tn">C の mRNA の量（相対値）</text>
+<path d="M210 194L210 40.67" class="s0 dot2"/>
+<path d="M316.67 194L316.67 40.67" class="s0 dot2"/>
+<path d="M50 183.33L203.33 183.33L216.67 60.67L310 60.67L323.33 183.33L370 183.33" class="s1 w2"/>
+</svg>

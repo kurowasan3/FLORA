@@ -1,0 +1,28 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200">
+<path d="M22 92L120 92" class="sk w2"/>
+<path d="M120 92C150 58 160 58 210 58C260 58 270 58 300 92" class="sk w2"/>
+<path d="M300 92L398 92" class="sk w2"/>
+<path d="M22 108L120 108" class="s1 w2"/>
+<path d="M120 108C150 142 160 142 210 142C260 142 270 142 300 108" class="s1 w2"/>
+<path d="M300 108L398 108" class="s1 w2"/>
+<text x="20" y="84" class="ts tn">5′</text>
+<text x="400" y="84" class="te tn">3′</text>
+<text x="20" y="128" class="ts tn">3′</text>
+<text x="400" y="128" class="te tn">5′</text>
+<text x="60" y="84" class="tn">鎖P</text>
+<text x="60" y="128" class="tn c1">鎖Q</text>
+<path d="M210 52L210 148" class="s0 dash"/>
+<text x="210" y="166">O</text>
+<path d="M114 100L80 100" class="sk w2"/>
+<path d="M80 100L87.37 96.88L87.37 103.12Z" class="f0 nos"/>
+<path d="M306 100L340 100" class="sk w2"/>
+<path d="M340 100L332.63 103.12L332.63 96.88Z" class="f0 nos"/>
+<circle cx="158" cy="58" r="3" class="f0 nos"/>
+<text x="158" y="50" class="tn">a</text>
+<circle cx="262" cy="58" r="3" class="f0 nos"/>
+<text x="262" y="50" class="tn">b</text>
+<circle cx="158" cy="142" r="3" class="f0 nos"/>
+<text x="158" y="162" class="tn">c</text>
+<circle cx="262" cy="142" r="3" class="f0 nos"/>
+<text x="262" y="162" class="tn">d</text>
+</svg>

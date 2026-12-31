@@ -1,0 +1,23 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190">
+<rect x="6" y="8" width="128" height="140" rx="8" class="s0 b7"/>
+<path d="M36.03 82.99L70 66" class="sk w3"/>
+<path d="M103.97 82.99L70 66" class="sk w3"/>
+<circle cx="38" cy="40" r="12" class="sk fw"/>
+<circle cx="102" cy="40" r="12" class="sk fw"/>
+<circle cx="70" cy="108" r="12" class="sk fw"/>
+<text x="70" y="172" class="tl">型 I</text>
+<rect x="146" y="8" width="128" height="140" rx="8" class="s0 b7"/>
+<path d="M176.03 82.99L227.88 57.06" class="sk w3"/>
+<path d="M243.97 82.99L192.12 57.06" class="sk w3"/>
+<circle cx="178" cy="40" r="12" class="sk fw"/>
+<circle cx="242" cy="40" r="12" class="sk fw"/>
+<circle cx="210" cy="108" r="12" class="sk fw"/>
+<text x="210" y="172" class="tl">型 II</text>
+<rect x="286" y="8" width="128" height="140" rx="8" class="s0 b7"/>
+<path d="M316.03 82.99L367.88 57.06" class="sk w3"/>
+<path d="M383.97 82.99L350 66" class="sk w3"/>
+<circle cx="318" cy="40" r="12" class="sk fw"/>
+<circle cx="382" cy="40" r="12" class="sk fw"/>
+<circle cx="350" cy="108" r="12" class="sk fw"/>
+<text x="350" y="172" class="tl">型 III</text>
+</svg>

@@ -19,6 +19,11 @@
     "tex": "ある両生類について，次の 2 つの細胞集団の細胞 1 個あたりの DNA 量を測定し，図の分布を得た．一方は培養した体細胞（細胞周期は約 20 時間），他方は卵割期の胚の細胞である．卵割期の胚は，多数の胚を発生の時刻をそろえずに集めて調べた．体細胞の $\\mathrm{G_1}$ 期の DNA 量を 2 とする．\n\n集団 Q では，DNA 量が 2 より大きく 4 より小さい細胞が全体の $67\\,\\%$，DNA 量が 4 の細胞が $33\\,\\%$ であり，DNA 量が 2 の山はみられなかった．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -41,7 +46,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "集団 P と集団 Q について，細胞 1 個あたりの DNA 量（相対値，目盛りは 2・3・4）ごとの細胞数の割合を示した 2 つの棒グラフ。集団 P では DNA 量 2 の細胞が最も多く，2 と 4 の間の細胞と DNA 量 4 の細胞もみられる。集団 Q では DNA 量 2 の細胞がなく，2 と 4 の間の細胞と DNA 量 4 の細胞だけがみられる",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -93,7 +108,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：集団 P（DNA 量 2 に山がある）と集団 Q（2 の山がなく，2〜4 と 4 だけ）の DNA 量の分布を上下に並べた棒グラフ"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -105,17 +127,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

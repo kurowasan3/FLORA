@@ -1,0 +1,32 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 190">
+<path d="M43.0 72.0 Q26.0 58.0 16 48" class="sk w2"/>
+<path d="M41.0 85.0 Q21.0 95.0 10 96" class="sk w2"/>
+<path d="M48.0 91.0 Q40.0 113.0 34 120" class="sk w2"/>
+<path d="M51.0 72.0 Q50.0 54.0 48 40" class="sk w2"/>
+<path d="M40.0 79.0 Q19.0 76.0 8 70" class="sk w2"/>
+<ellipse cx="50" cy="82" rx="24" ry="20" class="sk b7"/>
+<circle cx="48" cy="82" r="7" class="sk b4"/>
+<rect x="72" y="79" width="288" height="6" class="sk b7"/>
+<path d="M360 82 Q370 76.6 380 64" class="sk w2"/>
+<circle cx="384" cy="64" r="4.5" class="sk b7"/>
+<path d="M360 82 Q370 82.0 380 82" class="sk w2"/>
+<circle cx="384" cy="82" r="4.5" class="sk b7"/>
+<path d="M360 82 Q370 87.4 380 100" class="sk w2"/>
+<circle cx="384" cy="100" r="4.5" class="sk b7"/>
+<path d="M124 70 L136 94 M136 70 L124 94" class="sk w2"/>
+<rect x="128" y="77" width="4" height="10" class="f0 nos"/>
+<text x="130" y="62" class="tn">L1</text>
+<path d="M294 70 L306 94 M306 70 L294 94" class="sk w2"/>
+<rect x="298" y="77" width="4" height="10" class="f0 nos"/>
+<text x="300" y="62" class="tn">L2</text>
+<path d="M144 88L144 106" class="s0 w1"/>
+<text x="144" y="120">α</text>
+<path d="M286 88L286 106" class="s0 w1"/>
+<text x="286" y="120">β</text>
+<path d="M130 138L300 138" class="sk w1"/>
+<path d="M300 138L294.47 140.34L294.47 135.66Z" class="f0 nos"/>
+<path d="M130 138L135.53 135.66L135.53 140.34Z" class="f0 nos"/>
+<text x="215" y="154" class="tn tk">10 mm</text>
+<text x="50" y="146" class="tn tk">細胞体</text>
+<text x="372" y="146" class="tn tk">神経終末</text>
+</svg>

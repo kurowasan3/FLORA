@@ -1,0 +1,47 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<path d="M58 216L384 216" class="ax"/>
+<path d="M58 216L58 26" class="ax"/>
+<path d="M58 216L58 220" class="ax"/>
+<text x="58" y="233" class="tk">0</text>
+<path d="M112.33 216L112.33 220" class="ax"/>
+<text x="112.33" y="233" class="tk">5</text>
+<path d="M166.67 216L166.67 220" class="ax"/>
+<text x="166.67" y="233" class="tk">10</text>
+<path d="M221 216L221 220" class="ax"/>
+<text x="221" y="233" class="tk">15</text>
+<path d="M275.33 216L275.33 220" class="ax"/>
+<text x="275.33" y="233" class="tk">20</text>
+<path d="M329.67 216L329.67 220" class="ax"/>
+<text x="329.67" y="233" class="tk">25</text>
+<path d="M384 216L384 220" class="ax"/>
+<text x="384" y="233" class="tk">30</text>
+<path d="M54 216L58 216" class="ax"/>
+<text x="51" y="220" class="tk te">0</text>
+<path d="M54 168.5L58 168.5" class="ax"/>
+<text x="51" y="172.5" class="tk te">25</text>
+<path d="M54 121L58 121" class="ax"/>
+<text x="51" y="125" class="tk te">50</text>
+<path d="M54 73.5L58 73.5" class="ax"/>
+<text x="51" y="77.5" class="tk te">75</text>
+<path d="M54 26L58 26" class="ax"/>
+<text x="51" y="30" class="tk te">100</text>
+<text x="221" y="252" class="tn">標識してからの時間（時間）</text>
+<text x="52" y="18" class="ts tn">標識分裂期細胞の割合（%）</text>
+<path d="M58 216L79.73 216L90.6 216L96.03 121L101.47 26L144.93 26L166.67 26L172.1 121L177.53 216L253.6 216L307.93 216L313.37 121L318.8 41.2L340.53 35.5L362.27 37.4L384 39.3" class="s1 w2"/>
+<circle cx="58" cy="216" r="3.2" class="s1 f1"/>
+<circle cx="79.73" cy="216" r="3.2" class="s1 f1"/>
+<circle cx="90.6" cy="216" r="3.2" class="s1 f1"/>
+<circle cx="96.03" cy="121" r="3.2" class="s1 f1"/>
+<circle cx="101.47" cy="26" r="3.2" class="s1 f1"/>
+<circle cx="144.93" cy="26" r="3.2" class="s1 f1"/>
+<circle cx="166.67" cy="26" r="3.2" class="s1 f1"/>
+<circle cx="172.1" cy="121" r="3.2" class="s1 f1"/>
+<circle cx="177.53" cy="216" r="3.2" class="s1 f1"/>
+<circle cx="253.6" cy="216" r="3.2" class="s1 f1"/>
+<circle cx="307.93" cy="216" r="3.2" class="s1 f1"/>
+<circle cx="313.37" cy="121" r="3.2" class="s1 f1"/>
+<circle cx="318.8" cy="41.2" r="3.2" class="s1 f1"/>
+<circle cx="340.53" cy="35.5" r="3.2" class="s1 f1"/>
+<circle cx="362.27" cy="37.4" r="3.2" class="s1 f1"/>
+<circle cx="384" cy="39.3" r="3.2" class="s1 f1"/>
+</svg>

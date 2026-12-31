@@ -1,0 +1,80 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<path d="M50 214L390 214" class="ax"/>
+<path d="M50 214L50 34" class="ax"/>
+<path d="M64.17 214L64.17 218" class="ax"/>
+<text x="64.17" y="231" class="tk">1</text>
+<path d="M92.5 214L92.5 218" class="ax"/>
+<text x="92.5" y="231" class="tk">2</text>
+<path d="M120.83 214L120.83 218" class="ax"/>
+<text x="120.83" y="231" class="tk">3</text>
+<path d="M149.17 214L149.17 218" class="ax"/>
+<text x="149.17" y="231" class="tk">4</text>
+<path d="M177.5 214L177.5 218" class="ax"/>
+<text x="177.5" y="231" class="tk">5</text>
+<path d="M205.83 214L205.83 218" class="ax"/>
+<text x="205.83" y="231" class="tk">6</text>
+<path d="M234.17 214L234.17 218" class="ax"/>
+<text x="234.17" y="231" class="tk">7</text>
+<path d="M262.5 214L262.5 218" class="ax"/>
+<text x="262.5" y="231" class="tk">8</text>
+<path d="M290.83 214L290.83 218" class="ax"/>
+<text x="290.83" y="231" class="tk">9</text>
+<path d="M319.17 214L319.17 218" class="ax"/>
+<text x="319.17" y="231" class="tk">10</text>
+<path d="M347.5 214L347.5 218" class="ax"/>
+<text x="347.5" y="231" class="tk">11</text>
+<path d="M375.83 214L375.83 218" class="ax"/>
+<text x="375.83" y="231" class="tk">12</text>
+<path d="M46 214L50 214" class="ax"/>
+<text x="43" y="218" class="tk te">0</text>
+<path d="M46 169L50 169" class="ax"/>
+<text x="43" y="173" class="tk te">20</text>
+<path d="M46 124L50 124" class="ax"/>
+<text x="43" y="128" class="tk te">40</text>
+<path d="M46 79L50 79" class="ax"/>
+<text x="43" y="83" class="tk te">60</text>
+<path d="M46 34L50 34" class="ax"/>
+<text x="43" y="38" class="tk te">80</text>
+<text x="220" y="250" class="tn">月</text>
+<text x="44" y="26" class="ts tn">林床の相対照度（％）</text>
+<path d="M50 191.5L390 191.5" class="grid"/>
+<path d="M50 169L390 169" class="grid"/>
+<path d="M50 146.5L390 146.5" class="grid"/>
+<path d="M50 124L390 124" class="grid"/>
+<path d="M50 101.5L390 101.5" class="grid"/>
+<path d="M50 79L390 79" class="grid"/>
+<path d="M50 56.5L390 56.5" class="grid"/>
+<path d="M50 34L390 34" class="grid"/>
+<path d="M64.17 79L92.5 74.5L120.83 67.75L149.17 97L177.5 191.5L205.83 205L234.17 207.25L262.5 207.25L290.83 205L319.17 169L347.5 106L375.83 85.75" class="s1 w2"/>
+<circle cx="64.17" cy="79" r="4" class="s1 f1"/>
+<circle cx="92.5" cy="74.5" r="4" class="s1 f1"/>
+<circle cx="120.83" cy="67.75" r="4" class="s1 f1"/>
+<circle cx="149.17" cy="97" r="4" class="s1 f1"/>
+<circle cx="177.5" cy="191.5" r="4" class="s1 f1"/>
+<circle cx="205.83" cy="205" r="4" class="s1 f1"/>
+<circle cx="234.17" cy="207.25" r="4" class="s1 f1"/>
+<circle cx="262.5" cy="207.25" r="4" class="s1 f1"/>
+<circle cx="290.83" cy="205" r="4" class="s1 f1"/>
+<circle cx="319.17" cy="169" r="4" class="s1 f1"/>
+<circle cx="347.5" cy="106" r="4" class="s1 f1"/>
+<circle cx="375.83" cy="85.75" r="4" class="s1 f1"/>
+<path d="M64.17 207.25L92.5 207.25L120.83 205L149.17 207.25L177.5 209.5L205.83 209.5L234.17 209.5L262.5 209.5L290.83 209.5L319.17 207.25L347.5 207.25L375.83 207.25" class="s2 w2 dash"/>
+<rect x="60.67" y="203.75" width="7" height="7" class="s2 fw"/>
+<rect x="89" y="203.75" width="7" height="7" class="s2 fw"/>
+<rect x="117.33" y="201.5" width="7" height="7" class="s2 fw"/>
+<rect x="145.67" y="203.75" width="7" height="7" class="s2 fw"/>
+<rect x="174" y="206" width="7" height="7" class="s2 fw"/>
+<rect x="202.33" y="206" width="7" height="7" class="s2 fw"/>
+<rect x="230.67" y="206" width="7" height="7" class="s2 fw"/>
+<rect x="259" y="206" width="7" height="7" class="s2 fw"/>
+<rect x="287.33" y="206" width="7" height="7" class="s2 fw"/>
+<rect x="315.67" y="203.75" width="7" height="7" class="s2 fw"/>
+<rect x="344" y="203.75" width="7" height="7" class="s2 fw"/>
+<rect x="372.33" y="203.75" width="7" height="7" class="s2 fw"/>
+<path d="M300 26L326 26" class="s1 w2"/>
+<circle cx="313" cy="26" r="4.5" class="s1 f1"/>
+<text x="332" y="30" class="ts tn">林 A</text>
+<path d="M300 44L326 44" class="s2 w2 dash"/>
+<rect x="308.5" y="39.5" width="9" height="9" class="s2 fw"/>
+<text x="332" y="48" class="ts tn">林 B</text>
+</svg>

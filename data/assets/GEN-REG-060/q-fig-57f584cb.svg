@@ -1,0 +1,68 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 318">
+<path d="M58 220L350 220" class="ax"/>
+<path d="M58 220L58 34" class="ax"/>
+<path d="M58 220L58 224" class="ax"/>
+<text x="58" y="237" class="tk">0</text>
+<path d="M99.71 220L99.71 224" class="ax"/>
+<text x="99.71" y="237" class="tk">30</text>
+<path d="M141.43 220L141.43 224" class="ax"/>
+<text x="141.43" y="237" class="tk">60</text>
+<path d="M183.14 220L183.14 224" class="ax"/>
+<text x="183.14" y="237" class="tk">90</text>
+<path d="M224.86 220L224.86 224" class="ax"/>
+<text x="224.86" y="237" class="tk">120</text>
+<path d="M266.57 220L266.57 224" class="ax"/>
+<text x="266.57" y="237" class="tk">150</text>
+<path d="M308.29 220L308.29 224" class="ax"/>
+<text x="308.29" y="237" class="tk">180</text>
+<path d="M350 220L350 224" class="ax"/>
+<text x="350" y="237" class="tk">210</text>
+<path d="M54 208.75L58 208.75" class="ax"/>
+<text x="51" y="212.75" class="tk te">0.05</text>
+<path d="M54 173.8L58 173.8" class="ax"/>
+<text x="51" y="177.8" class="tk te">0.1</text>
+<path d="M54 138.85L58 138.85" class="ax"/>
+<text x="51" y="142.85" class="tk te">0.2</text>
+<path d="M54 103.9L58 103.9" class="ax"/>
+<text x="51" y="107.9" class="tk te">0.4</text>
+<path d="M54 68.95L58 68.95" class="ax"/>
+<text x="51" y="72.95" class="tk te">0.8</text>
+<path d="M54 34L58 34" class="ax"/>
+<text x="51" y="38" class="tk te">1.6</text>
+<text x="204" y="256" class="tn">培養の時間（分）</text>
+<text x="52" y="26" class="ts tn">濁度</text>
+<path d="M350 220L350 34" class="ax"/>
+<path d="M350 220L354 220" class="ax"/>
+<text x="357" y="224" class="tk ts">0</text>
+<path d="M350 142.5L354 142.5" class="ax"/>
+<text x="357" y="146.5" class="tk ts">50</text>
+<path d="M350 65L354 65" class="ax"/>
+<text x="357" y="69" class="tk ts">100</text>
+<text x="356" y="26" class="te tn">Z の量（相対値）</text>
+<path d="M58 208.75L99.71 173.8L141.43 138.85L183.14 103.9L224.86 81.8L266.57 72.2L308.29 68.95L350 68.95" class="s1 w2"/>
+<circle cx="58" cy="208.75" r="3.2" class="s1 f1"/>
+<circle cx="99.71" cy="173.8" r="3.2" class="s1 f1"/>
+<circle cx="141.43" cy="138.85" r="3.2" class="s1 f1"/>
+<circle cx="183.14" cy="103.9" r="3.2" class="s1 f1"/>
+<circle cx="224.86" cy="81.8" r="3.2" class="s1 f1"/>
+<circle cx="266.57" cy="72.2" r="3.2" class="s1 f1"/>
+<circle cx="308.29" cy="68.95" r="3.2" class="s1 f1"/>
+<circle cx="350" cy="68.95" r="3.2" class="s1 f1"/>
+<path d="M58 207.6L99.71 207.6L141.43 207.6L183.14 207.6L224.86 150.25L266.57 96L308.29 69.65L350 65" class="s2 w2 dash"/>
+<path d="M58 203.52L61.74 210.32L54.26 210.32Z" class="s2 f2"/>
+<path d="M99.71 203.52L103.45 210.32L95.97 210.32Z" class="s2 f2"/>
+<path d="M141.43 203.52L145.17 210.32L137.69 210.32Z" class="s2 f2"/>
+<path d="M183.14 203.52L186.88 210.32L179.4 210.32Z" class="s2 f2"/>
+<path d="M224.86 146.17L228.6 152.97L221.12 152.97Z" class="s2 f2"/>
+<path d="M266.57 91.92L270.31 98.72L262.83 98.72Z" class="s2 f2"/>
+<path d="M308.29 65.57L312.03 72.37L304.55 72.37Z" class="s2 f2"/>
+<path d="M350 60.92L353.74 67.72L346.26 67.72Z" class="s2 f2"/>
+<path d="M183.14 220L183.14 34" class="s0 w1 dot2"/>
+<text x="183.14" y="26" class="tk tn">42 ℃ に移す</text>
+<path d="M56 278L82 278" class="s1 w2"/>
+<circle cx="69" cy="278" r="4.5" class="s1 f1"/>
+<text x="88" y="282" class="ts tn">濁度（左の軸）</text>
+<path d="M56 297L82 297" class="s2 w2 dash"/>
+<path d="M69 291.6L73.95 300.6L64.05 300.6Z" class="s2 f2"/>
+<text x="88" y="301" class="ts tn">菌 1 個あたりの Z の量（右の軸）</text>
+</svg>

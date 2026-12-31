@@ -1,0 +1,129 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 296">
+<path d="M50 240L390 240" class="ax"/>
+<path d="M50 240L50 60" class="ax"/>
+<path d="M50 240L50 244" class="ax"/>
+<text x="50" y="257" class="tk">0</text>
+<path d="M92.5 240L92.5 244" class="ax"/>
+<text x="92.5" y="257" class="tk">3</text>
+<path d="M135 240L135 244" class="ax"/>
+<text x="135" y="257" class="tk">6</text>
+<path d="M177.5 240L177.5 244" class="ax"/>
+<text x="177.5" y="257" class="tk">9</text>
+<path d="M220 240L220 244" class="ax"/>
+<text x="220" y="257" class="tk">12</text>
+<path d="M262.5 240L262.5 244" class="ax"/>
+<text x="262.5" y="257" class="tk">15</text>
+<path d="M305 240L305 244" class="ax"/>
+<text x="305" y="257" class="tk">18</text>
+<path d="M347.5 240L347.5 244" class="ax"/>
+<text x="347.5" y="257" class="tk">21</text>
+<path d="M390 240L390 244" class="ax"/>
+<text x="390" y="257" class="tk">24</text>
+<path d="M46 240L50 240" class="ax"/>
+<text x="43" y="244" class="tk te">0</text>
+<path d="M46 204L50 204" class="ax"/>
+<text x="43" y="208" class="tk te">0.2</text>
+<path d="M46 168L50 168" class="ax"/>
+<text x="43" y="172" class="tk te">0.4</text>
+<path d="M46 132L50 132" class="ax"/>
+<text x="43" y="136" class="tk te">0.6</text>
+<path d="M46 96L50 96" class="ax"/>
+<text x="43" y="100" class="tk te">0.8</text>
+<path d="M46 60L50 60" class="ax"/>
+<text x="43" y="64" class="tk te">1.0</text>
+<text x="220" y="276" class="tn">調査を始めてからの年数（年）</text>
+<text x="44" y="52" class="ts tn">割合</text>
+<path d="M50 222L390 222" class="grid"/>
+<path d="M50 204L390 204" class="grid"/>
+<path d="M50 186L390 186" class="grid"/>
+<path d="M50 168L390 168" class="grid"/>
+<path d="M50 150L390 150" class="grid"/>
+<path d="M50 132L390 132" class="grid"/>
+<path d="M50 114L390 114" class="grid"/>
+<path d="M50 96L390 96" class="grid"/>
+<path d="M50 78L390 78" class="grid"/>
+<path d="M50 60L390 60" class="grid"/>
+<path d="M50 240L50 242.5" class="ax"/>
+<path d="M64.17 240L64.17 242.5" class="ax"/>
+<path d="M78.33 240L78.33 242.5" class="ax"/>
+<path d="M92.5 240L92.5 242.5" class="ax"/>
+<path d="M106.67 240L106.67 242.5" class="ax"/>
+<path d="M120.83 240L120.83 242.5" class="ax"/>
+<path d="M135 240L135 242.5" class="ax"/>
+<path d="M149.17 240L149.17 242.5" class="ax"/>
+<path d="M163.33 240L163.33 242.5" class="ax"/>
+<path d="M177.5 240L177.5 242.5" class="ax"/>
+<path d="M191.67 240L191.67 242.5" class="ax"/>
+<path d="M205.83 240L205.83 242.5" class="ax"/>
+<path d="M220 240L220 242.5" class="ax"/>
+<path d="M234.17 240L234.17 242.5" class="ax"/>
+<path d="M248.33 240L248.33 242.5" class="ax"/>
+<path d="M262.5 240L262.5 242.5" class="ax"/>
+<path d="M276.67 240L276.67 242.5" class="ax"/>
+<path d="M290.83 240L290.83 242.5" class="ax"/>
+<path d="M305 240L305 242.5" class="ax"/>
+<path d="M319.17 240L319.17 242.5" class="ax"/>
+<path d="M333.33 240L333.33 242.5" class="ax"/>
+<path d="M347.5 240L347.5 242.5" class="ax"/>
+<path d="M361.67 240L361.67 242.5" class="ax"/>
+<path d="M375.83 240L375.83 242.5" class="ax"/>
+<path d="M390 240L390 242.5" class="ax"/>
+<path d="M50 150L64.17 123L78.33 103.2L92.5 96L106.67 103.2L120.83 123L135 150L149.17 177L163.33 196.8L177.5 204L191.67 196.8L205.83 177L220 150L234.17 123L248.33 103.2L262.5 96L276.67 103.2L290.83 123L305 150L319.17 177L333.33 196.8L347.5 204L361.67 196.8L375.83 177L390 150" class="s1 w2"/>
+<circle cx="50" cy="150" r="3.3" class="s1 f1"/>
+<circle cx="64.17" cy="123" r="3.3" class="s1 f1"/>
+<circle cx="78.33" cy="103.2" r="3.3" class="s1 f1"/>
+<circle cx="92.5" cy="96" r="3.3" class="s1 f1"/>
+<circle cx="106.67" cy="103.2" r="3.3" class="s1 f1"/>
+<circle cx="120.83" cy="123" r="3.3" class="s1 f1"/>
+<circle cx="135" cy="150" r="3.3" class="s1 f1"/>
+<circle cx="149.17" cy="177" r="3.3" class="s1 f1"/>
+<circle cx="163.33" cy="196.8" r="3.3" class="s1 f1"/>
+<circle cx="177.5" cy="204" r="3.3" class="s1 f1"/>
+<circle cx="191.67" cy="196.8" r="3.3" class="s1 f1"/>
+<circle cx="205.83" cy="177" r="3.3" class="s1 f1"/>
+<circle cx="220" cy="150" r="3.3" class="s1 f1"/>
+<circle cx="234.17" cy="123" r="3.3" class="s1 f1"/>
+<circle cx="248.33" cy="103.2" r="3.3" class="s1 f1"/>
+<circle cx="262.5" cy="96" r="3.3" class="s1 f1"/>
+<circle cx="276.67" cy="103.2" r="3.3" class="s1 f1"/>
+<circle cx="290.83" cy="123" r="3.3" class="s1 f1"/>
+<circle cx="305" cy="150" r="3.3" class="s1 f1"/>
+<circle cx="319.17" cy="177" r="3.3" class="s1 f1"/>
+<circle cx="333.33" cy="196.8" r="3.3" class="s1 f1"/>
+<circle cx="347.5" cy="204" r="3.3" class="s1 f1"/>
+<circle cx="361.67" cy="196.8" r="3.3" class="s1 f1"/>
+<circle cx="375.83" cy="177" r="3.3" class="s1 f1"/>
+<circle cx="390" cy="150" r="3.3" class="s1 f1"/>
+<path d="M50 213L64.17 204L78.33 182.4L92.5 150L106.67 119.4L120.83 96L135 87L149.17 96L163.33 117.6L177.5 150L191.67 182.4L205.83 204L220 213L234.17 204L248.33 182.4L262.5 150L276.67 119.4L290.83 96L305 87L319.17 96L333.33 119.4L347.5 150L361.67 180.6L375.83 204L390 213" class="s2 w2 dash"/>
+<path d="M50 209.04L53.63 215.64L46.37 215.64Z" class="s2 fw"/>
+<path d="M64.17 200.04L67.8 206.64L60.54 206.64Z" class="s2 fw"/>
+<path d="M78.33 178.44L81.96 185.04L74.7 185.04Z" class="s2 fw"/>
+<path d="M92.5 146.04L96.13 152.64L88.87 152.64Z" class="s2 fw"/>
+<path d="M106.67 115.44L110.3 122.04L103.04 122.04Z" class="s2 fw"/>
+<path d="M120.83 92.04L124.46 98.64L117.2 98.64Z" class="s2 fw"/>
+<path d="M135 83.04L138.63 89.64L131.37 89.64Z" class="s2 fw"/>
+<path d="M149.17 92.04L152.8 98.64L145.54 98.64Z" class="s2 fw"/>
+<path d="M163.33 113.64L166.96 120.24L159.7 120.24Z" class="s2 fw"/>
+<path d="M177.5 146.04L181.13 152.64L173.87 152.64Z" class="s2 fw"/>
+<path d="M191.67 178.44L195.3 185.04L188.04 185.04Z" class="s2 fw"/>
+<path d="M205.83 200.04L209.46 206.64L202.2 206.64Z" class="s2 fw"/>
+<path d="M220 209.04L223.63 215.64L216.37 215.64Z" class="s2 fw"/>
+<path d="M234.17 200.04L237.8 206.64L230.54 206.64Z" class="s2 fw"/>
+<path d="M248.33 178.44L251.96 185.04L244.7 185.04Z" class="s2 fw"/>
+<path d="M262.5 146.04L266.13 152.64L258.87 152.64Z" class="s2 fw"/>
+<path d="M276.67 115.44L280.3 122.04L273.04 122.04Z" class="s2 fw"/>
+<path d="M290.83 92.04L294.46 98.64L287.2 98.64Z" class="s2 fw"/>
+<path d="M305 83.04L308.63 89.64L301.37 89.64Z" class="s2 fw"/>
+<path d="M319.17 92.04L322.8 98.64L315.54 98.64Z" class="s2 fw"/>
+<path d="M333.33 115.44L336.96 122.04L329.7 122.04Z" class="s2 fw"/>
+<path d="M347.5 146.04L351.13 152.64L343.87 152.64Z" class="s2 fw"/>
+<path d="M361.67 176.64L365.3 183.24L358.04 183.24Z" class="s2 fw"/>
+<path d="M375.83 200.04L379.46 206.64L372.2 206.64Z" class="s2 fw"/>
+<path d="M390 209.04L393.63 215.64L386.37 215.64Z" class="s2 fw"/>
+<path d="M170 14L194 14" class="s1 w2"/>
+<circle cx="182" cy="14" r="4.5" class="s1 f1"/>
+<text x="200" y="18" class="ts tn">巻貝のうちの H1 の割合</text>
+<path d="M170 31L194 31" class="s2 w2 dash"/>
+<path d="M182 25.6L186.95 34.6L177.05 34.6Z" class="s2 fw"/>
+<text x="200" y="35" class="ts tn">寄生虫のうちの P1 の割合</text>
+</svg>

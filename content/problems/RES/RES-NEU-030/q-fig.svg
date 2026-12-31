@@ -1,0 +1,29 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250">
+<path d="M18 120L64 120" class="s3 w2"/>
+<path d="M64 120L56.63 123.12L56.63 116.88Z" class="f3 nos"/>
+<text x="30" y="110" class="tn">光</text>
+<path d="M104.96 111.92L169.76 76.93" class="sk w2"/>
+<circle cx="169.76" cy="76.93" r="4.5" class="sk f0"/>
+<path d="M104.83 128.31L169.93 164.76" class="sk w2"/>
+<circle cx="169.93" cy="164.76" r="4.5" class="sk f0"/>
+<path d="M207 66L267 66" class="sk w2"/>
+<circle cx="267" cy="66" r="4.5" class="sk f0"/>
+<circle cx="90" cy="120" r="17" class="sk b8"/>
+<text x="90" y="125">R</text>
+<circle cx="190" cy="66" r="17" class="sk b8"/>
+<text x="190" y="71">E</text>
+<circle cx="290" cy="66" r="17" class="sk b8"/>
+<text x="290" y="71">D</text>
+<circle cx="190" cy="176" r="17" class="sk b8"/>
+<text x="190" y="181">F</text>
+<rect x="330" y="50" width="80" height="32" rx="6" class="sk b9"/>
+<text x="370" y="71" class="tk">収縮の中枢</text>
+<rect x="330" y="160" width="80" height="32" rx="6" class="sk b5"/>
+<text x="370" y="181" class="tk">伸長の中枢</text>
+<path d="M307 66L325 66" class="sk w2"/>
+<circle cx="325" cy="66" r="4.5" class="sk f0"/>
+<path d="M207 176L325 176" class="sk w2"/>
+<circle cx="325" cy="176" r="4.5" class="sk f0"/>
+<circle cx="30" cy="228" r="4.5" class="sk f0"/>
+<text x="42" y="233" class="ts tk">シナプス（興奮性か抑制性かは示していない）</text>
+</svg>

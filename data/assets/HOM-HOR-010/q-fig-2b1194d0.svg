@@ -1,0 +1,29 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 370">
+<ellipse cx="190" cy="56" rx="40" ry="46" class="sk fw"/>
+<path d="M174 98 L174 140 L112 154 Q100 158 100 176 L108 350 L272 350 L280 176 Q280 158 268 146 L206 128 L206 104" class="sk"/>
+<ellipse cx="190" cy="50" rx="31" ry="27" class="s0 b8"/>
+<ellipse cx="190" cy="80" rx="5" ry="4" class="sk f0"/>
+<rect x="185" y="110" width="10" height="66" class="s0 w1"/>
+<path d="M190 124 C184 116 174 114 173 124 C172 134 182 138 190 130 C198 138 208 134 207 124 C206 114 196 116 190 124 Z" class="sk b2"/>
+<circle cx="179" cy="119" r="2.6" class="sk w1 b7"/>
+<circle cx="178" cy="131" r="2.6" class="sk w1 b7"/>
+<circle cx="201" cy="119" r="2.6" class="sk w1 b7"/>
+<circle cx="202" cy="131" r="2.6" class="sk w1 b7"/>
+<path d="M160 238 C156 226 170 222 184 226 C206 230 230 224 248 220 C256 220 256 230 246 232 C226 238 200 242 182 244 C170 248 162 246 160 238 Z" class="sk b3"/>
+<ellipse cx="150" cy="290" rx="15" ry="26" class="s0 b8"/>
+<path d="M139 268 Q150 248 161 268 Z" class="sk b5"/>
+<ellipse cx="230" cy="290" rx="15" ry="26" class="s0 b8"/>
+<path d="M219 268 Q230 248 241 268 Z" class="sk b5"/>
+<text x="150" y="330" class="tn">腎臓</text>
+<text x="230" y="330" class="tn">腎臓</text>
+<path d="M196 82L300 82" class="sk w1"/>
+<text x="314" y="88" class="tl">ア</text>
+<path d="M206 127L300 127" class="sk w1"/>
+<text x="314" y="133" class="tl">イ</text>
+<path d="M176 131L80 150" class="sk w1"/>
+<text x="66" y="156" class="tl">ウ</text>
+<path d="M230 262L300 262" class="sk w1"/>
+<text x="314" y="268" class="tl">エ</text>
+<path d="M166 236L80 222" class="sk w1"/>
+<text x="66" y="228" class="tl">オ</text>
+</svg>

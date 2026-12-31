@@ -1,0 +1,56 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240">
+<rect x="38" y="54" width="344" height="116" rx="10" class="s0 fw dash"/>
+<text x="210" y="48" class="tn">神経核</text>
+<path d="M4 72L360 72" class="s1 w2"/>
+<path d="M4 72L32 72" class="s1 w2"/>
+<path d="M32 72L22.79 75.89L22.79 68.11Z" class="f1 nos"/>
+<text x="6" y="46" class="ts tn c1">左耳から</text>
+<path d="M416 152L60 152" class="s2 w2 dash"/>
+<path d="M416 152L388 152" class="s2 w2"/>
+<path d="M388 152L397.21 148.11L397.21 155.89Z" class="f2 nos"/>
+<text x="414" y="184" class="te tn c2">右耳から</text>
+<path d="M60 72L60 101" class="s1 w1"/>
+<path d="M60 152L60 123" class="s2 w1 dash"/>
+<circle cx="60" cy="112" r="11" class="sk b8"/>
+<text x="60" y="116" class="tk">N1</text>
+<path d="M110 72L110 101" class="s1 w1"/>
+<path d="M110 152L110 123" class="s2 w1 dash"/>
+<circle cx="110" cy="112" r="11" class="sk b8"/>
+<text x="110" y="116" class="tk">N2</text>
+<path d="M160 72L160 101" class="s1 w1"/>
+<path d="M160 152L160 123" class="s2 w1 dash"/>
+<circle cx="160" cy="112" r="11" class="sk b8"/>
+<text x="160" y="116" class="tk">N3</text>
+<path d="M210 72L210 101" class="s1 w1"/>
+<path d="M210 152L210 123" class="s2 w1 dash"/>
+<circle cx="210" cy="112" r="11" class="sk b8"/>
+<text x="210" y="116" class="tk">N4</text>
+<path d="M260 72L260 101" class="s1 w1"/>
+<path d="M260 152L260 123" class="s2 w1 dash"/>
+<circle cx="260" cy="112" r="11" class="sk b8"/>
+<text x="260" y="116" class="tk">N5</text>
+<path d="M310 72L310 101" class="s1 w1"/>
+<path d="M310 152L310 123" class="s2 w1 dash"/>
+<circle cx="310" cy="112" r="11" class="sk b8"/>
+<text x="310" y="116" class="tk">N6</text>
+<path d="M360 72L360 101" class="s1 w1"/>
+<path d="M360 152L360 123" class="s2 w1 dash"/>
+<circle cx="360" cy="112" r="11" class="sk b8"/>
+<text x="360" y="116" class="tk">N7</text>
+<path d="M50 208L370 208" class="sk w1"/>
+<path d="M60 204L60 208" class="sk w1"/>
+<text x="60" y="224" class="tk">−3</text>
+<path d="M110 204L110 208" class="sk w1"/>
+<text x="110" y="224" class="tk">−2</text>
+<path d="M160 204L160 208" class="sk w1"/>
+<text x="160" y="224" class="tk">−1</text>
+<path d="M210 204L210 208" class="sk w1"/>
+<text x="210" y="224" class="tk">0</text>
+<path d="M260 204L260 208" class="sk w1"/>
+<text x="260" y="224" class="tk">1</text>
+<path d="M310 204L310 208" class="sk w1"/>
+<text x="310" y="224" class="tk">2</text>
+<path d="M360 204L360 208" class="sk w1"/>
+<text x="360" y="224" class="tk">3</text>
+<text x="376" y="212" class="ts tn">x（mm）</text>
+</svg>

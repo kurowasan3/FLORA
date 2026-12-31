@@ -1,0 +1,68 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<path d="M58 214L394 214" class="grid"/>
+<path d="M58 184L394 184" class="grid"/>
+<path d="M58 154L394 154" class="grid"/>
+<path d="M58 124L394 124" class="grid"/>
+<path d="M58 94L394 94" class="grid"/>
+<path d="M58 64L394 64" class="grid"/>
+<path d="M58 34L394 34" class="grid"/>
+<path d="M58 34L58 214" class="grid"/>
+<path d="M108.91 34L108.91 214" class="grid"/>
+<path d="M159.82 34L159.82 214" class="grid"/>
+<path d="M210.73 34L210.73 214" class="grid"/>
+<path d="M261.64 34L261.64 214" class="grid"/>
+<path d="M312.55 34L312.55 214" class="grid"/>
+<path d="M363.45 34L363.45 214" class="grid"/>
+<path d="M58 214L394 214" class="ax"/>
+<path d="M58 214L58 34" class="ax"/>
+<path d="M58 214L58 218" class="ax"/>
+<text x="58" y="231" class="tk">400</text>
+<path d="M108.91 214L108.91 218" class="ax"/>
+<text x="108.91" y="231" class="tk">450</text>
+<path d="M159.82 214L159.82 218" class="ax"/>
+<text x="159.82" y="231" class="tk">500</text>
+<path d="M210.73 214L210.73 218" class="ax"/>
+<text x="210.73" y="231" class="tk">550</text>
+<path d="M261.64 214L261.64 218" class="ax"/>
+<text x="261.64" y="231" class="tk">600</text>
+<path d="M312.55 214L312.55 218" class="ax"/>
+<text x="312.55" y="231" class="tk">650</text>
+<path d="M363.45 214L363.45 218" class="ax"/>
+<text x="363.45" y="231" class="tk">700</text>
+<path d="M54 214L58 214" class="ax"/>
+<text x="51" y="218" class="tk te">0.00</text>
+<path d="M54 184L58 184" class="ax"/>
+<text x="51" y="188" class="tk te">0.02</text>
+<path d="M54 154L58 154" class="ax"/>
+<text x="51" y="158" class="tk te">0.04</text>
+<path d="M54 124L58 124" class="ax"/>
+<text x="51" y="128" class="tk te">0.06</text>
+<path d="M54 94L58 94" class="ax"/>
+<text x="51" y="98" class="tk te">0.08</text>
+<path d="M54 64L58 64" class="ax"/>
+<text x="51" y="68" class="tk te">0.10</text>
+<path d="M54 34L58 34" class="ax"/>
+<text x="51" y="38" class="tk te">0.12</text>
+<text x="226" y="250" class="tn">波長（nm）</text>
+<text x="52" y="26" class="ts tn">量子収率（O<tspan baseline-shift="sub" font-size="75%">2</tspan> 分子数／吸収された光子数）</text>
+<path d="M78.36 94C81.76 93.5 91.94 90.5 98.73 91C105.52 91.5 112.3 95 119.09 97C125.88 99 132.67 103.5 139.45 103C146.24 102.5 153.03 97.5 159.82 94C166.61 90.5 173.39 85.25 180.18 82C186.97 78.75 193.76 76.5 200.55 74.5C207.33 72.5 214.12 71.25 220.91 70C227.7 68.75 234.48 67.75 241.27 67C248.06 66.25 254.85 66 261.64 65.5C268.42 65 275.21 64.25 282 64C288.79 63.75 297.27 64 302.36 64C307.45 64 309.15 64 312.55 64C315.94 64 319.33 63.75 322.73 64C326.12 64.25 329.52 64 332.91 65.5C336.3 67 339.7 67 343.09 73C346.48 79 349.88 89.25 353.27 101.5C356.67 113.75 360.06 132.75 363.45 146.5C366.85 160.25 370.24 174.75 373.64 184C377.03 193.25 382.12 199 383.82 202" class="s1 w2"/>
+<circle cx="78.36" cy="94" r="3.2" class="s1 f1"/>
+<circle cx="98.73" cy="91" r="3.2" class="s1 f1"/>
+<circle cx="119.09" cy="97" r="3.2" class="s1 f1"/>
+<circle cx="139.45" cy="103" r="3.2" class="s1 f1"/>
+<circle cx="159.82" cy="94" r="3.2" class="s1 f1"/>
+<circle cx="180.18" cy="82" r="3.2" class="s1 f1"/>
+<circle cx="200.55" cy="74.5" r="3.2" class="s1 f1"/>
+<circle cx="220.91" cy="70" r="3.2" class="s1 f1"/>
+<circle cx="241.27" cy="67" r="3.2" class="s1 f1"/>
+<circle cx="261.64" cy="65.5" r="3.2" class="s1 f1"/>
+<circle cx="282" cy="64" r="3.2" class="s1 f1"/>
+<circle cx="302.36" cy="64" r="3.2" class="s1 f1"/>
+<circle cx="312.55" cy="64" r="3.2" class="s1 f1"/>
+<circle cx="322.73" cy="64" r="3.2" class="s1 f1"/>
+<circle cx="343.09" cy="73" r="3.2" class="s1 f1"/>
+<circle cx="353.27" cy="101.5" r="3.2" class="s1 f1"/>
+<circle cx="363.45" cy="146.5" r="3.2" class="s1 f1"/>
+<circle cx="373.64" cy="184" r="3.2" class="s1 f1"/>
+<circle cx="383.82" cy="202" r="3.2" class="s1 f1"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240">
+<path d="M20 172L400 172" class="sk w2"/>
+<path d="M20 180L400 180" class="sk w2"/>
+<text x="24" y="200" class="ts tn">DNA</text>
+<path d="M280 162L46 58" class="s1 w2"/>
+<text x="40" y="62" class="te tn c1">5′</text>
+<circle cx="189.84" cy="128.49" r="11" class="sk b3"/>
+<circle cx="195.12" cy="116.61" r="7" class="sk b3"/>
+<circle cx="156.94" cy="113.87" r="11" class="sk b3"/>
+<circle cx="162.22" cy="101.99" r="7" class="sk b3"/>
+<circle cx="124.04" cy="99.25" r="11" class="sk b3"/>
+<circle cx="129.32" cy="87.37" r="7" class="sk b3"/>
+<circle cx="91.15" cy="84.63" r="11" class="sk b3"/>
+<circle cx="96.43" cy="72.75" r="7" class="sk b3"/>
+<text x="112.67" y="128.84" class="tn">リボソーム</text>
+<text x="68.95" y="50.69" class="tn c1">mRNA</text>
+<ellipse cx="280" cy="176" rx="22" ry="15" class="sk b4"/>
+<text x="280" y="210" class="tn">RNA ポリメラーゼ</text>
+<path d="M314 150L370 150" class="sk w2"/>
+<path d="M370 150L362.63 153.12L362.63 146.88Z" class="f0 nos"/>
+<text x="342" y="140" class="tn">転写の進む向き</text>
+<path d="M276.55 145.15L209.84 115.5" class="s2 w2"/>
+<path d="M209.84 115.5L216.84 115.62L214.62 120.61Z" class="f2 nos"/>
+<path d="M276.55 145.15L269.55 145.02L271.76 140.04Z" class="f2 nos"/>
+<text x="249.69" y="115.7" class="tn c2">露出長</text>
+</svg>

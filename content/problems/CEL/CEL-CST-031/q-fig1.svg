@@ -1,0 +1,99 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 256">
+<path d="M48 204L334 204" class="grid"/>
+<path d="M48 175.67L334 175.67" class="grid"/>
+<path d="M48 147.33L334 147.33" class="grid"/>
+<path d="M48 119L334 119" class="grid"/>
+<path d="M48 90.67L334 90.67" class="grid"/>
+<path d="M48 62.33L334 62.33" class="grid"/>
+<path d="M48 34L334 34" class="grid"/>
+<path d="M62.3 34L62.3 204" class="grid"/>
+<path d="M90.9 34L90.9 204" class="grid"/>
+<path d="M119.5 34L119.5 204" class="grid"/>
+<path d="M148.1 34L148.1 204" class="grid"/>
+<path d="M176.7 34L176.7 204" class="grid"/>
+<path d="M205.3 34L205.3 204" class="grid"/>
+<path d="M233.9 34L233.9 204" class="grid"/>
+<path d="M262.5 34L262.5 204" class="grid"/>
+<path d="M291.1 34L291.1 204" class="grid"/>
+<path d="M319.7 34L319.7 204" class="grid"/>
+<path d="M48 204L334 204" class="ax"/>
+<path d="M48 204L48 34" class="ax"/>
+<path d="M62.3 204L62.3 208" class="ax"/>
+<text x="62.3" y="221" class="tk">1</text>
+<path d="M90.9 204L90.9 208" class="ax"/>
+<text x="90.9" y="221" class="tk">2</text>
+<path d="M119.5 204L119.5 208" class="ax"/>
+<text x="119.5" y="221" class="tk">3</text>
+<path d="M148.1 204L148.1 208" class="ax"/>
+<text x="148.1" y="221" class="tk">4</text>
+<path d="M176.7 204L176.7 208" class="ax"/>
+<text x="176.7" y="221" class="tk">5</text>
+<path d="M205.3 204L205.3 208" class="ax"/>
+<text x="205.3" y="221" class="tk">6</text>
+<path d="M233.9 204L233.9 208" class="ax"/>
+<text x="233.9" y="221" class="tk">7</text>
+<path d="M262.5 204L262.5 208" class="ax"/>
+<text x="262.5" y="221" class="tk">8</text>
+<path d="M291.1 204L291.1 208" class="ax"/>
+<text x="291.1" y="221" class="tk">9</text>
+<path d="M319.7 204L319.7 208" class="ax"/>
+<text x="319.7" y="221" class="tk">10</text>
+<path d="M44 204L48 204" class="ax"/>
+<text x="41" y="208" class="tk te">0</text>
+<path d="M44 175.67L48 175.67" class="ax"/>
+<text x="41" y="179.67" class="tk te">10</text>
+<path d="M44 147.33L48 147.33" class="ax"/>
+<text x="41" y="151.33" class="tk te">20</text>
+<path d="M44 119L48 119" class="ax"/>
+<text x="41" y="123" class="tk te">30</text>
+<path d="M44 90.67L48 90.67" class="ax"/>
+<text x="41" y="94.67" class="tk te">40</text>
+<path d="M44 62.33L48 62.33" class="ax"/>
+<text x="41" y="66.33" class="tk te">50</text>
+<path d="M44 34L48 34" class="ax"/>
+<text x="41" y="38" class="tk te">60</text>
+<text x="191" y="240" class="tn">画分の番号（上から）</text>
+<text x="42" y="26" class="ts tn">活性（全体に対する %）</text>
+<path d="M62.3 204L90.9 204L119.5 189.83L148.1 161.5L176.7 48.17L205.3 147.33L233.9 189.83L262.5 204L291.1 204L319.7 204" class="s1 w2"/>
+<circle cx="62.3" cy="204" r="4" class="s1 f1"/>
+<circle cx="90.9" cy="204" r="4" class="s1 f1"/>
+<circle cx="119.5" cy="189.83" r="4" class="s1 f1"/>
+<circle cx="148.1" cy="161.5" r="4" class="s1 f1"/>
+<circle cx="176.7" cy="48.17" r="4" class="s1 f1"/>
+<circle cx="205.3" cy="147.33" r="4" class="s1 f1"/>
+<circle cx="233.9" cy="189.83" r="4" class="s1 f1"/>
+<circle cx="262.5" cy="204" r="4" class="s1 f1"/>
+<circle cx="291.1" cy="204" r="4" class="s1 f1"/>
+<circle cx="319.7" cy="204" r="4" class="s1 f1"/>
+<path d="M62.3 204L90.9 204L119.5 204L148.1 189.83L176.7 133.17L205.3 76.5L233.9 147.33L262.5 189.83L291.1 204L319.7 204" class="s2 w2 dash"/>
+<path d="M62.3 199.2L66.7 207.2L57.9 207.2Z" class="s2 fw"/>
+<path d="M90.9 199.2L95.3 207.2L86.5 207.2Z" class="s2 fw"/>
+<path d="M119.5 199.2L123.9 207.2L115.1 207.2Z" class="s2 fw"/>
+<path d="M148.1 185.03L152.5 193.03L143.7 193.03Z" class="s2 fw"/>
+<path d="M176.7 128.37L181.1 136.37L172.3 136.37Z" class="s2 fw"/>
+<path d="M205.3 71.7L209.7 79.7L200.9 79.7Z" class="s2 fw"/>
+<path d="M233.9 142.53L238.3 150.53L229.5 150.53Z" class="s2 fw"/>
+<path d="M262.5 185.03L266.9 193.03L258.1 193.03Z" class="s2 fw"/>
+<path d="M291.1 199.2L295.5 207.2L286.7 207.2Z" class="s2 fw"/>
+<path d="M319.7 199.2L324.1 207.2L315.3 207.2Z" class="s2 fw"/>
+<path d="M62.3 204L90.9 204L119.5 204L148.1 204L176.7 204L205.3 189.83L233.9 147.33L262.5 62.33L291.1 147.33L319.7 189.83" class="s3 w2 dot2"/>
+<rect x="58.3" y="200" width="8" height="8" class="s3 f3"/>
+<rect x="86.9" y="200" width="8" height="8" class="s3 f3"/>
+<rect x="115.5" y="200" width="8" height="8" class="s3 f3"/>
+<rect x="144.1" y="200" width="8" height="8" class="s3 f3"/>
+<rect x="172.7" y="200" width="8" height="8" class="s3 f3"/>
+<rect x="201.3" y="185.83" width="8" height="8" class="s3 f3"/>
+<rect x="229.9" y="143.33" width="8" height="8" class="s3 f3"/>
+<rect x="258.5" y="58.33" width="8" height="8" class="s3 f3"/>
+<rect x="287.1" y="143.33" width="8" height="8" class="s3 f3"/>
+<rect x="315.7" y="185.83" width="8" height="8" class="s3 f3"/>
+<path d="M350 80L376 80" class="s1 w2"/>
+<circle cx="363" cy="80" r="4.5" class="s1 f1"/>
+<text x="382" y="84" class="ts tn">X</text>
+<path d="M350 98L376 98" class="s2 w2 dash"/>
+<path d="M363 92.6L367.95 101.6L358.05 101.6Z" class="s2 fw"/>
+<text x="382" y="102" class="ts tn">Y</text>
+<path d="M350 116L376 116" class="s3 w2 dot2"/>
+<rect x="358.5" y="111.5" width="9" height="9" class="s3 f3"/>
+<text x="382" y="120" class="ts tn">W</text>
+</svg>

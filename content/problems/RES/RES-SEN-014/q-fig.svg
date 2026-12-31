@@ -1,0 +1,30 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<text x="14" y="22" class="ts tn">カード</text>
+<rect x="60" y="34" width="300" height="80" rx="4" class="sk fw"/>
+<path d="M110 74L130 74" class="sk w3"/>
+<path d="M120 64L120 84" class="sk w3"/>
+<circle cx="320" cy="74" r="9" class="sk f0"/>
+<path d="M120 102L320 102" class="sk w1"/>
+<path d="M320 102L315.39 103.95L315.39 100.05Z" class="f0 nos"/>
+<path d="M120 102L124.61 100.05L124.61 103.95Z" class="f0 nos"/>
+<text x="220" y="97" class="tk">8.0 cm</text>
+<text x="14" y="150" class="ts tn">上から見た図</text>
+<path d="M70 172L350 172" class="sk w3"/>
+<text x="356" y="176" class="ts tk">カード</text>
+<circle cx="120" cy="172" r="3" class="sk f0"/>
+<circle cx="320" cy="172" r="3" class="sk f0"/>
+<path d="M115 160L125 160" class="sk w2"/>
+<path d="M120 155L120 165" class="sk w2"/>
+<circle cx="320" cy="160" r="5" class="sk f0"/>
+<circle cx="64" cy="262" r="13" class="sk b8"/>
+<path d="M54 262L74 262" class="sk w2"/>
+<text x="64" y="292" class="tk">左眼（閉じる）</text>
+<circle cx="120" cy="262" r="13" class="sk b1"/>
+<circle cx="120" cy="254" r="3.5" class="sk f0"/>
+<text x="138" y="292" class="tk">右眼</text>
+<path d="M120 249L120 175" class="s1 w1 dash"/>
+<path d="M160 174L160 260" class="sk w1"/>
+<path d="M160 260L158.05 255.39L161.95 255.39Z" class="f0 nos"/>
+<path d="M160 174L161.95 178.61L158.05 178.61Z" class="f0 nos"/>
+<text x="168" y="221" class="ts tk">眼からカードまでの距離</text>
+</svg>

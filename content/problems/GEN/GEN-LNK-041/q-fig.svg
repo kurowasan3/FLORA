@@ -1,0 +1,32 @@
+<svg class="dg ch pp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<rect x="58" y="44" width="24" height="24" class="sk w2 f0"/>
+<circle cx="160" cy="56" r="13" class="sk w2 fw"/>
+<circle cx="262" cy="56" r="13" class="sk w2 f0"/>
+<rect x="340" y="44" width="24" height="24" class="sk w2 fw"/>
+<path d="M82 56L147 56" class="sk w2"/>
+<path d="M275 56L340 56" class="sk w2"/>
+<text x="70" y="37" class="tk">I-1</text>
+<text x="70" y="86" class="tn">M1/M5</text>
+<text x="160" y="37" class="tk">I-2</text>
+<text x="160" y="86" class="tn">M2/M6</text>
+<text x="262" y="37" class="tk">I-3</text>
+<text x="262" y="86" class="tn">M3/M7</text>
+<text x="352" y="37" class="tk">I-4</text>
+<text x="352" y="86" class="tn">M4/M8</text>
+<path d="M115 56L115 118L170 118L170 146" class="sk w2"/>
+<path d="M307 56L307 118L252 118L252 145" class="sk w2"/>
+<rect x="158" y="146" width="24" height="24" class="sk w2 fw"/>
+<circle cx="252" cy="158" r="13" class="sk w2 fw"/>
+<path d="M182 158L239 158" class="sk w2"/>
+<text x="152" y="148" class="tk te">II-1</text>
+<text x="170" y="188" class="tn">M1/M2</text>
+<text x="270" y="148" class="tk ts">II-2</text>
+<text x="252" y="188" class="tn">M3/M4</text>
+<path d="M211 158L211 237" class="sk w2"/>
+<path d="M211 237L226 252L211 267L196 252Z" class="sk w2 fw"/>
+<text x="233" y="257" class="ts tk">III-1（胎児）</text>
+<text x="211" y="286" class="tn">？</text>
+<text x="14" y="61" class="ts tn">I</text>
+<text x="14" y="163" class="ts tn">II</text>
+<text x="14" y="257" class="ts tn">III</text>
+</svg>

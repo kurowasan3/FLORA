@@ -19,6 +19,11 @@
     "tex": "視野の左半分の情報は大脳の右半球の一次視覚野に伝わる．図の (a) のように，視野の中の位置を固視点（視線の中心）からの角距離 E（偏心度，°）と，固視点から見た方向 φ（水平左向きを $0^\\circ$，上向きを $+90^\\circ$，下向きを $-90^\\circ$）で表す．(b) のように右半球の一次視覚野を平面に広げ，2つの軸 u，v（mm）をとると，両者の対応は次のモデルでよく近似できるものとする（$E\\geqq1^\\circ$ の範囲で考える）．\n\\[u=k\\ln E\\quad(k=15\\,\\mathrm{mm}),\\qquad v=c\\,\\varphi\\quad(c\\ \\text{は定数})\\]\n必要なら $\\ln2=0.69$，$\\ln3=1.10$，$\\ln10=2.30$ を用いよ．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -41,7 +46,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "(a) 固視点を中心とする視野の左半分の半円。固視点から水平左向きが φ=0°、上向きが +90°、下向きが −90° で、視野内の点 P の位置を固視点からの角距離 E と方向 φ で表している。(b) 右半球の一次視覚野を平面に広げ、横向きに u 軸、縦向きに v 軸をとったもの",
+   "width": 430,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -91,7 +106,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：(a) 視野の左半分で点の位置を偏心度 E と方向 φ で表す図と、(b) 一次視覚野を平面に広げて u・v 軸をとった図（対応の結果は描かない）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -103,17 +125,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

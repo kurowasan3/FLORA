@@ -1,0 +1,58 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<path d="M8 70L414 70" class="sk w2"/>
+<text x="14" y="58" class="tn">…</text>
+<rect x="16" y="64" width="14" height="12" class="sk b8"/>
+<text x="23" y="100" class="tn">V</text>
+<path d="M52 56L52 84" class="sk w2"/>
+<text x="52" y="51" class="tn">E</text>
+<rect x="94" y="62" width="25.2" height="16" class="sk b1"/>
+<text x="106.6" y="56" class="tn">Vx</text>
+<path d="M388 56L388 84" class="sk w2"/>
+<text x="388" y="51" class="tn">E</text>
+<path d="M52 114L119.2 114" class="sk w1"/>
+<path d="M119.2 114L113.67 116.34L113.67 111.66Z" class="f0 nos"/>
+<path d="M52 114L57.53 111.66L57.53 116.34Z" class="f0 nos"/>
+<text x="85.6" y="109" class="tn">1.2 kb</text>
+<path d="M52 134L388 134" class="sk w1"/>
+<path d="M388 134L382.47 136.34L382.47 131.66Z" class="f0 nos"/>
+<path d="M52 134L57.53 131.66L57.53 136.34Z" class="f0 nos"/>
+<text x="220" y="129" class="tn">6.0 kb</text>
+<text x="418" y="75" class="ts tn">//</text>
+<text x="8" y="205" class="ts tn">//</text>
+<path d="M28 200L330 200" class="sk w2"/>
+<path d="M52 186L52 214" class="sk w2"/>
+<text x="52" y="181" class="tn">E</text>
+<rect x="85.6" y="192" width="11.2" height="16" class="sk b5"/>
+<text x="91.2" y="226" class="tk">J1</text>
+<rect x="108" y="192" width="11.2" height="16" class="sk b5"/>
+<text x="113.6" y="226" class="tk">J2</text>
+<rect x="130.4" y="192" width="11.2" height="16" class="sk b5"/>
+<text x="136" y="226" class="tk">J3</text>
+<rect x="152.8" y="192" width="11.2" height="16" class="sk b5"/>
+<text x="158.4" y="226" class="tk">J4</text>
+<rect x="220" y="192" width="28" height="16" class="sk b2"/>
+<text x="234" y="230" class="tn">C</text>
+<path d="M304 186L304 214" class="sk w2"/>
+<text x="304" y="181" class="tn">E</text>
+<path d="M52 246L85.6 246" class="sk w1"/>
+<path d="M85.6 246L80.07 248.34L80.07 243.66Z" class="f0 nos"/>
+<path d="M52 246L57.53 243.66L57.53 248.34Z" class="f0 nos"/>
+<text x="68.8" y="241" class="tn">0.6</text>
+<path d="M85.6 246L108 246" class="sk w1"/>
+<path d="M108 246L102.47 248.34L102.47 243.66Z" class="f0 nos"/>
+<path d="M85.6 246L91.13 243.66L91.13 248.34Z" class="f0 nos"/>
+<text x="96.8" y="241" class="tn">0.4</text>
+<path d="M108 246L130.4 246" class="sk w1"/>
+<path d="M130.4 246L124.87 248.34L124.87 243.66Z" class="f0 nos"/>
+<path d="M108 246L113.53 243.66L113.53 248.34Z" class="f0 nos"/>
+<text x="119.2" y="241" class="tn">0.4</text>
+<path d="M130.4 246L152.8 246" class="sk w1"/>
+<path d="M152.8 246L147.27 248.34L147.27 243.66Z" class="f0 nos"/>
+<path d="M130.4 246L135.93 243.66L135.93 248.34Z" class="f0 nos"/>
+<text x="141.6" y="241" class="tn">0.4</text>
+<path d="M52 270L304 270" class="sk w1"/>
+<path d="M304 270L298.47 272.34L298.47 267.66Z" class="f0 nos"/>
+<path d="M52 270L57.53 267.66L57.53 272.34Z" class="f0 nos"/>
+<text x="178" y="265" class="tn">4.5 kb</text>
+<text x="408" y="160" class="te tk">（数十 kb 離れて下の段に続く）</text>
+</svg>

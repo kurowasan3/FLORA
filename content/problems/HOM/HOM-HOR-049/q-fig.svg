@@ -1,0 +1,154 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 486">
+<path d="M48 204L388 204" class="ax"/>
+<path d="M48 204L48 34" class="ax"/>
+<path d="M48 204L48 208" class="ax"/>
+<path d="M81.17 204L81.17 208" class="ax"/>
+<path d="M114.34 204L114.34 208" class="ax"/>
+<path d="M147.51 204L147.51 208" class="ax"/>
+<path d="M180.68 204L180.68 208" class="ax"/>
+<path d="M213.85 204L213.85 208" class="ax"/>
+<path d="M247.02 204L247.02 208" class="ax"/>
+<path d="M280.2 204L280.2 208" class="ax"/>
+<path d="M313.37 204L313.37 208" class="ax"/>
+<path d="M346.54 204L346.54 208" class="ax"/>
+<path d="M379.71 204L379.71 208" class="ax"/>
+<path d="M44 204L48 204" class="ax"/>
+<text x="41" y="208" class="tk te">0</text>
+<path d="M44 179.71L48 179.71" class="ax"/>
+<text x="41" y="183.71" class="tk te">1</text>
+<path d="M44 155.43L48 155.43" class="ax"/>
+<text x="41" y="159.43" class="tk te">2</text>
+<path d="M44 131.14L48 131.14" class="ax"/>
+<text x="41" y="135.14" class="tk te">3</text>
+<path d="M44 106.86L48 106.86" class="ax"/>
+<text x="41" y="110.86" class="tk te">4</text>
+<path d="M44 82.57L48 82.57" class="ax"/>
+<text x="41" y="86.57" class="tk te">5</text>
+<path d="M44 58.29L48 58.29" class="ax"/>
+<text x="41" y="62.29" class="tk te">6</text>
+<path d="M44 34L48 34" class="ax"/>
+<text x="41" y="38" class="tk te">7</text>
+<text x="42" y="26" class="ts tn">血中の TSH 濃度（相対値）</text>
+<path d="M48 394L388 394" class="ax"/>
+<path d="M48 394L48 254" class="ax"/>
+<path d="M48 394L48 398" class="ax"/>
+<text x="48" y="411" class="tk">0</text>
+<path d="M81.17 394L81.17 398" class="ax"/>
+<text x="81.17" y="411" class="tk">2</text>
+<path d="M114.34 394L114.34 398" class="ax"/>
+<text x="114.34" y="411" class="tk">4</text>
+<path d="M147.51 394L147.51 398" class="ax"/>
+<text x="147.51" y="411" class="tk">6</text>
+<path d="M180.68 394L180.68 398" class="ax"/>
+<text x="180.68" y="411" class="tk">8</text>
+<path d="M213.85 394L213.85 398" class="ax"/>
+<text x="213.85" y="411" class="tk">10</text>
+<path d="M247.02 394L247.02 398" class="ax"/>
+<text x="247.02" y="411" class="tk">12</text>
+<path d="M280.2 394L280.2 398" class="ax"/>
+<text x="280.2" y="411" class="tk">14</text>
+<path d="M313.37 394L313.37 398" class="ax"/>
+<text x="313.37" y="411" class="tk">16</text>
+<path d="M346.54 394L346.54 398" class="ax"/>
+<text x="346.54" y="411" class="tk">18</text>
+<path d="M379.71 394L379.71 398" class="ax"/>
+<text x="379.71" y="411" class="tk">20</text>
+<path d="M44 394L48 394" class="ax"/>
+<text x="41" y="398" class="tk te">0.6</text>
+<path d="M44 366L48 366" class="ax"/>
+<text x="41" y="370" class="tk te">0.7</text>
+<path d="M44 338L48 338" class="ax"/>
+<text x="41" y="342" class="tk te">0.8</text>
+<path d="M44 310L48 310" class="ax"/>
+<text x="41" y="314" class="tk te">0.9</text>
+<path d="M44 282L48 282" class="ax"/>
+<text x="41" y="286" class="tk te">1.0</text>
+<path d="M44 254L48 254" class="ax"/>
+<text x="41" y="258" class="tk te">1.1</text>
+<text x="218" y="430" class="tn">手術からの日数（日）</text>
+<text x="42" y="246" class="ts tn">酸素消費量（相対値）</text>
+<path d="M48 179.71L388 179.71" class="grid"/>
+<path d="M48 155.43L388 155.43" class="grid"/>
+<path d="M48 131.14L388 131.14" class="grid"/>
+<path d="M48 106.86L388 106.86" class="grid"/>
+<path d="M48 82.57L388 82.57" class="grid"/>
+<path d="M48 58.29L388 58.29" class="grid"/>
+<path d="M48 34L388 34" class="grid"/>
+<path d="M48 366L388 366" class="grid"/>
+<path d="M48 338L388 338" class="grid"/>
+<path d="M48 310L388 310" class="grid"/>
+<path d="M48 282L388 282" class="grid"/>
+<path d="M48 254L388 254" class="grid"/>
+<path d="M213.85 204L213.85 34" class="s0 w1 dash"/>
+<path d="M48 179.71L81.17 179.71L114.34 179.71L147.51 179.71L180.68 179.71L213.85 179.71L247.02 179.71L280.2 179.71L313.37 179.71L346.54 179.71L379.71 179.71" class="s0 w2"/>
+<path d="M48 179.71L81.17 160.29L114.34 131.14L147.51 102L180.68 82.57L213.85 72.86L247.02 68L280.2 63.14L313.37 60.71L346.54 58.29L379.71 58.29" class="s2 w2"/>
+<path d="M213.85 72.86L247.02 131.14L280.2 165.14L313.37 177.29L346.54 179.71L379.71 179.71" class="s1 w2 dash"/>
+<circle cx="48" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="81.17" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="114.34" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="147.51" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="180.68" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="213.85" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="247.02" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="280.2" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="313.37" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="346.54" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="379.71" cy="179.71" r="3.8" class="s0 fw"/>
+<circle cx="48" cy="179.71" r="3.8" class="s2 f2"/>
+<circle cx="81.17" cy="160.29" r="3.8" class="s2 f2"/>
+<circle cx="114.34" cy="131.14" r="3.8" class="s2 f2"/>
+<circle cx="147.51" cy="102" r="3.8" class="s2 f2"/>
+<circle cx="180.68" cy="82.57" r="3.8" class="s2 f2"/>
+<circle cx="213.85" cy="72.86" r="3.8" class="s2 f2"/>
+<circle cx="247.02" cy="68" r="3.8" class="s2 f2"/>
+<circle cx="280.2" cy="63.14" r="3.8" class="s2 f2"/>
+<circle cx="313.37" cy="60.71" r="3.8" class="s2 f2"/>
+<circle cx="346.54" cy="58.29" r="3.8" class="s2 f2"/>
+<circle cx="379.71" cy="58.29" r="3.8" class="s2 f2"/>
+<rect x="243.42" y="127.54" width="7.2" height="7.2" class="s1 f1"/>
+<rect x="276.6" y="161.54" width="7.2" height="7.2" class="s1 f1"/>
+<rect x="309.77" y="173.69" width="7.2" height="7.2" class="s1 f1"/>
+<rect x="342.94" y="176.11" width="7.2" height="7.2" class="s1 f1"/>
+<rect x="376.11" y="176.11" width="7.2" height="7.2" class="s1 f1"/>
+<path d="M213.85 394L213.85 254" class="s0 w1 dash"/>
+<path d="M48 282L81.17 282L114.34 282L147.51 282L180.68 282L213.85 282L247.02 282L280.2 282L313.37 282L346.54 282L379.71 282" class="s0 w2"/>
+<path d="M48 282L81.17 290.4L114.34 304.4L147.51 321.2L180.68 338L213.85 349.2L247.02 354.8L280.2 360.4L313.37 363.2L346.54 366L379.71 366" class="s2 w2"/>
+<path d="M213.85 349.2L247.02 332.4L280.2 307.2L313.37 293.2L346.54 284.8L379.71 282" class="s1 w2 dash"/>
+<circle cx="48" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="81.17" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="114.34" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="147.51" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="180.68" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="213.85" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="247.02" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="280.2" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="313.37" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="346.54" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="379.71" cy="282" r="3.8" class="s0 fw"/>
+<circle cx="48" cy="282" r="3.8" class="s2 f2"/>
+<circle cx="81.17" cy="290.4" r="3.8" class="s2 f2"/>
+<circle cx="114.34" cy="304.4" r="3.8" class="s2 f2"/>
+<circle cx="147.51" cy="321.2" r="3.8" class="s2 f2"/>
+<circle cx="180.68" cy="338" r="3.8" class="s2 f2"/>
+<circle cx="213.85" cy="349.2" r="3.8" class="s2 f2"/>
+<circle cx="247.02" cy="354.8" r="3.8" class="s2 f2"/>
+<circle cx="280.2" cy="360.4" r="3.8" class="s2 f2"/>
+<circle cx="313.37" cy="363.2" r="3.8" class="s2 f2"/>
+<circle cx="346.54" cy="366" r="3.8" class="s2 f2"/>
+<circle cx="379.71" cy="366" r="3.8" class="s2 f2"/>
+<rect x="243.42" y="328.8" width="7.2" height="7.2" class="s1 f1"/>
+<rect x="276.6" y="303.6" width="7.2" height="7.2" class="s1 f1"/>
+<rect x="309.77" y="289.6" width="7.2" height="7.2" class="s1 f1"/>
+<rect x="342.94" y="281.2" width="7.2" height="7.2" class="s1 f1"/>
+<rect x="376.11" y="278.4" width="7.2" height="7.2" class="s1 f1"/>
+<text x="218.85" y="44.93" class="ts tn">チロキシンの注射開始</text>
+<path d="M62 466L86 466" class="s0 w2"/>
+<circle cx="74" cy="466" r="3.8" class="s0 fw"/>
+<text x="92" y="470" class="ts tn">偽手術群</text>
+<path d="M174 466L198 466" class="s2 w2"/>
+<circle cx="186" cy="466" r="3.8" class="s2 f2"/>
+<text x="204" y="470" class="ts tn">除去群</text>
+<path d="M286 466L310 466" class="s1 w2 dash"/>
+<rect x="294.2" y="462.2" width="7.6" height="7.6" class="s1 f1"/>
+<text x="316" y="470" class="ts tn">除去＋T 群</text>
+</svg>

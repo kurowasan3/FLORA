@@ -1,0 +1,72 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330">
+<ellipse cx="108" cy="86" rx="80" ry="66" class="sk w2"/>
+<text x="26" y="26" class="tl">A</text>
+<path d="M108 30L63 86" class="s0 w1"/>
+<path d="M108 142L63 86" class="s0 w1"/>
+<rect x="56" y="66" width="6" height="40" rx="2.5" class="sk w1 fw"/>
+<rect x="64" y="66" width="6" height="40" rx="2.5" class="sk w1 fw"/>
+<path d="M59 86L67 86" class="sk w2"/>
+<path d="M108 30L93 86" class="s0 w1"/>
+<path d="M108 142L93 86" class="s0 w1"/>
+<rect x="86" y="75" width="6" height="22" rx="2.5" class="sk w1 f1"/>
+<rect x="94" y="75" width="6" height="22" rx="2.5" class="sk w1 f1"/>
+<path d="M89 86L97 86" class="sk w2"/>
+<path d="M108 30L123 86" class="s0 w1"/>
+<path d="M108 142L123 86" class="s0 w1"/>
+<rect x="116" y="66" width="6" height="40" rx="2.5" class="sk w1 f1"/>
+<rect x="124" y="66" width="6" height="40" rx="2.5" class="sk w1 f1"/>
+<path d="M119 86L127 86" class="sk w2"/>
+<path d="M108 30L153 86" class="s0 w1"/>
+<path d="M108 142L153 86" class="s0 w1"/>
+<rect x="146" y="75" width="6" height="22" rx="2.5" class="sk w1 fw"/>
+<rect x="154" y="75" width="6" height="22" rx="2.5" class="sk w1 fw"/>
+<path d="M149 86L157 86" class="sk w2"/>
+<ellipse cx="312" cy="86" rx="80" ry="66" class="sk w2"/>
+<text x="230" y="26" class="tl">B</text>
+<path d="M312 30L294 56" class="s0 w1"/>
+<rect x="287" y="36" width="6" height="40" rx="2.5" class="sk w1 fw"/>
+<rect x="295" y="36" width="6" height="40" rx="2.5" class="sk w1 fw"/>
+<path d="M290 56L298 56" class="sk w2"/>
+<path d="M312 30L330 56" class="s0 w1"/>
+<rect x="323" y="45" width="6" height="22" rx="2.5" class="sk w1 f1"/>
+<rect x="331" y="45" width="6" height="22" rx="2.5" class="sk w1 f1"/>
+<path d="M326 56L334 56" class="sk w2"/>
+<path d="M312 142L294 116" class="s0 w1"/>
+<rect x="287" y="96" width="6" height="40" rx="2.5" class="sk w1 f1"/>
+<rect x="295" y="96" width="6" height="40" rx="2.5" class="sk w1 f1"/>
+<path d="M290 116L298 116" class="sk w2"/>
+<path d="M312 142L330 116" class="s0 w1"/>
+<rect x="323" y="105" width="6" height="22" rx="2.5" class="sk w1 fw"/>
+<rect x="331" y="105" width="6" height="22" rx="2.5" class="sk w1 fw"/>
+<path d="M326 116L334 116" class="sk w2"/>
+<ellipse cx="108" cy="246" rx="62" ry="58" class="sk w2"/>
+<text x="44" y="194" class="tl">C</text>
+<path d="M108 198L93 246" class="s0 w1"/>
+<path d="M108 294L93 246" class="s0 w1"/>
+<rect x="86" y="226" width="6" height="40" rx="2.5" class="sk w1 fw"/>
+<rect x="94" y="226" width="6" height="40" rx="2.5" class="sk w1 fw"/>
+<path d="M89 246L97 246" class="sk w2"/>
+<path d="M108 198L123 246" class="s0 w1"/>
+<path d="M108 294L123 246" class="s0 w1"/>
+<rect x="116" y="235" width="6" height="22" rx="2.5" class="sk w1 f1"/>
+<rect x="124" y="235" width="6" height="22" rx="2.5" class="sk w1 f1"/>
+<path d="M119 246L127 246" class="sk w2"/>
+<ellipse cx="312" cy="246" rx="80" ry="66" class="sk w2"/>
+<text x="230" y="186" class="tl">D</text>
+<path d="M312 190L276 216" class="s0 w1"/>
+<rect x="273" y="196" width="6" height="40" rx="2.5" class="sk w1 fw"/>
+<path d="M312 302L276 276" class="s0 w1"/>
+<rect x="273" y="256" width="6" height="40" rx="2.5" class="sk w1 fw"/>
+<path d="M312 190L300 216" class="s0 w1"/>
+<rect x="297" y="196" width="6" height="40" rx="2.5" class="sk w1 f1"/>
+<path d="M312 302L300 276" class="s0 w1"/>
+<rect x="297" y="256" width="6" height="40" rx="2.5" class="sk w1 f1"/>
+<path d="M312 190L324 216" class="s0 w1"/>
+<rect x="321" y="205" width="6" height="22" rx="2.5" class="sk w1 fw"/>
+<path d="M312 302L324 276" class="s0 w1"/>
+<rect x="321" y="265" width="6" height="22" rx="2.5" class="sk w1 fw"/>
+<path d="M312 190L348 216" class="s0 w1"/>
+<rect x="345" y="205" width="6" height="22" rx="2.5" class="sk w1 f1"/>
+<path d="M312 302L348 276" class="s0 w1"/>
+<rect x="345" y="265" width="6" height="22" rx="2.5" class="sk w1 f1"/>
+</svg>

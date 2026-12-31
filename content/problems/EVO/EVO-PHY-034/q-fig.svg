@@ -1,0 +1,61 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+<path d="M36 187.66L36 269.5" class="sk w2"/>
+<path d="M22 228.58L36 228.58" class="sk w2"/>
+<path d="M68.33 146.31L68.33 229" class="sk w2"/>
+<path d="M36 187.66L68.33 187.66" class="sk w2"/>
+<path d="M100.67 104.12L100.67 188.5" class="sk w2"/>
+<path d="M68.33 146.31L100.67 146.31" class="sk w2"/>
+<path d="M133 73.75L133 134.5" class="sk w2"/>
+<path d="M100.67 104.12L133 104.12" class="sk w2"/>
+<path d="M165.33 53.5L165.33 94" class="sk w2"/>
+<path d="M133 73.75L165.33 73.75" class="sk w2"/>
+<path d="M197.67 40L197.67 67" class="sk w2"/>
+<path d="M165.33 53.5L197.67 53.5" class="sk w2"/>
+<path d="M197.67 40L230 40" class="sk w2"/>
+<path d="M197.67 67L230 67" class="sk w2"/>
+<path d="M165.33 94L230 94" class="sk w2"/>
+<path d="M197.67 121L197.67 148" class="sk w2"/>
+<path d="M133 134.5L197.67 134.5" class="sk w2"/>
+<path d="M197.67 121L230 121" class="sk w2"/>
+<path d="M197.67 148L230 148" class="sk w2"/>
+<path d="M197.67 175L197.67 202" class="sk w2"/>
+<path d="M100.67 188.5L197.67 188.5" class="sk w2"/>
+<path d="M197.67 175L230 175" class="sk w2"/>
+<path d="M197.67 202L230 202" class="sk w2"/>
+<path d="M68.33 229L230 229" class="sk w2"/>
+<path d="M197.67 256L197.67 283" class="sk w2"/>
+<path d="M36 269.5L197.67 269.5" class="sk w2"/>
+<path d="M197.67 256L230 256" class="sk w2"/>
+<path d="M197.67 283L230 283" class="sk w2"/>
+<text x="296" y="20" class="tn">距</text>
+<text x="238" y="45" class="ts">A</text>
+<circle cx="282" cy="40" r="5" class="sk fw"/>
+<text x="292" y="45" class="ts tn">なし</text>
+<text x="238" y="72" class="ts">B</text>
+<circle cx="282" cy="67" r="5" class="sk fw"/>
+<text x="292" y="72" class="ts tn">なし</text>
+<text x="238" y="99" class="ts">C</text>
+<circle cx="282" cy="94" r="5" class="sk f0"/>
+<text x="292" y="99" class="ts tn">あり</text>
+<text x="238" y="126" class="ts">D</text>
+<circle cx="282" cy="121" r="5" class="sk fw"/>
+<text x="292" y="126" class="ts tn">なし</text>
+<text x="238" y="153" class="ts">E</text>
+<circle cx="282" cy="148" r="5" class="sk fw"/>
+<text x="292" y="153" class="ts tn">なし</text>
+<text x="238" y="180" class="ts">F</text>
+<circle cx="282" cy="175" r="5" class="sk fw"/>
+<text x="292" y="180" class="ts tn">なし</text>
+<text x="238" y="207" class="ts">G</text>
+<circle cx="282" cy="202" r="5" class="sk fw"/>
+<text x="292" y="207" class="ts tn">なし</text>
+<text x="238" y="234" class="ts">H</text>
+<circle cx="282" cy="229" r="5" class="sk f0"/>
+<text x="292" y="234" class="ts tn">あり</text>
+<text x="238" y="261" class="ts">I</text>
+<circle cx="282" cy="256" r="5" class="sk f0"/>
+<text x="292" y="261" class="ts tn">あり</text>
+<text x="238" y="288" class="ts">J</text>
+<circle cx="282" cy="283" r="5" class="sk f0"/>
+<text x="292" y="288" class="ts tn">あり</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220">
+<circle cx="50" cy="54" r="4" class="s2 f2"/>
+<path d="M50 54L386 124.25" class="s2 w1"/>
+<circle cx="386" cy="124.25" r="2.5" class="s2 f2"/>
+<circle cx="50" cy="146" r="4" class="s2 f2"/>
+<path d="M50 146L386 75.75" class="s2 w1"/>
+<circle cx="386" cy="75.75" r="2.5" class="s2 f2"/>
+<text x="42" y="105" class="te tn">2 点</text>
+<path d="M50 62L50 138" class="s0 w1 dot2"/>
+<ellipse cx="330" cy="100" rx="64" ry="70" class="sk w1"/>
+<ellipse cx="270" cy="100" rx="9" ry="26" class="s1 b1"/>
+<circle cx="270" cy="100" r="2.5" class="sk f0"/>
+<path d="M380 56Q394 100 380 144" class="s4 w3"/>
+<text x="270" y="66" class="tk">水晶体</text>
+<text x="392" y="54" class="ts tk">網膜</text>
+<path d="M270 196L387 196" class="sk w1"/>
+<path d="M387 196L382.39 197.95L382.39 194.05Z" class="f0 nos"/>
+<path d="M270 196L274.61 194.05L274.61 197.95Z" class="f0 nos"/>
+<text x="325" y="190" class="tk">17 mm</text>
+<path d="M50 196L270 196" class="sk w1"/>
+<path d="M270 196L265.39 197.95L265.39 194.05Z" class="f0 nos"/>
+<path d="M50 196L54.61 194.05L54.61 197.95Z" class="f0 nos"/>
+<text x="160" y="190" class="tk">眼から 2 点までの距離</text>
+<path d="M270 130L270 200" class="s0 w1 dot2"/>
+<path d="M387 140L387 200" class="s0 w1 dot2"/>
+<path d="M50 152L50 200" class="s0 w1 dot2"/>
+<path d="M236 92.89090909090909A34 34 0 0 0 236 107.10909090909091" class="sk w1"/>
+<text x="230" y="104" class="te tk">見込む角度</text>
+</svg>

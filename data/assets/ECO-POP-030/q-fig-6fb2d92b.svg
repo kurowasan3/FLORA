@@ -1,0 +1,67 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290">
+<path d="M56 234L356 234" class="grid"/>
+<path d="M56 214L356 214" class="grid"/>
+<path d="M56 194L356 194" class="grid"/>
+<path d="M56 174L356 174" class="grid"/>
+<path d="M56 154L356 154" class="grid"/>
+<path d="M56 134L356 134" class="grid"/>
+<path d="M56 114L356 114" class="grid"/>
+<path d="M56 94L356 94" class="grid"/>
+<path d="M56 74L356 74" class="grid"/>
+<path d="M56 54L356 54" class="grid"/>
+<path d="M56 34L356 34" class="grid"/>
+<path d="M56 34L56 234" class="grid"/>
+<path d="M93.5 34L93.5 234" class="grid"/>
+<path d="M131 34L131 234" class="grid"/>
+<path d="M168.5 34L168.5 234" class="grid"/>
+<path d="M206 34L206 234" class="grid"/>
+<path d="M243.5 34L243.5 234" class="grid"/>
+<path d="M281 34L281 234" class="grid"/>
+<path d="M318.5 34L318.5 234" class="grid"/>
+<path d="M356 34L356 234" class="grid"/>
+<path d="M56 234L356 234" class="ax"/>
+<path d="M56 234L56 34" class="ax"/>
+<path d="M56 234L56 238" class="ax"/>
+<text x="56" y="251" class="tk">0</text>
+<path d="M93.5 234L93.5 238" class="ax"/>
+<text x="93.5" y="251" class="tk">1</text>
+<path d="M131 234L131 238" class="ax"/>
+<text x="131" y="251" class="tk">2</text>
+<path d="M168.5 234L168.5 238" class="ax"/>
+<text x="168.5" y="251" class="tk">3</text>
+<path d="M206 234L206 238" class="ax"/>
+<text x="206" y="251" class="tk">4</text>
+<path d="M243.5 234L243.5 238" class="ax"/>
+<text x="243.5" y="251" class="tk">5</text>
+<path d="M281 234L281 238" class="ax"/>
+<text x="281" y="251" class="tk">6</text>
+<path d="M318.5 234L318.5 238" class="ax"/>
+<text x="318.5" y="251" class="tk">7</text>
+<path d="M356 234L356 238" class="ax"/>
+<text x="356" y="251" class="tk">8</text>
+<path d="M52 234L56 234" class="ax"/>
+<text x="49" y="238" class="tk te">0</text>
+<path d="M52 214L56 214" class="ax"/>
+<path d="M52 194L56 194" class="ax"/>
+<text x="49" y="198" class="tk te">2</text>
+<path d="M52 174L56 174" class="ax"/>
+<path d="M52 154L56 154" class="ax"/>
+<text x="49" y="158" class="tk te">4</text>
+<path d="M52 134L56 134" class="ax"/>
+<path d="M52 114L56 114" class="ax"/>
+<text x="49" y="118" class="tk te">6</text>
+<path d="M52 94L56 94" class="ax"/>
+<path d="M52 74L56 74" class="ax"/>
+<text x="49" y="78" class="tk te">8</text>
+<path d="M52 54L56 54" class="ax"/>
+<path d="M52 34L56 34" class="ax"/>
+<text x="49" y="38" class="tk te">10</text>
+<text x="206" y="270" class="tn">リン酸の濃度（μmol/L）</text>
+<text x="50" y="26" class="ts tn">ケイ酸の濃度（μmol/L）</text>
+<path d="M93.5 34L93.5 154L356 154" class="s1 w3"/>
+<path d="M168.5 34L168.5 214L356 214" class="s2 w3 dash"/>
+<text x="85.5" y="48" class="te c1">D</text>
+<text x="344.75" y="147" class="c1">D</text>
+<text x="176.5" y="48" class="ts c2">G</text>
+<text x="344.75" y="207" class="c2">G</text>
+</svg>

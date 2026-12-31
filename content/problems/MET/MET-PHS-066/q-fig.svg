@@ -1,0 +1,73 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 310">
+<path d="M56 254L396 254" class="grid"/>
+<path d="M56 234L396 234" class="grid"/>
+<path d="M56 214L396 214" class="grid"/>
+<path d="M56 194L396 194" class="grid"/>
+<path d="M56 174L396 174" class="grid"/>
+<path d="M56 154L396 154" class="grid"/>
+<path d="M56 134L396 134" class="grid"/>
+<path d="M56 114L396 114" class="grid"/>
+<path d="M56 94L396 94" class="grid"/>
+<path d="M56 74L396 74" class="grid"/>
+<path d="M56 74L56 254" class="grid"/>
+<path d="M104.57 74L104.57 254" class="grid"/>
+<path d="M153.14 74L153.14 254" class="grid"/>
+<path d="M201.71 74L201.71 254" class="grid"/>
+<path d="M250.29 74L250.29 254" class="grid"/>
+<path d="M298.86 74L298.86 254" class="grid"/>
+<path d="M347.43 74L347.43 254" class="grid"/>
+<path d="M396 74L396 254" class="grid"/>
+<path d="M56 254L396 254" class="ax"/>
+<path d="M56 254L56 74" class="ax"/>
+<path d="M56 254L56 258" class="ax"/>
+<text x="56" y="271" class="tk">0</text>
+<path d="M104.57 254L104.57 258" class="ax"/>
+<text x="104.57" y="271" class="tk">20</text>
+<path d="M153.14 254L153.14 258" class="ax"/>
+<text x="153.14" y="271" class="tk">40</text>
+<path d="M201.71 254L201.71 258" class="ax"/>
+<text x="201.71" y="271" class="tk">60</text>
+<path d="M250.29 254L250.29 258" class="ax"/>
+<text x="250.29" y="271" class="tk">80</text>
+<path d="M298.86 254L298.86 258" class="ax"/>
+<text x="298.86" y="271" class="tk">100</text>
+<path d="M347.43 254L347.43 258" class="ax"/>
+<text x="347.43" y="271" class="tk">120</text>
+<path d="M396 254L396 258" class="ax"/>
+<text x="396" y="271" class="tk">140</text>
+<path d="M52 254L56 254" class="ax"/>
+<text x="49" y="258" class="tk te">0</text>
+<path d="M52 234L56 234" class="ax"/>
+<text x="49" y="238" class="tk te">50</text>
+<path d="M52 214L56 214" class="ax"/>
+<text x="49" y="218" class="tk te">100</text>
+<path d="M52 194L56 194" class="ax"/>
+<text x="49" y="198" class="tk te">150</text>
+<path d="M52 174L56 174" class="ax"/>
+<text x="49" y="178" class="tk te">200</text>
+<path d="M52 154L56 154" class="ax"/>
+<text x="49" y="158" class="tk te">250</text>
+<path d="M52 134L56 134" class="ax"/>
+<text x="49" y="138" class="tk te">300</text>
+<path d="M52 114L56 114" class="ax"/>
+<text x="49" y="118" class="tk te">350</text>
+<path d="M52 94L56 94" class="ax"/>
+<text x="49" y="98" class="tk te">400</text>
+<path d="M52 74L56 74" class="ax"/>
+<text x="49" y="78" class="tk te">450</text>
+<text x="226" y="290" class="tn">時間（分）</text>
+<text x="50" y="66" class="ts tn">CO<tspan baseline-shift="sub" font-size="75%">2</tspan> 濃度（ppm）</text>
+<path d="M56 94L80.29 90L85.14 94.89L90 99.76L94.86 104.6L99.71 109.41L104.57 114.19L109.43 118.94L114.29 123.66L119.14 128.34L124 132.98L128.86 137.58L133.71 142.14L138.57 146.65L143.43 151.11L148.29 155.52L153.14 159.87L158 164.16L162.86 168.39L167.71 172.54L172.57 176.61L177.43 180.6L182.29 184.5L187.14 188.31L192 192L196.86 195.58L201.71 199.04L206.57 202.37L211.43 205.54L216.29 208.57L221.14 211.43L226 214.11L230.86 216.61L235.71 218.92L240.57 221.03L245.43 222.93L250.29 224.64L255.14 226.15L260 227.46L264.86 228.6L269.71 229.57L274.57 230.39L279.43 231.07L284.29 231.64L289.14 232.1L294 232.48L298.86 232.79L303.71 233.04L308.57 233.23L313.43 233.39L318.29 233.52L323.14 233.62L328 233.7L332.86 233.76L337.71 233.81L342.57 233.85L347.43 233.88L396 225.88" class="s1 w2"/>
+<circle cx="56" cy="94" r="3.5" class="s1 f1"/>
+<circle cx="80.29" cy="90" r="3.5" class="s1 f1"/>
+<circle cx="116.71" cy="126" r="3.5" class="s1 f1"/>
+<text x="60" y="112" class="ts tk">400</text>
+<text x="80.29" y="82" class="tk">410</text>
+<text x="122.71" y="122" class="ts tk">320</text>
+<rect x="56" y="34" width="24.29" height="10" class="sk fl"/>
+<rect x="80.29" y="34" width="267.14" height="10" class="sk b7"/>
+<rect x="347.43" y="34" width="48.57" height="10" class="sk fl"/>
+<text x="213.86" y="30" class="tk">光を当てる</text>
+<text x="68.14" y="30" class="tk">暗</text>
+<text x="371.71" y="30" class="tk">暗</text>
+</svg>

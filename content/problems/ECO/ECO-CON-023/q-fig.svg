@@ -1,0 +1,48 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<path d="M56 234L386 234" class="ax"/>
+<path d="M56 234L56 34" class="ax"/>
+<path d="M56 234L56 238" class="ax"/>
+<text x="56" y="251" class="tk">0</text>
+<path d="M89 234L89 238" class="ax"/>
+<text x="89" y="251" class="tk">10</text>
+<path d="M122 234L122 238" class="ax"/>
+<text x="122" y="251" class="tk">20</text>
+<path d="M155 234L155 238" class="ax"/>
+<text x="155" y="251" class="tk">30</text>
+<path d="M188 234L188 238" class="ax"/>
+<text x="188" y="251" class="tk">40</text>
+<path d="M221 234L221 238" class="ax"/>
+<text x="221" y="251" class="tk">50</text>
+<path d="M254 234L254 238" class="ax"/>
+<text x="254" y="251" class="tk">60</text>
+<path d="M287 234L287 238" class="ax"/>
+<text x="287" y="251" class="tk">70</text>
+<path d="M320 234L320 238" class="ax"/>
+<text x="320" y="251" class="tk">80</text>
+<path d="M353 234L353 238" class="ax"/>
+<text x="353" y="251" class="tk">90</text>
+<path d="M386 234L386 238" class="ax"/>
+<text x="386" y="251" class="tk">100</text>
+<path d="M52 234L56 234" class="ax"/>
+<text x="49" y="238" class="tk te">0</text>
+<text x="221" y="270" class="tn">島に定着している種数</text>
+<text x="50" y="26" class="ts tn">移入率・絶滅率（種/年）</text>
+<path d="M89 234L89 34" class="grid"/>
+<path d="M122 234L122 34" class="grid"/>
+<path d="M155 234L155 34" class="grid"/>
+<path d="M188 234L188 34" class="grid"/>
+<path d="M221 234L221 34" class="grid"/>
+<path d="M254 234L254 34" class="grid"/>
+<path d="M287 234L287 34" class="grid"/>
+<path d="M320 234L320 34" class="grid"/>
+<path d="M353 234L353 34" class="grid"/>
+<path d="M386 234L386 34" class="grid"/>
+<path d="M56 52.18L386 234" class="s1 w2"/>
+<path d="M56 138.76L386 234" class="s1 w2 dash"/>
+<path d="M56 234L353 34" class="s2 w2"/>
+<path d="M56 234L386 112.79" class="s2 w2 dash"/>
+<text x="75.2" y="55.45" class="ts c1">a</text>
+<text x="73.2" y="136.57" class="ts c1">b</text>
+<text x="361" y="40" class="ts c2">c</text>
+<text x="392" y="116.79" class="ts c2">d</text>
+</svg>

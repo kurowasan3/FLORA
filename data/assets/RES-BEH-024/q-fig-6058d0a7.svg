@@ -1,0 +1,64 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<path d="M58 196L388 196" class="grid"/>
+<path d="M58 160L388 160" class="grid"/>
+<path d="M58 124L388 124" class="grid"/>
+<path d="M58 88L388 88" class="grid"/>
+<path d="M58 52L388 52" class="grid"/>
+<path d="M58 34L58 214" class="grid"/>
+<path d="M85.5 34L85.5 214" class="grid"/>
+<path d="M113 34L113 214" class="grid"/>
+<path d="M140.5 34L140.5 214" class="grid"/>
+<path d="M168 34L168 214" class="grid"/>
+<path d="M195.5 34L195.5 214" class="grid"/>
+<path d="M223 34L223 214" class="grid"/>
+<path d="M250.5 34L250.5 214" class="grid"/>
+<path d="M278 34L278 214" class="grid"/>
+<path d="M305.5 34L305.5 214" class="grid"/>
+<path d="M333 34L333 214" class="grid"/>
+<path d="M360.5 34L360.5 214" class="grid"/>
+<path d="M388 34L388 214" class="grid"/>
+<path d="M58 214L388 214" class="ax"/>
+<path d="M58 214L58 34" class="ax"/>
+<path d="M58 214L58 218" class="ax"/>
+<text x="58" y="231" class="tk">0</text>
+<path d="M85.5 214L85.5 218" class="ax"/>
+<text x="85.5" y="231" class="tk">2</text>
+<path d="M113 214L113 218" class="ax"/>
+<text x="113" y="231" class="tk">4</text>
+<path d="M140.5 214L140.5 218" class="ax"/>
+<text x="140.5" y="231" class="tk">6</text>
+<path d="M168 214L168 218" class="ax"/>
+<text x="168" y="231" class="tk">8</text>
+<path d="M195.5 214L195.5 218" class="ax"/>
+<text x="195.5" y="231" class="tk">10</text>
+<path d="M223 214L223 218" class="ax"/>
+<text x="223" y="231" class="tk">12</text>
+<path d="M250.5 214L250.5 218" class="ax"/>
+<text x="250.5" y="231" class="tk">14</text>
+<path d="M278 214L278 218" class="ax"/>
+<text x="278" y="231" class="tk">16</text>
+<path d="M305.5 214L305.5 218" class="ax"/>
+<text x="305.5" y="231" class="tk">18</text>
+<path d="M333 214L333 218" class="ax"/>
+<text x="333" y="231" class="tk">20</text>
+<path d="M360.5 214L360.5 218" class="ax"/>
+<text x="360.5" y="231" class="tk">22</text>
+<path d="M388 214L388 218" class="ax"/>
+<text x="388" y="231" class="tk">24</text>
+<path d="M54 196L58 196" class="ax"/>
+<text x="51" y="200" class="tk te">-2</text>
+<path d="M54 160L58 160" class="ax"/>
+<text x="51" y="164" class="tk te">-1</text>
+<path d="M54 124L58 124" class="ax"/>
+<text x="51" y="128" class="tk te">0</text>
+<path d="M54 88L58 88" class="ax"/>
+<text x="51" y="92" class="tk te">1</text>
+<path d="M54 52L58 52" class="ax"/>
+<text x="51" y="56" class="tk te">2</text>
+<text x="223" y="250" class="tn">光を当てた時刻 t（時間）</text>
+<text x="52" y="26" class="ts tn">位相変位量 Δ（時間）</text>
+<path d="M58 124L388 124" class="sk w1"/>
+<path d="M58 124L113 196L168 52L223 124L388 124" class="s1 w3"/>
+<text x="385.25" y="103.52" class="te tn tk">前進</text>
+<text x="385.25" y="152.48" class="te tn tk">後退</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290">
+<rect x="45" y="29" width="30" height="30" class="sk w2 fw"/>
+<text x="60" y="75" class="tk">1</text>
+<text x="60" y="48" class="tk">A</text>
+<circle cx="120" cy="44" r="15" class="sk w2 fw"/>
+<text x="120" y="75" class="tk">2</text>
+<text x="120" y="48" class="tk">O</text>
+<rect x="235" y="29" width="30" height="30" class="sk w2 fw"/>
+<text x="250" y="75" class="tk">3</text>
+<text x="250" y="48" class="tk">B</text>
+<circle cx="310" cy="44" r="15" class="sk w2 fw"/>
+<text x="310" y="75" class="tk">4</text>
+<text x="310" y="48" class="tk">AB</text>
+<path d="M75 44L105 44" class="sk w1"/>
+<path d="M90 44L90 92" class="sk w1"/>
+<path d="M50 92L130 92" class="sk w1"/>
+<path d="M50 92L50 125" class="sk w1"/>
+<path d="M130 92L130 125" class="sk w1"/>
+<path d="M265 44L295 44" class="sk w1"/>
+<path d="M280 44L280 92" class="sk w1"/>
+<path d="M215 92L320 92" class="sk w1"/>
+<path d="M215 92L215 125" class="sk w1"/>
+<path d="M320 92L320 125" class="sk w1"/>
+<rect x="35" y="125" width="30" height="30" class="sk w2 fw"/>
+<text x="50" y="171" class="tk">5</text>
+<text x="50" y="144" class="tk">O</text>
+<circle cx="130" cy="140" r="15" class="sk w2 fw"/>
+<text x="130" y="171" class="tk">6</text>
+<text x="130" y="144" class="tk">A</text>
+<rect x="200" y="125" width="30" height="30" class="sk w2 fw"/>
+<text x="215" y="171" class="tk">7</text>
+<circle cx="320" cy="140" r="15" class="sk w2 fw"/>
+<text x="320" y="171" class="tk">8</text>
+<text x="320" y="144" class="tk">B</text>
+<path d="M145 140L200 140" class="sk w1"/>
+<path d="M172.5 140L172.5 188" class="sk w1"/>
+<path d="M110 188L235 188" class="sk w1"/>
+<path d="M110 188L110 221" class="sk w1"/>
+<path d="M172 188L172 221" class="sk w1"/>
+<path d="M235 188L235 221" class="sk w1"/>
+<circle cx="110" cy="236" r="15" class="sk w2 fw"/>
+<text x="110" y="267" class="tk">9</text>
+<text x="110" y="240" class="tk">AB</text>
+<rect x="157" y="221" width="30" height="30" class="sk w2 fw"/>
+<text x="172" y="267" class="tk">10</text>
+<circle cx="235" cy="236" r="15" class="sk w2 fw"/>
+<text x="235" y="267" class="tk">11</text>
+<text x="235" y="240" class="tk">O</text>
+</svg>

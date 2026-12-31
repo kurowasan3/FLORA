@@ -1,0 +1,27 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<path d="M56 233.0 L160 233.0 A81.0 81.0 0 0 0 230.1 192.5 L270.1 123.2" class="s1 w3"/>
+<path d="M56 211.0 L160 211.0 A59.0 59.0 0 0 0 211.1 181.5 L262.6 92.3" class="s2 w3"/>
+<rect x="40" y="192" width="16" height="60" class="sk b8"/>
+<path d="M40 204L56 192" class="sk w1"/>
+<path d="M40 216L56 204" class="sk w1"/>
+<path d="M40 228L56 216" class="sk w1"/>
+<path d="M40 240L56 228" class="sk w1"/>
+<path d="M40 252L56 240" class="sk w1"/>
+<text x="48" y="270" class="tn tk">基部</text>
+<text x="126" y="251" class="c1">X</text>
+<text x="126" y="203" class="c2">Y</text>
+<path d="M86 212L86 232" class="sk w1"/>
+<path d="M86 232L84.44 228.32L87.56 228.32Z" class="f0 nos"/>
+<path d="M86 212L87.56 215.68L84.44 215.68Z" class="f0 nos"/>
+<text x="78" y="227" class="te tn">d</text>
+<path d="M280.15 153.22L350.15 153.22" class="s0 w1 dash"/>
+<path d="M280.15 153.22L315.15 92.6" class="s0 w1 dash"/>
+<path d="M314.1 153.2 A34 34 0 0 0 297.1 123.8" class="sk w1"/>
+<text x="319.99" y="135.22" class="tn">θ</text>
+<path d="M270.15 123.22L242.44 107.22" class="s0 w1"/>
+<path d="M262.61 92.27L253.95 87.27" class="s0 w1"/>
+<path d="M244.17 108.22L255.69 88.27" class="sk w1"/>
+<path d="M255.69 88.27L255.07 93.23L251.7 91.28Z" class="f0 nos"/>
+<path d="M244.17 108.22L244.78 103.26L248.16 105.2Z" class="f0 nos"/>
+<text x="237.8" y="96.24" class="tn">Δ</text>
+</svg>

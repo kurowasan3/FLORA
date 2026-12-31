@@ -1,0 +1,113 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<path d="M50 250L390 250" class="ax"/>
+<path d="M50 250L50 30" class="ax"/>
+<path d="M50 250L50 254" class="ax"/>
+<text x="50" y="267" class="tk">0</text>
+<path d="M118 250L118 254" class="ax"/>
+<text x="118" y="267" class="tk">10</text>
+<path d="M186 250L186 254" class="ax"/>
+<text x="186" y="267" class="tk">20</text>
+<path d="M254 250L254 254" class="ax"/>
+<text x="254" y="267" class="tk">30</text>
+<path d="M322 250L322 254" class="ax"/>
+<text x="322" y="267" class="tk">40</text>
+<path d="M390 250L390 254" class="ax"/>
+<text x="390" y="267" class="tk">50</text>
+<path d="M46 250L50 250" class="ax"/>
+<text x="43" y="254" class="tk te">-4</text>
+<path d="M46 230L50 230" class="ax"/>
+<text x="43" y="234" class="tk te">-2</text>
+<path d="M46 210L50 210" class="ax"/>
+<text x="43" y="214" class="tk te">0</text>
+<path d="M46 190L50 190" class="ax"/>
+<text x="43" y="194" class="tk te">2</text>
+<path d="M46 170L50 170" class="ax"/>
+<text x="43" y="174" class="tk te">4</text>
+<path d="M46 150L50 150" class="ax"/>
+<text x="43" y="154" class="tk te">6</text>
+<path d="M46 130L50 130" class="ax"/>
+<text x="43" y="134" class="tk te">8</text>
+<path d="M46 110L50 110" class="ax"/>
+<text x="43" y="114" class="tk te">10</text>
+<path d="M46 90L50 90" class="ax"/>
+<text x="43" y="94" class="tk te">12</text>
+<path d="M46 70L50 70" class="ax"/>
+<text x="43" y="74" class="tk te">14</text>
+<path d="M46 50L50 50" class="ax"/>
+<text x="43" y="54" class="tk te">16</text>
+<path d="M46 30L50 30" class="ax"/>
+<text x="43" y="34" class="tk te">18</text>
+<text x="220" y="286" class="tn">光の強さ（klx）</text>
+<text x="44" y="22" class="ts tn">CO<tspan baseline-shift="sub" font-size="75%">2</tspan> 吸収速度（相対値）</text>
+<path d="M63.6 250L63.6 30" class="grid"/>
+<path d="M63.6 250L63.6 252.5" class="ax"/>
+<path d="M77.2 250L77.2 30" class="grid"/>
+<path d="M77.2 250L77.2 252.5" class="ax"/>
+<path d="M90.8 250L90.8 30" class="grid"/>
+<path d="M90.8 250L90.8 252.5" class="ax"/>
+<path d="M104.4 250L104.4 30" class="grid"/>
+<path d="M104.4 250L104.4 252.5" class="ax"/>
+<path d="M118 250L118 30" class="grid"/>
+<path d="M131.6 250L131.6 30" class="grid"/>
+<path d="M131.6 250L131.6 252.5" class="ax"/>
+<path d="M145.2 250L145.2 30" class="grid"/>
+<path d="M145.2 250L145.2 252.5" class="ax"/>
+<path d="M158.8 250L158.8 30" class="grid"/>
+<path d="M158.8 250L158.8 252.5" class="ax"/>
+<path d="M172.4 250L172.4 30" class="grid"/>
+<path d="M172.4 250L172.4 252.5" class="ax"/>
+<path d="M186 250L186 30" class="grid"/>
+<path d="M199.6 250L199.6 30" class="grid"/>
+<path d="M199.6 250L199.6 252.5" class="ax"/>
+<path d="M213.2 250L213.2 30" class="grid"/>
+<path d="M213.2 250L213.2 252.5" class="ax"/>
+<path d="M226.8 250L226.8 30" class="grid"/>
+<path d="M226.8 250L226.8 252.5" class="ax"/>
+<path d="M240.4 250L240.4 30" class="grid"/>
+<path d="M240.4 250L240.4 252.5" class="ax"/>
+<path d="M254 250L254 30" class="grid"/>
+<path d="M267.6 250L267.6 30" class="grid"/>
+<path d="M267.6 250L267.6 252.5" class="ax"/>
+<path d="M281.2 250L281.2 30" class="grid"/>
+<path d="M281.2 250L281.2 252.5" class="ax"/>
+<path d="M294.8 250L294.8 30" class="grid"/>
+<path d="M294.8 250L294.8 252.5" class="ax"/>
+<path d="M308.4 250L308.4 30" class="grid"/>
+<path d="M308.4 250L308.4 252.5" class="ax"/>
+<path d="M322 250L322 30" class="grid"/>
+<path d="M335.6 250L335.6 30" class="grid"/>
+<path d="M335.6 250L335.6 252.5" class="ax"/>
+<path d="M349.2 250L349.2 30" class="grid"/>
+<path d="M349.2 250L349.2 252.5" class="ax"/>
+<path d="M362.8 250L362.8 30" class="grid"/>
+<path d="M362.8 250L362.8 252.5" class="ax"/>
+<path d="M376.4 250L376.4 30" class="grid"/>
+<path d="M376.4 250L376.4 252.5" class="ax"/>
+<path d="M50 240L390 240" class="grid"/>
+<path d="M50 230L390 230" class="grid"/>
+<path d="M50 220L390 220" class="grid"/>
+<path d="M50 210L390 210" class="grid"/>
+<path d="M50 200L390 200" class="grid"/>
+<path d="M50 190L390 190" class="grid"/>
+<path d="M50 180L390 180" class="grid"/>
+<path d="M50 170L390 170" class="grid"/>
+<path d="M50 160L390 160" class="grid"/>
+<path d="M50 150L390 150" class="grid"/>
+<path d="M50 140L390 140" class="grid"/>
+<path d="M50 130L390 130" class="grid"/>
+<path d="M50 120L390 120" class="grid"/>
+<path d="M50 110L390 110" class="grid"/>
+<path d="M50 100L390 100" class="grid"/>
+<path d="M50 90L390 90" class="grid"/>
+<path d="M50 80L390 80" class="grid"/>
+<path d="M50 70L390 70" class="grid"/>
+<path d="M50 60L390 60" class="grid"/>
+<path d="M50 50L390 50" class="grid"/>
+<path d="M50 40L390 40" class="grid"/>
+<path d="M50 30L390 30" class="grid"/>
+<path d="M50 210L390 210" class="sk w1"/>
+<path d="M50 240L322 40L390 40" class="s1 w2"/>
+<path d="M50 220L131.6 160L390 160" class="s2 w2 dash"/>
+<text x="362.8" y="33" class="c1">A</text>
+<text x="362.8" y="153" class="c2">B</text>
+</svg>

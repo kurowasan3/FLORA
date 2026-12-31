@@ -1,0 +1,36 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 410">
+<ellipse cx="108" cy="56" rx="46" ry="32" class="s0 b8"/>
+<ellipse cx="208" cy="56" rx="46" ry="32" class="s0 b8"/>
+<text x="158" y="16" class="tn">大脳</text>
+<text x="50" y="20" class="tl">左</text>
+<text x="266" y="20" class="tl">右</text>
+<rect x="124" y="100" width="68" height="56" rx="6" class="s0 b8"/>
+<text x="116" y="132" class="te tn">延髄</text>
+<rect x="118" y="156" width="80" height="216" rx="8" class="s0 b8"/>
+<path d="M158 104L158 368" class="s0 w1 dot2"/>
+<text x="158" y="390" class="tn tk">中心管</text>
+<path d="M158 378L158 366" class="s0 w1"/>
+<text x="108" y="196" class="te tn">頸部</text>
+<text x="108" y="268" class="te tn">胸部</text>
+<path d="M114 228L202 228" class="s0 w1 dash"/>
+<text x="108" y="340" class="te tn">腰部</text>
+<path d="M114 300L202 300" class="s0 w1 dash"/>
+<path d="M134 66L148 104L186 150L186 352" class="s1 w2"/>
+<path d="M186 352L300 352" class="s1 w2"/>
+<path d="M300 352L292.63 355.12L292.63 348.88Z" class="f1 nos"/>
+<path d="M300 322L202 322" class="sk w2"/>
+<path d="M202 322L194 316L170 316L170 150L138 114L114 80" class="s2 w2 dash"/>
+<path d="M120 89L111 76" class="s2 w2"/>
+<path d="M111 76L117.76 80.29L112.63 83.83Z" class="f2 nos"/>
+<path d="M202 322L194 328L166 328L130 314L130 150L128 112L88 82" class="s4 w2 dot2"/>
+<path d="M96 88L85 80" class="s4 w2"/>
+<path d="M85 80L92.79 81.81L89.13 86.85Z" class="f4 nos"/>
+<text x="305" y="326" class="ts tn tk">背根（右脚から）</text>
+<text x="305" y="356" class="ts tn tk">腹根（右脚の筋へ）</text>
+<path d="M244 176L268 176" class="s1 w2"/>
+<text x="274" y="180" class="ts tn">(a) 随意運動</text>
+<path d="M244 198L268 198" class="s2 w2 dash"/>
+<text x="274" y="202" class="ts tn">(b) 位置覚</text>
+<path d="M244 220L268 220" class="s4 w2 dot2"/>
+<text x="274" y="224" class="ts tn">(c) 痛覚・温度覚</text>
+</svg>

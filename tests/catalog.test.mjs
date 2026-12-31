@@ -131,6 +131,7 @@ ok(pc.length === 3 && pc[0].pid === cols[0].items[1].id, 'pickCollection は未�
   const noBase = [], noPin = []; let n = 0;
   for (const fld of fs.readdirSync(new URL('problems/', dir))) for (const id of fs.readdirSync(new URL(`problems/${fld}/`, dir))) {
     const f = `problems/${fld}/${id}/q-fig.svg`; if (!fs.existsSync(new URL(f, dir))) continue;
+    if (/<svg[^>]*class="dg ch/.test(read(f))) continue;   // tools/figlib.py で描いた図（学ぶの図からつくったものではない）
     const s = read(f), d = ds.find(x => x.base === base(s)); n++;
     if (!d) { noBase.push(id); continue; }
     for (const [, g] of s.matchAll(/<g class="pin">(.*?)<\/g>/g)) {

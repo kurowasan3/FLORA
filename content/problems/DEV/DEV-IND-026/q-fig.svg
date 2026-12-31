@@ -1,0 +1,49 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+<text x="56" y="30" class="te tn">体節</text>
+<text x="95" y="30" class="tn">1</text>
+<text x="145" y="30" class="tn">2</text>
+<text x="195" y="30" class="tn">3</text>
+<text x="245" y="30" class="tn">4</text>
+<text x="295" y="30" class="tn">5</text>
+<text x="345" y="30" class="tn">6</text>
+<rect x="72" y="40" width="46" height="26" rx="6" class="sk w1 b8"/>
+<rect x="122" y="40" width="46" height="26" rx="6" class="sk w1 b8"/>
+<rect x="172" y="40" width="46" height="26" rx="6" class="sk w1 b8"/>
+<rect x="222" y="40" width="46" height="26" rx="6" class="sk w1 b8"/>
+<rect x="272" y="40" width="46" height="26" rx="6" class="sk w1 b8"/>
+<rect x="322" y="40" width="46" height="26" rx="6" class="sk w1 b8"/>
+<text x="56" y="106" class="te">P</text>
+<rect x="70" y="88" width="300" height="26" class="s0 w1 fw"/>
+<path d="M70 88L70 114" class="s0 w1"/>
+<path d="M120 88L120 114" class="s0 w1"/>
+<path d="M170 88L170 114" class="s0 w1"/>
+<path d="M220 88L220 114" class="s0 w1"/>
+<path d="M270 88L270 114" class="s0 w1"/>
+<path d="M320 88L320 114" class="s0 w1"/>
+<rect x="120" y="88" width="250" height="26" class="sk w2 b2"/>
+<text x="56" y="142" class="te">Q</text>
+<rect x="70" y="124" width="300" height="26" class="s0 w1 fw"/>
+<path d="M70 124L70 150" class="s0 w1"/>
+<path d="M120 124L120 150" class="s0 w1"/>
+<path d="M170 124L170 150" class="s0 w1"/>
+<path d="M220 124L220 150" class="s0 w1"/>
+<path d="M270 124L270 150" class="s0 w1"/>
+<path d="M320 124L320 150" class="s0 w1"/>
+<rect x="220" y="124" width="150" height="26" class="sk w2 b2"/>
+<text x="56" y="178" class="te">R</text>
+<rect x="70" y="160" width="300" height="26" class="s0 w1 fw"/>
+<path d="M70 160L70 186" class="s0 w1"/>
+<path d="M120 160L120 186" class="s0 w1"/>
+<path d="M170 160L170 186" class="s0 w1"/>
+<path d="M220 160L220 186" class="s0 w1"/>
+<path d="M270 160L270 186" class="s0 w1"/>
+<path d="M320 160L320 186" class="s0 w1"/>
+<rect x="320" y="160" width="50" height="26" class="sk w2 b2"/>
+<path d="M90 212L350 212" class="sk w1"/>
+<path d="M350 212L343.55 214.73L343.55 209.27Z" class="f0 nos"/>
+<path d="M90 212L96.45 209.27L96.45 214.73Z" class="f0 nos"/>
+<text x="82" y="216" class="te tn tk">前</text>
+<text x="358" y="216" class="ts tn tk">後</text>
+<rect x="250" y="230" width="14" height="14" class="sk w1 b2"/>
+<text x="270" y="242" class="ts tn tk">mRNA が検出される</text>
+</svg>

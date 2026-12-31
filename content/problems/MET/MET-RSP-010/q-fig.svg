@@ -1,0 +1,20 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250">
+<rect x="10" y="14" width="400" height="222" rx="18" class="sk w2 fw"/>
+<ellipse cx="250" cy="128" rx="130" ry="72" class="sk w2 b3"/>
+<ellipse cx="250" cy="128" rx="121" ry="63" class="nos fw"/>
+<path d="M138 128C138 68 168 72 178 72L205 72L205 120L215 120L215 72L240 72L240 120L250 120L250 72L275 72L275 120L285 120L285 72L310 72L310 120L320 120L320 72L322 72C332 72 362 68 362 128C362 188 332 184 322 184L330 184L330 142L340 142L340 184L295 184L295 142L305 142L305 184L260 184L260 142L270 142L270 184L225 184L225 142L235 142L235 184L178 184C168 184 138 188 138 128Z" class="sk w2 b7"/>
+<path d="M62 120L62 120" class="sk w1"/>
+<circle cx="62" cy="120" r="2" class="f0 nos"/>
+<text x="56" y="125" class="te tl"></text>
+<text x="62" y="125" class="tl">ア</text>
+<path d="M310 57L370 30" class="sk w1"/>
+<circle cx="310" cy="57" r="2" class="f0 nos"/>
+<text x="376" y="35" class="ts tl">イ</text>
+<path d="M362 134L398 150" class="sk w1"/>
+<circle cx="362" cy="134" r="2" class="f0 nos"/>
+<text x="404" y="155" class="ts tl">ウ</text>
+<path d="M230 130L120 200" class="sk w1"/>
+<circle cx="230" cy="130" r="2" class="f0 nos"/>
+<text x="114" y="205" class="te tl">エ</text>
+<text x="250" y="222" class="tn">ミトコンドリア</text>
+</svg>

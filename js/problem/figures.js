@@ -57,7 +57,7 @@ export function mountFigures(container, figs, { allowAnswer = false, onDone = ()
         const body = box.querySelector('.fig-body');
         body.classList.remove('loading');
         // 色を直接指定した図（currentColor を使わない）は、ダークモードでも読めるよう白い紙の上に描く
-        if (!text.includes('currentColor') && !/<svg[^>]*class="dg"/.test(text)) body.classList.add('paper');   // class="dg" の図はテーマに合わせて塗る
+        if (!text.includes('currentColor') && !/<svg[^>]*class="dg[ "]/.test(text)) body.classList.add('paper');   // class="dg" の図はテーマに合わせて塗る
         const svg = sanitizeSVG(text);
         svg.setAttribute('aria-hidden', 'true');
         body.appendChild(document.importNode(svg, true));

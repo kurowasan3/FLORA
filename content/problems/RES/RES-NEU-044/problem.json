@@ -19,6 +19,11 @@
     "tex": "音源の方向を左右の耳に音が届く時間の差（両耳間時間差）から求める神経回路を考える．音源が正面から右へ角度 $\\theta$（$0^\\circ \\leqq \\theta \\leqq 90^\\circ$）の方向にあるとき，音は右耳に先に届き，両耳間時間差は $\\tau = \\tau_{\\max}\\sin\\theta$ で，この動物では $\\tau_{\\max} = 600\\,\\mu\\mathrm{s}$ である．\n図のように，長さ $6\\,\\mathrm{mm}$ の神経核に神経細胞 N1〜N7 が $1\\,\\mathrm{mm}$ おきに並ぶ（位置 $x = -3 \\sim 3\\,\\mathrm{mm}$）．左耳からの軸索は $x=-3$ の側から，右耳からの軸索は $x=3$ の側から核に入り，核の中を一定の伝導速度 $v$ で逆向きに進みながら各細胞にシナプスをつくる．耳から核の端までの伝わる時間は左右で等しい．各細胞は，左右からの興奮が同時に届いたときだけ興奮する．\n必要なら $\\sin^{-1}\\frac{1}{3} = 19.5^\\circ$，$\\sin^{-1}\\frac{2}{3} = 41.8^\\circ$ を用いよ．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -45,7 +50,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "横長の神経核に神経細胞 N1〜N7 が 1 mm おきに並ぶ（N1 が x=−3 mm、N4 が 0、N7 が 3 mm）。左耳からの軸索は x=−3 の側から入って上を右へ進み、右耳からの軸索は x=3 の側から入って下を左へ進み、それぞれ各細胞に枝を出す",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -100,7 +115,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：神経核に並ぶ N1〜N7 と、逆向きに進む左右の耳からの軸索、位置 x の目盛りを示した模式図"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -112,17 +134,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：B 要注意。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

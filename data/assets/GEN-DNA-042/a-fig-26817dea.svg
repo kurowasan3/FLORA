@@ -1,0 +1,75 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<path d="M52 234L392 234" class="grid"/>
+<path d="M52 200.67L392 200.67" class="grid"/>
+<path d="M52 167.33L392 167.33" class="grid"/>
+<path d="M52 134L392 134" class="grid"/>
+<path d="M52 100.67L392 100.67" class="grid"/>
+<path d="M52 67.33L392 67.33" class="grid"/>
+<path d="M52 34L392 34" class="grid"/>
+<path d="M52 34L52 234" class="grid"/>
+<path d="M94.5 34L94.5 234" class="grid"/>
+<path d="M137 34L137 234" class="grid"/>
+<path d="M179.5 34L179.5 234" class="grid"/>
+<path d="M222 34L222 234" class="grid"/>
+<path d="M264.5 34L264.5 234" class="grid"/>
+<path d="M307 34L307 234" class="grid"/>
+<path d="M349.5 34L349.5 234" class="grid"/>
+<path d="M392 34L392 234" class="grid"/>
+<path d="M52 234L392 234" class="ax"/>
+<path d="M52 234L52 34" class="ax"/>
+<path d="M52 234L52 238" class="ax"/>
+<text x="52" y="251" class="tk">20</text>
+<path d="M94.5 234L94.5 238" class="ax"/>
+<text x="94.5" y="251" class="tk">30</text>
+<path d="M137 234L137 238" class="ax"/>
+<text x="137" y="251" class="tk">40</text>
+<path d="M179.5 234L179.5 238" class="ax"/>
+<text x="179.5" y="251" class="tk">50</text>
+<path d="M222 234L222 238" class="ax"/>
+<text x="222" y="251" class="tk">60</text>
+<path d="M264.5 234L264.5 238" class="ax"/>
+<text x="264.5" y="251" class="tk">70</text>
+<path d="M307 234L307 238" class="ax"/>
+<text x="307" y="251" class="tk">80</text>
+<path d="M349.5 234L349.5 238" class="ax"/>
+<text x="349.5" y="251" class="tk">90</text>
+<path d="M392 234L392 238" class="ax"/>
+<text x="392" y="251" class="tk">100</text>
+<path d="M48 234L52 234" class="ax"/>
+<text x="45" y="238" class="tk te">20</text>
+<path d="M48 200.67L52 200.67" class="ax"/>
+<text x="45" y="204.67" class="tk te">30</text>
+<path d="M48 167.33L52 167.33" class="ax"/>
+<text x="45" y="171.33" class="tk te">40</text>
+<path d="M48 134L52 134" class="ax"/>
+<text x="45" y="138" class="tk te">50</text>
+<path d="M48 100.67L52 100.67" class="ax"/>
+<text x="45" y="104.67" class="tk te">60</text>
+<path d="M48 67.33L52 67.33" class="ax"/>
+<text x="45" y="71.33" class="tk te">70</text>
+<path d="M48 34L52 34" class="ax"/>
+<text x="45" y="38" class="tk te">80</text>
+<text x="222" y="270" class="tn">最適生育温度（℃）</text>
+<text x="46" y="26" class="ts tn">GC 含量（%）</text>
+<circle cx="94.5" cy="60.67" r="5" class="s1 f1"/>
+<circle cx="124.25" cy="134" r="5" class="s1 f1"/>
+<circle cx="124.25" cy="190.67" r="5" class="s1 f1"/>
+<circle cx="200.75" cy="150.67" r="5" class="s1 f1"/>
+<circle cx="264.5" cy="74" r="5" class="s1 f1"/>
+<circle cx="307" cy="147.33" r="5" class="s1 f1"/>
+<circle cx="328.25" cy="197.33" r="5" class="s1 f1"/>
+<circle cx="370.75" cy="167.33" r="5" class="s1 f1"/>
+<rect x="90" y="112.83" width="9" height="9" class="s2 f2"/>
+<rect x="119.75" y="109.5" width="9" height="9" class="s2 f2"/>
+<rect x="119.75" y="116.17" width="9" height="9" class="s2 f2"/>
+<rect x="196.25" y="96.17" width="9" height="9" class="s2 f2"/>
+<rect x="260" y="82.83" width="9" height="9" class="s2 f2"/>
+<rect x="302.5" y="72.83" width="9" height="9" class="s2 f2"/>
+<rect x="323.75" y="66.17" width="9" height="9" class="s2 f2"/>
+<rect x="366.25" y="56.17" width="9" height="9" class="s2 f2"/>
+<path d="M94.5 116.33L370.75 60.67" class="s2 w1 dash"/>
+<circle cx="70" cy="282" r="5" class="s1 f1"/>
+<text x="80" y="286" class="ts tn">ゲノム DNA</text>
+<rect x="207.5" y="277.5" width="9" height="9" class="s2 f2"/>
+<text x="222" y="286" class="ts tn">rRNA の二本鎖部分</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<path d="M36.5 102A78 78 0 0 1 183.5 102Z" class="sk w2 b1"/>
+<path d="M36.5 102L183.5 102A78 78 0 0 1 186.3 144L33.7 144A78 78 0 0 1 36.5 102Z" class="s0 w1 b8 dash"/>
+<path d="M33.7 144L186.3 144A78 78 0 0 1 33.7 144Z" class="sk w2 b7"/>
+<ellipse cx="110" cy="98" rx="38" ry="12" class="sk w1 fw"/>
+<text x="110" y="78" class="tn">AC</text>
+<text x="110" y="132" class="tn tk">取り除く</text>
+<text x="110" y="174" class="tn">VP</text>
+<text x="110" y="40" class="tn tk">動物極</text>
+<text x="110" y="226" class="tn tk">植物極</text>
+<text x="194" y="132" class="ts tn tk">背側</text>
+<text x="26" y="132" class="te tn tk">腹側</text>
+<path d="M171.54 88L177.04 98L166.04 98Z" class="sk f0"/>
+<circle cx="174.34" cy="154" r="4.5" class="sk f0"/>
+<text x="110" y="18" class="tn">胞胚（側面）</text>
+<text x="320" y="34" class="tn">実験 2</text>
+<path d="M268 78A52 34 0 0 1 372 78Z" class="sk w2 b1"/>
+<path d="M268 82L372 82A52 30 0 0 1 268 82Z" class="sk w2 b7"/>
+<path d="M358 62L363.5 72L352.5 72Z" class="sk f0"/>
+<circle cx="358" cy="92" r="4.5" class="sk f0"/>
+<text x="320" y="70" class="tn tk">AC</text>
+<text x="320" y="102" class="tn tk">VP</text>
+<text x="320" y="150" class="tn">実験 3</text>
+<path d="M268 194A52 34 0 0 1 372 194Z" class="sk w2 b1"/>
+<path d="M268 198L372 198A52 30 0 0 1 268 198Z" class="sk w2 b7"/>
+<path d="M282 178L287.5 188L276.5 188Z" class="sk f0"/>
+<circle cx="358" cy="208" r="4.5" class="sk f0"/>
+<text x="320" y="186" class="tn tk">AC</text>
+<text x="320" y="218" class="tn tk">VP</text>
+<path d="M236 252L241.5 262L230.5 262Z" class="sk f0"/>
+<text x="246" y="262" class="ts tn tk">AC の背側</text>
+<circle cx="330" cy="258" r="4.5" class="sk f0"/>
+<text x="340" y="262" class="ts tn tk">VP の背側</text>
+</svg>

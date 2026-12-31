@@ -19,6 +19,11 @@
     "tex": "3.4％過酸化水素水 $10\\,\\mathrm{mL}$ にブタの肝臓片 $0.5\\,\\mathrm{g}$ を入れ，発生した酸素の体積（累積量）を測ると，図の曲線 A のようになった．過酸化水素水の密度は $1.0\\,\\mathrm{g/mL}$，$\\ce{H2O2}$ のモル質量は $34\\,\\mathrm{g/mol}$，この条件で気体 $1\\,\\mathrm{mol}$ の体積は $24\\,\\mathrm{L}$ とし，酸素は水に溶けないものとする．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -37,7 +42,26 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "横軸に時間，縦軸に発生した酸素の体積（累積量）をとったグラフ。曲線 A は原点から急に立ち上がり，しだいに傾きが小さくなって一定の値で水平になる。目盛りはない",
+   "width": 380,
+   "format": "svg",
+   "src": "q-fig.svg"
+  },
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "graph",
+   "alt": "解答図。曲線 A は 120 mL で一定になる。B・C は A より速く立ち上がって同じ 120 mL で一定になる。D は A と同じ傾きで立ち上がり，240 mL まで増え続けてから一定になる",
+   "width": 400,
+   "format": "svg",
+   "src": "a-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -62,6 +86,11 @@
     {
      "type": "text",
      "tex": "\\textbf{(1)} 反応式は $\\ce{2H2O2 -> 2H2O + O2}$．\n\\[ \\ce{H2O2}\\text{ の質量}=10\\,\\mathrm{mL}\\times1.0\\,\\mathrm{g/mL}\\times\\frac{3.4}{100}=0.34\\,\\mathrm{g},\\qquad \\frac{0.34}{34}=0.010\\,\\mathrm{mol} \\]\n$\\ce{O2}$ はその半分の $0.0050\\,\\mathrm{mol}$ なので，$0.0050\\times24\\,\\mathrm{L}=0.12\\,\\mathrm{L}=\\boldsymbol{120\\,\\mathrm{mL}}$．\n\n\\textbf{(2)} \\textbf{速度}は「はたらく酵素の量（基質と接する量）」と「基質の濃度」で決まり，\\textbf{最終的な量}は「基質の量」だけで決まる（酵素は反応の前後で変化しない）．\n\\begin{itemize}\n\\item B：刻むと表面積が増え，基質と接する酵素が増える → 速度\\textbf{大きくなる}，基質の量は同じ → 体積\\textbf{ほぼ変わらない}．\n\\item C：酵素の量が 2 倍 → 速度\\textbf{大きくなる}，体積\\textbf{ほぼ変わらない}．\n\\item D：酵素の量も基質の濃度も同じ → はじめの速度\\textbf{ほぼ変わらない}，基質の量が 2 倍 → 体積\\textbf{大きくなる}．\n\\end{itemize}\n\n\\textbf{(3)} $\\ce{H2O2}$ が 2 倍の $0.020\\,\\mathrm{mol}$ なので，$\\ce{O2}$ は $0.010\\,\\mathrm{mol}\\times24\\,\\mathrm{L}=\\boldsymbol{240\\,\\mathrm{mL}}$．\nグラフにすると，B・C は A より速く立ち上がって同じ $120\\,\\mathrm{mL}$ で一定になり，D は A と同じ傾きで立ち上がって $240\\,\\mathrm{mL}$ まで増え続ける（解答図）．\\hfill$\\square$"
+    },
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
     }
    ]
   }
@@ -85,7 +114,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：問題用に曲線 A（目盛りなしの累積量の曲線），解答用に A・B・C・D（B・C は速く 120 mL へ，D は同じ初速で 240 mL へ）の曲線を描いたグラフ。解説の最後で参照している「解答図」を解説の末尾に入れた（文章は変えていない）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -97,17 +133,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

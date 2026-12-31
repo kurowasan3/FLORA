@@ -19,6 +19,11 @@
     "tex": "クロレラの懸濁液に単色光を当て，吸収された光子の数と発生した $\\mathrm{O_2}$ の量を測定した．図は，吸収された光子 1 個あたりに発生した $\\mathrm{O_2}$ の分子数（量子収率）を光の波長ごとに示したものである．\n\n次に，波長 650 nm の光と 710 nm の光を，それぞれ吸収される光子の数が等しくなる強さにして，単独または同時に当て，$\\mathrm{O_2}$ の発生速度（相対値）を測定した．\n\\[ \\begin{array}{c|c|c} \\text{当てた光} & \\text{吸収された光子の数（相対値）} & \\mathrm{O_2}\\ \\text{の発生速度（相対値）} \\\\ \\hline 650\\ \\mathrm{nm}\\ \\text{だけ} & 100 & 10.0 \\\\ 710\\ \\mathrm{nm}\\ \\text{だけ} & 100 & 2.0 \\\\ \\text{両方同時} & 200 & 18.0 \\end{array} \\]"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -45,7 +50,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "横軸に光の波長 400〜720 nm，縦軸に量子収率をとったグラフ。量子収率は 420〜500 nm で約 0.08，560〜680 nm で約 0.10 とほぼ一定で最大になり，690 nm を過ぎると急に下がって 710 nm で約 0.02 になる",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -100,7 +115,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：クロレラの量子収率を波長 400〜720 nm に対して描いたグラフ。650 nm で最大の 0.10，700 nm 以上で急に低下し 710 nm で 0.020（表の単独照射の値と一致）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -112,17 +134,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

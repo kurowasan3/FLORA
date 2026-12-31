@@ -81,8 +81,19 @@ try:
     files = {f.parent.name: f for f in c.glob('problems/*/*/problem.json')}
     pa = json.loads(files[a].read_text(encoding='utf-8'))
     cid = pa['concepts'][-1]
-    unpub = next(k for k, f in files.items() if json.loads(f.read_text(encoding='utf-8'))['rights']['review']['status'] == 'unreviewed'
-                 and json.loads(f.read_text(encoding='utf-8'))['rights']['origin'] == 'inspired')
+    unpub = next((k for k, f in files.items() if json.loads(f.read_text(encoding='utf-8'))['rights']['review']['status'] == 'unreviewed'
+                  and json.loads(f.read_text(encoding='utf-8'))['rights']['origin'] == 'inspired'), None)
+    if unpub is None:
+        # 未確認の問題がなくなったので、写しの中で 1 問を「台帳に無い・未確認・非公開」にして確かめる
+        unpub = prov_ids[-1]
+        pj = json.loads(files[unpub].read_text(encoding='utf-8'))
+        pj['rights']['review']['status'] = 'unreviewed'
+        pj['quality']['status'] = 'draft'
+        files[unpub].write_text(json.dumps(pj, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        lp = c / 'rights' / 'provisional.json'
+        L = json.loads(lp.read_text(encoding='utf-8'))
+        L['ids'] = [x for x in L['ids'] if x != unpub]
+        lp.write_text(json.dumps(L, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     M = json.loads((c / 'misconceptions.json').read_text(encoding='utf-8'))
     mc = M['misconceptions'][0]
     rp = mc['remedy'][0]

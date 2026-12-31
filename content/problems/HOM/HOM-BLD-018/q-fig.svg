@@ -1,0 +1,84 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290">
+<path d="M52 230L372 230" class="grid"/>
+<path d="M52 210L372 210" class="grid"/>
+<path d="M52 190L372 190" class="grid"/>
+<path d="M52 170L372 170" class="grid"/>
+<path d="M52 150L372 150" class="grid"/>
+<path d="M52 130L372 130" class="grid"/>
+<path d="M52 110L372 110" class="grid"/>
+<path d="M52 90L372 90" class="grid"/>
+<path d="M52 70L372 70" class="grid"/>
+<path d="M52 50L372 50" class="grid"/>
+<path d="M52 30L372 30" class="grid"/>
+<path d="M52 30L52 230" class="grid"/>
+<path d="M84 30L84 230" class="grid"/>
+<path d="M116 30L116 230" class="grid"/>
+<path d="M148 30L148 230" class="grid"/>
+<path d="M180 30L180 230" class="grid"/>
+<path d="M212 30L212 230" class="grid"/>
+<path d="M244 30L244 230" class="grid"/>
+<path d="M276 30L276 230" class="grid"/>
+<path d="M308 30L308 230" class="grid"/>
+<path d="M340 30L340 230" class="grid"/>
+<path d="M372 30L372 230" class="grid"/>
+<path d="M52 230L372 230" class="ax"/>
+<path d="M52 230L52 30" class="ax"/>
+<path d="M52 230L52 234" class="ax"/>
+<text x="52" y="247" class="tk">0</text>
+<path d="M84 230L84 234" class="ax"/>
+<path d="M116 230L116 234" class="ax"/>
+<text x="116" y="247" class="tk">20</text>
+<path d="M148 230L148 234" class="ax"/>
+<path d="M180 230L180 234" class="ax"/>
+<text x="180" y="247" class="tk">40</text>
+<path d="M212 230L212 234" class="ax"/>
+<path d="M244 230L244 234" class="ax"/>
+<text x="244" y="247" class="tk">60</text>
+<path d="M276 230L276 234" class="ax"/>
+<path d="M308 230L308 234" class="ax"/>
+<text x="308" y="247" class="tk">80</text>
+<path d="M340 230L340 234" class="ax"/>
+<path d="M372 230L372 234" class="ax"/>
+<text x="372" y="247" class="tk">100</text>
+<path d="M48 230L52 230" class="ax"/>
+<text x="45" y="234" class="tk te">0</text>
+<path d="M48 210L52 210" class="ax"/>
+<path d="M48 190L52 190" class="ax"/>
+<text x="45" y="194" class="tk te">20</text>
+<path d="M48 170L52 170" class="ax"/>
+<path d="M48 150L52 150" class="ax"/>
+<text x="45" y="154" class="tk te">40</text>
+<path d="M48 130L52 130" class="ax"/>
+<path d="M48 110L52 110" class="ax"/>
+<text x="45" y="114" class="tk te">60</text>
+<path d="M48 90L52 90" class="ax"/>
+<path d="M48 70L52 70" class="ax"/>
+<text x="45" y="74" class="tk te">80</text>
+<path d="M48 50L52 50" class="ax"/>
+<path d="M48 30L52 30" class="ax"/>
+<text x="45" y="34" class="tk te">100</text>
+<text x="212" y="266" class="tn">酸素分圧（mmHg）</text>
+<text x="46" y="22" class="ts tn">酸素と結合しているヘモグロビンの割合（％）</text>
+<path d="M52 230C54.67 229 62.67 227.33 68 224C73.33 220.67 78.67 215.67 84 210C89.33 204.33 94.67 197.33 100 190C105.33 182.67 110.67 174.33 116 166C121.33 157.67 128.27 146 132 140C135.73 134 135.73 134 138.4 130C141.07 126 141.07 124.33 148 116C154.93 107.67 169.33 89 180 80C190.67 71 201.33 67 212 62C222.67 57 228 53.67 244 50C260 46.33 286.67 42.33 308 40C329.33 37.67 361.33 36.67 372 36" class="s1 w2"/>
+<path d="M52 230C54.67 223.67 62.67 204.67 68 192C73.33 179.33 78.67 166 84 154C89.33 142 94.67 130 100 120C105.33 110 110.67 101.33 116 94C121.33 86.67 128.27 80 132 76C135.73 72 135.73 72 138.4 70C141.07 68 141.07 67.33 148 64C154.93 60.67 169.33 53.33 180 50C190.67 46.67 201.33 45.67 212 44C222.67 42.33 228 41.33 244 40C260 38.67 286.67 37 308 36C329.33 35 361.33 34.33 372 34" class="s2 w2 dash"/>
+<circle cx="84" cy="210" r="3.5" class="s1 f1"/>
+<circle cx="100" cy="190" r="3.5" class="s1 f1"/>
+<circle cx="116" cy="166" r="3.5" class="s1 f1"/>
+<circle cx="132" cy="140" r="3.5" class="s1 f1"/>
+<circle cx="138.4" cy="130" r="3.5" class="s1 f1"/>
+<circle cx="148" cy="116" r="3.5" class="s1 f1"/>
+<circle cx="180" cy="80" r="3.5" class="s1 f1"/>
+<circle cx="244" cy="50" r="3.5" class="s1 f1"/>
+<circle cx="372" cy="36" r="3.5" class="s1 f1"/>
+<rect x="80.5" y="150.5" width="7" height="7" class="s2 fw"/>
+<rect x="96.5" y="116.5" width="7" height="7" class="s2 fw"/>
+<rect x="112.5" y="90.5" width="7" height="7" class="s2 fw"/>
+<rect x="128.5" y="72.5" width="7" height="7" class="s2 fw"/>
+<rect x="134.9" y="66.5" width="7" height="7" class="s2 fw"/>
+<rect x="144.5" y="60.5" width="7" height="7" class="s2 fw"/>
+<rect x="176.5" y="46.5" width="7" height="7" class="s2 fw"/>
+<rect x="240.5" y="36.5" width="7" height="7" class="s2 fw"/>
+<rect x="368.5" y="30.5" width="7" height="7" class="s2 fw"/>
+<text x="160.8" y="114" class="ts tn c1">曲線 N</text>
+<text x="93.6" y="70" class="te tn c2">曲線 K</text>
+</svg>

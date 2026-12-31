@@ -1,0 +1,61 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150">
+<text x="14" y="20" class="ts">ア</text>
+<path d="M24 72L24 132" class="sk w2"/>
+<path d="M16 102L24 102" class="sk w2"/>
+<path d="M46.67 48L46.67 96" class="sk w2"/>
+<path d="M24 72L46.67 72" class="sk w2"/>
+<path d="M69.33 36L69.33 60" class="sk w2"/>
+<path d="M46.67 48L69.33 48" class="sk w2"/>
+<path d="M69.33 36L92 36" class="sk w2"/>
+<path d="M69.33 60L92 60" class="sk w2"/>
+<path d="M69.33 84L69.33 108" class="sk w2"/>
+<path d="M46.67 96L69.33 96" class="sk w2"/>
+<path d="M69.33 84L92 84" class="sk w2"/>
+<path d="M69.33 108L92 108" class="sk w2"/>
+<path d="M24 132L92 132" class="sk w2"/>
+<text x="98" y="41" class="ts tn">種 W</text>
+<text x="98" y="65" class="ts tn">種 X</text>
+<text x="98" y="89" class="ts tn">種 Y</text>
+<text x="98" y="113" class="ts tn">種 Z</text>
+<text x="98" y="137" class="ts tn">外群</text>
+<text x="154" y="20" class="ts">イ</text>
+<path d="M164 72L164 132" class="sk w2"/>
+<path d="M156 102L164 102" class="sk w2"/>
+<path d="M186.67 48L186.67 96" class="sk w2"/>
+<path d="M164 72L186.67 72" class="sk w2"/>
+<path d="M209.33 36L209.33 60" class="sk w2"/>
+<path d="M186.67 48L209.33 48" class="sk w2"/>
+<path d="M209.33 36L232 36" class="sk w2"/>
+<path d="M209.33 60L232 60" class="sk w2"/>
+<path d="M209.33 84L209.33 108" class="sk w2"/>
+<path d="M186.67 96L209.33 96" class="sk w2"/>
+<path d="M209.33 84L232 84" class="sk w2"/>
+<path d="M209.33 108L232 108" class="sk w2"/>
+<path d="M164 132L232 132" class="sk w2"/>
+<text x="238" y="41" class="ts tn">種 W</text>
+<text x="238" y="65" class="ts tn">種 Y</text>
+<text x="238" y="89" class="ts tn">種 X</text>
+<text x="238" y="113" class="ts tn">種 Z</text>
+<text x="238" y="137" class="ts tn">外群</text>
+<path d="M140 8L140 142" class="s0 dot2"/>
+<text x="294" y="20" class="ts">ウ</text>
+<path d="M304 72L304 132" class="sk w2"/>
+<path d="M296 102L304 102" class="sk w2"/>
+<path d="M326.67 48L326.67 96" class="sk w2"/>
+<path d="M304 72L326.67 72" class="sk w2"/>
+<path d="M349.33 36L349.33 60" class="sk w2"/>
+<path d="M326.67 48L349.33 48" class="sk w2"/>
+<path d="M349.33 36L372 36" class="sk w2"/>
+<path d="M349.33 60L372 60" class="sk w2"/>
+<path d="M349.33 84L349.33 108" class="sk w2"/>
+<path d="M326.67 96L349.33 96" class="sk w2"/>
+<path d="M349.33 84L372 84" class="sk w2"/>
+<path d="M349.33 108L372 108" class="sk w2"/>
+<path d="M304 132L372 132" class="sk w2"/>
+<text x="378" y="41" class="ts tn">種 W</text>
+<text x="378" y="65" class="ts tn">種 Z</text>
+<text x="378" y="89" class="ts tn">種 X</text>
+<text x="378" y="113" class="ts tn">種 Y</text>
+<text x="378" y="137" class="ts tn">外群</text>
+<path d="M280 8L280 142" class="s0 dot2"/>
+</svg>

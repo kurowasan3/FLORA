@@ -1,0 +1,62 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312">
+<path d="M206 86L206 146" class="sk w2"/>
+<path d="M206 86L300 86" class="sk w2"/>
+<path d="M206 116L300 116" class="sk w2"/>
+<path d="M206 146L300 146" class="sk w2"/>
+<path d="M206 176L206 206" class="sk w2"/>
+<path d="M206 176L300 176" class="sk w2"/>
+<path d="M206 206L300 206" class="sk w2"/>
+<path d="M162 116L162 191" class="sk w2"/>
+<path d="M162 116L206 116" class="sk w2"/>
+<path d="M162 191L206 191" class="sk w2"/>
+<path d="M206 266L206 296" class="sk w2"/>
+<path d="M206 266L300 266" class="sk w2"/>
+<path d="M206 296L300 296" class="sk w2"/>
+<path d="M162 236L162 281" class="sk w2"/>
+<path d="M162 236L300 236" class="sk w2"/>
+<path d="M162 281L206 281" class="sk w2"/>
+<path d="M118 153.5L118 258.5" class="sk w2"/>
+<path d="M118 153.5L162 153.5" class="sk w2"/>
+<path d="M118 258.5L162 258.5" class="sk w2"/>
+<path d="M74 56L74 206" class="sk w2"/>
+<path d="M74 56L300 56" class="sk w2"/>
+<path d="M74 206L118 206" class="sk w2"/>
+<path d="M30 26L30 131" class="sk w2"/>
+<path d="M30 26L300 26" class="sk w2"/>
+<path d="M30 131L74 131" class="sk w2"/>
+<path d="M16 78.5L30 78.5" class="sk w2"/>
+<text x="306" y="31" class="ts tn">海綿動物</text>
+<text x="306" y="61" class="ts tn">刺胞動物</text>
+<text x="306" y="91" class="ts tn">扁形動物</text>
+<text x="306" y="121" class="ts tn">軟体動物</text>
+<text x="306" y="151" class="ts tn">環形動物</text>
+<text x="306" y="181" class="ts tn">線形動物</text>
+<text x="306" y="211" class="ts tn">節足動物</text>
+<text x="306" y="241" class="ts tn">棘皮動物</text>
+<text x="306" y="271" class="ts tn">原索動物</text>
+<text x="306" y="301" class="ts tn">脊椎動物</text>
+<rect x="49.5" y="125" width="5" height="12" class="f0 nos"/>
+<text x="52" y="121" class="tn">ア</text>
+<rect x="93.5" y="200" width="5" height="12" class="f0 nos"/>
+<text x="96" y="196" class="tn">イ</text>
+<rect x="137.5" y="147.5" width="5" height="12" class="f0 nos"/>
+<text x="140" y="143.5" class="tn">ウ</text>
+<rect x="181.5" y="185" width="5" height="12" class="f0 nos"/>
+<text x="184" y="181" class="tn">エ</text>
+<rect x="137.5" y="252.5" width="5" height="12" class="f0 nos"/>
+<text x="140" y="248.5" class="tn">オ</text>
+<rect x="181.5" y="275" width="5" height="12" class="f0 nos"/>
+<text x="184" y="271" class="tn">カ</text>
+<rect x="231.7" y="290" width="5" height="12" class="f0 nos"/>
+<text x="234.2" y="286" class="tn">キ</text>
+<circle cx="184" cy="116" r="3.5" class="f1 nos"/>
+<text x="184" y="108" class="tn c1">①</text>
+<circle cx="253" cy="206" r="3.5" class="f1 nos"/>
+<text x="253" y="198" class="tn c1">②</text>
+<circle cx="187" cy="56" r="3.5" class="f1 nos"/>
+<text x="187" y="48" class="tn c1">③</text>
+<circle cx="231" cy="236" r="3.5" class="f1 nos"/>
+<text x="231" y="228" class="tn c1">④</text>
+<circle cx="276.5" cy="266" r="3.5" class="f1 nos"/>
+<text x="276.5" y="258" class="tn c1">⑤</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250">
+<path d="M52 190L212 190" class="ax"/>
+<path d="M52 190L52 40" class="ax"/>
+<path d="M52 190L52 194" class="ax"/>
+<text x="52" y="207" class="tk">0</text>
+<path d="M92 190L92 194" class="ax"/>
+<text x="92" y="207" class="tk">5</text>
+<path d="M132 190L132 194" class="ax"/>
+<text x="132" y="207" class="tk">10</text>
+<path d="M172 190L172 194" class="ax"/>
+<text x="172" y="207" class="tk">15</text>
+<path d="M212 190L212 194" class="ax"/>
+<text x="212" y="207" class="tk">20</text>
+<path d="M48 190L52 190" class="ax"/>
+<text x="45" y="194" class="tk te">0.55</text>
+<path d="M48 160L52 160" class="ax"/>
+<text x="45" y="164" class="tk te">0.60</text>
+<path d="M48 130L52 130" class="ax"/>
+<text x="45" y="134" class="tk te">0.65</text>
+<path d="M48 100L52 100" class="ax"/>
+<text x="45" y="104" class="tk te">0.70</text>
+<path d="M48 70L52 70" class="ax"/>
+<text x="45" y="74" class="tk te">0.75</text>
+<path d="M48 40L52 40" class="ax"/>
+<text x="45" y="44" class="tk te">0.80</text>
+<text x="132" y="226" class="tn">X からの距離 d（千 km）</text>
+<text x="46" y="32" class="ts tn">H</text>
+<path d="M52 160L212 160" class="grid"/>
+<path d="M52 130L212 130" class="grid"/>
+<path d="M52 100L212 100" class="grid"/>
+<path d="M52 70L212 70" class="grid"/>
+<path d="M52 40L212 40" class="grid"/>
+<path d="M52 46L212 166" class="s2 w1 dash"/>
+<circle cx="60" cy="52" r="4" class="s1 f1"/>
+<text x="67" y="47" class="ts tk">A</text>
+<circle cx="92" cy="76" r="4" class="s1 f1"/>
+<text x="99" y="71" class="ts tk">B</text>
+<circle cx="124" cy="100" r="4" class="s1 f1"/>
+<text x="131" y="95" class="ts tk">C</text>
+<circle cx="164" cy="130" r="4" class="s1 f1"/>
+<text x="171" y="125" class="ts tk">D</text>
+<circle cx="212" cy="166" r="4" class="s1 f1"/>
+<text x="219" y="161" class="ts tk">E</text>
+<path d="M270 190L430 190" class="ax"/>
+<path d="M270 190L270 40" class="ax"/>
+<path d="M270 190L270 194" class="ax"/>
+<text x="270" y="207" class="tk">0</text>
+<path d="M310 190L310 194" class="ax"/>
+<text x="310" y="207" class="tk">5</text>
+<path d="M350 190L350 194" class="ax"/>
+<text x="350" y="207" class="tk">10</text>
+<path d="M390 190L390 194" class="ax"/>
+<text x="390" y="207" class="tk">15</text>
+<path d="M430 190L430 194" class="ax"/>
+<text x="430" y="207" class="tk">20</text>
+<path d="M266 190L270 190" class="ax"/>
+<text x="263" y="194" class="tk te">0.55</text>
+<path d="M266 160L270 160" class="ax"/>
+<text x="263" y="164" class="tk te">0.60</text>
+<path d="M266 130L270 130" class="ax"/>
+<text x="263" y="134" class="tk te">0.65</text>
+<path d="M266 100L270 100" class="ax"/>
+<text x="263" y="104" class="tk te">0.70</text>
+<path d="M266 70L270 70" class="ax"/>
+<text x="263" y="74" class="tk te">0.75</text>
+<path d="M266 40L270 40" class="ax"/>
+<text x="263" y="44" class="tk te">0.80</text>
+<text x="350" y="226" class="tn">Y からの距離（千 km）</text>
+<text x="264" y="32" class="ts tn">H</text>
+<path d="M270 160L430 160" class="grid"/>
+<path d="M270 130L430 130" class="grid"/>
+<path d="M270 100L430 100" class="grid"/>
+<path d="M270 70L430 70" class="grid"/>
+<path d="M270 40L430 40" class="grid"/>
+<circle cx="366" cy="52" r="4" class="s1 f1"/>
+<text x="373" y="47" class="ts tk">A</text>
+<circle cx="334" cy="76" r="4" class="s1 f1"/>
+<text x="341" y="71" class="ts tk">B</text>
+<circle cx="302" cy="100" r="4" class="s1 f1"/>
+<text x="309" y="95" class="ts tk">C</text>
+<circle cx="294" cy="130" r="4" class="s1 f1"/>
+<text x="301" y="125" class="ts tk">D</text>
+<circle cx="342" cy="166" r="4" class="s1 f1"/>
+<text x="349" y="161" class="ts tk">E</text>
+<text x="132" y="22" class="tn tk">起源地を X とする</text>
+<text x="350" y="22" class="tn tk">起源地を Y とする</text>
+</svg>

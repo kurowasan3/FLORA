@@ -41,7 +41,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "a-fig",
+   "role": "answer",
+   "kind": "graph",
+   "alt": "横軸に CO2 濃度，縦軸に見かけの CO2 吸収速度をとった模式図。C3 植物の曲線は CO2 濃度 50 ppm で 0 を横切り，それより低い濃度では負になる。C4 植物の曲線は数 ppm でほぼ 0 から急に立ち上がり，低い濃度で頭打ちになる",
+   "width": 410,
+   "format": "svg",
+   "src": "a-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -70,6 +80,11 @@
     {
      "type": "text",
      "tex": "\\textbf{(1) $\\mathrm{CO_2}$ 補償点}　見かけの $\\mathrm{CO_2}$ 吸収は $v_c - 0.5 v_o$ である．これが 0 になるのは $v_o / v_c = 2$ のときなので\n\\[ \\frac{[\\mathrm{O_2}]}{S \\Gamma} = 2 \\quad \\Longrightarrow \\quad \\Gamma = \\frac{[\\mathrm{O_2}]}{2S} \\]\n(a) $\\dfrac{210000}{2 \\times 2100} = \\boldsymbol{50}$ ppm　(b) $\\dfrac{20000}{4200} = 4.76 \\fallingdotseq \\boldsymbol{4.8}$ ppm　(c) $\\dfrac{210000}{2 \\times 1500} = \\boldsymbol{70}$ ppm．\n$\\Gamma$ は $\\mathrm{O_2}$ 濃度に比例し，温度が高い（$S$ が小さい）ほど大きい．\n\n\\textbf{(2) 光呼吸で失われる割合}　$\\dfrac{v_o}{v_c} = \\dfrac{210000}{2100 \\times 400} = 0.25$．放出される $\\mathrm{CO_2}$ は $0.5 v_o = 0.125 v_c$ なので，固定した $\\mathrm{CO_2}$ の $\\boldsymbol{12.5\\%}$．$\\mathrm{CO_2}$ 濃度が 2 倍の 800 ppm では $v_o/v_c = 0.125$ となり，$\\boldsymbol{6.25\\%}$ に半減する．\n\n\\textbf{(3) C4 植物}　$\\dfrac{v_o}{v_c} = \\dfrac{210000}{2100 \\times 4000} = 0.025$，放出は $0.5 \\times 0.025 = 0.0125$ → $\\boldsymbol{1.25\\%}$．C4 植物では，最初に $\\mathrm{CO_2}$ を固定する PEP カルボキシラーゼが $\\mathrm{O_2}$ と反応せず，$\\mathrm{CO_2}$ が低濃度でも固定できる．ATP を使って $\\mathrm{CO_2}$ を維管束鞘細胞に送り込み，ルビスコのまわりの $\\mathrm{CO_2}$ 濃度を高く保つので，外の $\\mathrm{CO_2}$ が非常に低くても光呼吸がほとんど起こらない．そのため補償点がほぼ 0 で，$\\mathrm{O_2}$ 濃度の影響も小さい．\n\n\\textbf{(4) 密閉容器の実験}　コムギだけなら，$\\mathrm{CO_2}$ が 50 ppm（補償点）まで下がると吸収と放出がつり合い，それ以上は下がらない．コムギは有機物を増やせないが失いもしない．\nトウモロコシと一緒の場合，トウモロコシは 50 ppm 以下でも $\\mathrm{CO_2}$ を吸収し続けるので，容器の $\\mathrm{CO_2}$ 濃度はトウモロコシの補償点（数 ppm）付近まで下がる．50 ppm より低い濃度では，コムギの見かけの $\\mathrm{CO_2}$ 吸収は負（光呼吸による放出が上回る）になり，コムギが放出した $\\mathrm{CO_2}$ はトウモロコシに吸収される．コムギは光の下で有機物を失い続け，\\textbf{やがて枯れる}（C3 植物の炭素が C4 植物に移る）．解答図は C3 植物と C4 植物の見かけの $\\mathrm{CO_2}$ 吸収を $\\mathrm{CO_2}$ 濃度に対して模式的に示したものである．\\hfill$\\square$"
+    },
+    {
+     "type": "figure",
+     "ref": "a-fig",
+     "placement": "block"
     }
    ]
   }
@@ -93,7 +108,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：解説が参照する解答図として，C3 植物（補償点 50 ppm）と C4 植物（補償点 数 ppm）の見かけの CO2 吸収速度を CO2 濃度に対して模式的に描いた。解説の末尾に解答図の図ブロックを差し込んだ（解説の文章は変えていない）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -105,17 +127,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

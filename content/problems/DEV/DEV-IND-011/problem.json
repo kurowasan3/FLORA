@@ -19,6 +19,11 @@
     "tex": "イモリの胞胚から，動物極側の予定外胚葉の小片 X と，植物極側の予定内胚葉のうち背側の部分 D，腹側の部分 V を切り出し（図），次の組み合わせで培養した．\n\n\\[\\begin{array}{c|c}\n\\text{組み合わせ} & \\text{X から生じた組織} \\\\ \\hline\n\\text{X のみ} & \\text{表皮} \\\\\n\\text{X} + \\text{D} & \\text{脊索・筋肉} \\\\\n\\text{X} + \\text{V} & \\text{血球・体腔の壁}\n\\end{array}\\]\n\nなお，D・V はどちらも単独では内胚葉の組織になった．また，予定内胚葉から分泌されるタンパク質 Q を，濃度を変えて X だけの培養液に加えると，低濃度では血球，中程度の濃度では筋肉，高濃度では脊索が X から分化した．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -37,7 +42,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "イモリの胞胚の断面の模式図。上が動物極，下が植物極，右が背側，左が腹側で，上半分の内部に胞胚腔がある。胞胚腔の上の動物極側の壁から切り出す小片が X，植物極側の背側の部分が D，腹側の部分が V として破線で囲まれている",
+   "width": 400,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -85,7 +100,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：胞胚の断面に，切り出す動物極側の小片 X と植物極側の背側 D・腹側 V を破線で示した模式図"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -97,17 +119,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：B 要注意。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

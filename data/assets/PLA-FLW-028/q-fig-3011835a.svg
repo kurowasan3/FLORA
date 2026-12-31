@@ -1,0 +1,67 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<path d="M56 214L386 214" class="grid"/>
+<path d="M56 196L386 196" class="grid"/>
+<path d="M56 178L386 178" class="grid"/>
+<path d="M56 160L386 160" class="grid"/>
+<path d="M56 142L386 142" class="grid"/>
+<path d="M56 124L386 124" class="grid"/>
+<path d="M56 106L386 106" class="grid"/>
+<path d="M56 88L386 88" class="grid"/>
+<path d="M56 70L386 70" class="grid"/>
+<path d="M56 52L386 52" class="grid"/>
+<path d="M56 34L386 34" class="grid"/>
+<path d="M89 34L89 214" class="grid"/>
+<path d="M122 34L122 214" class="grid"/>
+<path d="M155 34L155 214" class="grid"/>
+<path d="M188 34L188 214" class="grid"/>
+<path d="M221 34L221 214" class="grid"/>
+<path d="M254 34L254 214" class="grid"/>
+<path d="M287 34L287 214" class="grid"/>
+<path d="M320 34L320 214" class="grid"/>
+<path d="M353 34L353 214" class="grid"/>
+<path d="M56 214L386 214" class="ax"/>
+<path d="M56 214L56 34" class="ax"/>
+<path d="M89 214L89 218" class="ax"/>
+<text x="89" y="231" class="tk">24</text>
+<path d="M122 214L122 218" class="ax"/>
+<path d="M155 214L155 218" class="ax"/>
+<text x="155" y="231" class="tk">36</text>
+<path d="M188 214L188 218" class="ax"/>
+<path d="M221 214L221 218" class="ax"/>
+<text x="221" y="231" class="tk">48</text>
+<path d="M254 214L254 218" class="ax"/>
+<path d="M287 214L287 218" class="ax"/>
+<text x="287" y="231" class="tk">60</text>
+<path d="M320 214L320 218" class="ax"/>
+<path d="M353 214L353 218" class="ax"/>
+<text x="353" y="231" class="tk">72</text>
+<path d="M52 214L56 214" class="ax"/>
+<text x="49" y="218" class="tk te">0</text>
+<path d="M52 196L56 196" class="ax"/>
+<path d="M52 178L56 178" class="ax"/>
+<text x="49" y="182" class="tk te">20</text>
+<path d="M52 160L56 160" class="ax"/>
+<path d="M52 142L56 142" class="ax"/>
+<text x="49" y="146" class="tk te">40</text>
+<path d="M52 124L56 124" class="ax"/>
+<path d="M52 106L56 106" class="ax"/>
+<text x="49" y="110" class="tk te">60</text>
+<path d="M52 88L56 88" class="ax"/>
+<path d="M52 70L56 70" class="ax"/>
+<text x="49" y="74" class="tk te">80</text>
+<path d="M52 52L56 52" class="ax"/>
+<path d="M52 34L56 34" class="ax"/>
+<text x="49" y="38" class="tk te">100</text>
+<text x="221" y="250" class="tn">1 サイクルの長さ T（時間）</text>
+<text x="50" y="26" class="ts tn">開花率（%）</text>
+<path d="M89 61L122 115L155 196L188 133L221 70L254 124L287 192.4L320 142L353 79" class="s1 w2"/>
+<circle cx="89" cy="61" r="4" class="s1 f1"/>
+<circle cx="122" cy="115" r="4" class="s1 f1"/>
+<circle cx="155" cy="196" r="4" class="s1 f1"/>
+<circle cx="188" cy="133" r="4" class="s1 f1"/>
+<circle cx="221" cy="70" r="4" class="s1 f1"/>
+<circle cx="254" cy="124" r="4" class="s1 f1"/>
+<circle cx="287" cy="192.4" r="4" class="s1 f1"/>
+<circle cx="320" cy="142" r="4" class="s1 f1"/>
+<circle cx="353" cy="79" r="4" class="s1 f1"/>
+</svg>

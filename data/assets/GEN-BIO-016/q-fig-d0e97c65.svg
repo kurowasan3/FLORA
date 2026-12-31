@@ -1,0 +1,35 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230">
+<circle cx="140" cy="125" r="64" class="sk w2"/>
+<path d="M104.21 71.94A64 64 0 0 1 134.42 61.24" class="s3 w3"/>
+<path d="M107.22 85.93A51 51 0 0 1 136.44 74.12" class="sk w1"/>
+<path d="M136.44 74.12L127.15 70.26L127.78 79.24Z" class="f0 nos"/>
+<path d="M140 66L140 51" class="sk w2"/>
+<path d="M166.79 72.43L173.6 59.07" class="sk w2"/>
+<text x="140" y="45" class="tn">EcoRI</text>
+<text x="176.5" y="59.28" class="ts tn">HindIII</text>
+<text x="83.01" y="75.48" class="te tn c3">プロモーター</text>
+<path d="M140.00 89.00A36 36 0 0 1 156.34 92.92" class="s0 w1"/>
+<path d="M140 93L140 85" class="s0 w1"/>
+<path d="M154.53 96.49L158.16 89.36" class="s0 w1"/>
+<text x="145.32" y="109.65" class="tk">300</text>
+<text x="140" y="139" class="tn">ベクター</text>
+<text x="140" y="157" class="tk">4000 塩基対</text>
+<rect x="268" y="113" width="128" height="10" class="sk b2"/>
+<path d="M268 106L268 130" class="sk w2"/>
+<text x="268" y="100" class="tn">EcoRI</text>
+<path d="M396 106L396 130" class="sk w2"/>
+<text x="396" y="100" class="tn">EcoRI</text>
+<path d="M289.33 106L289.33 130" class="sk w2"/>
+<path d="M289.33 130L303.33 142" class="s0 w1"/>
+<text x="305.33" y="148" class="ts tn">HindIII</text>
+<text x="262" y="123" class="te tn">L 端</text>
+<text x="402" y="123" class="ts tn">R 端</text>
+<path d="M268 78L289.33 78" class="s0 w1"/>
+<text x="274.67" y="72" class="tk">200</text>
+<path d="M268 74L268 82" class="s0 w1"/>
+<path d="M289.33 74L289.33 82" class="s0 w1"/>
+<path d="M274.4 170L389.6 170" class="sk w1"/>
+<path d="M389.6 170L383.15 172.73L383.15 167.27Z" class="f0 nos"/>
+<text x="332" y="188" class="tk">遺伝子の向き</text>
+<text x="332" y="216" class="tn">断片（1200 塩基対）</text>
+</svg>

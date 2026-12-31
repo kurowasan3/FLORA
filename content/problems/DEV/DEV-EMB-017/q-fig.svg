@@ -1,0 +1,25 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 290">
+<ellipse cx="186" cy="146" rx="160" ry="118" class="sk w2 b8"/>
+<ellipse cx="186" cy="146" rx="152" ry="110" class="sk fw"/>
+<ellipse cx="186" cy="146" rx="143" ry="101" class="s2 w2"/>
+<circle cx="180" cy="176" r="66" class="sk w2 b7"/>
+<ellipse cx="176" cy="72" rx="54" ry="32" class="s1 w2 fw"/>
+<path d="M140 78 C142 52 172 50 192 62 C208 72 212 88 198 92 C186 94 156 92 140 78Z" class="sk b9"/>
+<circle cx="150" cy="70" r="4" class="sk fw"/>
+<path d="M168 92 L172 104 M182 92 L184 104" class="sk"/>
+<path d="M204 90 C220 100 230 100 240 96" class="s4 w2"/>
+<ellipse cx="268" cy="88" rx="30" ry="24" class="s4 w2 b4"/>
+<path d="M216 52L360 30" class="s0 w1"/>
+<text x="366" y="35" class="ts">ア</text>
+<path d="M268 66L360 64" class="s0 w1"/>
+<text x="366" y="69" class="ts">ウ</text>
+<path d="M327 130L360 120" class="s0 w1"/>
+<text x="366" y="125" class="ts">イ</text>
+<path d="M239.43 204.71L360 214" class="s0 w1"/>
+<text x="366" y="219" class="ts">エ</text>
+<text x="180" y="182" class="tn tk">卵黄</text>
+<path d="M166 72L60 30" class="s0 w1"/>
+<text x="56" y="30" class="te tn tk">胚</text>
+<path d="M48 206L34 262" class="s0 w1"/>
+<text x="30" y="266" class="te tn tk">殻</text>
+</svg>

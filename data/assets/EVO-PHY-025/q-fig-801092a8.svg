@@ -1,0 +1,62 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 262">
+<path d="M274 14L274 206" class="grid"/>
+<path d="M254 14L254 206" class="grid"/>
+<path d="M234 14L234 206" class="grid"/>
+<path d="M214 14L214 206" class="grid"/>
+<path d="M194 14L194 206" class="grid"/>
+<path d="M174 14L174 206" class="grid"/>
+<path d="M154 14L154 206" class="grid"/>
+<path d="M134 14L134 206" class="grid"/>
+<path d="M114 14L114 206" class="grid"/>
+<path d="M94 14L94 206" class="grid"/>
+<path d="M74 14L74 206" class="grid"/>
+<path d="M54 14L54 206" class="grid"/>
+<path d="M34 14L34 206" class="grid"/>
+<path d="M54 35L54 98.38" class="sk w2"/>
+<path d="M194 22L194 48" class="sk w2"/>
+<path d="M54 35L194 35" class="sk w2"/>
+<path d="M194 22L274 22" class="sk w2"/>
+<path d="M194 48L274 48" class="sk w2"/>
+<path d="M124 74L124 122.75" class="sk w2"/>
+<path d="M54 98.38L124 98.38" class="sk w2"/>
+<path d="M124 74L274 74" class="sk w2"/>
+<path d="M164 100L164 145.5" class="sk w2"/>
+<path d="M124 122.75L164 122.75" class="sk w2"/>
+<path d="M164 100L274 100" class="sk w2"/>
+<path d="M214 126L214 165" class="sk w2"/>
+<path d="M164 145.5L214 145.5" class="sk w2"/>
+<path d="M214 126L274 126" class="sk w2"/>
+<path d="M244 152L244 178" class="sk w2"/>
+<path d="M214 165L244 165" class="sk w2"/>
+<path d="M244 152L274 152" class="sk w2"/>
+<path d="M244 178L274 178" class="sk w2"/>
+<text x="282" y="27" class="ts tn">種 P（アフリカ）</text>
+<text x="282" y="53" class="ts tn">種 Q（アフリカ）</text>
+<text x="282" y="79" class="ts tn">種 R（南アメリカ）</text>
+<text x="282" y="105" class="ts tn">種 S（南アメリカ）</text>
+<text x="282" y="131" class="ts tn">種 T（オーストラリア）</text>
+<text x="282" y="157" class="ts tn">種 U（オーストラリア）</text>
+<text x="282" y="183" class="ts tn">種 V（オーストラリア）</text>
+<path d="M34 206L274 206" class="ax"/>
+<path d="M274 206L274 212" class="ax"/>
+<text x="274" y="226" class="tk">0</text>
+<path d="M254 206L254 209" class="ax"/>
+<path d="M234 206L234 212" class="ax"/>
+<text x="234" y="226" class="tk">2000</text>
+<path d="M214 206L214 209" class="ax"/>
+<path d="M194 206L194 212" class="ax"/>
+<text x="194" y="226" class="tk">4000</text>
+<path d="M174 206L174 209" class="ax"/>
+<path d="M154 206L154 212" class="ax"/>
+<text x="154" y="226" class="tk">6000</text>
+<path d="M134 206L134 209" class="ax"/>
+<path d="M114 206L114 212" class="ax"/>
+<text x="114" y="226" class="tk">8000</text>
+<path d="M94 206L94 209" class="ax"/>
+<path d="M74 206L74 212" class="ax"/>
+<text x="74" y="226" class="tk">10000</text>
+<path d="M54 206L54 209" class="ax"/>
+<path d="M34 206L34 212" class="ax"/>
+<text x="34" y="226" class="tk">12000</text>
+<text x="154" y="250" class="tn">分岐した年代（万年前）</text>
+</svg>

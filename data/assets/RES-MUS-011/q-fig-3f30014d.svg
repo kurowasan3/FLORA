@@ -1,0 +1,66 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270">
+<path d="M70 72L70 188" class="sk w3"/>
+<text x="70" y="66" class="tn">Z膜</text>
+<path d="M350 72L350 188" class="sk w3"/>
+<text x="350" y="66" class="tn">Z膜</text>
+<path d="M70 104L190 104" class="s2 w2"/>
+<path d="M350 104L230 104" class="s2 w2"/>
+<path d="M70 156L190 156" class="s2 w2"/>
+<path d="M350 156L230 156" class="s2 w2"/>
+<rect x="130" y="125" width="160" height="10" rx="4" class="s1 b1"/>
+<path d="M191 125L186 117" class="s1 w2"/>
+<path d="M191 135L186 143" class="s1 w2"/>
+<path d="M182 125L177 117" class="s1 w2"/>
+<path d="M182 135L177 143" class="s1 w2"/>
+<path d="M173 125L168 117" class="s1 w2"/>
+<path d="M173 135L168 143" class="s1 w2"/>
+<path d="M164 125L159 117" class="s1 w2"/>
+<path d="M164 135L159 143" class="s1 w2"/>
+<path d="M155 125L150 117" class="s1 w2"/>
+<path d="M155 135L150 143" class="s1 w2"/>
+<path d="M146 125L141 117" class="s1 w2"/>
+<path d="M146 135L141 143" class="s1 w2"/>
+<path d="M137 125L132 117" class="s1 w2"/>
+<path d="M137 135L132 143" class="s1 w2"/>
+<path d="M128 125L123 117" class="s1 w2"/>
+<path d="M128 135L123 143" class="s1 w2"/>
+<path d="M229 125L234 117" class="s1 w2"/>
+<path d="M229 135L234 143" class="s1 w2"/>
+<path d="M238 125L243 117" class="s1 w2"/>
+<path d="M238 135L243 143" class="s1 w2"/>
+<path d="M247 125L252 117" class="s1 w2"/>
+<path d="M247 135L252 143" class="s1 w2"/>
+<path d="M256 125L261 117" class="s1 w2"/>
+<path d="M256 135L261 143" class="s1 w2"/>
+<path d="M265 125L270 117" class="s1 w2"/>
+<path d="M265 135L270 143" class="s1 w2"/>
+<path d="M274 125L279 117" class="s1 w2"/>
+<path d="M274 135L279 143" class="s1 w2"/>
+<path d="M283 125L288 117" class="s1 w2"/>
+<path d="M283 135L288 143" class="s1 w2"/>
+<path d="M292 125L297 117" class="s1 w2"/>
+<path d="M292 135L297 143" class="s1 w2"/>
+<path d="M70 96L190 96" class="sk w1"/>
+<path d="M190 96L184.47 98.34L184.47 93.66Z" class="f0 nos"/>
+<path d="M70 96L75.53 93.66L75.53 98.34Z" class="f0 nos"/>
+<path d="M190 91L190 100" class="s0 w1 dash"/>
+<text x="130" y="90" class="tn">1.2 µm</text>
+<path d="M130 176L290 176" class="sk w1"/>
+<path d="M290 176L284.47 178.34L284.47 173.66Z" class="f0 nos"/>
+<path d="M130 176L135.53 173.66L135.53 178.34Z" class="f0 nos"/>
+<path d="M130 138L130 181" class="s0 w1 dash"/>
+<path d="M290 138L290 181" class="s0 w1 dash"/>
+<text x="170" y="194" class="tn">1.6 µm</text>
+<path d="M200 122L200 72" class="s0 w1 dash"/>
+<path d="M220 122L220 72" class="s0 w1 dash"/>
+<path d="M178 78L200 78" class="sk w1"/>
+<path d="M200 78L194.47 80.34L194.47 75.66Z" class="f0 nos"/>
+<path d="M242 78L220 78" class="sk w1"/>
+<path d="M220 78L225.53 75.66L225.53 80.34Z" class="f0 nos"/>
+<text x="240" y="70" class="ts tn">0.2 µm</text>
+<text x="260" y="52" class="tn tk">（ミオシン頭部がない部分）</text>
+<text x="76" y="218" class="ts tn c2">アクチンフィラメント</text>
+<path d="M130 205L130 158" class="s2 w1"/>
+<text x="346" y="218" class="te tn c1">ミオシンフィラメント</text>
+<path d="M270 205L260 146" class="s1 w1"/>
+</svg>

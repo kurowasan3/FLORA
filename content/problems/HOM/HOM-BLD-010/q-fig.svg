@@ -1,0 +1,57 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 310">
+<path d="M62 226L372 226" class="ax"/>
+<path d="M62 226L62 26" class="ax"/>
+<path d="M62 226L62 230" class="ax"/>
+<text x="62" y="243" class="tk">0</text>
+<path d="M113.67 226L113.67 230" class="ax"/>
+<text x="113.67" y="243" class="tk">20</text>
+<path d="M165.33 226L165.33 230" class="ax"/>
+<text x="165.33" y="243" class="tk">40</text>
+<path d="M217 226L217 230" class="ax"/>
+<text x="217" y="243" class="tk">60</text>
+<path d="M268.67 226L268.67 230" class="ax"/>
+<text x="268.67" y="243" class="tk">80</text>
+<path d="M320.33 226L320.33 230" class="ax"/>
+<text x="320.33" y="243" class="tk">100</text>
+<path d="M372 226L372 230" class="ax"/>
+<text x="372" y="243" class="tk">120</text>
+<path d="M58 226L62 226" class="ax"/>
+<text x="55" y="230" class="tk te">0</text>
+<path d="M58 192.67L62 192.67" class="ax"/>
+<text x="55" y="196.67" class="tk te">20</text>
+<path d="M58 159.33L62 159.33" class="ax"/>
+<text x="55" y="163.33" class="tk te">40</text>
+<path d="M58 126L62 126" class="ax"/>
+<text x="55" y="130" class="tk te">60</text>
+<path d="M58 92.67L62 92.67" class="ax"/>
+<text x="55" y="96.67" class="tk te">80</text>
+<path d="M58 59.33L62 59.33" class="ax"/>
+<text x="55" y="63.33" class="tk te">100</text>
+<path d="M58 26L62 26" class="ax"/>
+<text x="55" y="30" class="tk te">120</text>
+<text x="217" y="262" class="tn">外液の塩類濃度（海水を 100 とする）</text>
+<text x="56" y="18" class="ts tn">体液の塩類濃度（同じ目盛り）</text>
+<path d="M62 226L366.83 29.33" class="s0 w1 dash"/>
+<text x="362.83" y="21.33" class="te tn">外液＝体液</text>
+<path d="M217 126L268.67 92.67L320.33 59.33L346.17 42.67" class="s1 w2"/>
+<circle cx="217" cy="126" r="3.6" class="s1 f1"/>
+<circle cx="268.67" cy="92.67" r="3.6" class="s1 f1"/>
+<circle cx="320.33" cy="59.33" r="3.6" class="s1 f1"/>
+<circle cx="346.17" cy="42.67" r="3.6" class="s1 f1"/>
+<text x="221" y="142" class="ts c1">A</text>
+<path d="M87.83 129.33L139.5 116L191.17 101L242.83 86L294.5 71L346.17 42.67" class="s2 w2"/>
+<rect x="84.43" y="125.93" width="6.8" height="6.8" class="s2 fw"/>
+<rect x="136.1" y="112.6" width="6.8" height="6.8" class="s2 fw"/>
+<rect x="187.77" y="97.6" width="6.8" height="6.8" class="s2 fw"/>
+<rect x="239.43" y="82.6" width="6.8" height="6.8" class="s2 fw"/>
+<rect x="291.1" y="67.6" width="6.8" height="6.8" class="s2 fw"/>
+<rect x="342.77" y="39.27" width="6.8" height="6.8" class="s2 fw"/>
+<text x="85.83" y="121.33" class="te c2">B</text>
+<path d="M62 169.33L139.5 169.33L217 167.67L294.5 167.67L346.17 166" class="s4 w2 dash"/>
+<path d="M62 164.77L66.18 172.37L57.82 172.37Z" class="s4 f4"/>
+<path d="M139.5 164.77L143.68 172.37L135.32 172.37Z" class="s4 f4"/>
+<path d="M217 163.11L221.18 170.71L212.82 170.71Z" class="s4 f4"/>
+<path d="M294.5 163.11L298.68 170.71L290.32 170.71Z" class="s4 f4"/>
+<path d="M346.17 161.44L350.35 169.04L341.99 169.04Z" class="s4 f4"/>
+<text x="352.17" y="170" class="ts c4">C</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 286">
+<path d="M60 226L390 226" class="ax"/>
+<path d="M60 226L60 36" class="ax"/>
+<path d="M60 226L60 230" class="ax"/>
+<path d="M93 226L93 230" class="ax"/>
+<path d="M126 226L126 230" class="ax"/>
+<path d="M159 226L159 230" class="ax"/>
+<path d="M192 226L192 230" class="ax"/>
+<path d="M225 226L225 230" class="ax"/>
+<path d="M258 226L258 230" class="ax"/>
+<path d="M291 226L291 230" class="ax"/>
+<path d="M324 226L324 230" class="ax"/>
+<path d="M357 226L357 230" class="ax"/>
+<path d="M390 226L390 230" class="ax"/>
+<path d="M56 133.11L60 133.11" class="ax"/>
+<text x="53" y="137.11" class="tk te">0</text>
+<text x="54" y="28" class="ts tn">伸長への効果</text>
+<path d="M60 133.11L390 133.11" class="sk w1"/>
+<text x="93" y="245" class="tn">10⁻¹¹</text>
+<text x="159" y="245" class="tn">10⁻⁹</text>
+<text x="225" y="245" class="tn">10⁻⁷</text>
+<text x="291" y="245" class="tn">10⁻⁵</text>
+<text x="357" y="245" class="tn">10⁻³</text>
+<path d="M60 131.42C65.5 127.48 82 115.94 93 107.78C104 99.61 115 83.29 126 82.44C137 81.6 148 94.27 159 102.71C170 111.16 181 122.41 192 133.11C203 143.81 214 157.32 225 166.89C236 176.46 247 184.34 258 190.53C269 196.73 280 200.67 291 204.04C302 207.42 313 209.11 324 210.8C335 212.49 351.5 213.61 357 214.18" class="s1 w2"/>
+<path d="M93 133.11C98.5 133.11 115 133.25 126 133.11C137 132.97 148 133.11 159 132.27C170 131.42 181 131.56 192 128.04C203 124.53 214 119.6 225 111.16C236 102.71 247 87.79 258 77.38C269 66.96 280 48.1 291 48.67C302 49.23 313 66.68 324 80.76C335 94.83 346 117.35 357 133.11C368 148.87 384.5 168.3 390 175.33" class="s2 w2 dash"/>
+<text x="126" y="72.44" class="tn c1">根</text>
+<text x="291" y="38.67" class="tn c2">茎</text>
+<text x="52" y="86.67" class="te tk">促進</text>
+<text x="52" y="179.56" class="te tk">抑制</text>
+<text x="225" y="268" class="tn">オーキシン濃度（mol/L）</text>
+</svg>

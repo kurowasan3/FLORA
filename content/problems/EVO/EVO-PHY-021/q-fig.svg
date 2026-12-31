@@ -1,0 +1,32 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150">
+<text x="70" y="22">樹 1</text>
+<path d="M54 84L86 84" class="sk w2"/>
+<path d="M54 84L34 52" class="sk w2"/>
+<text x="28" y="57" class="te">W</text>
+<path d="M54 84L34 116" class="sk w2"/>
+<text x="28" y="121" class="te">X</text>
+<path d="M86 84L106 52" class="sk w2"/>
+<text x="112" y="57" class="ts">Y</text>
+<path d="M86 84L106 116" class="sk w2"/>
+<text x="112" y="121" class="ts">Z</text>
+<text x="210" y="22">樹 2</text>
+<path d="M194 84L226 84" class="sk w2"/>
+<path d="M194 84L174 52" class="sk w2"/>
+<text x="168" y="57" class="te">W</text>
+<path d="M194 84L174 116" class="sk w2"/>
+<text x="168" y="121" class="te">Y</text>
+<path d="M226 84L246 52" class="sk w2"/>
+<text x="252" y="57" class="ts">X</text>
+<path d="M226 84L246 116" class="sk w2"/>
+<text x="252" y="121" class="ts">Z</text>
+<text x="350" y="22">樹 3</text>
+<path d="M334 84L366 84" class="sk w2"/>
+<path d="M334 84L314 52" class="sk w2"/>
+<text x="308" y="57" class="te">W</text>
+<path d="M334 84L314 116" class="sk w2"/>
+<text x="308" y="121" class="te">Z</text>
+<path d="M366 84L386 52" class="sk w2"/>
+<text x="392" y="57" class="ts">X</text>
+<path d="M366 84L386 116" class="sk w2"/>
+<text x="392" y="121" class="ts">Y</text>
+</svg>

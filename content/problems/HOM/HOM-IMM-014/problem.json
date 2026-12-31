@@ -19,6 +19,11 @@
     "tex": "図は，体内に侵入した病原体（抗原）に対して獲得免疫がはたらくようすを模式的に示したものである．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -37,7 +42,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "scheme",
+   "alt": "獲得免疫の模式図．左の病原体を突起のある細胞アが取り込み，アは中央の細胞イにはたらきかける．イからは 2 本の矢印が出て，一方は細胞ウへ向かい，ウは細胞エに変わり，エから Y 字形の抗体が放出される．もう一方は細胞オへ向かい，オは病原体を含む感染細胞へ向かう",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -87,7 +102,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：病原体を取り込む細胞アから，イを経て，ウ→エ→抗体の経路と，オ→感染細胞の経路に分かれる獲得免疫の模式図（細胞の名前は書かない）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -99,17 +121,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

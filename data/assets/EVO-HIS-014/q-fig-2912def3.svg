@@ -1,0 +1,40 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250">
+<path d="M230 58L230 90" class="sk w2"/>
+<path d="M230 58L300 58" class="sk w2"/>
+<path d="M230 90L300 90" class="sk w2"/>
+<path d="M150 26L150 74" class="sk w2"/>
+<path d="M150 26L300 26" class="sk w2"/>
+<path d="M150 74L230 74" class="sk w2"/>
+<path d="M150 122L150 154" class="sk w2"/>
+<path d="M150 122L300 122" class="sk w2"/>
+<path d="M150 154L300 154" class="sk w2"/>
+<path d="M150 186L150 218" class="sk w2"/>
+<path d="M150 186L300 186" class="sk w2"/>
+<path d="M150 218L300 218" class="sk w2"/>
+<path d="M40 50L40 202" class="sk w2"/>
+<path d="M40 50L150 50" class="sk w2"/>
+<path d="M40 138L150 138" class="sk w2"/>
+<path d="M40 202L150 202" class="sk w2"/>
+<path d="M22 126L40 126" class="sk w2"/>
+<text x="308" y="31" class="ts tn">紅藻</text>
+<text x="308" y="63" class="ts tn">緑藻</text>
+<text x="308" y="95" class="ts tn">陸上植物</text>
+<text x="308" y="127" class="ts tn">ケルコゾア類</text>
+<text x="308" y="159" class="ts tn">R</text>
+<text x="308" y="191" class="ts tn">トリパノソーマ類</text>
+<text x="308" y="223" class="ts tn">S</text>
+<path d="M95 45L95 55" class="sk w2"/>
+<text x="95" y="41" class="tn">ア</text>
+<path d="M190 69L190 79" class="sk w2"/>
+<text x="190" y="65" class="tn">イ</text>
+<path d="M225 149L225 159" class="sk w2"/>
+<text x="225" y="145" class="tn">ウ</text>
+<path d="M95 133L95 143" class="sk w2"/>
+<text x="95" y="129" class="tn">エ</text>
+<path d="M225 213L225 223" class="sk w2"/>
+<text x="225" y="209" class="tn">オ</text>
+<path d="M95 197L95 207" class="sk w2"/>
+<text x="95" y="193" class="tn">カ</text>
+<path d="M225 21L225 31" class="sk w2"/>
+<text x="225" y="17" class="tn">キ</text>
+</svg>

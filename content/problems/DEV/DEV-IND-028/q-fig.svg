@@ -1,0 +1,16 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+<ellipse cx="200" cy="100" rx="160" ry="80" class="sk w2 fw"/>
+<ellipse cx="105" cy="100" rx="52" ry="56" class="sk w2 b1"/>
+<text x="105" y="105">ABa</text>
+<ellipse cx="212" cy="64" rx="58" ry="34" class="sk w2 b10"/>
+<text x="212" y="69">ABp</text>
+<ellipse cx="205" cy="138" rx="56" ry="34" class="sk w2 b7"/>
+<text x="205" y="143">EMS</text>
+<ellipse cx="298" cy="100" rx="40" ry="42" class="sk w2 b9"/>
+<text x="298" y="105">P<tspan baseline-shift="sub" font-size="75%">2</tspan></text>
+<path d="M70 205L130 205" class="sk w1"/>
+<path d="M130 205L123.55 207.73L123.55 202.27Z" class="f0 nos"/>
+<path d="M70 205L76.45 202.27L76.45 207.73Z" class="f0 nos"/>
+<text x="64" y="209" class="te tn tk">前</text>
+<text x="136" y="209" class="ts tn tk">後</text>
+</svg>

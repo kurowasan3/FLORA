@@ -1,0 +1,40 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250">
+<text x="16" y="22" class="ts">DNA 断片 T</text>
+<rect x="85" y="48" width="250" height="12" class="sk b3"/>
+<path d="M180 31L190 31L185 40Z" class="f2 nos"/>
+<path d="M185 40L185 54" class="sk w1"/>
+<text x="193" y="40" class="ts tn c2">E</text>
+<rect x="110" y="64" width="50" height="5" class="f1 nos"/>
+<text x="135" y="84" class="tn c1">プローブ a</text>
+<rect x="235" y="64" width="75" height="5" class="f1 nos"/>
+<text x="272.5" y="84" class="tn c1">プローブ b</text>
+<text x="85" y="104" class="tk">0</text>
+<text x="185" y="104" class="tk">2.0</text>
+<text x="335" y="104" class="tk">5.0 kb</text>
+<text x="79" y="58" class="te tk">左端</text>
+<text x="341" y="58" class="ts tk">右端</text>
+<text x="16" y="132" class="ts">ゲノムに入った T（1 個の場合）</text>
+<path d="M24 186L404 186" class="sk w2"/>
+<rect x="136" y="180" width="130" height="12" class="sk b3"/>
+<text x="215" y="210" class="tn">T</text>
+<path d="M183 163L193 163L188 172Z" class="f2 nos"/>
+<path d="M188 172L188 186" class="sk w1"/>
+<text x="196" y="172" class="ts tn c2">E</text>
+<path d="M47 169L57 169L52 178Z" class="f2 nos"/>
+<path d="M52 178L52 192" class="sk w1"/>
+<path d="M371 169L381 169L376 178Z" class="f2 nos"/>
+<path d="M376 178L376 192" class="sk w1"/>
+<text x="44" y="176" class="te tn c2">E</text>
+<text x="384" y="176" class="ts tn c2">E</text>
+<path d="M52 222L136 222" class="s0 w1"/>
+<path d="M52 217L52 227" class="s0 w1"/>
+<path d="M136 217L136 227" class="s0 w1"/>
+<text x="94" y="216" class="tl">p</text>
+<path d="M266 222L376 222" class="s0 w1"/>
+<path d="M266 217L266 227" class="s0 w1"/>
+<path d="M376 217L376 227" class="s0 w1"/>
+<text x="321" y="216" class="tl">q</text>
+<path d="M136 194L136 227" class="s0 w1 dot2"/>
+<path d="M266 194L266 227" class="s0 w1 dot2"/>
+<text x="404" y="160" class="te tk">宿主のゲノム</text>
+</svg>

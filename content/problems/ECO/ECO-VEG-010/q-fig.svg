@@ -1,0 +1,48 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290">
+<path d="M52 234L352 234" class="ax"/>
+<path d="M52 234L52 34" class="ax"/>
+<path d="M52 234L52 238" class="ax"/>
+<text x="52" y="251" class="tk">390</text>
+<path d="M102 234L102 238" class="ax"/>
+<text x="102" y="251" class="tk">405</text>
+<path d="M152 234L152 238" class="ax"/>
+<text x="152" y="251" class="tk">420</text>
+<path d="M202 234L202 238" class="ax"/>
+<text x="202" y="251" class="tk">435</text>
+<path d="M252 234L252 238" class="ax"/>
+<text x="252" y="251" class="tk">450</text>
+<path d="M302 234L302 238" class="ax"/>
+<text x="302" y="251" class="tk">465</text>
+<path d="M352 234L352 238" class="ax"/>
+<text x="352" y="251" class="tk">480</text>
+<path d="M48 234L52 234" class="ax"/>
+<text x="45" y="238" class="tk te">0</text>
+<path d="M48 202.75L52 202.75" class="ax"/>
+<text x="45" y="206.75" class="tk te">5</text>
+<path d="M48 171.5L52 171.5" class="ax"/>
+<text x="45" y="175.5" class="tk te">10</text>
+<path d="M48 140.25L52 140.25" class="ax"/>
+<text x="45" y="144.25" class="tk te">15</text>
+<path d="M48 109L52 109" class="ax"/>
+<text x="45" y="113" class="tk te">20</text>
+<path d="M48 77.75L52 77.75" class="ax"/>
+<text x="45" y="81.75" class="tk te">25</text>
+<path d="M48 46.5L52 46.5" class="ax"/>
+<text x="45" y="50.5" class="tk te">30</text>
+<text x="202" y="270" class="tn">CO<tspan baseline-shift="sub" font-size="75%">2</tspan> 濃度（ppm）</text>
+<text x="46" y="26" class="ts tn">地上からの高さ（m）</text>
+<path d="M52 77.75L352 77.75L352 140.25L52 140.25Z" class="b5 nos"/>
+<text x="341.33" y="113" class="te tn">林冠</text>
+<path d="M152 234L152 34" class="s0 dash w2"/>
+<text x="156" y="39.12" class="ts tn tk">林外の大気</text>
+<path d="M318.67 230.88C313.11 230.35 299.22 229.31 285.33 227.75C271.44 226.19 250.89 225.67 235.33 221.5C219.78 217.33 204.22 211.08 192 202.75C179.78 194.42 173.11 181.92 162 171.5C150.89 161.08 135.89 150.67 125.33 140.25C114.78 129.83 99.78 119.42 98.67 109C97.56 98.58 111.44 88.17 118.67 77.75C125.89 67.33 138.11 51.71 142 46.5" class="s1 w2"/>
+<circle cx="318.67" cy="230.88" r="3.5" class="s1 f1"/>
+<circle cx="285.33" cy="227.75" r="3.5" class="s1 f1"/>
+<circle cx="235.33" cy="221.5" r="3.5" class="s1 f1"/>
+<circle cx="192" cy="202.75" r="3.5" class="s1 f1"/>
+<circle cx="162" cy="171.5" r="3.5" class="s1 f1"/>
+<circle cx="125.33" cy="140.25" r="3.5" class="s1 f1"/>
+<circle cx="98.67" cy="109" r="3.5" class="s1 f1"/>
+<circle cx="118.67" cy="77.75" r="3.5" class="s1 f1"/>
+<circle cx="142" cy="46.5" r="3.5" class="s1 f1"/>
+</svg>

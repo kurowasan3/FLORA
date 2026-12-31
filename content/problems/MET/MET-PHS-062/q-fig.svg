@@ -1,0 +1,68 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 262">
+<path d="M48 202L188 202" class="grid"/>
+<path d="M48 172L188 172" class="grid"/>
+<path d="M48 142L188 142" class="grid"/>
+<path d="M48 112L188 112" class="grid"/>
+<path d="M48 82L188 82" class="grid"/>
+<path d="M48 52L188 52" class="grid"/>
+<path d="M48 52L48 202" class="grid"/>
+<path d="M118 52L118 202" class="grid"/>
+<path d="M188 52L188 202" class="grid"/>
+<path d="M48 202L188 202" class="ax"/>
+<path d="M48 202L48 52" class="ax"/>
+<path d="M48 202L48 206" class="ax"/>
+<text x="48" y="219" class="tk">0</text>
+<path d="M118 202L118 206" class="ax"/>
+<text x="118" y="219" class="tk">0.5</text>
+<path d="M188 202L188 206" class="ax"/>
+<text x="188" y="219" class="tk">1</text>
+<path d="M44 202L48 202" class="ax"/>
+<text x="41" y="206" class="tk te">0</text>
+<path d="M44 172L48 172" class="ax"/>
+<text x="41" y="176" class="tk te">4</text>
+<path d="M44 142L48 142" class="ax"/>
+<text x="41" y="146" class="tk te">8</text>
+<path d="M44 112L48 112" class="ax"/>
+<text x="41" y="116" class="tk te">12</text>
+<path d="M44 82L48 82" class="ax"/>
+<text x="41" y="86" class="tk te">16</text>
+<path d="M44 52L48 52" class="ax"/>
+<text x="41" y="56" class="tk te">20</text>
+<text x="118" y="238" class="tn">着果量 L</text>
+<text x="42" y="44" class="ts tn">根のデンプン濃度 S（%）</text>
+<path d="M48 52L188 202" class="s1 w2"/>
+<text x="118" y="16" class="tn">関係 1</text>
+<path d="M262 202L402 202" class="grid"/>
+<path d="M262 127L402 127" class="grid"/>
+<path d="M262 52L402 52" class="grid"/>
+<path d="M262 52L262 202" class="grid"/>
+<path d="M290 52L290 202" class="grid"/>
+<path d="M318 52L318 202" class="grid"/>
+<path d="M346 52L346 202" class="grid"/>
+<path d="M374 52L374 202" class="grid"/>
+<path d="M402 52L402 202" class="grid"/>
+<path d="M262 202L402 202" class="ax"/>
+<path d="M262 202L262 52" class="ax"/>
+<path d="M262 202L262 206" class="ax"/>
+<text x="262" y="219" class="tk">0</text>
+<path d="M290 202L290 206" class="ax"/>
+<text x="290" y="219" class="tk">4</text>
+<path d="M318 202L318 206" class="ax"/>
+<text x="318" y="219" class="tk">8</text>
+<path d="M346 202L346 206" class="ax"/>
+<text x="346" y="219" class="tk">12</text>
+<path d="M374 202L374 206" class="ax"/>
+<text x="374" y="219" class="tk">16</text>
+<path d="M402 202L402 206" class="ax"/>
+<text x="402" y="219" class="tk">20</text>
+<path d="M258 202L262 202" class="ax"/>
+<text x="255" y="206" class="tk te">0</text>
+<path d="M258 127L262 127" class="ax"/>
+<text x="255" y="131" class="tk te">0.5</text>
+<path d="M258 52L262 52" class="ax"/>
+<text x="255" y="56" class="tk te">1</text>
+<text x="332" y="238" class="tn">根のデンプン濃度 S（%）</text>
+<text x="256" y="44" class="ts tn">翌年の花の数 F</text>
+<path d="M262 202L290 202L374 52L402 52" class="s2 w2"/>
+<text x="332" y="16" class="tn">関係 2</text>
+</svg>

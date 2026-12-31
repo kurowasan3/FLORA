@@ -1,0 +1,25 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270">
+<rect x="40" y="74" width="152" height="140" class="sk w2 b10"/>
+<ellipse cx="116" cy="160" rx="22" ry="16" class="sk b4"/>
+<text x="116" y="118" class="tn">細胞 1</text>
+<rect x="202" y="74" width="152" height="140" class="sk w2 b10"/>
+<ellipse cx="278" cy="160" rx="22" ry="16" class="sk b4"/>
+<text x="278" y="118" class="tn">細胞 2</text>
+<rect x="192" y="74" width="10" height="14" class="f0 nos"/>
+<path d="M197 88L197 214" class="s0 w1"/>
+<path d="M197 81L232 46" class="s0 w1"/>
+<text x="236" y="46" class="ts tn tk">密着結合</text>
+<text x="196" y="30" class="tn tk">管腔側</text>
+<text x="196" y="252" class="tn tk">基底側</text>
+<path d="M80 24L80 70" class="s2 w2"/>
+<path d="M80 70L76.88 62.63L83.12 62.63Z" class="f2 nos"/>
+<text x="88" y="30" class="ts tn tk c2">強い光</text>
+<rect x="68" y="71" width="24" height="6" class="f2 nos"/>
+<text x="56" y="68" class="te">R</text>
+<circle cx="160" cy="74" r="6" class="sk w2 fw"/>
+<text x="160" y="62">A</text>
+<circle cx="116" cy="214" r="6" class="sk w2 fw"/>
+<text x="116" y="238">B</text>
+<circle cx="300" cy="74" r="6" class="sk w2 fw"/>
+<text x="300" y="62">C</text>
+</svg>

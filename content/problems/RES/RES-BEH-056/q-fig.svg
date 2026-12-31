@@ -1,0 +1,26 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 236">
+<rect x="30" y="40" width="140" height="180" rx="4" class="s0 b7"/>
+<text x="100" y="30" class="tn tk">巣板（垂直）</text>
+<path d="M100 140L100 64" class="s0 w1 dash"/>
+<path d="M100 64L102.73 70.45L97.27 70.45Z" class="fl nos"/>
+<text x="100" y="58" class="tn tk">鉛直上向き</text>
+<path d="M100 140L153.62 95" class="sk w2"/>
+<path d="M153.62 95L149.53 103.02L145.02 97.65Z" class="f0 nos"/>
+<path d="M100 106A34 34 0 0 1 126.0 118.1" class="sk w1"/>
+<text x="116" y="100" class="tn">θ</text>
+<text x="136" y="164" class="tn tk">ダンスの</text>
+<text x="136" y="180" class="tn tk">直進方向</text>
+<circle cx="300" cy="150" r="6" class="sk f0"/>
+<text x="302" y="174" class="tn">巣</text>
+<path d="M300 150L300 72" class="s3 w2"/>
+<path d="M300 72L303.12 79.37L296.88 79.37Z" class="f3 nos"/>
+<circle cx="300" cy="56" r="10" class="s3 b7"/>
+<text x="318" y="60" class="ts tn tk">太陽の方向</text>
+<path d="M300 150L370.48 90.86" class="sk w2"/>
+<path d="M370.48 90.86L366.38 98.88L361.87 93.51Z" class="f0 nos"/>
+<circle cx="376.48" cy="85.86" r="7" class="sk b5"/>
+<text x="388.48" y="90.86" class="ts tn">餌場</text>
+<path d="M300 116A34 34 0 0 1 326.0 128.1" class="sk w1"/>
+<text x="316" y="110" class="tn">θ</text>
+<text x="300" y="214" class="tn tk">（地面を上から見た図）</text>
+</svg>

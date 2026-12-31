@@ -19,6 +19,11 @@
     "tex": "図は，長さを対数目盛りで表したものである（1 目盛りで 10 倍になる）．図のア〜オの矢印は，それぞれある長さを示している．ただし，ヒトの肉眼の分解能は約 $0.1\\,\\mathrm{mm}$，光学顕微鏡の分解能は約 $0.2\\,\\mu\\mathrm{m}$ とする．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -41,7 +46,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "1 nm から 1 cm までの長さを対数目盛りで表した横長の目盛り。1 目盛りごとに 10 倍になり，その上に左から順にア・イ・ウ・エ・オの5本の矢印が，それぞれある長さの位置を指している",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -92,7 +107,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：1 nm〜1 cm の対数目盛りの上に，解説の値（20 nm・0.2 μm・2 μm・60 μm・2 mm）の位置を指すア〜オの矢印を描いた図"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -104,17 +126,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

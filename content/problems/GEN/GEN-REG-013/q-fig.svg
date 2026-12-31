@@ -1,0 +1,15 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150">
+<path d="M8 96L412 96" class="sk w2"/>
+<rect x="20" y="82" width="150" height="28" class="sk w1 b1"/>
+<text x="95" y="100" class="tk">調節領域（0〜3 個）</text>
+<rect x="182" y="82" width="112" height="28" class="sk w1 b3"/>
+<text x="238" y="100" class="tk">基本プロモーター</text>
+<rect x="300" y="82" width="112" height="28" class="sk w1 b5"/>
+<text x="356" y="100" class="tk">レポーター遺伝子</text>
+<path d="M298 82L298 60" class="sk w1"/>
+<path d="M298 60L338 60" class="sk w1"/>
+<path d="M338 60L331.55 62.73L331.55 57.27Z" class="f0 nos"/>
+<text x="344" y="64" class="ts tk">転写</text>
+<text x="8" y="132" class="ts tk tn">上流</text>
+<text x="412" y="132" class="te tk tn">下流</text>
+</svg>

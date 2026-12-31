@@ -1,0 +1,38 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 275">
+<text x="85" y="20" class="tn">U の家系</text>
+<text x="285" y="20" class="tn">V の家系</text>
+<rect x="51" y="37" width="18" height="18" class="sk w2 fw"/>
+<text x="60" y="70" class="tk">父</text>
+<circle cx="110" cy="46" r="9" class="sk w2 fw"/>
+<text x="110" y="70" class="tk">母</text>
+<path d="M69 46L101 46" class="sk w1"/>
+<path d="M85 46L85 91" class="sk w1"/>
+<path d="M50 91L115 91" class="sk w1"/>
+<path d="M50 91L50 127" class="sk w1"/>
+<path d="M115 91L115 127" class="sk w1"/>
+<rect x="41" y="127" width="18" height="18" class="sk w2 f0"/>
+<text x="50" y="160" class="tk">兄</text>
+<circle cx="115" cy="136" r="9" class="sk w2 fw"/>
+<text x="115" y="160" class="tk">U</text>
+<rect x="256" y="37" width="18" height="18" class="sk w2 fw"/>
+<text x="265" y="70" class="tk">祖父</text>
+<circle cx="315" cy="46" r="9" class="sk w2 fw"/>
+<text x="315" y="70" class="tk">祖母</text>
+<path d="M274 46L306 46" class="sk w1"/>
+<path d="M290 46L290 91" class="sk w1"/>
+<path d="M250 91L345 91" class="sk w1"/>
+<path d="M250 91L250 127" class="sk w1"/>
+<path d="M345 91L345 127" class="sk w1"/>
+<circle cx="195" cy="136" r="9" class="sk w2 fw"/>
+<text x="195" y="160" class="tk">母</text>
+<rect x="241" y="127" width="18" height="18" class="sk w2 fw"/>
+<text x="250" y="160" class="tk">父</text>
+<circle cx="345" cy="136" r="9" class="sk w2 f0"/>
+<text x="345" y="160" class="tk">おば</text>
+<path d="M204 136L241 136" class="sk w1"/>
+<path d="M222.5 136L222.5 181" class="sk w1"/>
+<path d="M222 181L222.5 181" class="sk w1"/>
+<path d="M222 181L222 217" class="sk w1"/>
+<rect x="213" y="217" width="18" height="18" class="sk w2 fw"/>
+<text x="222" y="250" class="tk">V</text>
+</svg>

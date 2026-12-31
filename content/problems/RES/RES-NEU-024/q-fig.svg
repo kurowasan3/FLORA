@@ -1,0 +1,23 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 212">
+<ellipse cx="80" cy="110" rx="58" ry="46" class="s0 b8 dash"/>
+<ellipse cx="345" cy="110" rx="58" ry="46" class="s0 b8 dash"/>
+<text x="44" y="174" class="tn">領域 X</text>
+<text x="385" y="174" class="tn">領域 Y</text>
+<circle cx="80" cy="110" r="15" class="sk b9"/>
+<path d="M95 110L380 110" class="sk w2"/>
+<path d="M380 110L392 102" class="sk w1"/>
+<path d="M380 110L392 110" class="sk w1"/>
+<path d="M380 110L392 118" class="sk w1"/>
+<path d="M60 46L76 98" class="s1 w2"/>
+<text x="64" y="34" class="tn tk c1">記録電極</text>
+<path d="M330 54L330 106" class="s2 w2"/>
+<path d="M326 100L330 107L334 100" class="s2 w2"/>
+<text x="330" y="44" class="tn tk c2">刺激電極</text>
+<path d="M80 196L330 196" class="s0 w1"/>
+<path d="M330 196L324.47 198.34L324.47 193.66Z" class="fl nos"/>
+<path d="M80 196L85.53 193.66L85.53 198.34Z" class="fl nos"/>
+<path d="M80 128L80 202" class="s0 w1 dash"/>
+<path d="M330 114L330 202" class="s0 w1 dash"/>
+<text x="205" y="190" class="tn">40 mm</text>
+<text x="140" y="100" class="tn tk">軸索</text>
+</svg>

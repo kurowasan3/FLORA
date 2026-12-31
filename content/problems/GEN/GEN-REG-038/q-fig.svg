@@ -1,0 +1,65 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<text x="146" y="24" class="te tk tn">核抽出液</text>
+<text x="168" y="24" class="tk">−</text>
+<text x="208" y="24" class="tk">＋</text>
+<text x="248" y="24" class="tk">＋</text>
+<text x="288" y="24" class="tk">＋</text>
+<text x="328" y="24" class="tk">＋</text>
+<text x="368" y="24" class="tk">＋</text>
+<text x="146" y="42" class="te tk tn">非標識 DNA</text>
+<text x="168" y="42" class="tk">−</text>
+<text x="208" y="42" class="tk">−</text>
+<text x="248" y="42" class="tk">＋</text>
+<text x="288" y="42" class="tk">−</text>
+<text x="328" y="42" class="tk">−</text>
+<text x="368" y="42" class="tk">−</text>
+<text x="146" y="60" class="te tk tn">非標識 変異配列 DNA</text>
+<text x="168" y="60" class="tk">−</text>
+<text x="208" y="60" class="tk">−</text>
+<text x="248" y="60" class="tk">−</text>
+<text x="288" y="60" class="tk">＋</text>
+<text x="328" y="60" class="tk">−</text>
+<text x="368" y="60" class="tk">−</text>
+<text x="146" y="78" class="te tk tn">抗 P 抗体</text>
+<text x="168" y="78" class="tk">−</text>
+<text x="208" y="78" class="tk">−</text>
+<text x="248" y="78" class="tk">−</text>
+<text x="288" y="78" class="tk">−</text>
+<text x="328" y="78" class="tk">＋</text>
+<text x="368" y="78" class="tk">−</text>
+<text x="146" y="96" class="te tk tn">抗 Q 抗体</text>
+<text x="168" y="96" class="tk">−</text>
+<text x="208" y="96" class="tk">−</text>
+<text x="248" y="96" class="tk">−</text>
+<text x="288" y="96" class="tk">−</text>
+<text x="328" y="96" class="tk">−</text>
+<text x="368" y="96" class="tk">＋</text>
+<text x="168" y="118" class="tk">1</text>
+<text x="208" y="118" class="tk">2</text>
+<text x="248" y="118" class="tk">3</text>
+<text x="288" y="118" class="tk">4</text>
+<text x="328" y="118" class="tk">5</text>
+<text x="368" y="118" class="tk">6</text>
+<rect x="148" y="136" width="240" height="150" class="sk w1 fw"/>
+<rect x="155" y="140" width="26" height="5" class="sk w1 fl"/>
+<rect x="155" y="256" width="26" height="6" class="f0 nos"/>
+<rect x="195" y="140" width="26" height="5" class="sk w1 fl"/>
+<rect x="195" y="256" width="26" height="6" class="f0 nos"/>
+<rect x="195" y="188" width="26" height="6" class="f0 nos"/>
+<rect x="235" y="140" width="26" height="5" class="sk w1 fl"/>
+<rect x="235" y="256" width="26" height="6" class="f0 nos"/>
+<rect x="275" y="140" width="26" height="5" class="sk w1 fl"/>
+<rect x="275" y="256" width="26" height="6" class="f0 nos"/>
+<rect x="275" y="188" width="26" height="6" class="f0 nos"/>
+<rect x="315" y="140" width="26" height="5" class="sk w1 fl"/>
+<rect x="315" y="256" width="26" height="6" class="f0 nos"/>
+<rect x="315" y="162" width="26" height="6" class="f0 nos"/>
+<rect x="355" y="140" width="26" height="5" class="sk w1 fl"/>
+<rect x="355" y="256" width="26" height="6" class="f0 nos"/>
+<rect x="355" y="188" width="26" height="6" class="f0 nos"/>
+<text x="394" y="168" class="ts tk">S2</text>
+<text x="394" y="194" class="ts tk">S1</text>
+<text x="394" y="262" class="ts tk">F</text>
+<text x="140" y="148" class="te tk">−</text>
+<text x="140" y="282" class="te tk">＋</text>
+</svg>

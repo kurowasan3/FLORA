@@ -100,7 +100,14 @@
  ],
  "provenance": {
   "created": "2026-11-23",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図がなくても解けることを確かめた：本文・解説に図への言及はなく，気温の式・発育ゼロ点・有効積算温度・幼虫の量の式がすべて文で与えられているので，図がなくても解ける（「グラフの面積」は気温の直線と 5℃ の線がつくる三角形の面積のことで，解説も式で求めている）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -112,17 +119,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図がなくても解けることを確かめて公開（人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

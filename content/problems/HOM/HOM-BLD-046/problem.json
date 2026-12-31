@@ -19,6 +19,11 @@
     "tex": "左心室の 1 回の拍動を圧－容積の平面で表すと，図のような 1 周の曲線になる．拍出直前の容積を $\\mathrm{EDV}$，拍出後（収縮末期）の容積を $\\mathrm{ESV}$，そのときの内圧を $P_{\\mathrm{es}}$，1 回拍出量を $\\mathrm{SV}=\\mathrm{EDV}-\\mathrm{ESV}$ とする．収縮末期の点は，次の 2 本の直線の交点として決まるというモデルを考える．\n・心筋側：収縮しきった心室の圧と容積は，心筋の収縮力で決まる直線 $P_{\\mathrm{es}}=E_{\\mathrm{es}}\\,(\\mathrm{ESV}-V_0)$ の上にある．$E_{\\mathrm{es}}$ は収縮力が強いほど大きい．\n・動脈側：送り出した血液を動脈が受け止めると圧が上がり，$P_{\\mathrm{es}}=E_{\\mathrm{a}}\\times\\mathrm{SV}$ が成り立つ．$E_{\\mathrm{a}}$ は末梢の血管が細く（抵抗が大きく）なるほど大きい．\n正常な心臓では $E_{\\mathrm{es}}=3.0\\,\\mathrm{mmHg/mL}$，$V_0=10\\,\\mathrm{mL}$，$E_{\\mathrm{a}}=1.5\\,\\mathrm{mmHg/mL}$，$\\mathrm{EDV}=130\\,\\mathrm{mL}$ である．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -45,7 +50,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "横軸に左心室の容積，縦軸に左心室の内圧をとった模式図（目盛りなし）．1 周の曲線は，左下から内圧が低いまま右の EDV まで進み，EDV で真上に上がり，容積が減りながら山なりに左へ進んで収縮末期の点（容積 ESV，内圧 P_es）に達し，真下に戻る．収縮末期の点を，横軸の V_0 から右上へのびる心筋側の直線（傾き E_es）と，横軸の EDV から左上へのびる動脈側の直線（傾き −E_a）が通る",
+   "width": 400,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -101,7 +116,14 @@
  ],
  "provenance": {
   "created": "2026-11-23",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：圧－容積の 1 周の曲線に，収縮末期の点を通る心筋側の直線（V_0 から傾き E_es）と動脈側の直線（EDV から傾き −E_a）を重ねた模式図（数値の目盛りなし）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -113,17 +135,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

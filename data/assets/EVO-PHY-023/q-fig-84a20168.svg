@@ -1,0 +1,21 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 190">
+<path d="M40 82.5L40 156" class="sk w2"/>
+<path d="M22 119.25L40 119.25" class="sk w2"/>
+<path d="M113.33 51L113.33 114" class="sk w2"/>
+<path d="M40 82.5L113.33 82.5" class="sk w2"/>
+<path d="M186.67 30L186.67 72" class="sk w2"/>
+<path d="M113.33 51L186.67 51" class="sk w2"/>
+<path d="M186.67 30L260 30" class="sk w2"/>
+<path d="M186.67 72L260 72" class="sk w2"/>
+<path d="M113.33 114L260 114" class="sk w2"/>
+<path d="M40 156L260 156" class="sk w2"/>
+<text x="186.67" y="107" class="c1">ア</text>
+<text x="150" y="44" class="c1">イ</text>
+<text x="223.33" y="23" class="c1">ウ</text>
+<text x="223.33" y="65" class="c1">エ</text>
+<text x="76.67" y="75.5" class="c1">オ</text>
+<text x="270" y="35" class="ts tn">群 P</text>
+<text x="270" y="77" class="ts tn">群 Q</text>
+<text x="270" y="119" class="ts tn">群 R</text>
+<text x="270" y="161" class="ts tn">群 O（外群）</text>
+</svg>

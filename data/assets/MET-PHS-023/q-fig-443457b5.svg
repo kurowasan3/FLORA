@@ -1,0 +1,57 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 300">
+<path d="M52 240L372 240" class="ax"/>
+<path d="M52 240L52 30" class="ax"/>
+<path d="M52 240L52 244" class="ax"/>
+<text x="52" y="257" class="tk">0</text>
+<path d="M97.71 240L97.71 244" class="ax"/>
+<text x="97.71" y="257" class="tk">20</text>
+<path d="M143.43 240L143.43 244" class="ax"/>
+<text x="143.43" y="257" class="tk">40</text>
+<path d="M189.14 240L189.14 244" class="ax"/>
+<text x="189.14" y="257" class="tk">60</text>
+<path d="M234.86 240L234.86 244" class="ax"/>
+<text x="234.86" y="257" class="tk">80</text>
+<path d="M280.57 240L280.57 244" class="ax"/>
+<text x="280.57" y="257" class="tk">100</text>
+<path d="M326.29 240L326.29 244" class="ax"/>
+<text x="326.29" y="257" class="tk">120</text>
+<path d="M372 240L372 244" class="ax"/>
+<text x="372" y="257" class="tk">140</text>
+<path d="M48 240L52 240" class="ax"/>
+<text x="45" y="244" class="tk te">-4</text>
+<path d="M48 210L52 210" class="ax"/>
+<text x="45" y="214" class="tk te">0</text>
+<path d="M48 180L52 180" class="ax"/>
+<text x="45" y="184" class="tk te">4</text>
+<path d="M48 150L52 150" class="ax"/>
+<text x="45" y="154" class="tk te">8</text>
+<path d="M48 120L52 120" class="ax"/>
+<text x="45" y="124" class="tk te">12</text>
+<path d="M48 90L52 90" class="ax"/>
+<text x="45" y="94" class="tk te">16</text>
+<path d="M48 60L52 60" class="ax"/>
+<text x="45" y="64" class="tk te">20</text>
+<path d="M48 30L52 30" class="ax"/>
+<text x="45" y="34" class="tk te">24</text>
+<text x="212" y="276" class="tn">光の強さ I</text>
+<text x="46" y="22" class="ts tn">見かけの光合成速度 G − R</text>
+<path d="M52 240L372 240" class="grid"/>
+<path d="M52 180L372 180" class="grid"/>
+<path d="M52 150L372 150" class="grid"/>
+<path d="M52 120L372 120" class="grid"/>
+<path d="M52 90L372 90" class="grid"/>
+<path d="M52 60L372 60" class="grid"/>
+<path d="M52 30L372 30" class="grid"/>
+<path d="M97.71 240L97.71 30" class="grid"/>
+<path d="M143.43 240L143.43 30" class="grid"/>
+<path d="M189.14 240L189.14 30" class="grid"/>
+<path d="M234.86 240L234.86 30" class="grid"/>
+<path d="M280.57 240L280.57 30" class="grid"/>
+<path d="M326.29 240L326.29 30" class="grid"/>
+<path d="M372 240L372 30" class="grid"/>
+<path d="M52 210L372 210" class="ax"/>
+<path d="M52 225L326.29 45L372 45" class="s2 w2"/>
+<path d="M52 213.75L120.57 168.75L372 168.75" class="s1 w2 dash"/>
+<text x="349.14" y="37" class="te c2">S（陽葉型）</text>
+<text x="349.14" y="160.75" class="te c1">H（陰葉型）</text>
+</svg>

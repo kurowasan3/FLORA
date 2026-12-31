@@ -1,0 +1,54 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 286">
+<path d="M30 77.38L30 248" class="sk w2"/>
+<path d="M18 162.69L30 162.69" class="sk w2"/>
+<path d="M63.33 40L63.33 114.75" class="sk w2"/>
+<path d="M30 77.38L63.33 77.38" class="sk w2"/>
+<path d="M63.33 40L230 40" class="sk w2"/>
+<path d="M96.67 79L96.67 150.5" class="sk w2"/>
+<path d="M63.33 114.75L96.67 114.75" class="sk w2"/>
+<path d="M196.67 66L196.67 92" class="sk w2"/>
+<path d="M96.67 79L196.67 79" class="sk w2"/>
+<path d="M196.67 66L230 66" class="sk w2"/>
+<path d="M196.67 92L230 92" class="sk w2"/>
+<path d="M130 118L130 183" class="sk w2"/>
+<path d="M96.67 150.5L130 150.5" class="sk w2"/>
+<path d="M130 118L230 118" class="sk w2"/>
+<path d="M163.33 157L163.33 209" class="sk w2"/>
+<path d="M130 183L163.33 183" class="sk w2"/>
+<path d="M196.67 144L196.67 170" class="sk w2"/>
+<path d="M163.33 157L196.67 157" class="sk w2"/>
+<path d="M196.67 144L230 144" class="sk w2"/>
+<path d="M196.67 170L230 170" class="sk w2"/>
+<path d="M196.67 196L196.67 222" class="sk w2"/>
+<path d="M163.33 209L196.67 209" class="sk w2"/>
+<path d="M196.67 196L230 196" class="sk w2"/>
+<path d="M196.67 222L230 222" class="sk w2"/>
+<path d="M30 248L230 248" class="sk w2"/>
+<text x="318" y="20" class="tn">すみ場所</text>
+<text x="238" y="45" class="ts tn">集団 A</text>
+<rect x="299" y="35" width="10" height="10" class="sk fw"/>
+<text x="316" y="45" class="ts tn">地表</text>
+<text x="238" y="71" class="ts tn">集団 B</text>
+<rect x="299" y="61" width="10" height="10" class="sk fw"/>
+<text x="316" y="71" class="ts tn">地表</text>
+<text x="238" y="97" class="ts tn">集団 C</text>
+<rect x="299" y="87" width="10" height="10" class="sk f0"/>
+<text x="316" y="97" class="ts tn">洞窟</text>
+<text x="238" y="123" class="ts tn">集団 D</text>
+<rect x="299" y="113" width="10" height="10" class="sk fw"/>
+<text x="316" y="123" class="ts tn">地表</text>
+<text x="238" y="149" class="ts tn">集団 E</text>
+<rect x="299" y="139" width="10" height="10" class="sk f0"/>
+<text x="316" y="149" class="ts tn">洞窟</text>
+<text x="238" y="175" class="ts tn">集団 F</text>
+<rect x="299" y="165" width="10" height="10" class="sk f0"/>
+<text x="316" y="175" class="ts tn">洞窟</text>
+<text x="238" y="201" class="ts tn">集団 G</text>
+<rect x="299" y="191" width="10" height="10" class="sk fw"/>
+<text x="316" y="201" class="ts tn">地表</text>
+<text x="238" y="227" class="ts tn">集団 H</text>
+<rect x="299" y="217" width="10" height="10" class="sk f0"/>
+<text x="316" y="227" class="ts tn">洞窟</text>
+<text x="238" y="253" class="ts tn">外群</text>
+<text x="298" y="253" class="ts tn">地表（別種）</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<path d="M56 230L376 230" class="grid"/>
+<path d="M56 205.5L376 205.5" class="grid"/>
+<path d="M56 181L376 181" class="grid"/>
+<path d="M56 156.5L376 156.5" class="grid"/>
+<path d="M56 132L376 132" class="grid"/>
+<path d="M56 107.5L376 107.5" class="grid"/>
+<path d="M56 83L376 83" class="grid"/>
+<path d="M56 58.5L376 58.5" class="grid"/>
+<path d="M56 34L376 34" class="grid"/>
+<path d="M56 34L56 230" class="grid"/>
+<path d="M120 34L120 230" class="grid"/>
+<path d="M184 34L184 230" class="grid"/>
+<path d="M248 34L248 230" class="grid"/>
+<path d="M312 34L312 230" class="grid"/>
+<path d="M376 34L376 230" class="grid"/>
+<path d="M56 230L376 230" class="ax"/>
+<path d="M56 230L56 34" class="ax"/>
+<path d="M56 230L56 234" class="ax"/>
+<text x="56" y="247" class="tk">0</text>
+<path d="M120 230L120 234" class="ax"/>
+<text x="120" y="247" class="tk">0.2</text>
+<path d="M184 230L184 234" class="ax"/>
+<text x="184" y="247" class="tk">0.4</text>
+<path d="M248 230L248 234" class="ax"/>
+<text x="248" y="247" class="tk">0.6</text>
+<path d="M312 230L312 234" class="ax"/>
+<text x="312" y="247" class="tk">0.8</text>
+<path d="M376 230L376 234" class="ax"/>
+<text x="376" y="247" class="tk">1</text>
+<path d="M52 230L56 230" class="ax"/>
+<text x="49" y="234" class="tk te">-2</text>
+<path d="M52 205.5L56 205.5" class="ax"/>
+<text x="49" y="209.5" class="tk te">-1</text>
+<path d="M52 181L56 181" class="ax"/>
+<text x="49" y="185" class="tk te">0</text>
+<path d="M52 156.5L56 156.5" class="ax"/>
+<text x="49" y="160.5" class="tk te">1</text>
+<path d="M52 132L56 132" class="ax"/>
+<text x="49" y="136" class="tk te">2</text>
+<path d="M52 107.5L56 107.5" class="ax"/>
+<text x="49" y="111.5" class="tk te">3</text>
+<path d="M52 83L56 83" class="ax"/>
+<text x="49" y="87" class="tk te">4</text>
+<path d="M52 58.5L56 58.5" class="ax"/>
+<text x="49" y="62.5" class="tk te">5</text>
+<path d="M52 34L56 34" class="ax"/>
+<text x="49" y="38" class="tk te">6</text>
+<text x="216" y="266" class="tn">タカ型の割合 p</text>
+<text x="50" y="26" class="ts tn">利得の期待値</text>
+<path d="M56 181L376 181" class="sk w1"/>
+<path d="M56 34L376 230" class="s2 w2"/>
+<path d="M56 107.5L376 181" class="s1 w2 dash"/>
+<path d="M248 230L248 151.6" class="sk w1 dot2"/>
+<circle cx="248" cy="151.6" r="4" class="sk f0"/>
+<text x="256" y="143.6" class="ts tn tk">(0.6, 1.2)</text>
+<text x="162" y="92.8" class="ts tn c2">タカ型 6−8p</text>
+<text x="65.6" y="143.03" class="ts tn c1">ハト型 3−3p</text>
+<path d="M152 68.3L232 68.3" class="sk w2"/>
+<path d="M232 68.3L224.63 71.42L224.63 65.18Z" class="f0 nos"/>
+<path d="M369.6 68.3L273.6 68.3" class="sk w2"/>
+<path d="M273.6 68.3L280.97 65.18L280.97 71.42Z" class="f0 nos"/>
+<text x="190.4" y="60.3" class="tn tk">タカ型が増える</text>
+<text x="321.6" y="60.3" class="tn tk">タカ型が減る</text>
+</svg>

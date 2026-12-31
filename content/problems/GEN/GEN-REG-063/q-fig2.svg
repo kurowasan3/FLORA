@@ -1,0 +1,21 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 118">
+<path d="M10 64L410 64" class="sk w2"/>
+<rect x="20" y="51" width="70" height="26" class="sk w1 b5"/>
+<text x="55" y="68" class="tk">G1</text>
+<rect x="100" y="51" width="30" height="26" class="sk w1 b3"/>
+<text x="115" y="68" class="tk">p</text>
+<rect x="190" y="51" width="40" height="26" class="sk w1 b1"/>
+<text x="210" y="68" class="tk">K</text>
+<rect x="290" y="51" width="30" height="26" class="sk w1 b3"/>
+<text x="305" y="68" class="tk">p</text>
+<rect x="330" y="51" width="70" height="26" class="sk w1 b5"/>
+<text x="365" y="68" class="tk">G2</text>
+<text x="160" y="92" class="tk tn">2 kb</text>
+<text x="260" y="92" class="tk tn">2 kb</text>
+<path d="M98 40L60 40" class="sk w1"/>
+<path d="M60 40L66.45 37.27L66.45 42.73Z" class="f0 nos"/>
+<path d="M322 40L360 40" class="sk w1"/>
+<path d="M360 40L353.55 42.73L353.55 37.27Z" class="f0 nos"/>
+<text x="55" y="34" class="te tk tn">転写</text>
+<text x="365" y="34" class="ts tk tn">転写</text>
+</svg>

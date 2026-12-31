@@ -1,0 +1,23 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250">
+<circle cx="250" cy="128" r="34" class="sk b9"/>
+<text x="250" y="133" class="tl">Z</text>
+<path d="M284 128L404 128" class="sk w2"/>
+<path d="M40 50C130 50 154 102 218 102" class="sk w2"/>
+<circle cx="223" cy="102" r="6" class="sk b7"/>
+<text x="32" y="55" class="te tl">P</text>
+<path d="M74 28L74 47" class="s2 w2"/>
+<path d="M70 42L74 48L78 42" class="s2 w2"/>
+<path d="M40 128C130 128 140 128 204 128" class="sk w2"/>
+<circle cx="209" cy="128" r="6" class="sk b7"/>
+<text x="32" y="133" class="te tl">Q</text>
+<path d="M74 106L74 125" class="s2 w2"/>
+<path d="M70 120L74 126L78 120" class="s2 w2"/>
+<path d="M40 206C130 206 154 154 218 154" class="sk w2"/>
+<circle cx="223" cy="154" r="6" class="sk b7"/>
+<text x="32" y="211" class="te tl">R</text>
+<path d="M74 184L74 203" class="s2 w2"/>
+<path d="M70 198L74 204L78 198" class="s2 w2"/>
+<text x="74" y="18" class="tn tk c2">刺激電極</text>
+<path d="M306 44L256 120" class="s1 w2"/>
+<text x="308" y="38" class="ts tn tk c1">記録電極（微小電極）</text>
+</svg>

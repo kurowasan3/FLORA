@@ -1,0 +1,22 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+<rect x="110" y="14" width="180" height="40" rx="6" class="sk b8"/>
+<text x="200" y="39">大気の CO<tspan baseline-shift="sub" font-size="75%">2</tspan></text>
+<rect x="20" y="150" width="140" height="56" rx="6" class="sk b5"/>
+<text x="90" y="174">植物体</text>
+<text x="90" y="194" class="tn">炭素量 B</text>
+<rect x="240" y="150" width="140" height="56" rx="6" class="sk b11"/>
+<text x="310" y="174">土壌有機物</text>
+<text x="310" y="194" class="tn">炭素量 S</text>
+<path d="M130 56L80 146" class="sk w2"/>
+<path d="M80 146L80.86 138.05L86.3 141.07Z" class="f0 nos"/>
+<text x="92" y="92" class="te tn">純生産量</text>
+<text x="92" y="110" class="te tn">N</text>
+<path d="M162 178L236 178" class="sk w2"/>
+<path d="M236 178L228.63 181.12L228.63 174.88Z" class="f0 nos"/>
+<text x="199" y="166" class="tn tk">枯死・落葉</text>
+<text x="199" y="200" class="tn">B/τ<tspan baseline-shift="sub" font-size="75%">B</tspan></text>
+<path d="M320 146L270 56" class="sk w2"/>
+<path d="M270 56L276.3 60.93L270.86 63.95Z" class="f0 nos"/>
+<text x="306" y="92" class="ts tn">分解者の呼吸</text>
+<text x="306" y="110" class="ts tn">S/τ<tspan baseline-shift="sub" font-size="75%">S</tspan></text>
+</svg>

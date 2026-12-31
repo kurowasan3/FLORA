@@ -1,0 +1,34 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250">
+<text x="110" y="22" class="tn">ベクター P（4000 bp）</text>
+<circle cx="110" cy="130" r="74" class="sk w2"/>
+<path d="M71.3 66.9A74 74 0 0 1 101.9 56.4" class="s3 w3"/>
+<path d="M98.42 56.91L103.88 56.45" class="s3 w3"/>
+<path d="M103.88 56.45L95.92 60.64L95.32 53.66Z" class="f3 nos"/>
+<text x="93.16" y="84.8" class="tn c3">Pr</text>
+<path d="M143.6 195.9A74 74 0 0 1 57.7 182.3" class="s1 w3"/>
+<text x="101.87" y="185.36" class="tn c1">kan</text>
+<path d="M36.9 141.6A74 74 0 0 1 39.6 107.1" class="s4 w3"/>
+<text x="58.16" y="129.92" class="tn c4">ori</text>
+<path d="M110 64L110 48" class="s2 w3"/>
+<text x="110" y="41" class="c2">E</text>
+<path d="M176 130L192 130" class="sk w3"/>
+<text x="204" y="135">H</text>
+<text x="190.37" y="57.63" class="tk">1000 bp</text>
+<path d="M118.3 42.4A88 88 0 0 1 197.6 121.7" class="s0 w1"/>
+<text x="110" y="134" class="tk">時計回り</text>
+<text x="318" y="72" class="tn">断片 Q（1500 bp）</text>
+<rect x="236" y="121" width="164" height="18" class="sk b1"/>
+<path d="M246 130L390 130" class="sk w1"/>
+<path d="M390 130L384.47 132.34L384.47 127.66Z" class="f0 nos"/>
+<text x="318" y="114" class="tk">遺伝子 G →</text>
+<path d="M279.73 117L279.73 143" class="sk w3"/>
+<text x="279.73" y="158">H</text>
+<path d="M236 168L279.73 168" class="s0 w1"/>
+<path d="M236 164L236 172" class="s0 w1"/>
+<path d="M279.73 164L279.73 172" class="s0 w1"/>
+<text x="257.87" y="184" class="tk">400 bp</text>
+<text x="236" y="206" class="tn">端 a</text>
+<text x="400" y="206" class="tn">端 b</text>
+<path d="M236 142L236 192" class="s0 w1 dot2"/>
+<path d="M400 142L400 192" class="s0 w1 dot2"/>
+</svg>

@@ -1,0 +1,55 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect x="78" y="42" width="312" height="228" rx="4" class="b8 nos"/>
+<text x="70" y="52" class="tl te">−</text>
+<text x="70" y="270" class="te">＋</text>
+<text x="109" y="34">M</text>
+<rect x="94" y="46" width="30" height="6" class="fw s0 w1"/>
+<rect x="92" y="244.09" width="34" height="4" class="f0 nos"/>
+<rect x="92" y="214.38" width="34" height="4" class="f0 nos"/>
+<rect x="92" y="193.3" width="34" height="4" class="f0 nos"/>
+<rect x="92" y="176.95" width="34" height="4" class="f0 nos"/>
+<rect x="92" y="163.59" width="34" height="4" class="f0 nos"/>
+<rect x="92" y="142.5" width="34" height="4" class="f0 nos"/>
+<rect x="92" y="126.15" width="34" height="4" class="f0 nos"/>
+<rect x="92" y="112.79" width="34" height="4" class="f0 nos"/>
+<rect x="92" y="91.71" width="34" height="4" class="f0 nos"/>
+<rect x="92" y="75.36" width="34" height="4" class="f0 nos"/>
+<text x="159" y="34">O</text>
+<rect x="144" y="46" width="30" height="6" class="fw s0 w1"/>
+<rect x="142" y="214.38" width="34" height="4" class="f0 nos"/>
+<rect x="142" y="126.15" width="34" height="4" class="f0 nos"/>
+<rect x="142" y="152.29" width="34" height="4" class="f0 nos"/>
+<text x="209" y="34">S1</text>
+<rect x="194" y="46" width="30" height="6" class="fw s0 w1"/>
+<rect x="192" y="214.38" width="34" height="4" class="f0 nos"/>
+<rect x="192" y="193.3" width="34" height="4" class="f0 nos"/>
+<rect x="192" y="163.59" width="34" height="4" class="f0 nos"/>
+<rect x="192" y="176.95" width="34" height="4" class="f0 nos"/>
+<rect x="192" y="244.09" width="34" height="4" class="f0 nos"/>
+<text x="259" y="34">S2</text>
+<rect x="244" y="46" width="30" height="6" class="fw s0 w1"/>
+<rect x="242" y="214.38" width="34" height="4" class="f0 nos"/>
+<rect x="242" y="193.3" width="34" height="4" class="f0 nos"/>
+<rect x="242" y="163.59" width="34" height="4" class="f0 nos"/>
+<rect x="242" y="152.29" width="34" height="4" class="f0 nos"/>
+<text x="309" y="34">S3</text>
+<rect x="294" y="46" width="30" height="6" class="fw s0 w1"/>
+<rect x="292" y="106.93" width="34" height="4" class="f0 nos"/>
+<rect x="292" y="152.29" width="34" height="4" class="f0 nos"/>
+<text x="359" y="34">S4</text>
+<rect x="344" y="46" width="30" height="6" class="fw s0 w1"/>
+<rect x="342" y="106.93" width="34" height="4" class="f0 nos"/>
+<rect x="342" y="193.3" width="34" height="4" class="f0 nos"/>
+<rect x="342" y="214.38" width="34" height="4" class="f0 nos"/>
+<text x="62" y="250.09" class="tk te">1.0</text>
+<text x="62" y="220.38" class="tk te">1.5</text>
+<text x="62" y="199.3" class="tk te">2.0</text>
+<text x="62" y="182.95" class="tk te">2.5</text>
+<text x="62" y="169.59" class="tk te">3.0</text>
+<text x="62" y="148.5" class="tk te">4.0</text>
+<text x="62" y="132.15" class="tk te">5.0</text>
+<text x="62" y="118.79" class="tk te">6.0</text>
+<text x="62" y="97.71" class="tk te">8.0</text>
+<text x="62" y="81.36" class="tk te">10.0</text>
+<text x="44" y="28" class="tk te">（kb）</text>
+</svg>

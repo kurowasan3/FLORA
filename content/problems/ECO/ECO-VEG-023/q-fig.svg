@@ -1,0 +1,64 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<text x="48" y="82" class="tn">第 1 層</text>
+<text x="48" y="126" class="tn">第 2 層</text>
+<path d="M90 100L410 100" class="grid"/>
+<text x="48" y="170" class="tn">第 3 層</text>
+<path d="M90 144L410 144" class="grid"/>
+<text x="48" y="214" class="tn">第 4 層</text>
+<path d="M90 188L410 188" class="grid"/>
+<path d="M90 236L410 236" class="sk w2"/>
+<text x="410" y="254" class="te tn tk">地面</text>
+<text x="170" y="18">型 A</text>
+<path d="M130 28L130 52" class="s3 w2"/>
+<path d="M130 52L127.27 45.55L132.73 45.55Z" class="f3 nos"/>
+<path d="M170 28L170 52" class="s3 w2"/>
+<path d="M170 52L167.27 45.55L172.73 45.55Z" class="f3 nos"/>
+<path d="M210 28L210 52" class="s3 w2"/>
+<path d="M210 52L207.27 45.55L212.73 45.55Z" class="f3 nos"/>
+<ellipse cx="126" cy="78" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M107 78L145 78" class="s0 w1"/>
+<ellipse cx="170" cy="78" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M151 78L189 78" class="s0 w1"/>
+<ellipse cx="214" cy="78" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M195 78L233 78" class="s0 w1"/>
+<ellipse cx="126" cy="122" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M107 122L145 122" class="s0 w1"/>
+<ellipse cx="170" cy="122" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M151 122L189 122" class="s0 w1"/>
+<ellipse cx="214" cy="122" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M195 122L233 122" class="s0 w1"/>
+<ellipse cx="126" cy="166" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M107 166L145 166" class="s0 w1"/>
+<ellipse cx="170" cy="166" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M151 166L189 166" class="s0 w1"/>
+<ellipse cx="214" cy="166" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M195 166L233 166" class="s0 w1"/>
+<ellipse cx="126" cy="210" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M107 210L145 210" class="s0 w1"/>
+<ellipse cx="170" cy="210" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M151 210L189 210" class="s0 w1"/>
+<ellipse cx="214" cy="210" rx="19" ry="4" class="b5 s0 w1"/>
+<path d="M195 210L233 210" class="s0 w1"/>
+<text x="330" y="18">型 B</text>
+<path d="M290 28L290 52" class="s3 w2"/>
+<path d="M290 52L287.27 45.55L292.73 45.55Z" class="f3 nos"/>
+<path d="M330 28L330 52" class="s3 w2"/>
+<path d="M330 52L327.27 45.55L332.73 45.55Z" class="f3 nos"/>
+<path d="M370 28L370 52" class="s3 w2"/>
+<path d="M370 52L367.27 45.55L372.73 45.55Z" class="f3 nos"/>
+<ellipse cx="286" cy="78" rx="18" ry="4" transform="rotate(68 286 78)" class="b5 s0 w1"/>
+<ellipse cx="330" cy="78" rx="18" ry="4" transform="rotate(-68 330 78)" class="b5 s0 w1"/>
+<ellipse cx="374" cy="78" rx="18" ry="4" transform="rotate(68 374 78)" class="b5 s0 w1"/>
+<ellipse cx="286" cy="122" rx="18" ry="4" transform="rotate(68 286 122)" class="b5 s0 w1"/>
+<ellipse cx="330" cy="122" rx="18" ry="4" transform="rotate(-68 330 122)" class="b5 s0 w1"/>
+<ellipse cx="374" cy="122" rx="18" ry="4" transform="rotate(68 374 122)" class="b5 s0 w1"/>
+<ellipse cx="286" cy="166" rx="18" ry="4" transform="rotate(68 286 166)" class="b5 s0 w1"/>
+<ellipse cx="330" cy="166" rx="18" ry="4" transform="rotate(-68 330 166)" class="b5 s0 w1"/>
+<ellipse cx="374" cy="166" rx="18" ry="4" transform="rotate(68 374 166)" class="b5 s0 w1"/>
+<ellipse cx="286" cy="210" rx="18" ry="4" transform="rotate(68 286 210)" class="b5 s0 w1"/>
+<ellipse cx="330" cy="210" rx="18" ry="4" transform="rotate(-68 330 210)" class="b5 s0 w1"/>
+<ellipse cx="374" cy="210" rx="18" ry="4" transform="rotate(68 374 210)" class="b5 s0 w1"/>
+<text x="170" y="272" class="tn tk">葉がほぼ水平</text>
+<text x="330" y="272" class="tn tk">葉が立っている</text>
+<text x="250" y="40" class="tn c3">光</text>
+</svg>

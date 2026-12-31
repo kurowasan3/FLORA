@@ -1,0 +1,63 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<text x="64" y="35" class="te tn">第 0 世代</text>
+<text x="64" y="97" class="te tn">第 1 世代</text>
+<text x="64" y="159" class="te tn">第 2 世代</text>
+<text x="64" y="221" class="te tn">第 3 世代</text>
+<text x="64" y="283" class="te tn">第 4 世代</text>
+<path d="M130 44L130 78" class="sk w1"/>
+<path d="M271.15 38.85L216.85 83.15" class="sk w1"/>
+<path d="M282 44L282 78" class="sk w1"/>
+<path d="M358 44L358 78" class="sk w1"/>
+<path d="M130 106L130 140" class="sk w1"/>
+<path d="M271.15 100.85L216.85 145.15" class="sk w1"/>
+<path d="M282 106L282 140" class="sk w1"/>
+<path d="M292.85 100.85L347.15 145.15" class="sk w1"/>
+<path d="M195.15 162.85L140.85 207.15" class="sk w1"/>
+<path d="M140.85 162.85L195.15 207.15" class="sk w1"/>
+<path d="M282 168L282 202" class="sk w1"/>
+<path d="M218.96 159.29L345.04 210.71" class="sk w1"/>
+<path d="M130 230L130 264" class="sk w1"/>
+<path d="M271.15 224.85L216.85 269.15" class="sk w1"/>
+<path d="M347.15 224.85L292.85 269.15" class="sk w1"/>
+<path d="M143.51 219.67L344.49 274.33" class="sk w1"/>
+<circle cx="130" cy="30" r="14" class="fw sk w1"/>
+<text x="130" y="35" class="tn">A</text>
+<circle cx="206" cy="30" r="14" class="fw sk w1"/>
+<text x="206" y="35" class="tn">B</text>
+<circle cx="282" cy="30" r="14" class="fw sk w1"/>
+<text x="282" y="35" class="tn">C</text>
+<circle cx="358" cy="30" r="14" class="fw sk w1"/>
+<text x="358" y="35" class="tn">D</text>
+<circle cx="130" cy="92" r="14" class="fw sk w1"/>
+<text x="130" y="97" class="tn">1</text>
+<circle cx="206" cy="92" r="14" class="fw sk w1"/>
+<text x="206" y="97" class="tn">2</text>
+<circle cx="282" cy="92" r="14" class="fw sk w1"/>
+<text x="282" y="97" class="tn">3</text>
+<circle cx="358" cy="92" r="14" class="fw sk w1"/>
+<text x="358" y="97" class="tn">4</text>
+<circle cx="130" cy="154" r="14" class="fw sk w1"/>
+<text x="130" y="159" class="tn">5</text>
+<circle cx="206" cy="154" r="14" class="fw sk w1"/>
+<text x="206" y="159" class="tn">6</text>
+<circle cx="282" cy="154" r="14" class="fw sk w1"/>
+<text x="282" y="159" class="tn">7</text>
+<circle cx="358" cy="154" r="14" class="fw sk w1"/>
+<text x="358" y="159" class="tn">8</text>
+<circle cx="130" cy="216" r="14" class="fw sk w1"/>
+<text x="130" y="221" class="tn">9</text>
+<circle cx="206" cy="216" r="14" class="fw sk w1"/>
+<text x="206" y="221" class="tn">10</text>
+<circle cx="282" cy="216" r="14" class="fw sk w1"/>
+<text x="282" y="221" class="tn">11</text>
+<circle cx="358" cy="216" r="14" class="fw sk w1"/>
+<text x="358" y="221" class="tn">12</text>
+<circle cx="130" cy="278" r="14" class="fw sk w1"/>
+<text x="130" y="283" class="tn">13</text>
+<circle cx="206" cy="278" r="14" class="fw sk w1"/>
+<text x="206" y="283" class="tn">14</text>
+<circle cx="282" cy="278" r="14" class="fw sk w1"/>
+<text x="282" y="283" class="tn">15</text>
+<circle cx="358" cy="278" r="14" class="fw sk w1"/>
+<text x="358" y="283" class="tn">16</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect x="78" y="38" width="314" height="238" rx="4" class="s0 w1"/>
+<text x="70" y="50" class="te tl">−</text>
+<text x="70" y="274" class="te tn">＋</text>
+<text x="110" y="30" class="tn">M</text>
+<rect x="95" y="44" width="30" height="6" class="sk w1 fw"/>
+<rect x="96" y="72.74" width="28" height="4" class="f0 nos"/>
+<rect x="96" y="85.44" width="28" height="4" class="f0 nos"/>
+<rect x="96" y="100.99" width="28" height="4" class="f0 nos"/>
+<rect x="96" y="121.03" width="28" height="4" class="f0 nos"/>
+<rect x="96" y="133.73" width="28" height="4" class="f0 nos"/>
+<rect x="96" y="149.28" width="28" height="4" class="f0 nos"/>
+<rect x="96" y="169.32" width="28" height="4" class="f0 nos"/>
+<rect x="96" y="197.56" width="28" height="4" class="f0 nos"/>
+<rect x="96" y="245.85" width="28" height="4" class="f0 nos"/>
+<text x="160" y="30" class="tn">c1</text>
+<rect x="145" y="44" width="30" height="6" class="sk w1 fw"/>
+<rect x="146" y="145.88" width="28" height="4" class="f0 nos"/>
+<rect x="146" y="112.31" width="28" height="4" class="f0 nos"/>
+<text x="210" y="30" class="tn">c2</text>
+<rect x="195" y="44" width="30" height="6" class="sk w1 fw"/>
+<rect x="196" y="174.12" width="28" height="4" class="f0 nos"/>
+<rect x="196" y="99.27" width="28" height="4" class="f0 nos"/>
+<text x="260" y="30" class="tn">c3</text>
+<rect x="245" y="44" width="30" height="6" class="sk w1 fw"/>
+<rect x="246" y="100.99" width="28" height="4" class="f0 nos"/>
+<text x="310" y="30" class="tn">c4</text>
+<rect x="295" y="44" width="30" height="6" class="sk w1 fw"/>
+<rect x="296" y="174.12" width="28" height="4" class="f0 nos"/>
+<rect x="296" y="99.27" width="28" height="4" class="f0 nos"/>
+<text x="360" y="30" class="tn">c5</text>
+<rect x="345" y="44" width="30" height="6" class="sk w1 fw"/>
+<rect x="346" y="145.88" width="28" height="4" class="f0 nos"/>
+<rect x="346" y="112.31" width="28" height="4" class="f0 nos"/>
+<text x="90" y="78.74" class="tk te">6000</text>
+<text x="90" y="91.44" class="tk te">5000</text>
+<text x="90" y="106.99" class="tk te">4000</text>
+<text x="90" y="127.03" class="tk te">3000</text>
+<text x="90" y="139.73" class="tk te">2500</text>
+<text x="90" y="155.28" class="tk te">2000</text>
+<text x="90" y="175.32" class="tk te">1500</text>
+<text x="90" y="203.56" class="tk te">1000</text>
+<text x="90" y="251.85" class="tk te">500</text>
+<text x="90" y="30" class="tk te">（bp）</text>
+</svg>

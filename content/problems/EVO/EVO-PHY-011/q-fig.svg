@@ -1,0 +1,59 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170">
+<text x="72" y="20" class="tl">ア</text>
+<path d="M88 68L88 94" class="sk w2"/>
+<path d="M88 68L116 68" class="sk w2"/>
+<path d="M88 94L116 94" class="sk w2"/>
+<path d="M88 120L88 146" class="sk w2"/>
+<path d="M88 120L116 120" class="sk w2"/>
+<path d="M88 146L116 146" class="sk w2"/>
+<path d="M58 81L58 133" class="sk w2"/>
+<path d="M58 81L88 81" class="sk w2"/>
+<path d="M58 133L88 133" class="sk w2"/>
+<path d="M28 42L28 107" class="sk w2"/>
+<path d="M28 42L116 42" class="sk w2"/>
+<path d="M28 107L58 107" class="sk w2"/>
+<path d="M18 74.5L28 74.5" class="sk w2"/>
+<text x="122" y="47" class="ts">O</text>
+<text x="122" y="73" class="ts">W</text>
+<text x="122" y="99" class="ts">X</text>
+<text x="122" y="125" class="ts">Y</text>
+<text x="122" y="151" class="ts">Z</text>
+<text x="212" y="20" class="tl">イ</text>
+<path d="M228 68L228 94" class="sk w2"/>
+<path d="M228 68L256 68" class="sk w2"/>
+<path d="M228 94L256 94" class="sk w2"/>
+<path d="M228 120L228 146" class="sk w2"/>
+<path d="M228 120L256 120" class="sk w2"/>
+<path d="M228 146L256 146" class="sk w2"/>
+<path d="M198 81L198 133" class="sk w2"/>
+<path d="M198 81L228 81" class="sk w2"/>
+<path d="M198 133L228 133" class="sk w2"/>
+<path d="M168 42L168 107" class="sk w2"/>
+<path d="M168 42L256 42" class="sk w2"/>
+<path d="M168 107L198 107" class="sk w2"/>
+<path d="M158 74.5L168 74.5" class="sk w2"/>
+<text x="262" y="47" class="ts">O</text>
+<text x="262" y="73" class="ts">W</text>
+<text x="262" y="99" class="ts">Y</text>
+<text x="262" y="125" class="ts">X</text>
+<text x="262" y="151" class="ts">Z</text>
+<text x="352" y="20" class="tl">ウ</text>
+<path d="M368 68L368 94" class="sk w2"/>
+<path d="M368 68L396 68" class="sk w2"/>
+<path d="M368 94L396 94" class="sk w2"/>
+<path d="M368 120L368 146" class="sk w2"/>
+<path d="M368 120L396 120" class="sk w2"/>
+<path d="M368 146L396 146" class="sk w2"/>
+<path d="M338 81L338 133" class="sk w2"/>
+<path d="M338 81L368 81" class="sk w2"/>
+<path d="M338 133L368 133" class="sk w2"/>
+<path d="M308 42L308 107" class="sk w2"/>
+<path d="M308 42L396 42" class="sk w2"/>
+<path d="M308 107L338 107" class="sk w2"/>
+<path d="M298 74.5L308 74.5" class="sk w2"/>
+<text x="402" y="47" class="ts">O</text>
+<text x="402" y="73" class="ts">W</text>
+<text x="402" y="99" class="ts">Z</text>
+<text x="402" y="125" class="ts">X</text>
+<text x="402" y="151" class="ts">Y</text>
+</svg>

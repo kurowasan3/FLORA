@@ -586,6 +586,31 @@ body.immersive #mascot:not(.talk) { opacity: 0; }
 }
 :root[data-theme="dark"] { --fig-force: #f08572; --fig-vel: #8eaaf5; --fig-comp: #b9a3ef; --fig-cur: #e6b45c; }
 
+/* グラフ・模式図（tools/figlib.py が書く SVG。class="dg" なので明暗の設定に合わせて塗る） */
+svg.dg .s0 { stroke: var(--dg-line); } svg.dg .s1 { stroke: var(--fig-vel); } svg.dg .s2 { stroke: var(--fig-force); }
+svg.dg .s3 { stroke: var(--fig-cur); } svg.dg .s4 { stroke: var(--fig-comp); } svg.dg .sk { stroke: var(--dg-ink); }
+svg.dg .w2 { stroke-width: 2.2; } svg.dg .w3 { stroke-width: 3; } svg.dg .w1 { stroke-width: 1; }
+svg.dg .dash { stroke-dasharray: 6 4; } svg.dg .dot2 { stroke-dasharray: 1.5 3.5; }
+svg.dg .ax { stroke: var(--dg-ink); stroke-width: 1.2; } svg.dg .grid { stroke: var(--line); stroke-width: .8; }
+svg.dg .f0 { fill: var(--dg-ink); } svg.dg .f1 { fill: var(--fig-vel); } svg.dg .f2 { fill: var(--fig-force); }
+svg.dg .f3 { fill: var(--fig-cur); } svg.dg .f4 { fill: var(--fig-comp); } svg.dg .fw { fill: var(--card); }
+svg.dg .fl { fill: var(--dg-line); }
+svg.dg .b1 { fill: var(--g-blue); } svg.dg .b2 { fill: var(--g-red); } svg.dg .b3 { fill: var(--g-orange); } svg.dg .b4 { fill: var(--g-purple); }
+svg.dg .b5 { fill: var(--g-green); } svg.dg .b6 { fill: var(--g-green2); } svg.dg .b7 { fill: var(--g-yellow); } svg.dg .b8 { fill: var(--g-gray); }
+svg.dg .b9 { fill: var(--g-pink); } svg.dg .b10 { fill: var(--g-teal); } svg.dg .b11 { fill: var(--g-brown); }
+svg.dg .nos { stroke: none; }
+/* 白い紙の上に描く図（本文が「黒塗り」など色で意味を決めている図。ダークでもライトの色のまま） */
+svg.dg.pp { --dg-ink: #1c1d21; --dg-line: #4a5060; --card: #ffffff; --line: #e4e1d8;
+  --fig-force: #c2412f; --fig-vel: #2f5bd3; --fig-comp: #7a5bc7; --fig-cur: #b7791f;
+  --g-green: #d5ebc6; --g-green2: #a9d58f; --g-orange: #f9d8b0; --g-blue: #cde2f5; --g-red: #f5c4bc; --g-purple: #e0d2f2;
+  --g-yellow: #fbeca6; --g-pink: #f7d0e1; --g-gray: #ece9e2; --g-teal: #c6ebe4; --g-brown: #e4cfb6; --g-white: #fbfaf7;
+  background: #fff; border-radius: 10px; }
+svg.dg.ch text { fill: var(--dg-ink); }
+svg.dg tspan, .dg svg tspan { stroke: none; fill: inherit; }
+svg.dg text.ts { text-anchor: start; } svg.dg text.te { text-anchor: end; }
+svg.dg text.tn { font-weight: 500; } svg.dg text.tk { font-size: 11px; font-weight: 500; } svg.dg text.tl { font-size: 15px; }
+svg.dg text.c1 { fill: var(--fig-vel); } svg.dg text.c2 { fill: var(--fig-force); } svg.dg text.c3 { fill: var(--fig-cur); } svg.dg text.c4 { fill: var(--fig-comp); }
+
 /* 図（本文中の枠に figures.js が中身を入れる） */
 figure.pfig { margin: 14px 0; text-align: center; color: var(--ink); }
 figure.pfig[hidden] { display: none; }

@@ -1,0 +1,34 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 210">
+<text x="14" y="69" class="ts tn">正常</text>
+<rect x="182.2" y="55" width="164" height="18" class="nos b7"/>
+<rect x="75.6" y="57" width="344.4" height="14" rx="7" class="sk"/>
+<ellipse cx="69.6" cy="64" rx="8" ry="9" class="sk f0"/>
+<path d="M92 57L92 71" class="sk w2"/>
+<text x="92" y="50" class="tn">A</text>
+<path d="M157.6 57L157.6 71" class="sk w2"/>
+<text x="157.6" y="50" class="tn">B</text>
+<path d="M215 57L215 71" class="sk w2"/>
+<text x="215" y="50" class="tn">C</text>
+<path d="M313.4 57L313.4 71" class="sk w2"/>
+<text x="313.4" y="50" class="tn">D</text>
+<path d="M387.2 57L387.2 71" class="sk w2"/>
+<text x="387.2" y="50" class="tn">E</text>
+<text x="14" y="155" class="ts tn">逆位</text>
+<rect x="182.2" y="141" width="164" height="18" class="nos b7"/>
+<rect x="75.6" y="143" width="344.4" height="14" rx="7" class="sk"/>
+<ellipse cx="69.6" cy="150" rx="8" ry="9" class="sk f0"/>
+<path d="M92 143L92 157" class="sk w2"/>
+<text x="92" y="136" class="tn">a</text>
+<path d="M157.6 143L157.6 157" class="sk w2"/>
+<text x="157.6" y="136" class="tn">b</text>
+<path d="M215 143L215 157" class="sk w2"/>
+<text x="215" y="136" class="tn">d</text>
+<path d="M313.4 143L313.4 157" class="sk w2"/>
+<text x="313.4" y="136" class="tn">c</text>
+<path d="M387.2 143L387.2 157" class="sk w2"/>
+<text x="387.2" y="136" class="tn">e</text>
+<path d="M182.2 76L182.2 124" class="s0 w1 dash"/>
+<path d="M346.2 76L346.2 124" class="s0 w1 dash"/>
+<text x="264.2" y="111" class="tn">逆位した区間</text>
+<text x="69.6" y="180" class="tn">動原体</text>
+</svg>

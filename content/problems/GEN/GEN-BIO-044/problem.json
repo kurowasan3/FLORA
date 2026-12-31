@@ -19,6 +19,16 @@
     "tex": "ある遺伝性の病気の原因遺伝子について，図1 の家族（1〜5）の血液から DNA をとり，PCR 法で原因遺伝子の一部（600 塩基対）を増幅した．これをある制限酵素で処理して電気泳動すると，図2 の結果が得られた．正常な遺伝子と病気の原因となる遺伝子は 1 塩基だけ異なり，この違いによってこの制限酵素の認識配列が生じたり失われたりする．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig1",
+    "placement": "block"
+   },
+   {
+    "type": "figure",
+    "ref": "q-fig2",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -41,7 +51,28 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig1",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "家系図。正常な男性 1 と正常な女性 2 が夫婦で，その子は発症した男性 3，正常な女性 4，正常な女性 5 の 3 人",
+   "caption": "図1",
+   "width": 320,
+   "format": "svg",
+   "src": "q-fig1.svg"
+  },
+  {
+   "id": "q-fig2",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "電気泳動の結果。上が − 極。レーン M は長さの目印（100〜700 塩基対）。1・2・5 は 600・400・200 塩基対の 3 本，3 は 400・200 塩基対の 2 本，4 は 600 塩基対の 1 本のバンドを示す",
+   "caption": "図2",
+   "width": 360,
+   "format": "svg",
+   "src": "q-fig2.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -94,7 +125,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：図1 に家系図（1 正常男性・2 正常女性，子は 3 発症男性・4 正常女性・5 正常女性），図2 に 1〜5 の PCR 産物の制限酵素処理後の電気泳動像（長さの目印つき）を描いた"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -106,17 +144,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：B 要注意。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

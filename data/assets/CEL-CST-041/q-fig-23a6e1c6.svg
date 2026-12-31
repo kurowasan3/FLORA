@@ -1,0 +1,61 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<circle cx="170" cy="150" r="122" class="sk w2 b10"/>
+<circle cx="170" cy="150" r="116" class="fw nos"/>
+<circle cx="170" cy="150" r="116" class="s0 w1 dot2"/>
+<circle cx="177" cy="66" r="9" class="sk b8"/>
+<circle cx="163" cy="66" r="9" class="sk b8"/>
+<path d="M163 74.1L170 110" class="s0 w1"/>
+<path d="M155.0 71.0 L141.0 71.0 l0.0 -3.0" class="s2 w2"/>
+<path d="M155.0 62.0 L143.0 62.0 l0.0 -3.0" class="s2 w2"/>
+<circle cx="229.36" cy="90.15" r="9" class="sk b8"/>
+<circle cx="218.63" cy="81.15" r="9" class="sk b8"/>
+<path d="M213.43 87.36L195.71 119.36" class="s0 w1"/>
+<path d="M209.3 79.8 L198.6 70.8 l1.9 -2.3" class="s2 w2"/>
+<path d="M215.1 72.9 L205.9 65.2 l1.9 -2.3" class="s2 w2"/>
+<circle cx="253.94" cy="142.31" r="9" class="sk b8"/>
+<circle cx="251.51" cy="128.52" r="9" class="sk b8"/>
+<path d="M243.53 129.93L209.39 143.05" class="s0 w1"/>
+<path d="M245.2 121.5 L242.8 107.7 l3.0 -0.5" class="s2 w2"/>
+<path d="M254.1 119.9 L252.0 108.1 l3.0 -0.5" class="s2 w2"/>
+<circle cx="239.25" cy="198.06" r="9" class="sk b8"/>
+<circle cx="246.25" cy="185.94" r="9" class="sk b8"/>
+<path d="M239.23 181.89L204.64 170" class="s0 w1"/>
+<path d="M245.9 176.5 L252.9 164.4 l2.6 1.5" class="s2 w2"/>
+<path d="M253.7 181.0 L259.7 170.6 l2.6 1.5" class="s2 w2"/>
+<circle cx="192.15" cy="231.33" r="9" class="sk b8"/>
+<circle cx="205.31" cy="226.54" r="9" class="sk b8"/>
+<path d="M202.54 218.93L183.68 187.59" class="s0 w1"/>
+<path d="M211.1 219.1 L224.3 214.3 l1.0 2.8" class="s2 w2"/>
+<path d="M214.2 227.6 L225.5 223.5 l1.0 2.8" class="s2 w2"/>
+<circle cx="134.69" cy="226.54" r="9" class="sk b8"/>
+<circle cx="147.85" cy="231.33" r="9" class="sk b8"/>
+<path d="M150.62 223.72L156.32 187.59" class="s0 w1"/>
+<path d="M157.1 229.4 L170.2 234.2 l-1.0 2.8" class="s2 w2"/>
+<path d="M154.0 237.8 L165.3 241.9 l-1.0 2.8" class="s2 w2"/>
+<circle cx="93.75" cy="185.94" r="9" class="sk b8"/>
+<circle cx="100.75" cy="198.06" r="9" class="sk b8"/>
+<path d="M107.77 194.01L135.36 170" class="s0 w1"/>
+<path d="M109.1 202.5 L116.1 214.6 l-2.6 1.5" class="s2 w2"/>
+<path d="M101.3 207.0 L107.3 217.4 l-2.6 1.5" class="s2 w2"/>
+<circle cx="88.49" cy="128.52" r="9" class="sk b8"/>
+<circle cx="86.06" cy="142.31" r="9" class="sk b8"/>
+<path d="M94.04 143.71L130.61 143.05" class="s0 w1"/>
+<path d="M89.6 151.1 L87.2 164.8 l-3.0 -0.5" class="s2 w2"/>
+<path d="M80.7 149.5 L78.6 161.3 l-3.0 -0.5" class="s2 w2"/>
+<circle cx="121.37" cy="81.15" r="9" class="sk b8"/>
+<circle cx="110.64" cy="90.15" r="9" class="sk b8"/>
+<path d="M115.85 96.36L144.29 119.36" class="s0 w1"/>
+<path d="M107.7 99.1 L97.0 108.1 l-1.9 -2.3" class="s2 w2"/>
+<path d="M101.9 92.2 L92.8 99.9 l-1.9 -2.3" class="s2 w2"/>
+<circle cx="158" cy="150" r="10" class="sk b8"/>
+<circle cx="182" cy="150" r="10" class="sk b8"/>
+<circle cx="170" cy="150" r="32" class="s0 w1 dash"/>
+<path d="M226.93 82.16L320 60" class="s0 w1"/>
+<text x="326" y="65" class="ts">ア</text>
+<path d="M182 150L320 150" class="s0 w1"/>
+<text x="326" y="155" class="ts">イ</text>
+<path d="M251.92 166.12L320 205" class="s0 w1"/>
+<text x="326" y="210" class="ts">ウ</text>
+<path d="M240.97 249.24L320 262" class="s0 w1"/>
+<text x="326" y="267" class="ts">エ</text>
+</svg>

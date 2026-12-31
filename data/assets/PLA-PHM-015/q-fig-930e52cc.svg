@@ -1,0 +1,28 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260">
+<rect x="70" y="40" width="80" height="170" rx="10" class="sk w2 b5"/>
+<path d="M74 54L146 54" class="s0 w2"/>
+<path d="M74 68L146 68" class="s0 w2"/>
+<path d="M74 82L146 82" class="s0 w2"/>
+<path d="M74 96L146 96" class="s0 w2"/>
+<path d="M74 110L146 110" class="s0 w2"/>
+<path d="M74 124L146 124" class="s0 w2"/>
+<path d="M74 138L146 138" class="s0 w2"/>
+<path d="M74 152L146 152" class="s0 w2"/>
+<path d="M74 166L146 166" class="s0 w2"/>
+<path d="M74 180L146 180" class="s0 w2"/>
+<path d="M74 194L146 194" class="s0 w2"/>
+<text x="110" y="236" class="tn">細胞 P</text>
+<rect x="230" y="40" width="80" height="170" rx="10" class="sk w2 b5"/>
+<path d="M242 46L242 204" class="s0 w2"/>
+<path d="M254 46L254 204" class="s0 w2"/>
+<path d="M266 46L266 204" class="s0 w2"/>
+<path d="M278 46L278 204" class="s0 w2"/>
+<path d="M290 46L290 204" class="s0 w2"/>
+<path d="M302 46L302 204" class="s0 w2"/>
+<text x="270" y="236" class="tn">細胞 Q</text>
+<path d="M28 210L28 40" class="sk w1"/>
+<path d="M28 40L30.34 45.53L25.66 45.53Z" class="f0 nos"/>
+<path d="M28 210L25.66 204.47L30.34 204.47Z" class="f0 nos"/>
+<text x="20" y="129" class="te tn">長軸</text>
+<text x="190" y="24" class="tk">線はセルロース繊維の並ぶ向き</text>
+</svg>

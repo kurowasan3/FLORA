@@ -1,0 +1,34 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 296">
+<ellipse cx="200" cy="44" rx="34" ry="26" class="sk w2 fw"/>
+<text x="200" y="18" class="tn">一次卵母細胞</text>
+<path d="M185 72L150 100" class="sk w1"/>
+<path d="M150 100L153.81 92.96L157.7 97.83Z" class="f0 nos"/>
+<path d="M222 72L282 100" class="sk w1"/>
+<path d="M282 100L274.01 99.71L276.64 94.06Z" class="f0 nos"/>
+<text x="118" y="92" class="ts tn tk">第一分裂</text>
+<ellipse cx="132" cy="128" rx="32" ry="24" class="sk w2 fw"/>
+<text x="96" y="128" class="te tn tk">二次卵母細胞</text>
+<circle cx="300" cy="128" r="17" class="sk w2 fw"/>
+<text x="322" y="128" class="ts tn tk">第一極体</text>
+<path d="M118 155L92 196" class="sk w1"/>
+<path d="M92 196L93.32 188.11L98.58 191.45Z" class="f0 nos"/>
+<path d="M150 155L180 196" class="sk w1"/>
+<path d="M180 196L173.13 191.89L178.16 188.21Z" class="f0 nos"/>
+<path d="M288 150L262 196" class="sk w1"/>
+<path d="M262 196L262.91 188.05L268.34 191.12Z" class="f0 nos"/>
+<path d="M312 150L338 196" class="sk w1"/>
+<path d="M338 196L331.66 191.12L337.09 188.05Z" class="f0 nos"/>
+<text x="16" y="200" class="ts tn tk">第二分裂</text>
+<ellipse cx="80" cy="220" rx="28" ry="22" class="sk w2 fw"/>
+<circle cx="80" cy="220" r="8" class="sk w1 fl"/>
+<text x="80" y="262" class="tn tk">卵核</text>
+<circle cx="186" cy="220" r="13" class="sk w2 fw"/>
+<text x="186" y="262" class="tn tk">第二極体</text>
+<circle cx="258" cy="220" r="13" class="sk w2 fw"/>
+<circle cx="340" cy="220" r="13" class="sk w2 fw"/>
+<text x="299" y="262" class="tn tk">第一極体の</text>
+<text x="299" y="278" class="tn tk">2 つの核</text>
+<path d="M258 237L258 248" class="sk w1"/>
+<path d="M340 237L340 248" class="sk w1"/>
+<path d="M258 248L340 248" class="sk w1"/>
+</svg>

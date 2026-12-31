@@ -1,0 +1,32 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230">
+<circle cx="150" cy="125" r="64" class="sk w2"/>
+<path d="M118.00 69.57A64 64 0 0 1 144.42 61.24" class="s3 w3"/>
+<path d="M122.97 81.75A51 51 0 0 1 158.86 74.77" class="sk w1"/>
+<path d="M158.86 74.77L150.77 68.78L149.21 77.64Z" class="f0 nos"/>
+<path d="M150 66L150 51" class="sk w2"/>
+<path d="M102.27 90.32L90.13 81.5" class="sk w2"/>
+<text x="150" y="45" class="tn">P</text>
+<text x="84.9" y="81.15" class="te tn">Q</text>
+<text x="113.53" y="48.53" class="te tn c3">プロモーター</text>
+<path d="M120.88 103.84A36 36 0 0 1 150.00 89.00" class="s0 w1"/>
+<path d="M124.11 106.19L117.64 101.49" class="s0 w1"/>
+<path d="M150 93L150 85" class="s0 w1"/>
+<text x="144.92" y="113.18" class="tk">0.6 kb</text>
+<text x="150" y="139" class="tn">プラスミド</text>
+<text x="150" y="157" class="tk">4.0 kb</text>
+<rect x="276" y="113" width="128" height="10" class="sk b2"/>
+<path d="M276 106L276 130" class="sk w2"/>
+<text x="276" y="100" class="tn">P</text>
+<path d="M404 106L404 130" class="sk w2"/>
+<text x="404" y="100" class="tn">P</text>
+<path d="M301.6 106L301.6 130" class="sk w2"/>
+<path d="M301.6 130L315.6 142" class="s0 w1"/>
+<text x="317.6" y="148" class="ts tn">Q</text>
+<path d="M276 78L301.6 78" class="s0 w1"/>
+<path d="M276 74L276 82" class="s0 w1"/>
+<path d="M301.6 74L301.6 82" class="s0 w1"/>
+<text x="288.8" y="72" class="tk">0.3 kb</text>
+<text x="276" y="172" class="tk">開始コドン側</text>
+<path d="M276 132L276 158" class="s0 w1 dash"/>
+<text x="340" y="216" class="tn">断片（1.5 kb）</text>
+</svg>

@@ -19,6 +19,11 @@
     "tex": "岩場にすむあるトカゲの雄 4 匹（M1〜M4）と雌 9 匹（F1〜F9）に標識をつけ，繁殖期に 1 か月間，行動圏と個体どうしの攻撃（追い払い）を記録した．図は行動圏の地図である．攻撃の回数は次のとおりであった．\n\\[ \\begin{array}{c|cc} \\text{攻撃した個体＼攻撃された個体} & \\text{雄} & \\text{雌} \\\\ \\hline \\text{雄} & 31 & 0 \\\\ \\text{雌} & 0 & 18 \\end{array} \\]\n交尾は，雄がその行動圏の中にいる雌とだけ行うことが観察された．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -41,7 +46,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "diagram",
+   "alt": "行動圏の地図。雄 4 匹の行動圏は互いに重ならない。M1 の行動圏の中に雌 F1・F2・F3、M2 の小さな行動圏の中に F4・F5、M3 の行動圏の中に F6・F7・F8・F9 の行動圏があり、最も広い M4 の行動圏には雌がいない。雌の行動圏どうしも重ならず、どれも 1 匹の雄の行動圏の中に収まっている",
+   "width": 400,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -93,7 +108,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：重ならない雄 4 匹の行動圏（M4 が最も広く雌なし，M2 が最も狭く雌 2 匹）の中に，重ならない雌 9 匹の行動圏（M1 に 3，M2 に 2，M3 に 4）を描いた地図（解説の交尾相手の数 3・2・4・0 と一致）"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -105,17 +127,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：B 要注意。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

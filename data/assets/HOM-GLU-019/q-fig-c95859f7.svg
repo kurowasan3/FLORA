@@ -1,0 +1,56 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+<rect x="90" y="17" width="120" height="26" rx="5" class="sk fw"/>
+<text x="150" y="35" class="tn">グリコーゲン</text>
+<rect x="70" y="82" width="160" height="26" rx="5" class="sk fw"/>
+<text x="150" y="100" class="tn">グルコース-1-リン酸</text>
+<rect x="70" y="147" width="160" height="26" rx="5" class="sk fw"/>
+<text x="150" y="165" class="tn">グルコース-6-リン酸</text>
+<rect x="90" y="247" width="120" height="26" rx="5" class="sk fw"/>
+<text x="150" y="265" class="tn">三炭糖リン酸</text>
+<rect x="95" y="337" width="110" height="26" rx="5" class="sk fw"/>
+<text x="150" y="355" class="tn">ピルビン酸</text>
+<rect x="290" y="147" width="100" height="26" rx="5" class="sk fw"/>
+<text x="340" y="165" class="tn">グルコース</text>
+<rect x="10" y="337" width="60" height="26" rx="5" class="sk fw"/>
+<text x="40" y="355" class="tn">乳酸</text>
+<rect x="100" y="392" width="100" height="26" rx="5" class="sk fw"/>
+<text x="150" y="410" class="tn">アラニン</text>
+<rect x="300" y="247" width="100" height="26" rx="5" class="sk fw"/>
+<text x="350" y="265" class="tn">グリセロール</text>
+<rect x="275" y="337" width="110" height="26" rx="5" class="sk fw"/>
+<text x="330" y="355" class="tn">オキサロ酢酸</text>
+<path d="M150 43L150 81" class="sk"/>
+<path d="M150 81L146.88 73.63L153.12 73.63Z" class="f0 nos"/>
+<text x="162" y="67" class="ts tl">①</text>
+<path d="M150 108L150 146" class="sk"/>
+<path d="M150 146L146.88 138.63L153.12 138.63Z" class="f0 nos"/>
+<path d="M230 160L288 160" class="sk"/>
+<path d="M288 160L280.63 163.12L280.63 156.88Z" class="f0 nos"/>
+<text x="259" y="152" class="tl">②</text>
+<path d="M340 173L340 208" class="sk"/>
+<path d="M340 208L336.88 200.63L343.12 200.63Z" class="f0 nos"/>
+<text x="340" y="224" class="tn">血液中へ</text>
+<path d="M128 173L128 246" class="sk"/>
+<path d="M128 246L124.88 238.63L131.12 238.63Z" class="f0 nos"/>
+<path d="M172 247L172 174" class="sk"/>
+<path d="M172 174L175.12 181.37L168.88 181.37Z" class="f0 nos"/>
+<text x="120" y="214" class="te tn">解糖系</text>
+<text x="180" y="214" class="ts tn">糖新生</text>
+<path d="M128 273L128 336" class="sk"/>
+<path d="M128 336L124.88 328.63L131.12 328.63Z" class="f0 nos"/>
+<text x="120" y="309" class="te tn">解糖系</text>
+<path d="M300 260L212 260" class="sk"/>
+<path d="M212 260L219.37 256.88L219.37 263.12Z" class="f0 nos"/>
+<path d="M205 350L273 350" class="sk"/>
+<path d="M273 350L265.63 353.12L265.63 346.88Z" class="f0 nos"/>
+<text x="239" y="342" class="tl">③</text>
+<path d="M318 337L190 274" class="sk"/>
+<path d="M190 274L197.99 274.46L195.24 280.05Z" class="f0 nos"/>
+<text x="262" y="300" class="ts tn">（数段階）</text>
+<path d="M72 346L93 346" class="sk"/>
+<path d="M93 346L86.55 348.73L86.55 343.27Z" class="f0 nos"/>
+<path d="M93 354L72 354" class="sk"/>
+<path d="M72 354L78.45 351.27L78.45 356.73Z" class="f0 nos"/>
+<path d="M150 392L150 364" class="sk"/>
+<path d="M150 364L153.12 371.37L146.88 371.37Z" class="f0 nos"/>
+</svg>

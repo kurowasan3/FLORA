@@ -1,0 +1,51 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 262">
+<path d="M50 232L380 232" class="grid"/>
+<path d="M50 204L380 204" class="grid"/>
+<path d="M50 176L380 176" class="grid"/>
+<path d="M50 148L380 148" class="grid"/>
+<path d="M50 120L380 120" class="grid"/>
+<path d="M50 92L380 92" class="grid"/>
+<path d="M50 64L380 64" class="grid"/>
+<path d="M111.88 64L111.88 232" class="grid"/>
+<path d="M215 64L215 232" class="grid"/>
+<path d="M318.12 64L318.12 232" class="grid"/>
+<path d="M50 232L380 232" class="ax"/>
+<path d="M50 232L50 64" class="ax"/>
+<path d="M111.88 232L111.88 236" class="ax"/>
+<text x="111.88" y="249" class="tk">群 1</text>
+<path d="M215 232L215 236" class="ax"/>
+<text x="215" y="249" class="tk">群 2</text>
+<path d="M318.12 232L318.12 236" class="ax"/>
+<text x="318.12" y="249" class="tk">群 3</text>
+<path d="M46 232L50 232" class="ax"/>
+<text x="43" y="236" class="tk te">0</text>
+<path d="M46 204L50 204" class="ax"/>
+<text x="43" y="208" class="tk te">2</text>
+<path d="M46 176L50 176" class="ax"/>
+<text x="43" y="180" class="tk te">4</text>
+<path d="M46 148L50 148" class="ax"/>
+<text x="43" y="152" class="tk te">6</text>
+<path d="M46 120L50 120" class="ax"/>
+<text x="43" y="124" class="tk te">8</text>
+<path d="M46 92L50 92" class="ax"/>
+<text x="43" y="96" class="tk te">10</text>
+<path d="M46 64L50 64" class="ax"/>
+<text x="43" y="68" class="tk te">12</text>
+<text x="44" y="56" class="ts tn">15 分間に飲んだ量（mL）</text>
+<rect x="80.94" y="211" width="30.94" height="21" class="sk b9"/>
+<rect x="184.06" y="106" width="30.94" height="126" class="sk b9"/>
+<rect x="287.19" y="113" width="30.94" height="119" class="sk b9"/>
+<rect x="111.88" y="99" width="30.94" height="133" class="sk fw"/>
+<rect x="215" y="92" width="30.94" height="140" class="sk fw"/>
+<rect x="318.12" y="99" width="30.94" height="133" class="sk fw"/>
+<text x="96.41" y="206" class="tk">1.5</text>
+<text x="127.34" y="94" class="tk">9.5</text>
+<text x="199.53" y="101" class="tk">9.0</text>
+<text x="230.47" y="87" class="tk">10.0</text>
+<text x="302.66" y="108" class="tk">8.5</text>
+<text x="333.59" y="94" class="tk">9.5</text>
+<rect x="52" y="12" width="14" height="12" class="sk b9"/>
+<text x="72" y="23" class="ts tn">3 日目：サッカリン水溶液</text>
+<rect x="246" y="12" width="14" height="12" class="sk fw"/>
+<text x="266" y="23" class="ts tn">4 日目：水</text>
+</svg>

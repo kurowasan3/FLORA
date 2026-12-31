@@ -1,0 +1,17 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190">
+<path d="M30 40L170 40C210 40 225 88 250 88" class="sk w2"/>
+<path d="M250 88L370 88" class="sk w2"/>
+<path d="M30 152L170 152C210 152 225 104 250 104" class="s1 w2"/>
+<path d="M250 104L370 104" class="s1 w2"/>
+<text x="24" y="44" class="te tn">5′</text>
+<text x="24" y="156" class="te tn c1">3′</text>
+<text x="376" y="92" class="ts tn">3′</text>
+<text x="376" y="114" class="ts tn c1">5′</text>
+<text x="100" y="32" class="tn">鋳型鎖ア</text>
+<text x="100" y="172" class="tn c1">鋳型鎖イ</text>
+<path d="M256 70L306 70" class="sk w2"/>
+<path d="M306 70L297.71 73.5L297.71 66.5Z" class="f0 nos"/>
+<text x="280" y="60" class="tn">フォークの進む向き</text>
+<path d="M370 120L370 136" class="s0 w1"/>
+<text x="370" y="152" class="tn">染色体の右端</text>
+</svg>

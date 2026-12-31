@@ -1,0 +1,34 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290">
+<g transform="translate(34 -6)">
+<path d="M150 22L250 22L238 44L162 44Z" class="sk b7"/>
+<text x="270" y="38" class="ts tn">光源</text>
+<path d="M170 52L170 84" class="s3 w2"/>
+<path d="M170 84L166.88 76.63L173.12 76.63Z" class="f3 nos"/>
+<path d="M200 52L200 84" class="s3 w2"/>
+<path d="M200 84L196.88 76.63L203.12 76.63Z" class="f3 nos"/>
+<path d="M230 52L230 84" class="s3 w2"/>
+<path d="M230 84L226.88 76.63L233.12 76.63Z" class="f3 nos"/>
+<rect x="70" y="110" width="260" height="160" class="nos b1"/>
+<path d="M70 96L70 270L330 270L330 96" class="sk w2"/>
+<path d="M70 110L330 110" class="s1 w1"/>
+<text x="336" y="262" class="ts tn">恒温水槽</text>
+<rect x="140" y="124" width="120" height="126" class="nos b10"/>
+<path d="M140 100L140 250L260 250L260 100" class="sk w2"/>
+<path d="M140 124L260 124" class="s1 w1"/>
+<ellipse cx="168" cy="126" rx="9" ry="3" class="sk b5"/>
+<ellipse cx="214" cy="126" rx="9" ry="3" class="sk b5"/>
+<ellipse cx="160" cy="246" rx="9" ry="3" class="sk b5"/>
+<ellipse cx="182" cy="246" rx="9" ry="3" class="sk b5"/>
+<ellipse cx="200" cy="246" rx="9" ry="3" class="sk b5"/>
+<ellipse cx="222" cy="246" rx="9" ry="3" class="sk b5"/>
+<ellipse cx="240" cy="246" rx="9" ry="3" class="sk b5"/>
+<ellipse cx="196" cy="200" rx="9" ry="3" class="sk b5"/>
+<path d="M262 126L300 150" class="sk w1"/>
+<path d="M138 186L100 186" class="sk w1"/>
+<text x="96" y="182" class="te tn">炭酸水素ナトリウム</text>
+<text x="96" y="198" class="te tn">水溶液</text>
+<text x="304" y="154" class="ts tn">浮いた円板</text>
+<path d="M242 246L300 226" class="sk w1"/>
+<text x="304" y="230" class="ts tn">沈んだ円板</text>
+</g>
+</svg>

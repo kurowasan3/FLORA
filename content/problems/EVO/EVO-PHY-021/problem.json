@@ -19,6 +19,11 @@
     "tex": "近縁な 4 種の生物 W・X・Y・Z のゲノムを比べ，まれにしか起こらない 3 つの構造の変化（形質 1〜3）について，どちらの状態をもつかを調べた。結果は表のとおりである。\n\n\\[ \\begin{array}{l|cccc}\n & \\text{W} & \\text{X} & \\text{Y} & \\text{Z} \\\\ \\hline\n\\text{形質 1（遺伝子 } x \\text{ の位置）} & \\text{A} & \\text{A} & \\text{B} & \\text{B} \\\\\n\\text{形質 2（ある領域の向き）} & \\text{正} & \\text{正} & \\text{逆} & \\text{逆} \\\\\n\\text{形質 3（あるイントロン）} & \\text{あり} & \\text{なし} & \\text{あり} & \\text{なし}\n\\end{array} \\]\n\n4 種の関係を表す系統樹（根を決めない形）は図の樹 1〜樹 3 の 3 通りだけである。形質の状態が変わること（たとえば A から B へ変わること，イントロンが入ること・抜け落ちること）を「変化 1 回」と数え，変化の回数の合計が最も少なくてすむ系統樹がもっともらしいと考える（最節約法）。"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -45,7 +50,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "scheme",
+   "alt": "根を決めない 4 種の系統樹 3 通り。樹 1 は W と X が一方の端，Y と Z が他方の端でまとまる。樹 2 は W と Y，X と Z がまとまる。樹 3 は W と Z，X と Y がまとまる",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -100,7 +115,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：根を決めない 4 種の系統樹 3 通り（樹 1：WX｜YZ，樹 2：WY｜XZ，樹 3：WZ｜XY）。解説の分かれ方・変化の回数（4・5・6 回）と一致することを確かめた"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -112,17 +134,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

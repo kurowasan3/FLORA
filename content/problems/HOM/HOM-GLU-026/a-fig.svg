@@ -1,0 +1,31 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280">
+<path d="M52 216L372 216" class="ax"/>
+<path d="M52 216L52 36" class="ax"/>
+<path d="M52 216L52 220" class="ax"/>
+<text x="52" y="233" class="tk">0</text>
+<path d="M132 216L132 220" class="ax"/>
+<text x="132" y="233" class="tk">30</text>
+<path d="M212 216L212 220" class="ax"/>
+<text x="212" y="233" class="tk">60</text>
+<path d="M292 216L292 220" class="ax"/>
+<text x="292" y="233" class="tk">90</text>
+<path d="M372 216L372 220" class="ax"/>
+<text x="372" y="233" class="tk">120</text>
+<path d="M48 216L52 216" class="ax"/>
+<text x="45" y="220" class="tk te">0</text>
+<path d="M48 49.85L52 49.85" class="ax"/>
+<text x="45" y="53.85" class="tk te">120</text>
+<text x="212" y="252" class="tn">何日前の血糖か　u（日）</text>
+<text x="46" y="28" class="ts tn">現在の HbA1c への重み（120 − u）</text>
+<path d="M52 49.85L132 91.38L132 216L52 216Z" class="b1 nos"/>
+<path d="M292 174.46L372 216L372 216L292 216Z" class="b2 nos"/>
+<path d="M52 49.85L372 216" class="sk w2"/>
+<path d="M132 216L132 91.38" class="s0 w1 dash"/>
+<path d="M292 216L292 174.46" class="s0 w1 dash"/>
+<text x="92" y="153.69" class="tn">最近 30 日</text>
+<text x="92" y="170.69" class="tn">43.75 ％</text>
+<text x="313.33" y="130.15" class="tn">90〜120 日前</text>
+<text x="313.33" y="147.15" class="tn">6.25 ％</text>
+<path d="M313.33 157.85L310.67 199.38" class="sk"/>
+<path d="M310.67 199.38L308.36 192.78L313.8 193.13Z" class="f0 nos"/>
+</svg>

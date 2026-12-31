@@ -1,0 +1,55 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 236">
+<path d="M20 144L354 144" class="s1 w2"/>
+<path d="M20 144L50 144" class="s1 w2"/>
+<path d="M50 144L42.63 147.12L42.63 140.88Z" class="f1 nos"/>
+<text x="20" y="166" class="ts tn c1">左耳から</text>
+<path d="M404 206L404 196L352 196L352 172L404 172L404 76L66 76" class="s2 w2 dash"/>
+<path d="M404 222L404 204" class="s2 w2"/>
+<path d="M404 204L407.12 211.37L400.88 211.37Z" class="f2 nos"/>
+<text x="396" y="226" class="te tn c2">右耳から</text>
+<text x="346" y="190" class="te tn tk c2">回り道</text>
+<path d="M70 144L70 122" class="s1 w1"/>
+<path d="M70 76L70 98" class="s2 w1 dash"/>
+<circle cx="70" cy="110" r="12" class="sk b7"/>
+<text x="70" y="115" class="tk">1</text>
+<path d="M105 144L105 122" class="s1 w1"/>
+<path d="M105 76L105 98" class="s2 w1 dash"/>
+<circle cx="105" cy="110" r="12" class="sk b7"/>
+<text x="105" y="115" class="tk">2</text>
+<path d="M140 144L140 122" class="s1 w1"/>
+<path d="M140 76L140 98" class="s2 w1 dash"/>
+<circle cx="140" cy="110" r="12" class="sk b7"/>
+<text x="140" y="115" class="tk">3</text>
+<path d="M175 144L175 122" class="s1 w1"/>
+<path d="M175 76L175 98" class="s2 w1 dash"/>
+<circle cx="175" cy="110" r="12" class="sk b7"/>
+<text x="175" y="115" class="tk">4</text>
+<path d="M210 144L210 122" class="s1 w1"/>
+<path d="M210 76L210 98" class="s2 w1 dash"/>
+<circle cx="210" cy="110" r="12" class="sk b7"/>
+<text x="210" y="115" class="tk">5</text>
+<path d="M245 144L245 122" class="s1 w1"/>
+<path d="M245 76L245 98" class="s2 w1 dash"/>
+<circle cx="245" cy="110" r="12" class="sk b7"/>
+<text x="245" y="115" class="tk">6</text>
+<path d="M280 144L280 122" class="s1 w1"/>
+<path d="M280 76L280 98" class="s2 w1 dash"/>
+<circle cx="280" cy="110" r="12" class="sk b7"/>
+<text x="280" y="115" class="tk">7</text>
+<path d="M315 144L315 122" class="s1 w1"/>
+<path d="M315 76L315 98" class="s2 w1 dash"/>
+<circle cx="315" cy="110" r="12" class="sk b7"/>
+<text x="315" y="115" class="tk">8</text>
+<path d="M350 144L350 122" class="s1 w1"/>
+<path d="M350 76L350 98" class="s2 w1 dash"/>
+<circle cx="350" cy="110" r="12" class="sk b7"/>
+<text x="350" y="115" class="tk">9</text>
+<text x="70" y="66" class="tn tk">細胞 1 の側</text>
+<text x="350" y="66" class="tn tk">細胞 9 の側</text>
+<path d="M175 40L210 40" class="s0 w1"/>
+<path d="M210 40L205.39 41.95L205.39 38.05Z" class="fl nos"/>
+<path d="M175 40L179.61 38.05L179.61 41.95Z" class="fl nos"/>
+<text x="192.5" y="32" class="tn tk">0.20 mm</text>
+<path d="M175 44L175 54" class="s0 w1 dot2"/>
+<path d="M210 44L210 54" class="s0 w1 dot2"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<path d="M60 234L390 234" class="grid"/>
+<path d="M60 205.43L390 205.43" class="grid"/>
+<path d="M60 176.86L390 176.86" class="grid"/>
+<path d="M60 148.29L390 148.29" class="grid"/>
+<path d="M60 119.71L390 119.71" class="grid"/>
+<path d="M60 91.14L390 91.14" class="grid"/>
+<path d="M60 62.57L390 62.57" class="grid"/>
+<path d="M60 34L390 34" class="grid"/>
+<path d="M60 34L60 234" class="grid"/>
+<path d="M142.5 34L142.5 234" class="grid"/>
+<path d="M225 34L225 234" class="grid"/>
+<path d="M307.5 34L307.5 234" class="grid"/>
+<path d="M390 34L390 234" class="grid"/>
+<path d="M60 234L390 234" class="ax"/>
+<path d="M60 234L60 34" class="ax"/>
+<path d="M60 234L60 238" class="ax"/>
+<text x="60" y="251" class="tk">0</text>
+<path d="M142.5 234L142.5 238" class="ax"/>
+<text x="142.5" y="251" class="tk">0.4</text>
+<path d="M225 234L225 238" class="ax"/>
+<text x="225" y="251" class="tk">0.8</text>
+<path d="M307.5 234L307.5 238" class="ax"/>
+<text x="307.5" y="251" class="tk">1.2</text>
+<path d="M390 234L390 238" class="ax"/>
+<text x="390" y="251" class="tk">1.6</text>
+<path d="M56 234L60 234" class="ax"/>
+<text x="53" y="238" class="tk te">-1.6</text>
+<path d="M56 205.43L60 205.43" class="ax"/>
+<text x="53" y="209.43" class="tk te">-1.2</text>
+<path d="M56 176.86L60 176.86" class="ax"/>
+<text x="53" y="180.86" class="tk te">-0.8</text>
+<path d="M56 148.29L60 148.29" class="ax"/>
+<text x="53" y="152.29" class="tk te">-0.4</text>
+<path d="M56 119.71L60 119.71" class="ax"/>
+<text x="53" y="123.71" class="tk te">0</text>
+<path d="M56 91.14L60 91.14" class="ax"/>
+<text x="53" y="95.14" class="tk te">0.4</text>
+<path d="M56 62.57L60 62.57" class="ax"/>
+<text x="53" y="66.57" class="tk te">0.8</text>
+<path d="M56 34L60 34" class="ax"/>
+<text x="53" y="38" class="tk te">1.2</text>
+<text x="225" y="270" class="tn">W（O<tspan baseline-shift="sub" font-size="75%">2</tspan> 1 mol あたり呼気で失う水，mol）</text>
+<text x="54" y="26" class="ts tn">基質 1 g あたりの正味の水（g）</text>
+<path d="M60 119.71L390 119.71" class="sk w1"/>
+<path d="M60 76.86L390 145.43" class="s1 w2"/>
+<path d="M60 39.36L390 224.18" class="s2 w2 dash"/>
+<path d="M166.45 234L166.45 98.98" class="s0 dot2"/>
+<circle cx="166.45" cy="98.98" r="3.5" class="sk f0"/>
+<text x="170.45" y="228" class="ts tk">W = 0.52</text>
+<text x="379.69" y="161.29" class="te tn c1">グルコース</text>
+<text x="276.88" y="180.42" class="te tn c2">パルミチン酸</text>
+</svg>

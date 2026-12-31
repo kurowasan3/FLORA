@@ -1,0 +1,22 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190">
+<path d="M230 60L230 94" class="sk w2"/>
+<path d="M230 60L290 60" class="sk w2"/>
+<path d="M230 94L290 94" class="sk w2"/>
+<path d="M160 26L160 77" class="sk w2"/>
+<path d="M160 26L290 26" class="sk w2"/>
+<path d="M160 77L230 77" class="sk w2"/>
+<path d="M160 128L160 162" class="sk w2"/>
+<path d="M160 128L290 128" class="sk w2"/>
+<path d="M160 162L290 162" class="sk w2"/>
+<path d="M96 51.5L96 145" class="sk w2"/>
+<path d="M96 51.5L160 51.5" class="sk w2"/>
+<path d="M96 145L160 145" class="sk w2"/>
+<path d="M74 98.25L96 98.25" class="sk w2"/>
+<text x="298" y="31" class="ts tn">扁形動物</text>
+<text x="298" y="65" class="ts tn">軟体動物</text>
+<text x="298" y="99" class="ts tn">環形動物</text>
+<text x="298" y="133" class="ts tn">線形動物</text>
+<text x="298" y="167" class="ts tn">節足動物</text>
+<text x="70" y="95.25" class="te tn tk">旧口動物の</text>
+<text x="70" y="110.25" class="te tn tk">共通祖先</text>
+</svg>

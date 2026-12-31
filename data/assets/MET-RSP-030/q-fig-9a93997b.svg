@@ -1,0 +1,55 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<path d="M56 230L396 230" class="ax"/>
+<path d="M56 230L56 50" class="ax"/>
+<path d="M56 230L56 234" class="ax"/>
+<text x="56" y="247" class="tk">0</text>
+<path d="M93.78 230L93.78 234" class="ax"/>
+<text x="93.78" y="247" class="tk">1</text>
+<path d="M131.56 230L131.56 234" class="ax"/>
+<text x="131.56" y="247" class="tk">2</text>
+<path d="M169.33 230L169.33 234" class="ax"/>
+<text x="169.33" y="247" class="tk">3</text>
+<path d="M207.11 230L207.11 234" class="ax"/>
+<text x="207.11" y="247" class="tk">4</text>
+<path d="M244.89 230L244.89 234" class="ax"/>
+<text x="244.89" y="247" class="tk">5</text>
+<path d="M282.67 230L282.67 234" class="ax"/>
+<text x="282.67" y="247" class="tk">6</text>
+<path d="M320.44 230L320.44 234" class="ax"/>
+<text x="320.44" y="247" class="tk">7</text>
+<path d="M358.22 230L358.22 234" class="ax"/>
+<text x="358.22" y="247" class="tk">8</text>
+<path d="M396 230L396 234" class="ax"/>
+<text x="396" y="247" class="tk">9</text>
+<path d="M52 230L56 230" class="ax"/>
+<text x="49" y="234" class="tk te">360</text>
+<path d="M52 194L56 194" class="ax"/>
+<text x="49" y="198" class="tk te">400</text>
+<path d="M52 158L56 158" class="ax"/>
+<text x="49" y="162" class="tk te">440</text>
+<path d="M52 122L56 122" class="ax"/>
+<text x="49" y="126" class="tk te">480</text>
+<path d="M52 86L56 86" class="ax"/>
+<text x="49" y="90" class="tk te">520</text>
+<path d="M52 50L56 50" class="ax"/>
+<text x="49" y="54" class="tk te">560</text>
+<text x="226" y="266" class="tn">時間（分）</text>
+<text x="50" y="42" class="ts tn">容器内の O<tspan baseline-shift="sub" font-size="75%">2</tspan> の量（nmol）</text>
+<path d="M56 104L131.56 111.2L188.22 165.2L244.89 170.6L273.22 197.6L396 209.3" class="s1 w2"/>
+<circle cx="56" cy="104" r="3.2" class="s1 f1"/>
+<circle cx="131.56" cy="111.2" r="3.2" class="s1 f1"/>
+<circle cx="188.22" cy="165.2" r="3.2" class="s1 f1"/>
+<circle cx="244.89" cy="170.6" r="3.2" class="s1 f1"/>
+<circle cx="273.22" cy="197.6" r="3.2" class="s1 f1"/>
+<text x="62" y="96" class="ts tk">500</text>
+<text x="125.56" y="103.2" class="te tk">492</text>
+<text x="182.22" y="179.2" class="te tk">432</text>
+<text x="238.89" y="162.6" class="te tk">426</text>
+<text x="267.22" y="211.6" class="te tk">396</text>
+<path d="M131.56 71.2L131.56 101.2" class="sk w1"/>
+<path d="M131.56 101.2L129.22 95.67L133.89 95.67Z" class="f0 nos"/>
+<text x="131.56" y="65.2" class="tk">ADP 300 nmol</text>
+<path d="M244.89 130.6L244.89 160.6" class="sk w1"/>
+<path d="M244.89 160.6L242.55 155.07L247.23 155.07Z" class="f0 nos"/>
+<text x="244.89" y="124.6" class="tk">ADP 150 nmol</text>
+</svg>

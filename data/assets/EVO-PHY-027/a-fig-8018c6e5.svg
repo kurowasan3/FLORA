@@ -1,0 +1,20 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 150">
+<path d="M40 61.5L40 114" class="sk w2"/>
+<path d="M26 87.75L40 87.75" class="sk w2"/>
+<path d="M161.33 39L161.33 84" class="sk w2"/>
+<path d="M40 61.5L161.33 61.5" class="sk w2"/>
+<path d="M248 24L248 54" class="sk w2"/>
+<path d="M161.33 39L248 39" class="sk w2"/>
+<path d="M248 24L300 24" class="sk w2"/>
+<path d="M248 54L300 54" class="sk w2"/>
+<path d="M161.33 84L300 84" class="sk w2"/>
+<path d="M40 114L300 114" class="sk w2"/>
+<text x="310" y="29" class="ts">P</text>
+<text x="310" y="59" class="ts">Q</text>
+<text x="310" y="89" class="ts">R</text>
+<text x="310" y="119" class="ts">S</text>
+<text x="243" y="33" class="te tn c1">12</text>
+<text x="156.33" y="55.5" class="te tn c1">32</text>
+<text x="35" y="81.75" class="te tn c1">60</text>
+<text x="20" y="140" class="ts tn tk">数字：まとめたときの違いの値（グループどうしは平均）</text>
+</svg>

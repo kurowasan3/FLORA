@@ -1,0 +1,32 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330">
+<ellipse cx="100" cy="84" rx="82" ry="60" class="s1 w2"/>
+<ellipse cx="292" cy="84" rx="90" ry="60" class="s1 w2"/>
+<ellipse cx="112" cy="222" rx="58" ry="44" class="s1 w2"/>
+<ellipse cx="292" cy="230" rx="102" ry="70" class="s1 w2"/>
+<ellipse cx="64" cy="64" rx="22" ry="16" class="s2 w2 dash b9"/>
+<text x="64" y="68" class="tk">F1</text>
+<ellipse cx="128" cy="58" rx="22" ry="16" class="s2 w2 dash b9"/>
+<text x="128" y="62" class="tk">F2</text>
+<ellipse cx="98" cy="112" rx="22" ry="16" class="s2 w2 dash b9"/>
+<text x="98" y="116" class="tk">F3</text>
+<ellipse cx="86" cy="222" rx="22" ry="16" class="s2 w2 dash b9"/>
+<text x="86" y="226" class="tk">F4</text>
+<ellipse cx="140" cy="226" rx="22" ry="16" class="s2 w2 dash b9"/>
+<text x="140" y="230" class="tk">F5</text>
+<ellipse cx="250" cy="62" rx="22" ry="16" class="s2 w2 dash b9"/>
+<text x="250" y="66" class="tk">F6</text>
+<ellipse cx="318" cy="54" rx="22" ry="16" class="s2 w2 dash b9"/>
+<text x="318" y="58" class="tk">F7</text>
+<ellipse cx="262" cy="108" rx="22" ry="16" class="s2 w2 dash b9"/>
+<text x="262" y="112" class="tk">F8</text>
+<ellipse cx="334" cy="104" rx="22" ry="16" class="s2 w2 dash b9"/>
+<text x="334" y="108" class="tk">F9</text>
+<text x="42" y="98" class="c1">M1</text>
+<text x="364" y="92" class="c1">M3</text>
+<text x="112" y="199" class="c1">M2</text>
+<text x="292" y="235" class="c1">M4</text>
+<path d="M80 316L102 316" class="s1 w2"/>
+<text x="108" y="320" class="ts tn">雄の行動圏</text>
+<path d="M220 316L242 316" class="s2 w2 dash"/>
+<text x="248" y="320" class="ts tn">雌の行動圏</text>
+</svg>

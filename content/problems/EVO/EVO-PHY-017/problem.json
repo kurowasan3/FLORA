@@ -19,6 +19,11 @@
     "tex": "図は，rRNA の塩基配列をもとにつくられた旧口動物の系統樹である。扁形動物・軟体動物・線形動物には体節がなく，環形動物と節足動物には体節がある。"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -41,7 +46,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "scheme",
+   "alt": "旧口動物 5 群の系統樹。旧口動物の共通祖先から 2 つに分かれ，一方は扁形動物と（軟体動物・環形動物）のまとまり，もう一方は線形動物と節足動物のまとまり",
+   "width": 400,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -95,7 +110,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：旧口動物の系統樹（(扁形動物, (軟体動物, 環形動物)), (線形動物, 節足動物)）。解説の「扁形動物は軟体動物・環形動物の共通祖先と，線形動物は節足動物と分かれている」と，(1) の 4 回・(2) の 2 回に合わせた"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -107,17 +129,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：B 要注意。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

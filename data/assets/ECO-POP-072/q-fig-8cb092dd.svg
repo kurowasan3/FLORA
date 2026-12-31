@@ -1,0 +1,82 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 290">
+<path d="M52 234L392 234" class="grid"/>
+<path d="M52 205.43L392 205.43" class="grid"/>
+<path d="M52 176.86L392 176.86" class="grid"/>
+<path d="M52 148.29L392 148.29" class="grid"/>
+<path d="M52 119.71L392 119.71" class="grid"/>
+<path d="M52 91.14L392 91.14" class="grid"/>
+<path d="M52 62.57L392 62.57" class="grid"/>
+<path d="M52 34L392 34" class="grid"/>
+<path d="M52 34L52 234" class="grid"/>
+<path d="M78.15 34L78.15 234" class="grid"/>
+<path d="M104.31 34L104.31 234" class="grid"/>
+<path d="M130.46 34L130.46 234" class="grid"/>
+<path d="M156.62 34L156.62 234" class="grid"/>
+<path d="M182.77 34L182.77 234" class="grid"/>
+<path d="M208.92 34L208.92 234" class="grid"/>
+<path d="M235.08 34L235.08 234" class="grid"/>
+<path d="M261.23 34L261.23 234" class="grid"/>
+<path d="M287.38 34L287.38 234" class="grid"/>
+<path d="M313.54 34L313.54 234" class="grid"/>
+<path d="M339.69 34L339.69 234" class="grid"/>
+<path d="M365.85 34L365.85 234" class="grid"/>
+<path d="M392 34L392 234" class="grid"/>
+<path d="M52 234L392 234" class="ax"/>
+<path d="M52 234L52 34" class="ax"/>
+<path d="M52 234L52 238" class="ax"/>
+<text x="52" y="251" class="tk">0</text>
+<path d="M78.15 234L78.15 238" class="ax"/>
+<path d="M104.31 234L104.31 238" class="ax"/>
+<text x="104.31" y="251" class="tk">40</text>
+<path d="M130.46 234L130.46 238" class="ax"/>
+<path d="M156.62 234L156.62 238" class="ax"/>
+<text x="156.62" y="251" class="tk">80</text>
+<path d="M182.77 234L182.77 238" class="ax"/>
+<path d="M208.92 234L208.92 238" class="ax"/>
+<text x="208.92" y="251" class="tk">120</text>
+<path d="M235.08 234L235.08 238" class="ax"/>
+<path d="M261.23 234L261.23 238" class="ax"/>
+<text x="261.23" y="251" class="tk">160</text>
+<path d="M287.38 234L287.38 238" class="ax"/>
+<path d="M313.54 234L313.54 238" class="ax"/>
+<text x="313.54" y="251" class="tk">200</text>
+<path d="M339.69 234L339.69 238" class="ax"/>
+<path d="M365.85 234L365.85 238" class="ax"/>
+<text x="365.85" y="251" class="tk">240</text>
+<path d="M392 234L392 238" class="ax"/>
+<path d="M48 234L52 234" class="ax"/>
+<text x="45" y="238" class="tk te">0</text>
+<path d="M48 205.43L52 205.43" class="ax"/>
+<text x="45" y="209.43" class="tk te">20</text>
+<path d="M48 176.86L52 176.86" class="ax"/>
+<text x="45" y="180.86" class="tk te">40</text>
+<path d="M48 148.29L52 148.29" class="ax"/>
+<text x="45" y="152.29" class="tk te">60</text>
+<path d="M48 119.71L52 119.71" class="ax"/>
+<text x="45" y="123.71" class="tk te">80</text>
+<path d="M48 91.14L52 91.14" class="ax"/>
+<text x="45" y="95.14" class="tk te">100</text>
+<path d="M48 62.57L52 62.57" class="ax"/>
+<text x="45" y="66.57" class="tk te">120</text>
+<path d="M48 34L52 34" class="ax"/>
+<text x="45" y="38" class="tk te">140</text>
+<text x="222" y="270" class="tn">ある世代の個体数 X</text>
+<text x="46" y="26" class="ts tn">次の世代の個体数 Y</text>
+<path d="M52 234L235.08 34" class="s0 w2 dash"/>
+<path d="M52 234L78.15 222.57L104.31 176.86L130.46 131.14L156.62 102.57L182.77 91.14L208.92 94L235.08 105.43L261.23 125.43L287.38 145.43L313.54 162.57L339.69 176.86L365.85 188.29L392 196.86" class="s1 w2"/>
+<circle cx="52" cy="234" r="3" class="s1 f1"/>
+<circle cx="78.15" cy="222.57" r="3" class="s1 f1"/>
+<circle cx="104.31" cy="176.86" r="3" class="s1 f1"/>
+<circle cx="130.46" cy="131.14" r="3" class="s1 f1"/>
+<circle cx="156.62" cy="102.57" r="3" class="s1 f1"/>
+<circle cx="182.77" cy="91.14" r="3" class="s1 f1"/>
+<circle cx="208.92" cy="94" r="3" class="s1 f1"/>
+<circle cx="235.08" cy="105.43" r="3" class="s1 f1"/>
+<circle cx="261.23" cy="125.43" r="3" class="s1 f1"/>
+<circle cx="287.38" cy="145.43" r="3" class="s1 f1"/>
+<circle cx="313.54" cy="162.57" r="3" class="s1 f1"/>
+<circle cx="339.69" cy="176.86" r="3" class="s1 f1"/>
+<circle cx="365.85" cy="188.29" r="3" class="s1 f1"/>
+<circle cx="392" cy="196.86" r="3" class="s1 f1"/>
+<text x="239.08" y="46" class="ts tn">Y = X</text>
+</svg>

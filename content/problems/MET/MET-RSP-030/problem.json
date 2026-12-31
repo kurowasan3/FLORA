@@ -19,6 +19,11 @@
     "tex": "ラットの肝臓から取り出したミトコンドリアを，リン酸を含む緩衝液とともに密閉容器に入れ，容器内の $\\mathrm{O_2}$ の量を連続して測定した．時刻 0 にミトコンドリアと呼吸基質（グルタミン酸とリンゴ酸．これらの酸化ではマトリックスで NADH が生じる）を加え，2 分後に ADP を 300 nmol，5 分後に ADP を 150 nmol 加えたところ，図の結果が得られた．グラフの数値は各点での $\\mathrm{O_2}$ の量（nmol）である．\n\n同じ実験を，呼吸基質をコハク酸（酸化されると $\\mathrm{FADH_2}$ が生じる）に変えて行ったところ，ADP 300 nmol を加えたあとの速い $\\mathrm{O_2}$ 消費の間に，$\\mathrm{O_2}$ が 100 nmol 減った．\n\nなお，$\\mathrm{O_2}$ 1 分子は 4 個の電子を受け取って 2 分子の $\\mathrm{H_2O}$ になる．NADH または $\\mathrm{FADH_2}$ 1 分子は電子 2 個を電子伝達系に渡す．"
    },
    {
+    "type": "figure",
+    "ref": "q-fig",
+    "placement": "block"
+   },
+   {
     "type": "parts",
     "items": [
      {
@@ -45,7 +50,17 @@
    }
   ]
  },
- "figures": [],
+ "figures": [
+  {
+   "id": "q-fig",
+   "role": "question",
+   "kind": "graph",
+   "alt": "横軸に時間 0〜9 分，縦軸に容器内の O2 の量（nmol）をとったグラフ。O2 の量は 0 分の 500 から 2 分の 492 までゆっくり減る。2 分に ADP 300 nmol を加えると速く減って 3.5 分で 432 になり，その後は再びゆっくり減って 5 分で 426 になる。5 分に ADP 150 nmol を加えると速く減って 5.75 分で 396 になり，その後はゆっくり減る",
+   "width": 420,
+   "format": "svg",
+   "src": "q-fig.svg"
+  }
+ ],
  "answer": {
   "parts": [
    {
@@ -101,7 +116,14 @@
  ],
  "provenance": {
   "created": "2026-11-15",
-  "method": "AI生成（問題管理表から取り込み）"
+  "method": "AI生成（問題管理表から取り込み）",
+  "revisions": [
+   {
+    "date": "2026-12-31",
+    "by": "Claude（claude-opus-5-5）・図がなくて公開できなかった問題の図の作成（人の確認なし）",
+    "note": "図を作った（問題文と数値から AI が描いた。元の問題の図は見ていない）：単離ミトコンドリアの O2 の量の時間変化（ADP 添加時刻の矢印つき）。速い消費の前後の点に 500・492・432・426・396 nmol の数値をつけ，解説の計算（60 nmol・30 nmol）と合わせた"
+   }
+  ]
  },
  "rights": {
   "origin": "inspired",
@@ -113,17 +135,17 @@
    "choices": "original"
   },
   "review": {
-   "status": "unreviewed",
+   "status": "provisional",
    "date": "2026-12-12",
-   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認"
+   "note": "問題管理表の参考元から着想を得て AI が作成。元の問題との類似（文面・数値・図・設定）は未確認。2026-12-31 元の問題との類似の AI 点検（2026-12-30）：A 問題なし。2026-12-31 図を作って公開（図は AI が問題文から描いた。人の確認なし）"
   }
  },
  "quality": {
-  "status": "draft",
+  "status": "published",
   "checks": {
    "schema": true,
    "units": false,
-   "figures": false,
+   "figures": "auto",
    "biology": true,
    "human": false
   },

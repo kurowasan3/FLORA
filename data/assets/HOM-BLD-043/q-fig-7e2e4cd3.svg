@@ -1,0 +1,97 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290">
+<path d="M52 230L372 230" class="grid"/>
+<path d="M52 213.33L372 213.33" class="grid"/>
+<path d="M52 196.67L372 196.67" class="grid"/>
+<path d="M52 180L372 180" class="grid"/>
+<path d="M52 163.33L372 163.33" class="grid"/>
+<path d="M52 146.67L372 146.67" class="grid"/>
+<path d="M52 130L372 130" class="grid"/>
+<path d="M52 113.33L372 113.33" class="grid"/>
+<path d="M52 96.67L372 96.67" class="grid"/>
+<path d="M52 80L372 80" class="grid"/>
+<path d="M52 63.33L372 63.33" class="grid"/>
+<path d="M52 46.67L372 46.67" class="grid"/>
+<path d="M52 30L372 30" class="grid"/>
+<path d="M52 30L52 230" class="grid"/>
+<path d="M74.86 30L74.86 230" class="grid"/>
+<path d="M97.71 30L97.71 230" class="grid"/>
+<path d="M120.57 30L120.57 230" class="grid"/>
+<path d="M143.43 30L143.43 230" class="grid"/>
+<path d="M166.29 30L166.29 230" class="grid"/>
+<path d="M189.14 30L189.14 230" class="grid"/>
+<path d="M212 30L212 230" class="grid"/>
+<path d="M234.86 30L234.86 230" class="grid"/>
+<path d="M257.71 30L257.71 230" class="grid"/>
+<path d="M280.57 30L280.57 230" class="grid"/>
+<path d="M303.43 30L303.43 230" class="grid"/>
+<path d="M326.29 30L326.29 230" class="grid"/>
+<path d="M349.14 30L349.14 230" class="grid"/>
+<path d="M372 30L372 230" class="grid"/>
+<path d="M52 230L372 230" class="ax"/>
+<path d="M52 230L52 30" class="ax"/>
+<path d="M52 230L52 234" class="ax"/>
+<text x="52" y="247" class="tk">0</text>
+<path d="M74.86 230L74.86 234" class="ax"/>
+<path d="M97.71 230L97.71 234" class="ax"/>
+<text x="97.71" y="247" class="tk">20</text>
+<path d="M120.57 230L120.57 234" class="ax"/>
+<path d="M143.43 230L143.43 234" class="ax"/>
+<text x="143.43" y="247" class="tk">40</text>
+<path d="M166.29 230L166.29 234" class="ax"/>
+<path d="M189.14 230L189.14 234" class="ax"/>
+<text x="189.14" y="247" class="tk">60</text>
+<path d="M212 230L212 234" class="ax"/>
+<path d="M234.86 230L234.86 234" class="ax"/>
+<text x="234.86" y="247" class="tk">80</text>
+<path d="M257.71 230L257.71 234" class="ax"/>
+<path d="M280.57 230L280.57 234" class="ax"/>
+<text x="280.57" y="247" class="tk">100</text>
+<path d="M303.43 230L303.43 234" class="ax"/>
+<path d="M326.29 230L326.29 234" class="ax"/>
+<text x="326.29" y="247" class="tk">120</text>
+<path d="M349.14 230L349.14 234" class="ax"/>
+<path d="M372 230L372 234" class="ax"/>
+<text x="372" y="247" class="tk">140</text>
+<path d="M48 230L52 230" class="ax"/>
+<text x="45" y="234" class="tk te">0</text>
+<path d="M48 213.33L52 213.33" class="ax"/>
+<path d="M48 196.67L52 196.67" class="ax"/>
+<text x="45" y="200.67" class="tk te">20</text>
+<path d="M48 180L52 180" class="ax"/>
+<path d="M48 163.33L52 163.33" class="ax"/>
+<text x="45" y="167.33" class="tk te">40</text>
+<path d="M48 146.67L52 146.67" class="ax"/>
+<path d="M48 130L52 130" class="ax"/>
+<text x="45" y="134" class="tk te">60</text>
+<path d="M48 113.33L52 113.33" class="ax"/>
+<path d="M48 96.67L52 96.67" class="ax"/>
+<text x="45" y="100.67" class="tk te">80</text>
+<path d="M48 80L52 80" class="ax"/>
+<path d="M48 63.33L52 63.33" class="ax"/>
+<text x="45" y="67.33" class="tk te">100</text>
+<path d="M48 46.67L52 46.67" class="ax"/>
+<path d="M48 30L52 30" class="ax"/>
+<text x="45" y="34" class="tk te">120</text>
+<text x="212" y="266" class="tn">左心室の容積（mL）</text>
+<text x="46" y="22" class="ts tn">左心室の内圧（mmHg）</text>
+<path d="M166.29 220C170.1 220.56 179.62 222.92 189.14 223.33C198.67 223.75 212 223.06 223.43 222.5C234.86 221.94 246.29 220.92 257.71 220C269.14 219.08 280.57 218.11 292 217C303.43 215.89 320.57 213.94 326.29 213.33" class="sk w2"/>
+<path d="M326.29 213.33L326.29 96.67" class="sk w2"/>
+<path d="M326.29 96.67C323.24 91.11 315.62 72.22 308 63.33C300.38 54.44 290.86 47.78 280.57 43.33C270.29 38.89 257.71 36.94 246.29 36.67C234.86 36.39 222.29 38.89 212 41.67C201.71 44.44 192.19 49.72 184.57 53.33C176.95 56.94 169.33 61.67 166.29 63.33" class="sk w2"/>
+<path d="M166.29 63.33L166.29 220" class="sk w2"/>
+<path d="M234.86 221.67L248.57 220.83" class="sk"/>
+<path d="M248.57 220.83L239.61 225.28L239.14 217.5Z" class="f0 nos"/>
+<path d="M326.29 163.33L326.29 150" class="sk"/>
+<path d="M326.29 150L330.18 159.21L322.39 159.21Z" class="f0 nos"/>
+<path d="M253.14 37L239.43 37.17" class="sk"/>
+<path d="M239.43 37.17L248.59 33.16L248.69 40.95Z" class="f0 nos"/>
+<path d="M166.29 133.33L166.29 146.67" class="sk"/>
+<path d="M166.29 146.67L162.39 137.46L170.18 137.46Z" class="f0 nos"/>
+<circle cx="166.29" cy="220" r="3.5" class="sk f0"/>
+<circle cx="326.29" cy="213.33" r="3.5" class="sk f0"/>
+<circle cx="326.29" cy="96.67" r="3.5" class="sk f0"/>
+<circle cx="166.29" cy="63.33" r="3.5" class="sk f0"/>
+<text x="158.29" y="224" class="te tl">A</text>
+<text x="334.29" y="217.33" class="ts tl">B</text>
+<text x="334.29" y="102.67" class="ts tl">C</text>
+<text x="158.29" y="67.33" class="te tl">D</text>
+</svg>

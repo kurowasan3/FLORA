@@ -1,0 +1,24 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 212">
+<path d="M62.0 150L62.0 88.0A18.0 18.0 0 0 1 98.0 88.0L98.0 150Z" class="s0 b5"/>
+<rect x="46" y="150" width="68" height="22" class="s0 b7"/>
+<text x="80" y="196" class="tn">分割なし</text>
+<path d="M192.0 150L192.0 88.0A18.0 18.0 0 0 1 228.0 88.0L228.0 150Z" class="s0 b5"/>
+<rect x="176" y="150" width="31" height="22" class="s0 b7"/>
+<rect x="213" y="150" width="31" height="22" class="s0 b7"/>
+<path d="M210 174L210 110" class="sk w3"/>
+<text x="210" y="196" class="tn">半分割</text>
+<path d="M322.0 150L322.0 88.0A18.0 18.0 0 0 1 358.0 88.0L358.0 150Z" class="s0 b5"/>
+<rect x="306" y="150" width="31" height="22" class="s0 b7"/>
+<rect x="343" y="150" width="31" height="22" class="s0 b7"/>
+<path d="M340 174L340 66" class="sk w3"/>
+<text x="340" y="196" class="tn">完全分割</text>
+<text x="106" y="94" class="ts tn">先端</text>
+<path d="M104 90L94 98" class="sk w1"/>
+<text x="40" y="165" class="te tn">寒天片</text>
+<text x="240" y="88" class="ts tn">雲母片</text>
+<path d="M238 84L212 104" class="sk w1"/>
+<path d="M258 40L300 40" class="sk w2"/>
+<path d="M300 40L291.71 43.5L291.71 36.5Z" class="f0 nos"/>
+<text x="252" y="45" class="te tn">光</text>
+<text x="304" y="45" class="ts tn tk">（光を当てる場合）</text>
+</svg>

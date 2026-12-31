@@ -1,0 +1,54 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 300">
+<text x="16" y="20" class="ts">正常な遺伝子 M の領域</text>
+<path d="M29.6 46L383.2 46" class="sk w2"/>
+<rect x="92" y="42" width="78" height="8" class="sk b8"/>
+<rect x="170" y="41" width="26" height="10" class="sk b3"/>
+<rect x="196" y="42" width="91" height="8" class="sk b8"/>
+<path d="M35 29L45 29L40 38Z" class="f2 nos"/>
+<path d="M40 38L40 51" class="sk w1"/>
+<text x="48" y="36" class="ts tn c2">E</text>
+<path d="M347 29L357 29L352 38Z" class="f2 nos"/>
+<path d="M352 38L352 51" class="sk w1"/>
+<text x="360" y="36" class="ts tn c2">E</text>
+<rect x="53" y="55" width="26" height="5" class="f1 nos"/>
+<text x="66" y="74" class="tn c1">X</text>
+<text x="40" y="90" class="tk">0</text>
+<text x="92" y="90" class="tk">2.0</text>
+<text x="170" y="90" class="tk">5.0</text>
+<text x="196" y="90" class="tk">6.0</text>
+<text x="287" y="90" class="tk">9.5</text>
+<text x="352" y="90" class="tk">12.0</text>
+<text x="183" y="34" class="tk">置き換える部分</text>
+<text x="16" y="116" class="ts">ベクター</text>
+<rect x="92" y="146" width="78" height="8" class="sk b8"/>
+<rect x="170" y="142" width="52" height="16" class="sk b5"/>
+<text x="196" y="154" class="tn">R</text>
+<rect x="222" y="146" width="91" height="8" class="sk b8"/>
+<path d="M185.8 129L195.8 129L190.8 138Z" class="f2 nos"/>
+<path d="M190.8 138L190.8 151" class="sk w1"/>
+<text x="182.8" y="136" class="te tn c2">E</text>
+<rect x="196" y="159" width="20.8" height="5" class="f1 nos"/>
+<text x="206.4" y="178" class="tn c1">Y</text>
+<text x="131" y="172" class="tk">3.0 kb</text>
+<text x="267.5" y="172" class="tk">3.5 kb</text>
+<text x="16" y="208" class="ts">相同組換えで置き換わったもの</text>
+<path d="M29.6 238L383.2 238" class="sk w2"/>
+<rect x="92" y="234" width="78" height="8" class="sk b8"/>
+<rect x="170" y="230" width="52" height="16" class="sk b5"/>
+<text x="206.4" y="242" class="tn">R</text>
+<rect x="222" y="234" width="91" height="8" class="sk b8"/>
+<path d="M35 221L45 221L40 230Z" class="f2 nos"/>
+<path d="M40 230L40 243" class="sk w1"/>
+<path d="M185.8 217L195.8 217L190.8 226Z" class="f2 nos"/>
+<path d="M190.8 226L190.8 239" class="sk w1"/>
+<path d="M373 221L383 221L378 230Z" class="f2 nos"/>
+<path d="M378 230L378 243" class="sk w1"/>
+<text x="48" y="228" class="ts tn c2">E</text>
+<text x="386" y="228" class="ts tn c2">E</text>
+<text x="182.8" y="224" class="te tn c2">E</text>
+<rect x="53" y="247" width="26" height="5" class="f1 nos"/>
+<text x="66" y="266" class="tn c1">X</text>
+<rect x="196" y="247" width="20.8" height="5" class="f1 nos"/>
+<text x="206.4" y="266" class="tn c1">Y</text>
+<text x="383.2" y="294" class="te tk">▼ E の切断部位　▬ プローブ</text>
+</svg>

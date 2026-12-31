@@ -1,0 +1,32 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250">
+<rect x="8" y="50" width="62" height="170" rx="8" class="sk b8"/>
+<text x="39" y="128" class="tn">体幹</text>
+<text x="39" y="146" class="tn">37 ℃</text>
+<rect x="316" y="62" width="96" height="160" rx="4" class="sk b1"/>
+<text x="364" y="238" class="tn">水（水温 T<tspan style="fill:inherit;stroke:none" baseline-shift="sub" font-size="75%">w</tspan>）</text>
+<ellipse cx="352" cy="140" rx="26" ry="44" class="sk b9"/>
+<text x="352" y="136" class="tn">手</text>
+<text x="352" y="154" class="tn">T<tspan style="fill:inherit;stroke:none" baseline-shift="sub" font-size="75%">h</tspan></text>
+<path d="M70 95L335 112" class="s2 w2"/>
+<path d="M335 112L327.45 114.64L327.85 108.42Z" class="f2 nos"/>
+<text x="110" y="84" class="tn c2">動脈</text>
+<path d="M335 150L70 132" class="s1 w2"/>
+<path d="M70 132L77.56 129.39L77.14 135.61Z" class="f1 nos"/>
+<text x="110" y="152" class="tn c1">伴行静脈</text>
+<rect x="150" y="86" width="120" height="70" rx="6" class="s0 w1 dash"/>
+<text x="210" y="76" class="tn">熱交換部（効率 ε）</text>
+<path d="M176 106L176 132" class="sk w1"/>
+<path d="M176 132L173.66 126.47L178.34 126.47Z" class="f0 nos"/>
+<path d="M210 106L210 132" class="sk w1"/>
+<path d="M210 132L207.66 126.47L212.34 126.47Z" class="f0 nos"/>
+<path d="M244 106L244 132" class="sk w1"/>
+<path d="M244 132L241.66 126.47L246.34 126.47Z" class="f0 nos"/>
+<path d="M338 176 C320 200 300 205 270 205 L70 205" class="s1 w2 dash"/>
+<path d="M70 205L79 200.5L79 209.5Z" class="f1 nos"/>
+<text x="200" y="196" class="tn c1">表在静脈（熱交換しない）</text>
+<path d="M380 126L402 110" class="sk w1"/>
+<path d="M402 110L398.9 115.14L396.16 111.36Z" class="f0 nos"/>
+<path d="M380 156L402 172" class="sk w1"/>
+<path d="M402 172L396.16 170.64L398.9 166.86Z" class="f0 nos"/>
+<text x="364" y="206" class="tn">失われる熱</text>
+</svg>

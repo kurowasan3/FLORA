@@ -1,0 +1,28 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 260">
+<text x="14" y="20" class="ts tn">(a) 視野の左半分</text>
+<path d="M190 28A100 100 0 0 0 190 228" class="sk w2"/>
+<path d="M190 22L190 234" class="s0 w1 dash"/>
+<path d="M82 128L190 128" class="s0 w1"/>
+<path d="M190 93A35 35 0 0 0 190 163" class="s0 w1 dot2"/>
+<path d="M190 58A70 70 0 0 0 190 198" class="s0 w1 dot2"/>
+<circle cx="190" cy="128" r="3.5" class="sk f0"/>
+<text x="196" y="146" class="ts tk">固視点</text>
+<text x="80" y="132" class="te tk">φ = 0°</text>
+<text x="196" y="32" class="ts tk">φ = +90°</text>
+<text x="196" y="230" class="ts tk">φ = −90°</text>
+<path d="M190 128L126.11 83.26" class="sk w1"/>
+<circle cx="126.11" cy="83.26" r="3.5" class="s2 f2"/>
+<text x="120.11" y="77.26" class="te c2">P</text>
+<text x="164.05" y="99.63" class="ts">E</text>
+<path d="M164 128A26 26 0 0 1 168.70204684848622 113.08701265487281" class="sk w1"/>
+<text x="156" y="120" class="te">φ</text>
+<text x="262" y="20" class="ts tn">(b) 右半球の一次視覚野</text>
+<rect x="266" y="48" width="140" height="160" rx="8" class="s0 b8"/>
+<path d="M280 128L416 128" class="sk w1"/>
+<path d="M416 128L410.47 130.34L410.47 125.66Z" class="f0 nos"/>
+<text x="414" y="146" class="te">u</text>
+<path d="M280 214L280 40" class="sk w1"/>
+<path d="M280 40L282.34 45.53L277.66 45.53Z" class="f0 nos"/>
+<text x="288" y="46" class="ts">v</text>
+<text x="276" y="144" class="te tk">0</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<text x="20" y="22" class="ts tn">第 3 染色体（遺伝子 K）</text>
+<path d="M20 70L387.6 70" class="sk w2"/>
+<rect x="40" y="61" width="15.6" height="18" class="sk b1"/>
+<text x="47.8" y="74" class="tk">1</text>
+<text x="47.8" y="120" class="tk">300</text>
+<text x="86.8" y="120" class="tk">1200</text>
+<rect x="118" y="61" width="46.8" height="18" class="sk b1"/>
+<text x="141.4" y="74" class="tk">2</text>
+<text x="141.4" y="120" class="tk">900</text>
+<text x="193.4" y="120" class="tk">1100</text>
+<rect x="222" y="61" width="145.6" height="18" class="sk b1"/>
+<text x="294.8" y="74" class="tk">3</text>
+<text x="294.8" y="120" class="tk">2800</text>
+<path d="M151.8 49L151.8 57" class="sk w2"/>
+<path d="M151.8 53L173.8 53" class="sk w2"/>
+<path d="M173.8 53L167.35 55.73L167.35 50.27Z" class="f0 nos"/>
+<text x="162.8" y="45" class="tn">F</text>
+<path d="M229.8 83L229.8 91" class="sk w2"/>
+<path d="M229.8 87L207.8 87" class="sk w2"/>
+<path d="M207.8 87L214.25 84.27L214.25 89.73Z" class="f0 nos"/>
+<text x="218.8" y="104" class="tn">R</text>
+<text x="203.8" y="140" class="tk">数字は長さ（塩基対）．1〜3 はエキソン</text>
+<text x="20" y="174" class="ts tn">第 11 染色体（挿入された配列 K2）</text>
+<path d="M20 220L387.6 220" class="sk w2"/>
+<rect x="110" y="211" width="15.6" height="18" class="sk b1"/>
+<text x="117.8" y="224" class="tk">1</text>
+<rect x="125.6" y="211" width="46.8" height="18" class="sk b1"/>
+<text x="149" y="224" class="tk">2</text>
+<rect x="172.4" y="211" width="145.6" height="18" class="sk b1"/>
+<text x="245.2" y="224" class="tk">3</text>
+<rect x="318" y="211" width="30" height="18" class="sk b7"/>
+<text x="333" y="224" class="tk">A…A</text>
+<path d="M159.4 199L159.4 207" class="sk w2"/>
+<path d="M159.4 203L181.4 203" class="sk w2"/>
+<path d="M181.4 203L174.95 205.73L174.95 200.27Z" class="f0 nos"/>
+<text x="170.4" y="195" class="tn">F</text>
+<path d="M180.2 233L180.2 241" class="sk w2"/>
+<path d="M180.2 237L158.2 237" class="sk w2"/>
+<path d="M158.2 237L164.65 234.27L164.65 239.73Z" class="f0 nos"/>
+<text x="169.2" y="254" class="tn">R</text>
+<path d="M110 261L110 266" class="s0 w1"/>
+<path d="M348 261L348 266" class="s0 w1"/>
+<path d="M110 266L348 266" class="s0 w1"/>
+<text x="229" y="284" class="tk">K2（約 4000 塩基対）</text>
+<text x="352" y="204" class="ts tk">A の連続</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170">
+<rect x="34" y="77" width="362" height="10" class="sk b8"/>
+<text x="215" y="34" class="tn">領域 R</text>
+<path d="M70.2 77L70.2 66" class="sk w2"/>
+<path d="M64.2 56L76.2 56L70.2 65Z" class="f1 nos"/>
+<text x="70.2" y="50" class="c1">E1</text>
+<path d="M178.8 77L178.8 66" class="sk w2"/>
+<path d="M172.8 56L184.8 56L178.8 65Z" class="f1 nos"/>
+<text x="178.8" y="50" class="c1">E1</text>
+<path d="M359.8 77L359.8 66" class="sk w2"/>
+<path d="M353.8 56L365.8 56L359.8 65Z" class="f1 nos"/>
+<text x="359.8" y="50" class="c1">E1</text>
+<path d="M124.5 87L124.5 98" class="sk w2"/>
+<rect x="119.5" y="99" width="10" height="10" class="f2 nos"/>
+<text x="124.5" y="125" class="c2">E2</text>
+<path d="M251.2 87L251.2 98" class="sk w2"/>
+<rect x="246.2" y="99" width="10" height="10" class="f2 nos"/>
+<text x="251.2" y="125" class="c2">E2</text>
+<path d="M305.5 87L305.5 98" class="sk w2"/>
+<rect x="300.5" y="99" width="10" height="10" class="f2 nos"/>
+<text x="305.5" y="125" class="c2">E2</text>
+<path d="M34 132L34 139" class="ax"/>
+<text x="34" y="153" class="tk">0</text>
+<path d="M70.2 132L70.2 137" class="ax"/>
+<path d="M106.4 132L106.4 139" class="ax"/>
+<text x="106.4" y="153" class="tk">2000</text>
+<path d="M142.6 132L142.6 137" class="ax"/>
+<path d="M178.8 132L178.8 139" class="ax"/>
+<text x="178.8" y="153" class="tk">4000</text>
+<path d="M215 132L215 137" class="ax"/>
+<path d="M251.2 132L251.2 139" class="ax"/>
+<text x="251.2" y="153" class="tk">6000</text>
+<path d="M287.4 132L287.4 137" class="ax"/>
+<path d="M323.6 132L323.6 139" class="ax"/>
+<text x="323.6" y="153" class="tk">8000</text>
+<path d="M359.8 132L359.8 137" class="ax"/>
+<path d="M396 132L396 139" class="ax"/>
+<text x="396" y="153" class="tk">10000</text>
+<path d="M34 132L396 132" class="ax"/>
+<text x="396" y="167" class="te tn">位置（塩基対）</text>
+</svg>

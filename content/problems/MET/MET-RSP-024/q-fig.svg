@@ -1,0 +1,49 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+<text x="70" y="24" class="tn">グルコース</text>
+<rect x="48" y="34" width="44" height="24" rx="4" class="sk b1"/>
+<text x="70" y="51" class="tn">C1</text>
+<rect x="48" y="66" width="44" height="24" rx="4" class="sk b1"/>
+<text x="70" y="83" class="tn">C2</text>
+<rect x="48" y="98" width="44" height="24" rx="4" class="sk b1"/>
+<text x="70" y="115" class="tn">C3</text>
+<rect x="48" y="130" width="44" height="24" rx="4" class="sk b1"/>
+<text x="70" y="147" class="tn">C4</text>
+<rect x="48" y="162" width="44" height="24" rx="4" class="sk b1"/>
+<text x="70" y="179" class="tn">C5</text>
+<rect x="48" y="194" width="44" height="24" rx="4" class="sk b1"/>
+<text x="70" y="211" class="tn">C6</text>
+<path d="M70 58L70 66" class="sk w2"/>
+<path d="M70 90L70 98" class="sk w2"/>
+<path d="M70 122L70 130" class="sk w2"/>
+<path d="M70 154L70 162" class="sk w2"/>
+<path d="M70 186L70 194" class="sk w2"/>
+<rect x="232" y="28" width="60" height="24" rx="4" class="sk b10"/>
+<text x="262" y="45" class="tn">CH<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+<path d="M94 46L230 40" class="s0 w1 dash"/>
+<rect x="232" y="58" width="60" height="24" rx="4" class="sk b10"/>
+<text x="262" y="75" class="tn">C=O</text>
+<path d="M94 78L230 70" class="s0 w1 dash"/>
+<rect x="232" y="88" width="60" height="24" rx="4" class="sk b10"/>
+<text x="262" y="105" class="tn">COOH</text>
+<path d="M94 110L230 100" class="s0 w1 dash"/>
+<rect x="232" y="140" width="60" height="24" rx="4" class="sk b10"/>
+<text x="262" y="157" class="tn">COOH</text>
+<path d="M94 142L230 152" class="s0 w1 dash"/>
+<rect x="232" y="170" width="60" height="24" rx="4" class="sk b10"/>
+<text x="262" y="187" class="tn">C=O</text>
+<path d="M94 174L230 182" class="s0 w1 dash"/>
+<rect x="232" y="200" width="60" height="24" rx="4" class="sk b10"/>
+<text x="262" y="217" class="tn">CH<tspan baseline-shift="sub" font-size="75%">3</tspan></text>
+<path d="M94 206L230 212" class="s0 w1 dash"/>
+<path d="M262 52L262 58" class="sk w2"/>
+<path d="M262 82L262 88" class="sk w2"/>
+<path d="M262 164L262 170" class="sk w2"/>
+<path d="M262 194L262 200" class="sk w2"/>
+<path d="M300 30L306 30L306 110L300 110" class="sk w1"/>
+<text x="312" y="75" class="ts tn">ピルビン酸</text>
+<path d="M300 142L306 142L306 222L300 222" class="sk w1"/>
+<text x="312" y="187" class="ts tn">ピルビン酸</text>
+<path d="M140 24L196 24" class="sk w2"/>
+<path d="M196 24L188.63 27.12L188.63 20.88Z" class="f0 nos"/>
+<text x="168" y="16" class="tk">解糖系</text>
+</svg>

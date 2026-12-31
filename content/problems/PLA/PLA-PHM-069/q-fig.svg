@@ -1,0 +1,76 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280">
+<path d="M50 210L410 210" class="grid"/>
+<path d="M50 175.38L410 175.38" class="grid"/>
+<path d="M50 140.77L410 140.77" class="grid"/>
+<path d="M50 106.15L410 106.15" class="grid"/>
+<path d="M50 71.54L410 71.54" class="grid"/>
+<path d="M50 36.92L410 36.92" class="grid"/>
+<path d="M50 210L410 210" class="ax"/>
+<path d="M50 210L50 30" class="ax"/>
+<path d="M46 210L50 210" class="ax"/>
+<text x="43" y="214" class="tk te">0</text>
+<path d="M46 175.38L50 175.38" class="ax"/>
+<text x="43" y="179.38" class="tk te">10</text>
+<path d="M46 140.77L50 140.77" class="ax"/>
+<text x="43" y="144.77" class="tk te">20</text>
+<path d="M46 106.15L50 106.15" class="ax"/>
+<text x="43" y="110.15" class="tk te">30</text>
+<path d="M46 71.54L50 71.54" class="ax"/>
+<text x="43" y="75.54" class="tk te">40</text>
+<path d="M46 36.92L50 36.92" class="ax"/>
+<text x="43" y="40.92" class="tk te">50</text>
+<text x="44" y="22" class="ts tn">茎の長さ（cm）</text>
+<rect x="58.1" y="71.54" width="17.1" height="138.46" class="sk w1 b8"/>
+<text x="66.65" y="225" class="tk">−</text>
+<text x="66.65" y="67.54" class="tk">40</text>
+<rect x="77" y="71.54" width="17.1" height="138.46" class="sk w1 b1"/>
+<text x="85.55" y="225" class="tk">Q</text>
+<text x="85.55" y="67.54" class="tk">40</text>
+<rect x="95.9" y="68.08" width="17.1" height="141.92" class="sk w1 b5"/>
+<text x="104.45" y="225" class="tk">P</text>
+<text x="104.45" y="64.08" class="tk">41</text>
+<rect x="114.8" y="57.69" width="17.1" height="152.31" class="sk w1 b3"/>
+<text x="123.35" y="225" class="tk">S</text>
+<text x="123.35" y="53.69" class="tk">44</text>
+<text x="95" y="246" class="tn">野生型</text>
+<rect x="148.1" y="182.31" width="17.1" height="27.69" class="sk w1 b8"/>
+<text x="156.65" y="225" class="tk">−</text>
+<text x="156.65" y="178.31" class="tk">8</text>
+<rect x="167" y="182.31" width="17.1" height="27.69" class="sk w1 b1"/>
+<text x="175.55" y="225" class="tk">Q</text>
+<text x="175.55" y="178.31" class="tk">8</text>
+<rect x="185.9" y="78.46" width="17.1" height="131.54" class="sk w1 b5"/>
+<text x="194.45" y="225" class="tk">P</text>
+<text x="194.45" y="74.46" class="tk">38</text>
+<rect x="204.8" y="64.62" width="17.1" height="145.38" class="sk w1 b3"/>
+<text x="213.35" y="225" class="tk">S</text>
+<text x="213.35" y="60.62" class="tk">42</text>
+<text x="185" y="246" class="tn">変異体 a</text>
+<rect x="238.1" y="182.31" width="17.1" height="27.69" class="sk w1 b8"/>
+<text x="246.65" y="225" class="tk">−</text>
+<text x="246.65" y="178.31" class="tk">8</text>
+<rect x="257" y="182.31" width="17.1" height="27.69" class="sk w1 b1"/>
+<text x="265.55" y="225" class="tk">Q</text>
+<text x="265.55" y="178.31" class="tk">8</text>
+<rect x="275.9" y="178.85" width="17.1" height="31.15" class="sk w1 b5"/>
+<text x="284.45" y="225" class="tk">P</text>
+<text x="284.45" y="174.85" class="tk">9</text>
+<rect x="294.8" y="64.62" width="17.1" height="145.38" class="sk w1 b3"/>
+<text x="303.35" y="225" class="tk">S</text>
+<text x="303.35" y="60.62" class="tk">42</text>
+<text x="275" y="246" class="tn">変異体 b</text>
+<rect x="328.1" y="189.23" width="17.1" height="20.77" class="sk w1 b8"/>
+<text x="336.65" y="225" class="tk">−</text>
+<text x="336.65" y="185.23" class="tk">6</text>
+<rect x="347" y="189.23" width="17.1" height="20.77" class="sk w1 b1"/>
+<text x="355.55" y="225" class="tk">Q</text>
+<text x="355.55" y="185.23" class="tk">6</text>
+<rect x="365.9" y="189.23" width="17.1" height="20.77" class="sk w1 b5"/>
+<text x="374.45" y="225" class="tk">P</text>
+<text x="374.45" y="185.23" class="tk">6</text>
+<rect x="384.8" y="185.77" width="17.1" height="24.23" class="sk w1 b3"/>
+<text x="393.35" y="225" class="tk">S</text>
+<text x="393.35" y="181.77" class="tk">7</text>
+<text x="365" y="246" class="tn">変異体 c</text>
+<text x="410" y="272" class="te tn tk">−：何も与えない　Q・P・S：与えた物質</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg class="dg ch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360">
+<path d="M64 30L64 304" class="grid"/>
+<path d="M93 30L93 304" class="grid"/>
+<path d="M122 30L122 304" class="grid"/>
+<path d="M151 30L151 304" class="grid"/>
+<path d="M180 30L180 304" class="grid"/>
+<path d="M209 30L209 304" class="grid"/>
+<path d="M238 30L238 304" class="grid"/>
+<path d="M267 30L267 304" class="grid"/>
+<path d="M296 30L296 304" class="grid"/>
+<path d="M325 30L325 304" class="grid"/>
+<path d="M354 30L354 304" class="grid"/>
+<text x="56" y="24" class="te tn tk">実験</text>
+<text x="388" y="24" class="tn tk">発現（%）</text>
+<path d="M64 47.5L354 47.5" class="s0 w1"/>
+<rect x="107.5" y="39" width="159.5" height="17" class="sk w1 b3"/>
+<text x="56" y="52.5" class="te tn">1</text>
+<text x="388" y="52.5" class="tn">92</text>
+<path d="M64 74.5L354 74.5" class="s0 w1"/>
+<rect x="151" y="66" width="116" height="17" class="sk w1 b3"/>
+<text x="56" y="79.5" class="te tn">2</text>
+<text x="388" y="79.5" class="tn">90</text>
+<path d="M64 101.5L354 101.5" class="s0 w1"/>
+<rect x="194.5" y="93" width="72.5" height="17" class="sk w1 b3"/>
+<text x="56" y="106.5" class="te tn">3</text>
+<text x="388" y="106.5" class="tn">75</text>
+<path d="M64 128.5L354 128.5" class="s0 w1"/>
+<rect x="223.5" y="120" width="43.5" height="17" class="sk w1 b3"/>
+<text x="56" y="133.5" class="te tn">4</text>
+<text x="388" y="133.5" class="tn">5</text>
+<path d="M64 155.5L354 155.5" class="s0 w1"/>
+<rect x="238" y="147" width="116" height="17" class="sk w1 b3"/>
+<text x="56" y="160.5" class="te tn">5</text>
+<text x="388" y="160.5" class="tn">0</text>
+<path d="M64 182.5L354 182.5" class="s0 w1"/>
+<rect x="165.5" y="174" width="43.5" height="17" class="sk w1 b3"/>
+<text x="56" y="187.5" class="te tn">6</text>
+<text x="388" y="187.5" class="tn">70</text>
+<path d="M64 209.5L354 209.5" class="s0 w1"/>
+<rect x="122" y="201" width="43.5" height="17" class="sk w1 b3"/>
+<text x="56" y="214.5" class="te tn">7</text>
+<text x="388" y="214.5" class="tn">10</text>
+<path d="M64 236.5L354 236.5" class="s0 w1"/>
+<rect x="136.5" y="228" width="43.5" height="17" class="sk w1 b3"/>
+<text x="56" y="241.5" class="te tn">8</text>
+<text x="388" y="241.5" class="tn">15</text>
+<path d="M64 263.5L354 263.5" class="s0 w1"/>
+<rect x="194.5" y="255" width="43.5" height="17" class="sk w1 b3"/>
+<text x="56" y="268.5" class="te tn">9</text>
+<text x="388" y="268.5" class="tn">80</text>
+<path d="M64 290.5L354 290.5" class="s0 w1"/>
+<rect x="194.5" y="282" width="14.5" height="17" class="sk w1 b3"/>
+<text x="56" y="295.5" class="te tn">10</text>
+<text x="388" y="295.5" class="tn">0</text>
+<path d="M64 304L354 304" class="ax"/>
+<path d="M64 304L64 308" class="ax"/>
+<text x="64" y="321" class="tk">0</text>
+<path d="M93 304L93 308" class="ax"/>
+<text x="93" y="321" class="tk">2</text>
+<path d="M122 304L122 308" class="ax"/>
+<text x="122" y="321" class="tk">4</text>
+<path d="M151 304L151 308" class="ax"/>
+<text x="151" y="321" class="tk">6</text>
+<path d="M180 304L180 308" class="ax"/>
+<text x="180" y="321" class="tk">8</text>
+<path d="M209 304L209 308" class="ax"/>
+<text x="209" y="321" class="tk">10</text>
+<path d="M238 304L238 308" class="ax"/>
+<text x="238" y="321" class="tk">12</text>
+<path d="M267 304L267 308" class="ax"/>
+<text x="267" y="321" class="tk">14</text>
+<path d="M296 304L296 308" class="ax"/>
+<text x="296" y="321" class="tk">16</text>
+<path d="M325 304L325 308" class="ax"/>
+<text x="325" y="321" class="tk">18</text>
+<path d="M354 304L354 308" class="ax"/>
+<text x="354" y="321" class="tk">20</text>
+<text x="209" y="340" class="tn">切り出してからの時間（時間）</text>
+</svg>
