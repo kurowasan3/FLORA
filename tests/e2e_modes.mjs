@@ -69,6 +69,22 @@ await page.click('#self button[data-g="full"]'); await wait(400);
 ok(await page.locator('.conf-note').count() === 1, '自信なしで正解 → 早めに復習するとの一言');
 st = await LS();
 ok(st.log.at(-1).md === 'self' && st.log.at(-1).g === 2, '自信なしの正解は g=2（早めに復習）');
+// 自己採点：選択肢が入力用の答えにしかない選択問題でも、選択肢が記号つきで見える（見えないと解けない）
+await page.goto(U + '#ids=CEL-CST-005'); await wait(1500);
+const sopts = await page.locator('.self-opts .opt-list li').allInnerTexts();
+ok(sopts.length === 5 && /^ア\s*独自の DNA をもつ/.test(sopts[0]) && /^オ/.test(sopts[4]) && await page.locator('#inputs').count() === 0, `自己採点：選択問題の選択肢を記号つきで出す（${sopts.length}個）`);
+ok(/1つ選ぶ/.test(await page.locator('.self-opts').innerText()), '自己採点：選び方（1つ選ぶ）も出す');
+await page.goto(U + '#ids=CEL-ENZ-045'); await wait(1500);
+ok(await page.locator('.self-opts .part').count() === 2 && (await page.locator('.self-opts .pn').allInnerTexts()).join() === '(2),(3)', '自己採点：小問ごとの選択肢（(2)・(3)）。数値の欄 (1) には出さない');
+await page.goto(U + '#ids=CEL-CST-003'); await wait(1500);
+ok(/当てはまるものをすべて選ぶ/.test(await page.locator('.self-opts').innerText()) && await page.locator('.self-opts li').count() === 6, '自己採点：「すべて選ぶ」の問題も選択肢を出す');
+await page.goto(U + '#ids=CEL-CST-001'); await wait(1500);
+ok(await page.locator('.self-opts').count() === 0, '自己採点：選択肢のない問題には一覧を出さない');
+// 選択式：選ぶ欄だけの問題には「選択肢がないので入力します」と出さない（もとからボタンで選ぶ）
+await page.goto(U + '#settings'); await wait(600);
+await page.click('#amode button[data-m="choice"]'); await wait(200);
+await page.goto(U + '#ids=CEL-CST-005'); await wait(1500);
+ok(await page.locator('#inputs [data-pick]').count() === 5 && !/選択肢がないので/.test(await page.locator('.written').innerText()), '選択式：選ぶ欄だけの問題は、そのまま選べて、入力の案内を出さない');
 
 // ---- 記述式・類題の追加・ブックマーク・前回の続き
 await page.goto(U + '#settings'); await wait(600);
