@@ -823,13 +823,27 @@ function conceptBlock(e) {
   </div>`;
 }
 
+// 自己採点で出す選択肢の一覧（選ぶ・すべて選ぶ・並べるの欄）。記号（ア・イ・ウ…）をつけて、紙に答えを書けるようにする
+const OPT_MARK = 'アイウエオカキクケコサシスセソタチツテト';
+function optionList(items) {
+  if (!items.length) return '';
+  const how = (f) => f.kind === 'order' ? '正しい順に並べる' : f.multi ? '当てはまるものをすべて選ぶ' : '1つ選ぶ';
+  return `<div class="self-opts">${items.map(({ part, f }) => `<div class="part">
+    ${part ? `<div class="pn">(${esc(part)})</div>` : ''}
+    <div class="pf"><span class="muted small">${how(f)}</span>
+      <ul class="opt-list">${f.options.map((o, i) => `<li><b>${OPT_MARK[i] || i + 1}</b><span class="qhtml">${optHTML(o)}</span></li>`).join('')}</ul></div></div>`).join('')}</div>`;
+}
+
 function renderWritten(step, e) {
   const b = getBody(e.id);
   if (!b) { showBanner('<b>問題本文がありません</b>' + esc(e.id)); nextStep(); return; }
   let spec = null;
   try { spec = b.in ? parseSpec(b.in) : null; } catch (err) { spec = null; }
   const mode = answerMode();
-  if (mode === 'self') spec = null;                       // 自己採点：入力用の答えがあっても使わない
+  // 自己採点：入力用の答えがあっても使わない。ただし選択肢が入力用の答え（選ぶ・すべて選ぶ・並べる）にしかない問題は、
+  // 選択肢を見ないと解けないので、選択肢だけを記号つきの一覧で出す（optionList）
+  const selfOpts = mode === 'self' && spec ? spec.parts.flatMap(p => p.fields.filter(f => f.kind === 'pick' || f.kind === 'order').map(f => ({ part: p.n, f }))) : [];
+  if (mode === 'self') spec = null;
   const useChoice = mode === 'choice' && !!spec && Array.isArray(b.ch) && b.ch.some(Boolean);
   const t0 = Date.now();
   const a = { conf: null, hint: false, revealed: false, sg: null, feel: null, log: null, min: null, attempts: 0, results: null, firstAllOk: null, disputes: [] };
@@ -846,7 +860,8 @@ function renderWritten(step, e) {
   // 係数など、答えがただの数の欄（数字キーボードで入れる・場合分けは使わない）
   const isInt = (f) => f.kind === 'expr' && /^-?\d+$/.test(String(f.value.src).trim());
   const autoFields = fields.filter(x => x.f.kind !== 'self');
-  const inputNote = mode === 'choice' && spec && !useChoice ? '<p class="muted pen">この問題には選択肢がないので、答えを入力します。</p>' : '';
+  // 選択式で選択肢のない欄（入力する欄）があるときだけ知らせる（選ぶ・すべて選ぶ・並べるの欄は、もとからボタンで選ぶ）
+  const inputNote = mode === 'choice' && spec && !useChoice && fields.some(x => isText(x.f) && x.f.kind !== 'self') ? '<p class="muted pen">この問題には選択肢がないので、答えを入力します。</p>' : '';
   const selfParts = spec ? [...new Set(fields.filter(x => x.f.kind === 'self').map(x => x.part))] : [];
   let focused = null;
 
@@ -861,7 +876,7 @@ function renderWritten(step, e) {
       ${whyHTML()}
       <div class="question qhtml">${bigOps(b.q)}</div>
 
-      ${spec ? inputNote + '<div id="inputs" class="inputs"></div>' : '<p class="muted pen">この問題は紙に書いてから、答え合わせで自己採点します。</p>'}
+      ${spec ? inputNote + '<div id="inputs" class="inputs"></div>' : optionList(selfOpts) + '<p class="muted pen">この問題は紙に書いてから、答え合わせで自己採点します。</p>'}
       <div id="conf"><div class="label">${spec ? '判定の前に' : '答え合わせの前に'}：どのくらい自信がある？</div>
         <div class="segment conf">${CONF.map(c => `<button data-c="${c.id}">${ICON[CONF_ICON[c.id]]}<span>${c.label}</span></button>`).join('')}</div></div>
       <div class="btn-row" id="actions"></div>
@@ -870,6 +885,7 @@ function renderWritten(step, e) {
       <div class="pid muted">${esc(e.id)}</div>
     </div>`;
   math($('.question'));
+  if ($('.self-opts')) math($('.self-opts'));
   mountFigures($('.question'), b.figs, { onDone: (box) => math(box) });
   bindQuit();
   const clock = $('#clock');

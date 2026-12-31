@@ -255,6 +255,12 @@ try {
     ok((await page.locator('.verdict').innerText()).includes('完答'), '自動採点と自己採点を合わせて完答');
     await page.goto(U + '#concepts'); await page.waitForTimeout(800);
     ok(await page.locator('a.law').count() === 14 && await page.locator('.tabbar a.on span').innerText() === '学ぶ', '法則の一覧（14件）は「学ぶ」の中');
+    // 法則の名前は横書き（1行に収まるか、字の高さの2行まで）で、式が長くても縦長に押しつぶされない。カードも画面の幅に収まる
+    const lawBoxes = await page.locator('a.law').evaluateAll(ls => ls.map(l => { const b = l.querySelector(':scope > b'); const r = b.getBoundingClientRect(), c = l.getBoundingClientRect();
+      return { name: b.textContent, w: r.width, h: r.height, lh: parseFloat(getComputedStyle(b).lineHeight), right: c.right, vw: innerWidth }; }));
+    const tall = lawBoxes.filter(x => x.h > x.lh * 2 + 1 || x.w < 60);
+    ok(!tall.length, `法則の名前が横書き（縦長の名前：${tall.map(x => x.name).join('・') || 'なし'}）`);
+    ok(lawBoxes.every(x => x.right <= x.vw + 0.5), '法則のカードが画面の幅に収まる（長い式は枠の中で横にスクロール）');
     await page.goto(U + '#law=hardy-weinberg'); await page.waitForTimeout(1000);
     ok(await page.locator('ol.derivation li.open').count() === 1, '法則のページ：導出は1段目だけ開いている');
     await page.click('#dall'); await page.waitForTimeout(200);
