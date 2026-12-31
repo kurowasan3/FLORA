@@ -385,12 +385,6 @@ function renderToday() {
         <input type="search" id="sq" placeholder="問題を探す（例：オペロン、組換え価、バソプレシン）" enterkeyhint="search" autocomplete="off">
         <button class="btn" type="submit">検索</button>
       </form>
-      <div id="sets"></div>
-      <h2>形式ごとに演習</h2>
-      <div class="fmt-grid">${FORMATS.map(fm => {
-        const list = pool({ formats: [fm.id], levels: pr.levels });
-        return `<button class="fmt-card" data-fm="${fm.id}" ${list.length ? '' : 'disabled'}><b>${esc(fm.name)}</b><span>${esc(fm.desc)}</span><i>${solved(list)} / ${list.length}</i></button>`;
-      }).join('')}</div>
       <h2>単元ごとに演習</h2>
       ${subjectsWithFields().map(sub => {
         const subAll = pool({ fields: sub.fields.map(f => f.key), levels: pr.levels });
@@ -410,6 +404,12 @@ function renderToday() {
       <div class="btn-row">
         <button class="btn ghost" id="pick">複数の単元を組み合わせて選ぶ</button>
       </div>
+      <div id="sets"></div>
+      <h2>形式ごとに演習</h2>
+      <div class="fmt-grid">${FORMATS.map(fm => {
+        const list = pool({ formats: [fm.id], levels: pr.levels });
+        return `<button class="fmt-card" data-fm="${fm.id}" ${list.length ? '' : 'disabled'}><b>${esc(fm.name)}</b><span>${esc(fm.desc)}</span><i>${solved(list)} / ${list.length}</i></button>`;
+      }).join('')}</div>
       <details class="howto">
         <summary>このアプリの学び方</summary>
         <ol style="margin:0;padding-left:1.2em">
@@ -1463,15 +1463,34 @@ async function renderConcepts() {
   const groups = new Map();
   for (const l of K.laws) { const s = subjOf(l); if (!groups.has(s)) groups.set(s, []); groups.get(s).push(l); }
   const order = [...groups.keys()].sort((x, y) => (SUBJECT_ORDER.indexOf(x) + 1 || 99) - (SUBJECT_ORDER.indexOf(y) + 1 || 99));
+  // ALCHEMIA の「定義・法則」と同じ書き方：番号つきの行に名前と法則の種類。タップすると式と成り立つ条件が開き、導出・根拠へ進める
+  let no = 0;
   view.innerHTML = `
     <div class="fade-in">
       <a class="back" href="#learn">‹ 学ぶ</a>
-      <div class="kicker">法則の一覧</div>
-      <h1>使う法則と導出</h1>
-      <p class="sub">法則をタップすると、成り立つ条件・導出（または根拠）・使う問題が出ます。</p>
-      ${order.map(sj => `<h2>${esc(sj)}</h2><div class="laws">${groups.get(sj).map(lawRow).join('')}</div>`).join('')}
+      <div class="kicker">高校生物</div>
+      <h1>法則・原理</h1>
+      <p class="sub">名前から式と成り立つ条件を思い出す（タップで式・条件、その先で導出・根拠へ）　${K.laws.length}件</p>
+      <input type="search" id="lq" class="deck-search" placeholder="法則を探す" autocomplete="off">
+      ${order.map(sj => `<h2 class="law-group">${esc(sj)}</h2><div class="deck-rows">${groups.get(sj).map(l => lawDeckRow(l, ++no)).join('')}</div>`).join('')}
+      <p class="muted small" id="lnone" hidden>見つかりませんでした。</p>
     </div>`;
   math(view);
+  // 名前・式・条件で探す（見出しの分野は、中の法則がすべて隠れたら隠す）
+  $('#lq').addEventListener('input', (ev) => {
+    const q = ev.target.value.trim();
+    $$('.deck-row', view).forEach(r => { r.hidden = !!q && !r.dataset.t.includes(q); });
+    $$('.deck-rows', view).forEach(g => { const h = g.previousElementSibling; if (h) h.hidden = !$$('.deck-row', g).some(r => !r.hidden); });
+    $('#lnone').hidden = $$('.deck-row', view).some(r => !r.hidden);
+  });
+}
+
+// 法則・原理の一覧の1行（ALCHEMIA の暗記カードのデッキの行と同じ形）
+function lawDeckRow(l, n) {
+  const plain = (x) => String(x || '').replace(/<[^>]+>|\$|\\(ce|mathrm|text)|[{}]/g, '');
+  return `<details class="deck-row" data-t="${esc(plain(l.name + ' ' + l.html + ' ' + (l.condHtml || l.conditions)))}" data-law="${esc(l.id)}">
+    <summary><span class="dr-no">${n}</span><span class="dr-title">${esc(l.name)}<small>${l.origin === 'derived' ? '導出できる法則' : ORIGIN[l.origin] || ''}</small></span><span class="dr-chev" aria-hidden="true"></span></summary>
+    <div class="dr-back"><div class="qhtml dr-formula">${l.html}</div><p class="dr-note qhtml">${l.condHtml || esc(l.conditions)}</p><a class="linkbtn" href="#law=${esc(l.id)}">導出・根拠を見る ›</a></div></details>`;
 }
 
 // 法則の1行（概念ページ・一覧）。タップで法則のページへ

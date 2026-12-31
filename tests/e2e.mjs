@@ -76,6 +76,7 @@ try {
     ok(tabs.join() === '今日,学ぶ,カード,定着度,設定', `タブが生物版の構成 ${tabs}`);
     ok(await page.locator('#lv button').count() === 6, '難易度ボタンが6つ');
     ok(await page.locator('.fmt-card').count() === 8 && await page.locator('.fmt-card:disabled').count() === 0, '「形式ごとに演習」に8つの形式があり、すべて問題がある');
+    ok((await page.locator('#view h2').allInnerTexts()).filter(t => /ごとに演習|問題セット/.test(t)).join('→') === '単元ごとに演習→問題セット→形式ごとに演習', '今日：単元ごとに演習 → 問題セット → 形式ごとに演習 の順');
     ok(await page.locator('.banner').count() === 0, '起動時に警告が出ない');
     await page.evaluate("__flora.open(['CEL-CST-002', 'CEL-CST-004', 'GEN-MIT-001', 'GEN-BIO-003', 'CEL-CST-007', 'GEN-MEI-004', 'HOM-GLU-002'])"); await page.waitForTimeout(1200);
     // 図の名称（図つき・語句）
@@ -254,13 +255,26 @@ try {
     await page.locator('#self button').first().click(); await page.waitForTimeout(400);
     ok((await page.locator('.verdict').innerText()).includes('完答'), '自動採点と自己採点を合わせて完答');
     await page.goto(U + '#concepts'); await page.waitForTimeout(800);
-    ok(await page.locator('a.law').count() === 14 && await page.locator('.tabbar a.on span').innerText() === '学ぶ', '法則の一覧（14件）は「学ぶ」の中');
-    // 法則の名前は横書き（1行に収まるか、字の高さの2行まで）で、式が長くても縦長に押しつぶされない。カードも画面の幅に収まる
-    const lawBoxes = await page.locator('a.law').evaluateAll(ls => ls.map(l => { const b = l.querySelector(':scope > b'); const r = b.getBoundingClientRect(), c = l.getBoundingClientRect();
-      return { name: b.textContent, w: r.width, h: r.height, lh: parseFloat(getComputedStyle(b).lineHeight), right: c.right, vw: innerWidth }; }));
-    const tall = lawBoxes.filter(x => x.h > x.lh * 2 + 1 || x.w < 60);
-    ok(!tall.length, `法則の名前が横書き（縦長の名前：${tall.map(x => x.name).join('・') || 'なし'}）`);
-    ok(lawBoxes.every(x => x.right <= x.vw + 0.5), '法則のカードが画面の幅に収まる（長い式は枠の中で横にスクロール）');
+    ok(await page.locator('.deck-row').count() === 14 && await page.locator('.tabbar a.on span').innerText() === '学ぶ', '法則・原理の一覧（14件）は「学ぶ」の中');
+    // ALCHEMIA の「定義・法則」と同じ書き方：番号・名前（横書き）・法則の種類。閉じているときは式を出さない
+    ok((await page.locator('.deck-row .dr-no').allInnerTexts()).join() === Array.from({ length: 14 }, (_, i) => i + 1).join(), '番号 1〜14');
+    const lawRows = await page.locator('.deck-row').evaluateAll(rs => rs.map(r => { const t = r.querySelector('.dr-title'); const b = t.getBoundingClientRect(), c = r.getBoundingClientRect();
+      return { name: t.firstChild.textContent, kind: t.querySelector('small').textContent, w: b.width, h: b.height, right: c.right, vw: innerWidth, open: r.open }; }));
+    const tall = lawRows.filter(x => x.h > 60 || x.w < 120);
+    ok(!tall.length && lawRows.every(x => x.kind && !x.open), `法則の名前が横書きで、種類つき・閉じている（縦長：${tall.map(x => x.name).join('・') || 'なし'}）`);
+    ok(lawRows.every(x => x.right <= x.vw + 0.5), '法則の行が画面の幅に収まる');
+    // タップすると式・成り立つ条件・「導出・根拠を見る」が開く
+    await page.locator('.deck-row summary').nth(3).click(); await page.waitForTimeout(400);
+    const opened = page.locator('.deck-row').nth(3);
+    ok(await opened.evaluate(r => r.open) && await opened.locator('.dr-back .katex').count() > 0 && /\S/.test(await opened.locator('.dr-note').innerText())
+      && (await opened.locator('.dr-back a.linkbtn').getAttribute('href')) === '#law=segregation', 'タップで式と成り立つ条件が開き、導出・根拠へ進める');
+    // 探す：名前で絞り込み、見出しも中身がなければ隠す
+    await page.fill('#lq', 'ハーディ'); await page.waitForTimeout(200);
+    ok(await page.locator('.deck-row:not([hidden])').count() === 1 && await page.locator('h2.law-group:not([hidden])').count() === 1, '法則を探す（ハーディ → 1件）');
+    await page.fill('#lq', 'ありえない語'); await page.waitForTimeout(200);
+    ok(await page.locator('#lnone').isVisible(), '見つからないときは知らせる');
+    await page.locator('.deck-row').nth(3).locator('a.linkbtn').evaluate(a => a.click()); await page.waitForTimeout(800);
+    ok((await page.url()).endsWith('#law=segregation') && await page.locator('.law-page').count() === 1, '「導出・根拠を見る」で法則のページへ');
     await page.goto(U + '#law=hardy-weinberg'); await page.waitForTimeout(1000);
     ok(await page.locator('ol.derivation li.open').count() === 1, '法則のページ：導出は1段目だけ開いている');
     await page.click('#dall'); await page.waitForTimeout(200);

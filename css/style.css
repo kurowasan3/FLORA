@@ -1132,3 +1132,27 @@ details.howto ol { margin: 8px 0 0; padding-left: 1.2em; line-height: 1.8; }
 .misc-alert { margin: 10px 0; display: grid; gap: 8px; }
 .misc-alert .misc { display: grid; gap: 4px; padding: 10px 12px; border-radius: 10px; border: 1.5px dashed var(--warn); background: var(--warn-soft); }
 .misc-alert .btn { justify-self: start; margin-top: 4px; }
+
+/* 法則・原理の一覧：ALCHEMIA の暗記カードのデッキの行と同じ形（番号・名前と種類・開くと式と条件） */
+.deck-search { width: 100%; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 10px; padding: 9px 12px; margin: 6px 0 4px; font-size: 15px; }
+h2.law-group { margin-top: 18px; }
+.deck-rows { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.deck-row { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: box-shadow .25s, border-color .25s; }
+.deck-row[open] { border-color: var(--accent); box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 14%, transparent); }
+.deck-row summary { position: relative; display: flex; align-items: center; gap: 10px; padding: 12px 14px; cursor: pointer; list-style: none; isolation: isolate; }
+.deck-row summary::-webkit-details-marker { display: none; }
+.deck-row summary::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--accent-soft), color-mix(in srgb, var(--accent-soft) 35%, var(--card))); transform: scaleX(0); transform-origin: left center; transition: transform .38s cubic-bezier(.2, .8, .2, 1); }
+.deck-row[open] summary::before { transform: scaleX(1); }
+.dr-no { flex: none; width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; font-size: 11.5px; font-weight: 700; color: var(--ink-3); background: var(--paper); border: 1px solid var(--line); transition: background .3s, color .3s, border-color .3s; }
+.deck-row[open] .dr-no { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.dr-title { flex: 1 1 auto; min-width: 0; font-size: 15px; line-height: 1.6; transition: font-size .3s, letter-spacing .3s; }
+.deck-row[open] .dr-title { font-size: 16.5px; font-weight: 700; letter-spacing: .02em; }
+.dr-title small { display: block; font-size: 11.5px; font-weight: 500; color: var(--ink-3); letter-spacing: 0; }
+.dr-chev { flex: none; width: 9px; height: 9px; border-right: 2px solid var(--ink-3); border-bottom: 2px solid var(--ink-3); transform: rotate(45deg); margin: -4px 2px 0 0; transition: transform .3s; }
+.deck-row[open] .dr-chev { transform: rotate(225deg); margin-top: 4px; border-color: var(--accent); }
+.dr-back { position: relative; margin: 0 14px 14px 50px; padding: 10px 14px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent-soft) 40%, var(--card)); border-radius: 0 10px 10px 0; line-height: 1.85; overflow-x: auto; animation: dr-in .35s ease-out; }
+.dr-formula { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.dr-note { margin: 6px 0 4px; font-size: 12.5px; color: var(--ink-2); line-height: 1.7; }
+@keyframes dr-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .deck-row summary::before, .dr-title, .dr-chev { transition: none; } .dr-back { animation: none; } }
+.dr-back .linkbtn { color: var(--accent); font-weight: 600; text-decoration: none; font-size: 13px; }
