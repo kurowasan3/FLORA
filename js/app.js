@@ -13,6 +13,8 @@ import { parseSpec, checkField, fieldHint, fieldUnit, fieldTeX, condTeX, exprTeX
 import { ICON, play, setSound, applyTheme, stopPageBounce, MASCOT_SVG, MASCOT_NAME, mascotMessage } from './ui.js';
 import { review, retrievability, dayKey } from './scheduler.js';
 import * as M_REV from './revisions.js';
+import * as M_SOL from './solution.js';
+import { bigOps, formatSolution, solutionSections } from './solution.js';
 import { currentView, archivedOf, logTag, statTag, currentStat } from './revisions.js';
 import {
   LEVELS, SUBJECT_ORDER, FIELDS, ENTRIES, META, FORMATS, fieldByKey, entryById, loadCatalog, ensureBodies, getBody,
@@ -367,8 +369,7 @@ function renderToday() {
   const planText = planSummary(plan);
   view.innerHTML = `
     <div class="fade-in">
-      <div class="kicker">FLORA · 高校生物</div>
-      <h1>今日の学習</h1>
+      <h1 class="home-h1">今日</h1>
       ${firstRun ? `<div class="panel first-run">
         <p style="margin:0;line-height:1.8"><b>FLORA は、生物の問題を解きながら、生命現象の「しくみ」と用語を身につけるアプリです。</b>解いた結果から、問題ごとに解き直す時期を記録し、次に解く問題を選びます。</p>
         <button class="hero" id="firstgo" style="margin-top:12px"><b>まず8問解いてみる</b><span>基礎〜入試基礎の問題を、単元を混ぜて出します。</span></button>
@@ -400,6 +401,7 @@ function renderToday() {
         <button class="btn" type="submit">検索</button>
       </form>
       <h2>単元ごとに演習</h2>
+      <div class="subj-grid">
       ${subjectsWithFields().map(sub => {
         const subAll = pool({ fields: sub.fields.map(f => f.key), levels: pr.levels });
         return `<div class="subj-block">
@@ -415,6 +417,7 @@ function renderToday() {
           }).join('')}
         </div>`;
       }).join('')}
+      </div>
       <div class="btn-row">
         <button class="btn ghost" id="pick">複数の単元を組み合わせて選ぶ</button>
       </div>
@@ -619,6 +622,42 @@ function topBar() {
     <div class="progress"><div style="width:${Math.round(done / total * 100)}%"></div></div>
   </div>`;
 }
+// 演習の上の段（Lemma と同じ）：×・進み具合・★・n/N・⋯（ブックマーク・頻出度・採点方式・内容の確認・時間はメニューの中）。
+// その下に、単元・難易度・目安の1行。「出典の確認中」は必ず見せる印なので、メニューに入れずこの1行に出す（docs/rights.md）
+function playerHead(e) {
+  const done = session.i, total = session.steps.length;
+  const p = problemView(e);
+  const marked = isMarked(e.id);
+  const sep = '<span class="sep" aria-hidden="true">・</span>';
+  return `<div class="player-top">
+      <button class="icon-btn" id="quit" aria-label="中断">×</button>
+      <div class="progress" role="progressbar" aria-label="進み具合" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${done}"><div style="width:${Math.round(done / total * 100)}%"></div></div>
+      <span class="bm-star" data-bmi="${esc(e.id)}" ${marked ? '' : 'hidden'} aria-label="ブックマーク済み">★</span>
+      <span class="count">${session.i + 1} / ${total}</span>
+      <div class="pmenu">
+        <button class="icon-btn" id="pmenu-btn" aria-haspopup="true" aria-expanded="false" aria-controls="pmenu" aria-label="その他（ブックマーク・頻出度・採点方式・時間）">⋯</button>
+        <div class="pmenu-panel" id="pmenu" hidden>
+          ${bmButton(e.id)}
+          ${valueChip(e)}
+          ${p.kind === 'written' ? `<span class="chip plain">${gradingLabel(e, p)}</span>` : ''}
+          ${e.qc === 'h' ? '<span class="chip plain" title="問題文・答え・解説を人が確認しました（出典の確認とは別です）">内容：人が確認済み</span>'
+            : e.qc === 'a' ? '<span class="chip plain" title="問題文・答え・解説を AI が点検しました。人の確認はまだです（出典の確認とは別です）">内容：AI が点検済み</span>' : ''}
+          <span class="chip plain timer" id="clock" aria-label="経過時間">0:00</span>
+        </div>
+      </div>
+    </div>
+    <p class="pmeta meta"><span class="chip">${esc(p.subject)}・${esc(p.fieldName)}</span>${sep}<span class="chip lv${p.level}">${p.levelName}</span>${p.minutes ? `${sep}<span class="chip plain">目安 ${p.minutes}分</span>` : ''}${e.rv === 'p' ? `${sep}<span class="chip plain rv" title="${esc(RV_NOTE)}">出典の確認中</span>` : ''}</p>`;
+}
+function bindPlayerMenu() {
+  const btn = $('#pmenu-btn'), panel = $('#pmenu');
+  if (!btn) return;
+  const set = (open) => { panel.hidden = !open; btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', (ev) => { ev.stopPropagation(); set(panel.hidden); if (!panel.hidden) panel.querySelector('button')?.focus(); });
+  const onDoc = (ev) => { if (!document.body.contains(btn)) { document.removeEventListener('click', onDoc); document.removeEventListener('keydown', onKey); return; } if (!panel.hidden && !panel.contains(ev.target)) set(false); };
+  const onKey = (ev) => { if (ev.key === 'Escape' && !panel.hidden) { set(false); btn.focus(); } };
+  document.addEventListener('click', onDoc);
+  document.addEventListener('keydown', onKey);
+}
 function bindQuit() {
   $('#quit').addEventListener('click', () => {
     if (session.results.length && !confirm('中断しますか？ここまでの結果は保存されています。ホームの「前回の続き」から再開できます。')) return;
@@ -628,22 +667,7 @@ function bindQuit() {
 function nextStep() { lastActivity = Date.now(); stopTimer(); session.i++; saveSession(); clearGraphs(); window.scrollTo(0, 0); renderStep(); }
 
 
-// 解説を読みやすく：文の終わりで改行し、∫・Σ・lim を大きく表示する
-function bigOps(html) {
-  return html.replace(/\$([^$]+)\$/g, (m, body) => /\\(int|iint|sum|prod|lim)\b/.test(body) && !/\\displaystyle/.test(body) ? `$\\displaystyle ${body}$` : m);
-}
-function formatSolution(html) {
-  if (!html) return '';
-  const keep = [];
-  // 数式とタグを退避してから、文末の「．」「。」の後で改行
-  let t = html.replace(/\$[^$]*\$|\\\[[\s\S]*?\\\]|<[^>]+>/g, (m) => { keep.push(m); return `\u0000${keep.length - 1}\u0000`; });
-  t = t.replace(/([．。])(?=\s*[^\s<\u0000)）」』．。,，、]|\s*\u0000\d+\u0000\s*[^<\s])/g, '$1<br>');
-  t = t.replace(/\u0000(\d+)\u0000/g, (_, k) => keep[+k]);
-  // 数式の直後の句読点だけが次の行に送られないようにする
-  t = t.replace(/\$([^$]+)\$([．。，、])/g, (m, body, p) => `$${body}\\text{${p}}$`);
-  t = t.replace(/(<br>\s*){2,}/g, '<br>').replace(/<br>\s*(<\/?(div|ol|ul|li|table)\b)/g, '$1').replace(/<br>\s*$/, '');
-  return bigOps(t);
-}
+// 解説の整え方（文の終わりで改行・小問ごとの枠・「答」の枠）は js/solution.js（Lemma と同じ）
 
 // 大学で習う用語が出てきたら、高校の言葉で説明を添える
 // ---------- マスコット
@@ -731,6 +755,7 @@ document.addEventListener('click', (ev) => {
   state.bookmarks = { ...(state.bookmarks || {}), [id]: { on, t: Date.now() } };
   save(); play('tap');
   b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.firstChild.textContent = on ? '★' : '☆';
+  $$(`[data-bmi="${CSS.escape(id)}"]`).forEach(x => { x.hidden = !on; });   // 上の段の ★（Lemma と同じ）
   toast(on ? 'ブックマークしました' : 'ブックマークを外しました');
 });
 
@@ -892,20 +917,17 @@ function renderWritten(step, e) {
 
   view.innerHTML = `
     <div class="fade-in written">
-      ${topBar()}
-      <div class="meta">
-        ${metaChips(e)}
-        <span class="chip plain timer" id="clock">0:00</span>${bmButton(e.id)}
-        <span class="count">${session.i + 1} / ${session.steps.length}</span>
-      </div>
+      ${playerHead(e)}
       ${whyHTML()}
       ${archivedNote(e)}
       <div class="question qhtml">${bigOps(b.q)}</div>
 
       ${spec ? inputNote + '<div id="inputs" class="inputs"></div>' : optionList(selfOpts) + '<p class="muted pen">この問題は紙に書いてから、答え合わせで自己採点します。</p>'}
-      <div id="conf"><div class="label">${spec ? '判定の前に' : '答え合わせの前に'}：どのくらい自信がある？</div>
-        <div class="segment conf">${CONF.map(c => `<button data-c="${c.id}">${ICON[CONF_ICON[c.id]]}<span>${c.label}</span></button>`).join('')}</div></div>
-      <div class="btn-row" id="actions"></div>
+      <div class="answer-bar" id="abar">
+        <div id="conf"><div class="label">${spec ? '判定の前に' : '答え合わせの前に'}：どのくらい自信がある？</div>
+          <div class="segment conf">${CONF.map(c => `<button data-c="${c.id}">${ICON[CONF_ICON[c.id]]}<span>${c.label}</span></button>`).join('')}</div></div>
+        <div class="btn-row" id="actions"></div>
+      </div>
       <div class="hint-list" id="hints"></div>
       <div id="feedback"></div>
       <div class="pid muted">${esc(e.id)}</div>
@@ -914,6 +936,7 @@ function renderWritten(step, e) {
   if ($('.self-opts')) math($('.self-opts'));
   mountFigures($('.question'), b.figs, { onDone: (box) => math(box) });
   bindQuit();
+  bindPlayerMenu();
   const clock = $('#clock');
   const tick = () => {
     const sec = Math.floor((Date.now() - t0) / 1000);
@@ -1163,6 +1186,7 @@ function renderWritten(step, e) {
 
   function reveal() {
     a.revealed = true;
+    $('#abar')?.classList.add('is-done');   // 答えを見たら、下に固定するバーを解く（Lemma と同じ）
     a.min = Math.max(1, Math.round((Date.now() - t0) / 60000));
     stopTimer();
     $$('#conf button').forEach(x => x.disabled = true);
@@ -1177,18 +1201,21 @@ function renderWritten(step, e) {
     const autoAll = autoRes.length && autoRes.every(r => r.ok);
     const answerKey = spec ? specAnswerHTML() : `<div class="ans qhtml">${b.a}</div>`;
     const needSelf = !spec || selfParts.length > 0;   // 自己採点がある＝先に解答・解説を見せてから聞く
+    // 階層（Lemma と同じ）：答え → 解法のカギ → 解説 → 振り返り（自己採点・類題）
     fb.innerHTML = `
       ${spec && autoRes.length ? `<div id="autores">${autoBanner()}</div>` : ''}
-      <div class="solution fade-in">
-        <div class="title">答</div>
-        ${answerKey}
+      <section class="c-callout c-callout--answer ans-callout fade-in" aria-label="答え">
+        <span class="ans-tag">答</span><div class="aa">${answerKey}</div>
         ${spec ? `<details class="orig"${selfParts.length ? ' open' : ''}><summary>${selfParts.length ? '解答例' : '答えの表記（問題データ）'}</summary><div class="qhtml">${b.a}</div></details>` : ''}
-      </div>
+      </section>
       ${spec && autoRes.some(r => !r.ok && !r.choice) ? '<p class="muted dispute-note">自分の答えも正しいはずなのに×のときは、欄の横の「判定がおかしい？」を押してください。記録に残り、テスト記録のCSVにも出ます。</p>' : ''}
-      ${needSelf ? solutionHTML() : ''}
-      ${needSelf ? `<div class="label">${spec ? `解答と見比べて、自己採点の小問（${selfParts.map(n => n ? `(${n})` : '').join('')}）はどうだった？` : '解答と見比べて、自分の答案はどうだった？'}</div>
-        <div class="segment self" id="self">${SELF.map(x => `<button data-g="${x.id}">${ICON[x.icon]}<span>${x.label}</span></button>`).join('')}</div>` : ''}
-      <div id="after"></div>`;
+      ${solutionHTML()}
+      <section class="review fade-in" id="review" aria-labelledby="review-h">
+        <h2 class="review-h" id="review-h">振り返り</h2>
+        ${needSelf ? `<div class="label">${spec ? `解答と見比べて、自己採点の小問（${selfParts.map(n => n ? `(${n})` : '').join('')}）はどうだった？` : '解答と見比べて、自分の答案はどうだった？'}</div>
+          <div class="segment self" id="self">${SELF.map(x => `<button data-g="${x.id}">${ICON[x.icon]}<span>${x.label}</span></button>`).join('')}</div>` : ''}
+        <div id="after"></div>
+      </section>`;
     math(fb);
     mountFigures(fb, b.figs, { allowAnswer: true, onDone: (box) => math(box) });
     if ($('#solbox')) learnButton($('#solbox'), b.ln);
@@ -1198,13 +1225,12 @@ function renderWritten(step, e) {
   }
 
   function solutionHTML() {
-    return `<div class="solution fade-in" id="solbox">
-        <div class="title">解答・解説</div>
-        <div class="qhtml sol">${formatSolution(b.s) || '（解説なし）'}</div>
-        ${b.k ? `<div class="keypoint"><b>核となる考え方</b>${b.k}</div>` : ''}
+    return `${b.k ? `<section class="c-callout c-callout--key key-callout fade-in" aria-label="解法のカギ"><span class="c-callout__label">解法のカギ</span><div class="qhtml">${b.k}</div></section>` : ''}
+      <div class="solution fade-in" id="solbox">
+        <div class="title">解説</div>
+        <div class="qhtml sol">${solutionSections(formatSolution(b.s)) || '（解説なし）'}</div>
         ${conceptBlock(e)}
         ${e.th || e.tg ? `<div class="methods">${e.th ? `<span class="chip plain">${e.th}</span>` : ''}${(e.tg || []).map(t => `<span class="chip plain">${esc(t)}</span>`).join('')}</div>` : ''}
-
       </div>`;
   }
 
@@ -1304,8 +1330,7 @@ function renderWritten(step, e) {
     after.innerHTML = `
       <div class="verdict v-${sg} fade-in">${ICON[sg]}<b>${SELF.find(x => x.id === sg).label}</b></div>
       ${miscBoxHTML(det, e.id)}
-      ${confNoteHTML(sg, a.conf, $('#solbox') ? '' : b.k)}
-      ${$('#solbox') ? '' : solutionHTML()}
+      ${confNoteHTML(sg, a.conf, '')}
       <div class="label">手応え（任意）</div>
       <div class="feel" id="feel">${FEEL.map(f => `<button data-k="${f.k}"><b>${f.k}</b><span>${f.label}</span></button>`).join('')}</div>
       <div class="label">${sg === 'full' ? 'この問題で最初に気づくべきことを1行で（任意）' : 'どこで詰まった？（任意）'}</div>
@@ -1339,7 +1364,7 @@ function renderWritten(step, e) {
 // 自信度と結果のずれへの一言：正解だが自信なし → 早めに復習／確実なのに解けず → 思い込みの確認
 function confNoteHTML(sg, conf, key) {
   if (sg === 'full' && conf === 'low') return `<p class="conf-note fade-in">自信がないまま正解しました。定着しきっていないので、早めに復習に出します。</p>`;
-  if (sg !== 'full' && conf === 'high') return `<div class="conf-note warn fade-in"><b>「確実」だったのに解けませんでした。</b>思い込みや見落としがなかったか、解説の「核となる考え方」と照らし合わせてください。復習でも優先して出します。${key ? `<div class="keypoint">${key}</div>` : ''}</div>`;
+  if (sg !== 'full' && conf === 'high') return `<div class="conf-note warn fade-in"><b>「確実」だったのに解けませんでした。</b>思い込みや見落としがなかったか、「解法のカギ」と照らし合わせてください。復習でも優先して出します。${key ? `<div class="keypoint">${key}</div>` : ''}</div>`;
   return '';
 }
 // 誤概念の知らせ：確か（誤概念から作った誤答を選んだ）なら言い切り、疑い（解けなかった）なら「かもしれない」
@@ -1988,7 +2013,7 @@ loadCatalog().then((meta) => {
 // アップロード漏れの検出：各ファイルの版が app.js と一致するか
 function staleFiles() {
   const cssV = getComputedStyle(document.documentElement).getPropertyValue('--flora-version').replace(/['"\s]/g, '');
-  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/misc_model.js': M_MISC.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/revisions.js': M_REV.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'css/style.css': cssV };
+  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/misc_model.js': M_MISC.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/revisions.js': M_REV.FILE_VERSION, 'js/solution.js': M_SOL.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'css/style.css': cssV };
   return Object.entries(list).filter(([, v]) => v !== VERSION).map(([k]) => k);
 }
 // 起動時の記録の読み込みで起きたこと（読めない・一部壊れていた・新しい版の記録）

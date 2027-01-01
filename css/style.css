@@ -109,6 +109,47 @@
     --g-green: #2c4628; --g-green2: #3f6834; --g-orange: #5a3f25; --g-blue: #233a51; --g-red: #5a2924; --g-purple: #3c2f55;
     --g-yellow: #514520; --g-pink: #532d46; --g-gray: #2c2f35; --g-teal: #1f4640; --g-brown: #4a3a29; --g-white: #23262c;
 }
+/* ======================================================================
+   Lemma のデザインのトークン（Lemma v0.33〜 の名前。値は FLORA の色を指す）。
+   Lemma から取り込んだ部品（解説・答え・振り返り・上の題名バー・PC の縦メニュー）はこの名前で書く。
+   ====================================================================== */
+:root {
+  --bg: var(--paper); --surface: var(--card); --surface-2: #f9f8f4;
+  --text: var(--ink); --text-2: var(--ink-2); --text-3: var(--ink-3);
+  --line-strong: #8b8f9a;
+  --primary: var(--accent); --primary-deep: #22602a; --primary-soft: var(--accent-soft); --primary-ink: var(--on-accent);
+  --ok: var(--good); --ok-soft: var(--good-soft); --ok-ink: #1a7546;
+  --warn-ink: #8a5a00; --bad-ink: #b0392a;
+  --key: #6b4fc8; --key-soft: #f0ecfb; --key-ink: #563bb0;
+  --navy: #22472a;
+  --shadow-1: 0 1px 2px rgb(40 50 30 / .06), 0 2px 8px rgb(40 50 30 / .04);
+  --fs-12: 12px; --fs-13: 13px; --fs-15: 15px; --fs-17: 17px; --fs-20: 20px; --fs-24: 24px;
+  --fw-regular: 400; --fw-semibold: 600; --fw-bold: 700;
+  --sp-4: 4px; --sp-8: 8px; --sp-12: 12px; --sp-16: 16px; --sp-24: 24px; --sp-32: 32px;
+  --r-8: 8px; --r-12: 12px; --r-full: 999px;
+  --tap: 44px;
+  --appbar-h: 48px;
+  --sec-line: #c9c6bb; --sec-sub: #efede6;
+  --ans-line: color-mix(in srgb, var(--primary) 45%, var(--line)); --ans-ink: var(--primary); --ans-bg: var(--primary-soft);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface-2: #26282e; --line-strong: #6b6f7a; --primary-deep: #5fb364;
+    --ok-ink: #5cc48a; --warn-ink: #e5b45e; --bad-ink: #ef8573;
+    --key: #a993ff; --key-soft: #261f42; --key-ink: #b9a7ff;
+    --navy: #14251a;
+    --shadow-1: 0 1px 2px rgb(0 0 0 / .3);
+    --sec-line: #4a4e57; --sec-sub: #2a2c32;
+  }
+}
+:root[data-theme="dark"] {
+  --surface-2: #26282e; --line-strong: #6b6f7a; --primary-deep: #5fb364;
+  --ok-ink: #5cc48a; --warn-ink: #e5b45e; --bad-ink: #ef8573;
+  --key: #a993ff; --key-soft: #261f42; --key-ink: #b9a7ff;
+  --navy: #14251a;
+  --shadow-1: 0 1px 2px rgb(0 0 0 / .3);
+  --sec-line: #4a4e57; --sec-sub: #2a2c32;
+}
 :root[data-theme="dark"], :root[data-theme="light"] { color-scheme: normal; }
 :root[data-theme="dark"] { color-scheme: dark; }
 :root[data-theme="light"] { color-scheme: light; }
@@ -1183,3 +1224,177 @@ h2.law-group { margin-top: 18px; }
 @keyframes dr-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .deck-row summary::before, .dr-title, .dr-chev { transition: none; } .dr-back { animation: none; } }
 .dr-back .linkbtn { color: var(--accent); font-weight: 600; text-decoration: none; font-size: 13px; }
+
+/* ======================================================================
+   解説・答え・振り返り（Lemma v0.70 の形。js/solution.js が小問ごとの枠と「答」の枠を作る）
+   並び：答え → 解法のカギ → 解説（小問ごとの枠。最後に「答」の枠）→ 振り返り
+   ====================================================================== */
+.c-callout { padding: var(--sp-12) var(--sp-16); border-radius: var(--r-12); background: var(--surface-2); color: var(--text); }
+.c-callout__label { display: block; margin-bottom: var(--sp-4); font-size: var(--fs-13); font-weight: var(--fw-bold); }
+.c-callout--answer { background: var(--primary-soft); } .c-callout--answer .c-callout__label { color: var(--primary); }
+.c-callout--key { background: var(--key-soft); } .c-callout--key .c-callout__label { color: var(--key-ink); }
+.ans-callout { position: relative; margin-top: var(--sp-16); padding: var(--sp-12) var(--sp-16); }
+.ans-callout .ans-tag { display: inline-flex; align-items: center; justify-content: center; min-width: 2em; height: 22px; margin-bottom: var(--sp-8); padding: 0 var(--sp-8);
+  border-radius: var(--r-full); background: var(--primary); color: var(--primary-ink); font-size: var(--fs-13); font-weight: var(--fw-bold); }
+.ans-callout > .aa { font-size: 16px; line-height: 1.8; overflow-x: auto; }
+.ans-callout details.orig { margin-top: var(--sp-8); }
+.ans-callout details.orig > summary { padding: 12px 0; cursor: pointer; color: var(--text-2); font-size: var(--fs-13); }
+.key-callout { margin-top: var(--sp-12); }
+.key-callout > .qhtml { font-size: var(--fs-15); line-height: 1.8; color: var(--text); }
+#solbox { margin-top: var(--sp-12); }
+#solbox > .title { font-size: var(--fs-15); font-weight: var(--fw-bold); color: var(--text); letter-spacing: .04em; margin-bottom: var(--sp-8); }
+.sol .solsec { margin: 0 0 12px; border: 1px solid var(--sec-line); border-radius: 6px; overflow: hidden; background: var(--card); }
+.sol .solsec:last-child { margin-bottom: 0; }
+.sol .solsec > .sh { padding: 1px 10px; color: var(--text); background: var(--surface-2); font-weight: var(--fw-bold); border-bottom: 1px solid var(--sec-line); font-size: 15px; line-height: 1.8; }
+.sol .solsec > .sb { padding: 8px 12px; }
+.sol .solsec.nohead { border-style: dashed; }
+.sol .solsec.cont, .sol .solsec.nohead.cont { border: 0; background: none; }
+.sol .solsec.cont > .sb { padding: 0 0 0 13px; }
+.sol .solsec.bekkai { margin-left: 12px; }
+.sol .solsec.bekkai > .sh { color: var(--ink-2); background: var(--sec-sub); border-bottom: 1px solid var(--sec-line); }
+.sol .caseh { font-weight: var(--fw-bold); color: var(--text); margin: 10px 0 2px; }
+.sol .sb > .caseh:first-child { margin-top: 0; }
+.sol hr.sdash { margin: 10px 32px; border: 0; border-top: 1px dashed var(--sec-line); }
+.ansrow { display: flex; max-width: 100%; margin: 6px 0 8px; border: 1px solid var(--ans-line); line-height: 1.7; }
+.ansrow > .al { display: flex; align-items: center; justify-content: center; flex: none; width: 3em; padding: 0 6px; color: var(--ans-ink); background: var(--ans-bg); border-right: 1px solid var(--ans-line); font-size: 13px; white-space: nowrap; }
+.ansrow > .aa { display: block; min-width: 0; overflow-x: auto; padding: 3px 10px; }
+.review { margin-top: var(--sp-24); padding-top: var(--sp-16); border-top: 1px solid var(--line); }
+.review > h2.review-h { display: block; margin: 0 0 var(--sp-8); font-size: var(--fs-15); font-weight: var(--fw-bold); color: var(--text); letter-spacing: .04em; }
+.review > h2.review-h::before { display: none; }
+.review > .label:first-of-type { margin-top: var(--sp-8); }
+
+/* 演習の上の段（Lemma と同じ）：×・進み具合・★・n/N・⋯。その下に単元・難易度・目安の1行 */
+.player-top { display: flex; align-items: center; gap: var(--sp-8); margin-bottom: var(--sp-4); min-height: var(--tap); }
+.player-top .icon-btn { width: var(--tap); height: var(--tap); flex: none; }
+.player-top .progress { flex: 1; }
+.player-top .count { font-size: var(--fs-13); color: var(--text-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bm-star { color: var(--warn-ink); font-size: var(--fs-15); }
+.pmenu { position: relative; flex: none; }
+.pmenu-panel {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 40; width: min(280px, calc(100vw - 32px));
+  display: flex; flex-direction: column; gap: var(--sp-4); padding: var(--sp-8);
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-12); box-shadow: 0 8px 24px rgb(0 0 0 / .16);
+}
+.pmenu-panel[hidden] { display: none; }
+.pmenu-panel > .chip, .pmenu-panel > button { display: flex; align-items: center; gap: var(--sp-8); min-height: var(--tap); width: 100%; margin: 0; padding: 0 var(--sp-12); border-radius: var(--r-8); font-size: var(--fs-15); text-align: left; }
+.pmenu-panel > span.chip { min-height: 32px; background: transparent; border: 0; color: var(--text-2); font-size: var(--fs-13); }
+.pmenu-panel .chip.bm span { display: inline; }
+.pmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 0 2px; margin: 0 0 var(--sp-8); font-size: var(--fs-13); color: var(--text-2); line-height: 1.6; }
+.pmeta .chip, .pmeta .chip.plain { background: none; border: 0; box-shadow: none; padding: 0; font-size: var(--fs-13); font-weight: var(--fw-semibold); color: var(--text-2); }
+.pmeta .chip.rv { color: var(--warn-ink); }
+.pmeta .sep { color: var(--text-3); }
+
+/* ======================================================================
+   全体の枠（Lemma v0.70 と同じ形）：上の題名バー・下のタブの形・PC の縦メニュー
+   ====================================================================== */
+/* 上部バー（アプリ名）。問題を解いているあいだは出さない（問題文を上に）。ホームでは細くする */
+body::before {
+  content: "FLORA"; position: fixed; top: 0; left: 0; right: 0; z-index: 25;
+  height: calc(var(--appbar-h) + env(safe-area-inset-top)); padding: env(safe-area-inset-top) 20px 0;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--navy); color: #fff; font-size: 18px; font-weight: 800; letter-spacing: .08em;
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--navy) 70%, #000);
+}
+.view { padding-top: calc(env(safe-area-inset-top) + var(--appbar-h) + 20px); }
+.banner { top: calc(var(--appbar-h) + env(safe-area-inset-top)); padding-top: 10px; }
+body[data-tab="today"]:not(.immersive) { --appbar-h: 40px; }
+body[data-tab="today"]:not(.immersive)::before { font-size: 15px; }
+body.immersive:has(.player-top) { --appbar-h: 0px; }
+body.immersive:has(.player-top)::before { display: none; }
+body.immersive:has(.player-top) .view { padding-top: calc(env(safe-area-inset-top) + 8px); }
+
+/* 下のタブ：白い面・選んだタブの上に線 */
+.tabbar { background: var(--card); backdrop-filter: none; -webkit-backdrop-filter: none; border-top: 1px solid var(--line); box-shadow: 0 -2px 8px rgb(0 0 0 / .05); }
+.tabbar a { position: relative; font-weight: 700; }
+.tabbar a.on::before { content: ""; position: absolute; top: 0; left: 26%; right: 26%; height: 3px; border-radius: 0 0 3px 3px; background: var(--accent); }
+.tabbar a:focus-visible, .icon-btn:focus-visible { outline-offset: -2px; }
+
+/* iPad（760px 以上）：本文の列は 720px のまま中央。カードの並びは 2 列に（各画面の指定による） */
+/* PC の配置（Lemma と同じ。本文の列 720px と左の縦メニュー 200px が並ぶ幅から）：下のタブバーを左の縦メニューにする。
+   演習中（.immersive）はメニューを出さず1列 */
+@media (min-width: 992px) {
+  body:not(.immersive) { padding-left: 200px; }
+  .tabbar {
+    top: calc(var(--appbar-h) + env(safe-area-inset-top)); right: auto; bottom: 0; width: 200px; height: auto;
+    flex-direction: column; justify-content: flex-start; gap: 4px; padding: var(--sp-16) var(--sp-8);
+    border-top: 0; border-right: 1px solid var(--line); box-shadow: none;
+  }
+  .tabbar a { flex: none; flex-direction: row; justify-content: flex-start; gap: var(--sp-12); min-height: 48px; padding: 0 var(--sp-16); border-radius: var(--r-12); font-size: var(--fs-15); }
+  .tabbar a.on { background: var(--primary-soft); }
+  .tabbar a.on::before { top: 10px; bottom: 10px; left: 0; right: auto; width: 3px; height: auto; border-radius: 0 3px 3px 0; }
+  body:not(.immersive) .view { padding-bottom: 48px; }
+  body:not(.immersive) #mascot { bottom: 16px; }
+  body:not(.immersive) .toast { bottom: 24px; left: calc(50% + 100px); }
+}
+
+/* ======================================================================
+   見た目の調整（Lemma v0.70 と同じ）：見出し・カード・押し込めるボタン・選ぶボタン・入力欄・判定の帯
+   ====================================================================== */
+:root { --accent-deep: var(--primary-deep); --shadow-card: var(--shadow-1); }
+body { font-feature-settings: "palt"; letter-spacing: .01em; }
+h1 { font-family: var(--sans); font-size: 24px; font-weight: 800; letter-spacing: .02em; color: var(--ink); }
+h2 { font-size: 15px; font-weight: 800; color: var(--ink); letter-spacing: .03em; margin: 30px 0 12px; display: flex; align-items: center; gap: 8px; }
+h2::before { content: ""; width: 4px; height: 1.1em; border-radius: 2px; background: var(--accent); flex: none; }
+.home-h1 { margin: 0 0 6px; }
+.kicker { color: var(--accent); font-weight: 800; }
+.panel, .stat, .solution, .mode, .tile, .res-row, .field.cases { border-color: var(--line); box-shadow: var(--shadow-card); }
+.panel { border-radius: var(--radius); }
+.stat b { color: var(--accent); font-weight: 800; }
+/* ボタン：下に影のある、押し込める形 */
+.btn {
+  border-radius: 8px; border: 2px solid var(--line); background: var(--card); color: var(--ink);
+  font-weight: 700; box-shadow: 0 3px 0 var(--line); transition: transform .06s, box-shadow .06s, background .15s;
+}
+.btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); box-shadow: 0 4px 0 var(--accent-deep); }
+.btn.primary:active { box-shadow: 0 1px 0 var(--accent-deep); transform: translateY(3px); }
+.btn.ghost { background: transparent; box-shadow: none; }
+.btn:disabled, .btn:disabled:active { transform: none; box-shadow: 0 3px 0 var(--line); }
+.btn.primary:disabled { box-shadow: 0 4px 0 var(--accent-deep); }
+/* 「今日の演習」などの大きなボタン */
+.hero { border-radius: 12px; background: var(--accent); box-shadow: 0 5px 0 var(--accent-deep); padding: 20px 22px; color: var(--on-accent); }
+.hero:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--accent-deep); }
+.hero b { font-family: var(--sans); font-weight: 800; font-size: 20px; }
+.hero.alt { background: var(--card); border: 2px solid var(--accent); box-shadow: 0 4px 0 var(--accent-soft); color: var(--ink); }
+.hero.alt b { color: var(--accent); }
+/* チップ（四角めのバッジ） */
+.chip { border-radius: 4px; font-weight: 700; padding: 2px 8px; }
+/* 進捗バー（太く，丸く） */
+.progress { height: 10px; border-radius: 999px; background: var(--line); }
+.progress > div { border-radius: 999px; background: var(--good); }
+/* 選ぶボタン（選択式・自己採点・自信・手応え） */
+.choice, .segment button, .feel button, .keypad button { border-width: 2px; box-shadow: 0 3px 0 var(--line); transition: transform .06s, box-shadow .06s; }
+.choice:active, .segment button:active, .feel button:active, .keypad button:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line); }
+.choice, .segment button, .feel button { border-radius: 8px; }
+.choice.on, .segment button.on, .feel button.on { box-shadow: 0 3px 0 color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.choice.right { box-shadow: 0 3px 0 color-mix(in srgb, var(--good) 45%, var(--line)); }
+.choice.wrong { box-shadow: 0 3px 0 color-mix(in srgb, var(--bad) 45%, var(--line)); }
+/* 入力欄 */
+.answer-input, .field-in, textarea.explain { border-width: 2px; border-radius: 8px; }
+.answer-input:focus, .field-in:focus, textarea.explain:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+form.search input { border-width: 2px; border-radius: 8px; }
+/* 判定の帯 */
+.result, .verdict { border-radius: 10px; font-weight: 800; }
+.result.ok, .verdict.v-full { box-shadow: inset 4px 0 0 var(--good); }
+.result.ng, .verdict.v-none { box-shadow: inset 4px 0 0 var(--bad); }
+.verdict.v-part { box-shadow: inset 4px 0 0 var(--warn); }
+/* 下に固定するバー：自信の3択と「答え合わせ」（演習の列の中で sticky。fixed にしない） */
+.answer-bar {
+  position: sticky; bottom: 0; z-index: 6; margin: var(--sp-16) calc(-1 * var(--sp-16)) 0; padding: var(--sp-8) var(--sp-16) calc(env(safe-area-inset-bottom) + var(--sp-8));
+  background: var(--bg); border-top: 1px solid var(--line); box-shadow: 0 -4px 12px rgb(0 0 0 / .06);
+}
+.answer-bar #conf .label { margin: 0 0 var(--sp-4); font-size: var(--fs-13); color: var(--text-2); }
+.answer-bar #actions { margin-top: var(--sp-8); display: flex; gap: var(--sp-8); }
+.answer-bar #actions .btn { flex: 1; min-height: var(--tap); }
+.answer-bar #actions .btn.primary { flex: 1.4; }
+.answer-bar #actions .btn.ghost { flex: none; white-space: nowrap; padding: 0 var(--sp-12); }
+.answer-bar.is-done { position: static; box-shadow: none; border-top: 0; background: transparent; }
+.answer-bar.is-done #actions:empty { display: none; }
+.segment.conf button { min-height: var(--tap); }
+body.kp-on .answer-bar { display: none; }
+.review > h2.review-h::before { display: none; }
+
+/* iPad・PC（760px 以上）：ホームの単元のまとまりを2列に（Lemma の「分野から選ぶ」と同じ考え方） */
+.subj-grid { display: grid; gap: 12px; }
+.subj-grid > .subj-block { margin: 0; }
+@media (min-width: 760px) { .subj-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } }

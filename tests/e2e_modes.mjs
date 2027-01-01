@@ -46,7 +46,7 @@ await page.click('#amode button[data-m="choice"]'); await wait(300);
 await page.goto(U + '#ids=CEL-CST-002'); await wait(1500);
 const keys = [...new Set(await page.locator('#inputs [data-chk]').evaluateAll(bs => bs.map(x => x.dataset.chk)))];
 ok(keys.length === 4 && await page.locator('#inputs [data-chk]').count() === 16, `選択式：4つの語の欄がそれぞれ4択（${keys.length}欄）`);
-ok((await page.locator('.meta .chip').allInnerTexts()).includes('選択式'), 'チップが「選択式」');
+ok((await page.locator('#pmenu .chip').allTextContents()).map(t => t.trim()).includes('選択式'), '⋯ のメニューの採点方式が「選択式」');
 ok(await page.locator('.chip.val').count() === 1, '頻出度のチップ');
 await shot(page, '2-choice.png');
 for (const [j, k] of keys.entries()) await page.click(`#inputs [data-chk="${k}"][data-i="${j === 0 ? 0 : 1}"]`);
@@ -91,7 +91,8 @@ await page.goto(U + '#settings'); await wait(600);
 await page.click('#amode button[data-m="input"]'); await wait(200);
 await page.evaluate("__flora.open(['CEL-CST-001','GEN-MEI-003','HOM-GLU-002'])"); await wait(1500);
 ok(await page.locator('#inputs input').count() === 1 && await page.locator('#inputs [data-chk]').count() === 0, '記述式：入力欄');
-await page.click('.chip.bm'); await wait(200);
+await page.click('#pmenu-btn'); await page.click('#pmenu .chip.bm'); await wait(200);   // ブックマークは ⋯ のメニューの中（Lemma と同じ）
+ok(await page.locator('.player-top .bm-star').isVisible(), 'ブックマークすると上の段に ★ が出る');
 ok((await LS()).bookmarks['CEL-CST-001'].on === true, 'ブックマークを付けると記録に残る');
 await page.fill('#inputs input', 'ミトコンドリア'); await page.locator('#conf button').nth(2).click(); await page.click('#judge'); await wait(800);
 ok(await page.locator('.verdict.v-full').count() === 1, '記述式で正解');

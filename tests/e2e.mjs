@@ -285,6 +285,37 @@ try {
     ok(st.pstat[pid].v === 2 && st.pstat[pid].reps === 1 && st.problems[pid].v === 2 && st.problems[pid].n === 3 && st.bookmarks[pid].on, '作り直した問題：復習は初めから（版 2）・解いた回数は減らさない・ブックマークは残る');
     ok(page.errors.length === 0, `ページのエラーなし ${page.errors}`);
   }
+  // 2''''. Lemma と同じ画面の形：演習の上の段・下に固定するバー・解説の並び（答→解法のカギ→小問ごとの解説→振り返り）・PC の縦メニュー
+  {
+    const page = await newPage();
+    await page.goto(U + '#today'); await page.waitForTimeout(1200);
+    await page.evaluate("__flora.open(['ECO-CYC-029'])"); await page.waitForTimeout(1500);
+    ok(await page.locator('.player-top #quit').count() === 1 && await page.locator('.player-top .count').innerText() === '1 / 1' && await page.locator('#pmenu-btn').count() === 1, '演習の上の段：×・進み具合・n/N・⋯');
+    ok(await page.locator('#pmenu').isHidden() && await page.locator('#pmenu .chip.bm').count() === 1, '⋯ のメニューは閉じていて、中にブックマーク');
+    await page.click('#pmenu-btn'); ok(await page.locator('#pmenu').isVisible(), '⋯ を押すとメニューが開く');
+    await page.keyboard.press('Escape'); ok(await page.locator('#pmenu').isHidden(), 'Esc で閉じる');
+    ok((await page.locator('.pmeta').innerText()).includes('出典の確認中'), '「出典の確認中」は見える1行に出す（メニューに隠さない）');
+    ok(await page.locator('.answer-bar #conf').count() === 1 && await page.locator('.answer-bar').evaluate(e => getComputedStyle(e).position) === 'sticky', '自信の3択と答え合わせは下に固定するバー');
+    await page.locator('#conf button').nth(1).click(); await page.click('#reveal'); await page.waitForTimeout(1200);
+    ok(await page.locator('.answer-bar.is-done').count() === 1, '答えを見たら下のバーを解く');
+    const order = await page.evaluate(() => ['.ans-callout', '.key-callout', '#solbox', '#review'].map(s => { const e = document.querySelector(s); return e ? e.getBoundingClientRect().top : -1; }));
+    ok(order.every(y => y >= 0) && order.every((y, i) => !i || y > order[i - 1]), `解説の並び：答→解法のカギ→解説→振り返り（${order.map(Math.round)}）`);
+    ok(await page.locator('#solbox .solsec .sh').count() >= 4 && (await page.locator('#solbox .solsec .sh').first().innerText()) === '(1)', '解説は小問ごとの枠（見出し (1)〜）');
+    ok(page.errors.length === 0, `ページのエラーなし ${page.errors}`);
+  }
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, serviceWorkers: 'block' });
+    const page = await ctx.newPage();
+    await page.goto(U + '#today'); await page.waitForTimeout(1500);
+    const tb = await page.locator('.tabbar').boundingBox();
+    ok(tb.width === 200 && tb.x === 0 && tb.height > 500, `PC：タブは左の縦メニュー（${tb.width}×${Math.round(tb.height)}）`);
+    const v = await page.locator('#view').boundingBox();
+    ok(v.x >= 200 && v.width <= 720, `PC：本文の列は 720px 以内でメニューの右（x=${Math.round(v.x)}・幅 ${Math.round(v.width)}）`);
+    ok(await page.evaluate(() => getComputedStyle(document.body, '::before').content) === '"FLORA"', '上の題名バー');
+    await page.evaluate("__flora.open(['ECO-CYC-029'])"); await page.waitForTimeout(1500);
+    ok(await page.locator('.tabbar').isHidden() && await page.evaluate(() => getComputedStyle(document.body, '::before').display) === 'none', 'PC：演習中はメニューと題名バーを出さず1列');
+    await ctx.close();
+  }
   // 3. 自己採点を含む問題・法則・設定・定着度
   {
     const page = await newPage();

@@ -15,6 +15,7 @@ const FILES = [
   "js/parser.js",
   "js/scheduler.js",
   "js/revisions.js",
+  "js/solution.js",
   "js/catalog.js",
   "js/answer.js",
   "js/ui.js",
