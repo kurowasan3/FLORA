@@ -4,11 +4,12 @@
     python3 tools/build_dist.py            # dist/ を作り直す
     python3 tools/build_dist.py OUT        # 出力先を変える
 
-Lemma と同じ配信の形。リポジトリを非公開にしたあとは、GitHub Pages（リポジトリ全体が配信される）ではなく、
-この dist/ だけを Cloudflare Pages などに置く。content/（正規データ）・tools/・tests/・docs/・supabase/ は配信しない。
+Lemma（v0.70.11）と同じ配信の形。配信するのはこの dist/ だけ。content/（正規データ）・tools/・tests/・docs/・supabase/ は配信しない。
+配信先は GitHub Pages（配信元を「GitHub Actions」にし、CI のテストを通った dist/ だけを置く。.github/workflows/ci.yml）か Cloudflare Pages。
 
 入れるもの：index.html・privacy.html・terms.html・manifest.webmanifest・sw.js・css/・js/・vendor/・icons/・data/（学ぶの図 data/diagrams/・問題の図 data/assets/ を含む）
-足すもの　：_headers（セキュリティヘッダー。Cloudflare Pages・Netlify の書式）・robots.txt（検索・収集ツールに読ませない）
+足すもの　：_headers（セキュリティヘッダー。Cloudflare Pages・Netlify の書式）・robots.txt（検索・収集ツールに読ませない）・
+　　　　　　HTML の <meta http-equiv="Content-Security-Policy">（GitHub Pages はヘッダーを付けられないので、CSP は HTML の中にも書く）
 確かめること：sw.js の FILES がすべて揃っている、data/index.json の分野ファイルがすべてある、配信してはいけないものが無い。
 """
 import json
@@ -29,11 +30,11 @@ def supabase_origin():
     return re.match(r'https://[^/]+', url).group(0) if url else ''
 
 
-def headers_text():
+def csp_parts(meta=False):
     supa = supabase_origin()
     # script-src の 'unsafe-eval'：js/parser.js の compile() が new Function で式を関数にするため（グラフ・採点）。
     # style-src の 'unsafe-inline'：画面の HTML と KaTeX が style 属性を使うため。
-    csp = '; '.join([
+    parts = [
         "default-src 'self'",
         "script-src 'self' 'unsafe-eval'",
         "style-src 'self' 'unsafe-inline'",
@@ -46,7 +47,26 @@ def headers_text():
         "base-uri 'self'",
         "form-action 'self'",
         "object-src 'none'",
-    ])
+    ]
+    # meta では frame-ancestors が効かない（ブラウザが警告を出す）ので外す。ほかは同じ
+    return [x for x in parts if not (meta and x.startswith('frame-ancestors'))]
+
+
+META_CSP = '<meta http-equiv="Content-Security-Policy" content="{}">'
+
+
+def add_meta_csp(path):
+    """HTML の <meta charset> の直後に CSP を書く（スクリプトより前に置くため）。"""
+    html = path.read_text(encoding='utf-8')
+    tag = META_CSP.format('; '.join(csp_parts(meta=True)))
+    m = re.search(r'<meta charset="utf-8">\n?', html, re.I)
+    if not m:
+        raise SystemExit(f'{path.name} に <meta charset="utf-8"> が無い')
+    path.write_text(html[:m.end()] + '  ' + tag + '\n' + html[m.end():], encoding='utf-8')
+
+
+def headers_text():
+    csp = '; '.join(csp_parts())
     return f"""/*
   Content-Security-Policy: {csp}
   X-Content-Type-Options: nosniff
@@ -77,6 +97,8 @@ def build(out):
     out.mkdir(parents=True)
     for f in PAGES:
         shutil.copy2(ROOT / f, out / f)
+        if f.endswith('.html'):
+            add_meta_csp(out / f)
     for d in DIRS:
         shutil.copytree(ROOT / d, out / d, ignore=shutil.ignore_patterns('.*', '__pycache__'))
     shutil.copytree(ROOT / 'data', out / 'data', ignore=shutil.ignore_patterns('.*', '__pycache__'))
@@ -105,6 +127,14 @@ def check(out):
             bad.append(f'配信してはいけない種類のファイル {p.relative_to(out)}')
     if 'Content-Security-Policy' not in (out / '_headers').read_text(encoding='utf-8'):
         bad.append('_headers に CSP が無い')
+    for f in PAGES:
+        if f.endswith('.html'):
+            html = (out / f).read_text(encoding='utf-8')
+            head = html[:html.lower().find('<script')] if '<script' in html.lower() else html
+            if 'http-equiv="Content-Security-Policy"' not in head:
+                bad.append(f'{f} に CSP の meta が無い（スクリプトより前に必要）')
+            if 'frame-ancestors' in html:
+                bad.append(f'{f} の meta の CSP に frame-ancestors がある（meta では効かない）')
     n = sum(1 for p in out.rglob('*') if p.is_file())
     size = sum(p.stat().st_size for p in out.rglob('*') if p.is_file())
     return {'files': n, 'bytes': size, 'problems': bad}

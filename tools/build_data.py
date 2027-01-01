@@ -26,6 +26,7 @@ import json
 import re
 import shutil
 import sys
+from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -94,7 +95,7 @@ def plain(tex):
 
 def data_version(content, problem_dirs):
     h = hashlib.sha256()
-    files = [content / n for n in ('taxonomy.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json')] \
+    files = [content / n for n in ('taxonomy.json', 'laws.json', 'misconceptions.json', 'tags.json', 'choices.json', 'revisions.json')] \
         + sorted((content / 'knowledge').rglob('*.json')) + sorted((content / 'rights').glob('*.json'))
     files += sorted((content / 'bio').rglob('*.*'))
     files += sorted((content / 'collections').glob('*.json')) if (content / 'collections').exists() else []
@@ -137,6 +138,10 @@ def build(content=CONTENT, out=ROOT / 'data'):
     law_name = {x['id']: x['name'] for x in K['laws']}
     unknown = set()
     values = auto_values(probs, cmap, K['provisional'], K['withheld'])
+    # 内容の版の台帳（tools/check_revisions.py。docs/content-revisions.md）：本質的に作り直した問題に、
+    # 版 ep と作り直した時刻 rs（ミリ秒）を付ける。アプリは版より前の学習記録を旧版として残し、習熟・復習・統計に使わない
+    rpath = content / 'revisions.json'
+    revs = json.loads(rpath.read_text(encoding='utf-8')).get('problems', {}) if rpath.exists() else {}
     cpath = content / 'choices.json'
     choices = read(cpath) if cpath.exists() else {}
 
@@ -183,6 +188,10 @@ def build(content=CONTENT, out=ROOT / 'data'):
             e['qc'] = 'h'
         elif p['quality']['checks'].get('ai'):
             e['qc'] = 'a'
+        rv = revs.get(p['id'])
+        if rv and rv.get('epoch', 1) > 1:
+            e['ep'] = rv['epoch']
+            e['rs'] = int(datetime.fromisoformat(rv['since'].replace('Z', '+00:00')).timestamp() * 1000)
         if RL.is_provisional(p, K['provisional']):
             e['rv'] = 'p'   # 出典の確認中（既存の問題から着想を得た問題。元の問題との類似を人がまだ確かめていない）
         v = p.get('value') or values.get(p['id'], 2)

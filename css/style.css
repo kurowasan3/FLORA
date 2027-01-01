@@ -114,7 +114,9 @@
 :root[data-theme="light"] { color-scheme: light; }
 
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+/* ページ全体の引っぱり（iOS のホーム画面アプリでのはね返り）を止める。止めないと、固定した上部バーと下のタブも一緒に動く。
+   はね返りはページ全体（html）のスクロールで起きるので、body だけでなく html に指定する（Lemma v0.70.9 と同じ） */
+html { -webkit-text-size-adjust: 100%; overscroll-behavior: none; }
 body {
   margin: 0;
   background: var(--paper);
@@ -123,7 +125,7 @@ body {
   font-size: 16px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  overscroll-behavior-y: none;
+  overscroll-behavior: none;
 }
 button, input, textarea, select { font: inherit; color: inherit; }
 button { cursor: pointer; -webkit-tap-highlight-color: transparent; }

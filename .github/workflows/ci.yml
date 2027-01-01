@@ -1,8 +1,14 @@
 # 検査と配信
 #   push・プルリクエストのたびに node tests/run.mjs --e2e（データの検査・採点・保存・同期・サーバー側の制限・ブラウザでの通し操作）を実行する。
 #   （Lemma の ci.yml と同じ形。GitHub の Web 画面からアップロードすると .github フォルダが落ちることがあるので、そのときはこのファイルを個別に入れる）
-#   main への push で、検査が通ったら dist/（アプリ本体と data/ だけ）を Cloudflare Pages に配置する。
-#   配置を有効にするには、リポジトリの Settings → Secrets and variables → Actions で次を登録する：
+#   main への push で、検査が通ったら dist/（アプリ本体と data/ だけ）を配置する（Lemma v0.70.11 と同じ）：
+#     pages   GitHub Pages。次の2つをしたときだけ動く（していない間はとばす）：
+#               Settings → Pages の「Source」を「GitHub Actions」にする
+#               Settings → Secrets and variables → Actions の Variables に PAGES_FROM_ACTIONS = 1 を登録する
+#             （「Deploy from a branch」のままだと、テストの前にリポジトリ全体がそのまま配信されてしまう。
+#               GitHub Pages はヘッダーを付けられないので、CSP は dist の HTML の meta に書いてある：tools/build_dist.py）
+#     deploy  Cloudflare Pages（下の変数を登録したときだけ。登録していない間はとばす）
+#   Cloudflare への配置を有効にするには、リポジトリの Settings → Secrets and variables → Actions で次を登録する：
 #     Variables：CF_PAGES_PROJECT（Cloudflare Pages のプロジェクト名）
 #     Secrets  ：CLOUDFLARE_API_TOKEN（Pages の編集権限だけを付けたトークン）、CLOUDFLARE_ACCOUNT_ID
 #   登録していない間は、検査だけが動く（配置はとばす）。
@@ -43,6 +49,33 @@ jobs:
           name: dist
           path: dist
           retention-days: 7
+
+  pages:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push' && vars.PAGES_FROM_ACTIONS == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - name: 配信用の dist/ を GitHub Pages に渡す
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: GitHub Pages に配置
+        id: deployment
+        uses: actions/deploy-pages@v4
 
   deploy:
     needs: test

@@ -552,6 +552,10 @@ export function mergePstat(a, b, log) {
     const w = o[k];
     if (!w || !ok(w)) { if (v || !w) o[k] = v; continue; }
     if (!ok(v)) continue;
+    // 問題の版 v（js/revisions.js。作り直した問題だけに付く）が違うときは、新しい版の方を採る。
+    //   違う版の復習状態を続けて計算すると、旧版の問題の復習が新しい問題に混ざるため
+    const ev = (x) => (Number.isInteger(x.v) ? x.v : 1);
+    if (ev(v) !== ev(w)) { o[k] = ev(v) > ev(w) ? v : w; continue; }
     if (v.last === w.last) { o[k] = w.reps > v.reps ? w : v; continue; }   // 同じ時刻：多くの復習を含む方（同じなら手元 a）
     const [older, newer] = v.last < w.last ? [v, w] : [w, v];
     const after = entries(k).filter(l => l.t > older.last);
@@ -560,7 +564,7 @@ export function mergePstat(a, b, log) {
     if (after.length && after.length > newer.reps - older.reps && after.every(l => [1, 2, 3, 4].includes(l.g))) {
       let s = older;
       for (const l of after) s = review(s, l.g, l.t);
-      o[k] = s;
+      o[k] = Number.isInteger(newer.v) ? { ...s, v: newer.v } : s;   // 版の印を残す
     } else o[k] = newer;
   }
   return o;
@@ -626,6 +630,9 @@ export function mergeState(L, R) {
   for (const k of new Set([...Object.keys(L.problems || {}), ...Object.keys(R.problems || {})])) {
     const a = (L.problems || {})[k], b = (R.problems || {})[k];
     out.problems[k] = { last: Math.max(a ? a.last : 0, b ? b.last : 0), n: Math.max(a ? a.n : 0, b ? b.n : 0, count[k] || 0) };
+    // 問題の版の印 v（作り直した問題だけ）は大きい方を残す（消すとサーバーが拒む。js/revisions.js）
+    const pv = Math.max(a && Number.isInteger(a.v) ? a.v : 0, b && Number.isInteger(b.v) ? b.v : 0);
+    if (pv) out.problems[k].v = pv;
   }
   // 気づきのメモ：両方を足して、問題ごとに新しい5件
   out.explains = {};

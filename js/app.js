@@ -10,8 +10,10 @@ import * as M_STORE from './store.js';
 import * as M_MISC from './misc_model.js';
 import { freshState, createStore, audit, makeBackup, readBackup, restoreState, counts, mergeState, BROKEN_PREFIX } from './store.js';
 import { parseSpec, checkField, fieldHint, fieldUnit, fieldTeX, condTeX, exprTeX, fieldAnswerHTML, ceFix, CHEM_KINDS } from './answer.js';
-import { ICON, play, setSound, applyTheme, MASCOT_SVG, MASCOT_NAME, mascotMessage } from './ui.js';
+import { ICON, play, setSound, applyTheme, stopPageBounce, MASCOT_SVG, MASCOT_NAME, mascotMessage } from './ui.js';
 import { review, retrievability, dayKey } from './scheduler.js';
+import * as M_REV from './revisions.js';
+import { currentView, archivedOf, logTag, statTag, currentStat } from './revisions.js';
 import {
   LEVELS, SUBJECT_ORDER, FIELDS, ENTRIES, META, FORMATS, fieldByKey, entryById, loadCatalog, ensureBodies, getBody,
   subjectsWithFields, pool, pickPractice, pickReview, dueEntries, nextReviewTime, loadKnowledge, loadLearn, pickToday, similarTo, VALUES,
@@ -19,6 +21,7 @@ import {
 } from './catalog.js';
 
 const VERSION = '0.4.0';
+stopPageBounce();   // ホーム画面アプリで、ページの端の引っぱりでページ全体がはね返るのを止める（js/ui.js）
 const KEY = M_STORE.KEY;   // 'flora.v1'：同じドメインの Lemma（lemma.v2）・ぶつりば・CELESTIA と混ざらない名前
 let sync = null, syncApplying = false, syncStatus = null;   // アカウントと同期（initSync で用意）
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -56,8 +59,19 @@ const SAVE_MSG = {
 };
 const BIG = 3e6;   // 保存している記録がこの文字数を超えたら1回知らせる（localStorage は多くのブラウザで約500万文字）
 let bigWarned = false;
+// 今の版の記録（js/revisions.js。docs/content-revisions.md）：同じ ID のまま本質的に作り直した問題の、作り直す前の記録を除いた見かけの記録。
+//   読む（集計・推薦・知識の地図の習熟・復習の選び方）ときは cur()、書くときは state 本体。保存はしない。
+//   state を書きかえたら save() が viewRev を進めるので、次の cur() で作り直す。
+let viewRev = 0, viewMemo = null;
+function cur() {
+  if (viewMemo && viewMemo.st === state && viewMemo.rev === viewRev && viewMemo.n === state.log.length && viewMemo.size === entryById.size) return viewMemo.v;
+  const v = currentView(state, entryById);
+  viewMemo = { st: state, rev: viewRev, n: state.log.length, size: entryById.size, v };
+  return v;
+}
 const lwwOf = (st) => JSON.stringify([st.settings, st.practice, st.learnPrefs]);
 function save() {
+  viewRev++;
   const sig = lwwOf(state);
   if (lwwSig !== null && sig !== lwwSig) state.settingsAt = Date.now();
   lwwSig = sig;
@@ -327,7 +341,7 @@ function levelToolbar(pr, onChange) {
 
 // 今日の演習：復習（scheduler）＋苦手分野＋新しい問題（Lemma の「今日の演習」から解法カードの部分を除いたもの）
 function todayPlan(pr, weak) {
-  return pickToday(state, { levels: pr.levels.slice(), size: pr.size, weak: weak ? weak.f.key : null, weakName: weak ? weak.f.name : '' });
+  return pickToday(cur(), { levels: pr.levels.slice(), size: pr.size, weak: weak ? weak.f.key : null, weakName: weak ? weak.f.name : '' });
 }
 function planSummary(plan) {
   const c = plan.count;
@@ -336,9 +350,9 @@ function planSummary(plan) {
 }
 function renderToday() {
   const pr = state.practice;
-  const solved = (list) => list.filter(e => state.problems[e.id]).length;
+  const solved = (list) => list.filter(e => cur().problems[e.id]).length;
   const all = pool({ levels: pr.levels });
-  const due = dueEntries(state).length;
+  const due = dueEntries(cur()).length;
   const marked = markedIds();
   const bar = levelToolbar(pr, renderToday);
   const today = dayKey();
@@ -425,7 +439,7 @@ function renderToday() {
   if (!greeted) { greeted = true; setTimeout(() => mascotSay(mascotMessage('greet'), { sound: false }), 700); }
   const go = (fields, formats = null) => {
     const cfg = { fields, formats, levels: pr.levels.slice(), size: pr.size };
-    const st = pickPractice(state, cfg);
+    const st = pickPractice(cur(), cfg);
     if (st.length) startSession(st, cfg); else toast('この条件の問題はありません');
   };
   $('#random').addEventListener('click', () => go(null));
@@ -434,7 +448,7 @@ function renderToday() {
   });
   $('#resume')?.addEventListener('click', () => resumeSession(resume));
   $('#firstgo')?.addEventListener('click', () => {
-    const steps = pickPractice(state, { levels: [0, 1, 2], size: 8 }).map(s => ({ ...s, why: 'はじめての演習（基礎〜入試基礎）' }));
+    const steps = pickPractice(cur(), { levels: [0, 1, 2], size: 8 }).map(s => ({ ...s, why: 'はじめての演習（基礎〜入試基礎）' }));
     if (steps.length) startSession(steps, { levels: [0, 1, 2], size: 8 });
   });
   $('#dropresume')?.addEventListener('click', () => { if (confirm('中断した演習の続きを破棄しますか？（解いた記録は残ります）')) { clearSavedSession(); renderToday(); } });
@@ -446,7 +460,7 @@ function renderToday() {
   $('#sform').addEventListener('submit', (ev) => { ev.preventDefault(); const q = $('#sq').value.trim(); if (q) location.hash = '#search=' + encodeURIComponent(q); });
   drawSets();
   $('#review')?.addEventListener('click', () => {
-    const st = pickReview(state, { size: pr.size });
+    const st = pickReview(cur(), { size: pr.size });
     if (st.length) startSession(st, { review: true, size: pr.size });
   });
   // ブックマーク：混ぜて最大30問（交互練習になるように、付けた順ではなく混ぜる）
@@ -465,7 +479,7 @@ async function drawSets() {
   const cols = await M_CAT.loadCollections();
   if (!cols.length || !document.body.contains(box)) return;
   box.innerHTML = `<h2>問題セット</h2>${cols.map(c => {
-    const done = M_CAT.collectionProgress(state, c), n = c.items.length;
+    const done = M_CAT.collectionProgress(cur(), c), n = c.items.length;
     return `<div class="set-card">
       <button class="set-main" data-set="${esc(c.id)}">
         <span class="set-head"><b>${esc(c.title)}</b><span class="ct">${done} / ${n}問</span></span>
@@ -482,14 +496,14 @@ async function drawSets() {
 async function openCollection(id) {
   const col = (await M_CAT.loadCollections()).find(c => c.id === id);
   if (!col) { toast('この問題セットは見つかりません'); route(); return; }
-  const steps = M_CAT.pickCollection(state, col, state.practice.size);
+  const steps = M_CAT.pickCollection(cur(), col, state.practice.size);
   startSession(steps, { collection: id, size: state.practice.size });
 }
 function resRow(e, note = '') {
   const f = fieldByKey[e.f] || {};
   return `<button class="res-row" data-pid="${esc(e.id)}">
         <span class="nm">${e.th || esc(e.id)}${note ? `<span class="muted small note">${esc(note)}</span>` : ''}</span>
-        <span class="muted small">${esc(f.subject || '')}・${esc(f.name || '')}　<span class="chip lv${e.lv}">${LEVELS[e.lv]}</span>${valueChip(e)}${state.problems[e.id] ? '　✓ 解いた' : ''}${(e.tg || []).length ? '　' + e.tg.slice(0, 3).map(esc).join('・') : ''}</span>
+        <span class="muted small">${esc(f.subject || '')}・${esc(f.name || '')}　<span class="chip lv${e.lv}">${LEVELS[e.lv]}</span>${valueChip(e)}${cur().problems[e.id] ? '　✓ 解いた' : ''}${(e.tg || []).length ? '　' + e.tg.slice(0, 3).map(esc).join('・') : ''}</span>
       </button>`;
 }
 function openIds(ids) {
@@ -507,10 +521,10 @@ const sfilterKey = () => (SFILTERS[state.practice.sfilter] ? state.practice.sfil
 function filterResults(res) {
   const k = sfilterKey();
   if (k === 'all') return res;
-  if (k === 'fresh') return res.filter(e => !state.problems[e.id]);
+  if (k === 'fresh') return res.filter(e => !cur().problems[e.id]);
   if (k === 'marked') return res.filter(e => isMarked(e.id));
-  if (k === 'due') { const d = new Set(dueEntries(state).map(e => e.id)); return res.filter(e => d.has(e.id)); }
-  const last = new Map(); for (const l of state.log) last.set(l.p, l);
+  if (k === 'due') { const d = new Set(dueEntries(cur()).map(e => e.id)); return res.filter(e => d.has(e.id)); }
+  const last = new Map(); for (const l of cur().log) last.set(l.p, l);
   return res.filter(e => { const l = last.get(e.id); return l && l.g < 3; });
 }
 function sortResults(res) {
@@ -549,8 +563,8 @@ async function renderSearch(q) {
   };
   if (!found) { box.innerHTML = '<p class="muted">見つかりませんでした。言葉を短くするか、難易度の選択を広げてみてください。</p>'; return; }
   if (!res.length) { box.innerHTML = `<div class="toolbar" style="margin:4px 0 10px"><p class="sub" style="margin:0">${found}問のうち「${SFILTERS[sfilterKey()]}」の問題はありません</p>${tools}</div>`; bindTools(); return; }
-  const fresh = res.filter(e => !state.problems[e.id]);
-  const pickIds = [...fresh, ...res.filter(e => state.problems[e.id])].slice(0, pr.size).map(e => e.id);
+  const fresh = res.filter(e => !cur().problems[e.id]);
+  const pickIds = [...fresh, ...res.filter(e => cur().problems[e.id])].slice(0, pr.size).map(e => e.id);
   box.innerHTML = `<div class="toolbar" style="margin:4px 0 10px"><p class="sub" style="margin:0">${sfilterKey() === 'all' ? `${res.length}問 見つかりました（未着手 ${fresh.length}問）` : `${found}問のうち「${SFILTERS[sfilterKey()]}」${res.length}問`}</p>
       ${tools}</div>
     <div class="btn-row" style="margin-top:0"><button class="btn primary" id="sgo">${pickIds.length}問 演習する</button><button class="btn ghost" id="sshare">リンクをコピー</button></div>
@@ -692,6 +706,13 @@ function metaChips(e) {
         ${e.qc === 'h' ? '<span class="chip plain" title="問題文・答え・解説を人が確認しました（出典の確認とは別です）">内容：人が確認済み</span>'
           : e.qc === 'a' ? '<span class="chip plain" title="問題文・答え・解説を AI が点検しました。人の確認はまだです（出典の確認とは別です）">内容：AI が点検済み</span>' : ''}`;
 }
+// 作り直した問題の注記（docs/content-revisions.md）：作り直す前の問題を解いた記録があるときだけ出す。記録は消していない
+function archivedNote(e) {
+  const ar = archivedOf(state, e);
+  if (!ar) return '';
+  const d = new Date(ar.since).toLocaleDateString('ja-JP');
+  return `<p class="muted pen archived-note">この問題は ${esc(d)} に内容を作り直しました。それより前に解いた ${ar.count}回の記録は旧版の記録として残し、正答率・復習・知識の地図には使っていません。</p>`;
+}
 // 出典の確認中（docs/rights.md）：既存の問題から着想を得て作った問題で、元の問題との類似を人がまだ確かめていないもの
 const RV_NOTE = '入試問題・問題集などから着想を得て新しく作った問題です。元の問題と文面・数値・図が似すぎていないかを、まだ人が確かめていません。';
 // ---------- ブックマーク：{ 問題ID: { on, t } }（外したときも on:false で残し、同期でよみがえらないようにする）
@@ -757,9 +778,13 @@ function recordResult(pid, grade, extra) {
   // 初めて解いたとき：ブラウザに「この記録を勝手に消さないで」と頼む（対応していない環境では何もしない）
   if (!persistAsked) { persistAsked = true; try { navigator.storage?.persist?.(); } catch { /* なし */ } }
   const now = Date.now();
-  state.pstat[pid] = review(state.pstat[pid], grade, now);
-  state.problems[pid] = { last: now, n: ((state.problems[pid] || {}).n || 0) + 1 };
-  state.log.push({ p: pid, t: now, g: grade, ...extra });
+  // 作り直した問題で旧版の復習状態しか無ければ、新しい問題として復習を始める（旧版の状態は続けない。js/revisions.js）。
+  //   解いた回数 n は保存上は減らせない（同期サーバーが拒む）ので足していくが、画面では今の版の記録の数を出す（cur()）。
+  //   解答の記録には問題の版 v を付ける（作り直した問題では復習状態・解いた回数にも）
+  const ent = entryById.get(pid);
+  state.pstat[pid] = { ...review(currentStat(state.pstat[pid], ent), grade, now), ...statTag(ent) };
+  state.problems[pid] = { last: now, n: ((state.problems[pid] || {}).n || 0) + 1, ...statTag(ent) };
+  state.log.push({ p: pid, t: now, g: grade, ...extra, ...logTag(ent) });
   // v0.23：5000件での切り捨てをやめた（古い記録が消えていた）。保存できなくなったら save() が知らせる
   const today = dayKey(now);
   if (state.streak.last !== today) {
@@ -874,6 +899,7 @@ function renderWritten(step, e) {
         <span class="count">${session.i + 1} / ${session.steps.length}</span>
       </div>
       ${whyHTML()}
+      ${archivedNote(e)}
       <div class="question qhtml">${bigOps(b.q)}</div>
 
       ${spec ? inputNote + '<div id="inputs" class="inputs"></div>' : optionList(selfOpts) + '<p class="muted pen">この問題は紙に書いてから、答え合わせで自己採点します。</p>'}
@@ -1247,7 +1273,7 @@ function renderWritten(step, e) {
     if (a.log) {
       a.log.sg = sg; a.log.ok = sg === 'full';
       a.log.g = gradeOf(sg);
-      state.pstat[e.id] = review(a.prevStat, a.log.g, a.log.t);
+      state.pstat[e.id] = { ...review(a.prevStat, a.log.g, a.log.t), ...statTag(e) };
       const r = [...session.results].reverse().find(x => x.pid === e.id);
       if (r) r.grade = a.log.g;
       save();
@@ -1264,7 +1290,7 @@ function renderWritten(step, e) {
     selfChoice = selfSg;
     const sg = combine(selfSg);
     a.sg = sg;
-    a.prevStat = state.pstat[e.id];
+    a.prevStat = currentStat(state.pstat[e.id], e);
     $$('#self button').forEach(x => { x.disabled = true; x.classList.toggle('on', x.dataset.g === selfSg); });
     play(sg === 'full' ? 'full' : sg === 'part' ? 'part' : 'wrong');
     a.log = recordResult(e.id, gradeOf(sg), { h: a.hint ? 1 : 0, c: a.conf, ok: sg === 'full', sg, min: a.min, in: spec ? 1 : 0, md: useChoice ? 'choice' : spec ? 'input' : 'self', disp: a.disputes.length ? a.disputes.slice() : undefined });
@@ -1285,7 +1311,7 @@ function renderWritten(step, e) {
       <div class="label">${sg === 'full' ? 'この問題で最初に気づくべきことを1行で（任意）' : 'どこで詰まった？（任意）'}</div>
       <textarea class="explain" id="explain" placeholder="${sg === 'full' ? '例：基質が増えると阻害が弱まる＝競争的' : '例：(2) で優性と劣性を逆にした'}"></textarea>
       <div class="btn-row">
-        ${similarTo(state, e.id, session.steps.map(st => st.pid)) ? `<button class="btn" id="similar">類題を1問追加</button>` : ''}
+        ${similarTo(cur(), e.id, session.steps.map(st => st.pid)) ? `<button class="btn" id="similar">類題を1問追加</button>` : ''}
         <button class="btn primary" id="next">${session.i + 1 < session.steps.length ? '次へ' : '結果を見る'}</button>
       </div>`;
     math(after);
@@ -1300,7 +1326,7 @@ function renderWritten(step, e) {
     $('#next').addEventListener('click', () => {
       const t = $('#explain').value.trim();
       if (a.log) { if (t) a.log.note = t; if (a.feel) a.log.feel = a.feel; if (a.disputes.length) a.log.disp = a.disputes.slice(); }
-      if (t) state.explains[e.id] = [...(state.explains[e.id] || []), { t: Date.now(), text: t }].slice(-5);
+      if (t) state.explains[e.id] = [...(state.explains[e.id] || []), { t: Date.now(), text: t, ...logTag(e) }].slice(-5);
       save();
       nextStep();
     });
@@ -1345,7 +1371,7 @@ async function addRemedy(mid, btn) {
 }
 // 類題を今の問題の次に差し込む
 async function addSimilar(pid, btn) {
-  const sim = similarTo(state, pid, session.steps.map(st => st.pid));
+  const sim = similarTo(cur(), pid, session.steps.map(st => st.pid));
   if (!sim) { btn.disabled = true; btn.textContent = '類題が見つかりません'; return; }
   btn.disabled = true; btn.textContent = '読み込んでいます…';
   try { await ensureBodies([sim.id]); } catch (err) { btn.disabled = false; btn.textContent = '類題を1問追加'; toast('類題を読み込めませんでした'); return; }
@@ -1360,7 +1386,7 @@ function renderSummary() {
   const solo = r.filter(x => x.grade >= 3).length;
   const withHint = r.filter(x => x.grade === 2).length;
   const missed = r.filter(x => x.grade === 1).length;
-  const next = nextReviewTime(state);
+  const next = nextReviewTime(cur());
   const today = dayKey();
   const doneN = state.log.filter(l => dayKey(l.t) === today).length, goal = state.practice.size;
   const first = state.log.length === r.length;
@@ -1395,7 +1421,7 @@ function renderSummary() {
     const cfg = session.cfg || { size: 8 };
     if (cfg.collection) { openCollection(cfg.collection); return; }
     if (cfg.ids) { openIds(cfg.ids); return; }
-    const steps = cfg.today ? todayPlan({ levels: cfg.levels, size: cfg.size }, weakestField()).steps : cfg.review ? pickReview(state, cfg) : pickPractice(state, cfg);
+    const steps = cfg.today ? todayPlan({ levels: cfg.levels, size: cfg.size }, weakestField()).steps : cfg.review ? pickReview(cur(), cfg) : pickPractice(cur(), cfg);
     if (!steps.length) { toast('今は出題できる問題がありません'); return; }
     startSession(steps, cfg);
   });
@@ -1443,7 +1469,7 @@ async function renderKmapTab(arg) {
     const M = await import('./kmap.js');
     if (M.FILE_VERSION !== VERSION) showBanner(`<b>古いファイルが混ざっています（v${VERSION}）</b>js/kmap.js が更新されていません。`);
     await M.renderKmap(view, arg, {
-      esc, math, FIELDS, prefs: state.learnPrefs || (state.learnPrefs = {}), save, state: () => state,
+      esc, math, FIELDS, prefs: state.learnPrefs || (state.learnPrefs = {}), save, state: () => cur(),   // 知識の地図は読むだけ：今の版の記録（js/revisions.js）
       entries: () => ENTRIES, entryById, retrievability, normText, shuffle, openIds,
       unitName: (k) => (fieldByKey[k] || {}).name || '',
       practiceUnit: (k) => openIds(shuffle(ENTRIES.filter(e => e.f === k).map(e => e.id)).slice(0, 10)),
@@ -1537,17 +1563,17 @@ async function renderLaw(id) {
 function fieldStats(keys) {
   const set = new Set(keys);
   const list = ENTRIES.filter(e => set.has(e.f));
-  const logs = state.log.filter(l => { const e = entryById.get(l.p); return e && set.has(e.f); });
+  const logs = cur().log.filter(l => { const e = entryById.get(l.p); return e && set.has(e.f); });
   // 各問題の最新の結果
   const last = new Map();
   for (const l of logs) last.set(l.p, l);
   const latest = [...last.values()];
   return {
     total: list.length,
-    solved: list.filter(e => state.problems[e.id]).length,
+    solved: list.filter(e => cur().problems[e.id]).length,
     full: latest.filter(l => l.g >= 3).length,
     tried: latest.length,
-    due: dueEntries(state, { fields: keys }).length,
+    due: dueEntries(cur(), { fields: keys }).length,
   };
 }
 
@@ -1556,7 +1582,7 @@ function fieldStats(keys) {
 function strength(keys) {
   const set = new Set(keys);
   const last = new Map();
-  for (const l of state.log) { const e = entryById.get(l.p); if (e && set.has(e.f)) last.set(l.p, { l, e }); }
+  for (const l of cur().log) { const e = entryById.get(l.p); if (e && set.has(e.f)) last.set(l.p, { l, e }); }
   let sw = 0, ss = 0;
   for (const { l, e } of last.values()) {
     const w = 1 + 0.25 * e.lv;
@@ -1628,20 +1654,20 @@ function strengthHTML() {
 function trendHTML(now = Date.now()) {
   const cut = now - 14 * 86400000;
   const rate = (ls) => ls.filter(l => l.g >= 3).length / ls.length;
-  const recent = state.log.filter(l => l.t >= cut), before = state.log.filter(l => l.t < cut);
+  const recent = cur().log.filter(l => l.t >= cut), before = cur().log.filter(l => l.t < cut);
   if (recent.length < 10 || before.length < 10) return `<p class="muted trend">最近の伸びは、直近2週間とそれ以前にそれぞれ10回以上の解答がたまると表示します。</p>`;
   const a = rate(recent), b = rate(before), d = Math.round((a - b) * 100);
   return `<p class="trend">完答率：直近2週間 <b>${Math.round(a * 100)}%</b>（${recent.length}回）／それ以前 ${Math.round(b * 100)}%（${before.length}回）${Math.abs(d) < 5 ? '　ほぼ同じ' : d > 0 ? `　<span class="up">+${d}</span>` : `　<span class="down">${d}</span>`}<br><span class="muted small">解く問題の難易度が変わると完答率も変わります。目安として見てください。</span></p>`;
 }
 
 function renderMap() {
-  const withConf = state.log.filter(l => l.c);
+  const withConf = cur().log.filter(l => l.c);
   const high = withConf.filter(l => l.c === 'high');
   const low = withConf.filter(l => l.c === 'low');
   const over = high.filter(l => !l.ok).length;
   const under = low.filter(l => l.ok).length;
-  const total = state.log.length;
-  const solo = state.log.filter(l => l.g >= 3).length;
+  const total = cur().log.length;
+  const solo = cur().log.filter(l => l.g >= 3).length;
   const pct = (a, b) => b ? Math.round(a / b * 100) + '%' : '—';
   view.innerHTML = `
     <div class="fade-in">
@@ -1676,10 +1702,10 @@ function renderMap() {
     </div>`;
   $$('.card-row, .tile').forEach(b => b.addEventListener('click', () => {
     const f = b.dataset.f;
-    const rev = pickReview(state, { fields: [f], size: state.practice.size });
+    const rev = pickReview(cur(), { fields: [f], size: state.practice.size });
     if (rev.length) { startSession(rev, { review: true, fields: [f], size: state.practice.size }); return; }
     const cfg = { fields: [f], levels: state.practice.levels.slice(), size: state.practice.size };
-    const st = pickPractice(state, cfg);
+    const st = pickPractice(cur(), cfg);
     if (st.length) startSession(st, cfg); else toast('この条件の問題はありません');
   }));
 }
@@ -1722,7 +1748,7 @@ function renderPractice() {
     $('#none').addEventListener('click', () => { fields = new Set(); persist(); });
     $('#go').addEventListener('click', () => {
       const cfg = { fields: [...fields], levels: pr.levels.slice(), size: pr.size };
-      const st = pickPractice(state, cfg);
+      const st = pickPractice(cur(), cfg);
       if (st.length) startSession(st, cfg);
     });
   };
@@ -1962,7 +1988,7 @@ loadCatalog().then((meta) => {
 // アップロード漏れの検出：各ファイルの版が app.js と一致するか
 function staleFiles() {
   const cssV = getComputedStyle(document.documentElement).getPropertyValue('--flora-version').replace(/['"\s]/g, '');
-  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/misc_model.js': M_MISC.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'css/style.css': cssV };
+  const list = { 'js/answer.js': M_ANS.FILE_VERSION, 'js/ui.js': M_UI.FILE_VERSION, 'js/store.js': M_STORE.FILE_VERSION, 'js/misc_model.js': M_MISC.FILE_VERSION, 'js/catalog.js': M_CAT.FILE_VERSION, 'js/scheduler.js': M_SCHED.FILE_VERSION, 'js/revisions.js': M_REV.FILE_VERSION, 'js/parser.js': M_PARSER.FILE_VERSION, 'js/problem/figures.js': M_FIG.FILE_VERSION, 'css/style.css': cssV };
   return Object.entries(list).filter(([, v]) => v !== VERSION).map(([k]) => k);
 }
 // 起動時の記録の読み込みで起きたこと（読めない・一部壊れていた・新しい版の記録）

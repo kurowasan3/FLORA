@@ -47,10 +47,13 @@ sys.exit(0 if ok else 1)`]],
   ['学習記録の保存・点検・バックアップ・移行（store.js）の単体テスト', 'node', ['tests/store.test.mjs']],
   ['学習記録の保全の境界条件（新しい schema・バックアップ形式・保存先の障害・複数タブ・移行の再試行）', 'node', ['tests/store_edge.test.mjs']],
   ['サーバー側の書き込み制限（supabase/guard.sql を PostgreSQL＝PGlite で）', 'node', ['tests/server_guard.test.mjs']],
+  ['問題の内容の版の台帳（content/revisions.json）が問題データと一致する', py, ['tools/check_revisions.py']],
+  ['問題の内容の版と学習記録（作り直す前の記録を習熟・復習・統計に使わない。js/revisions.js）', 'node', ['tests/revisions.test.mjs']],
   ['配信用の dist/（必要なファイルだけ・CSP・配信してはいけないものが無い）', py, ['tools/build_dist.py', path.join(tmp, 'dist')]],
+  ['ホーム画面アプリのはね返り止め（js/ui.js）', 'node', ['tests/page_bounce.test.mjs']],
   ['すべての JS モジュールを読み込める（構文エラーがない）', 'node', ['tests/syntax.test.mjs']],
 ];
-if (process.argv.includes('--e2e')) steps.push(['ブラウザでの通し操作', 'node', ['tests/e2e.mjs']], ['今日の学習・解答の形式・ブックマーク・バックアップ（v0.2）', 'node', ['tests/e2e_modes.mjs']], ['知識の地図（PC・スマートフォン、ライト・ダーク、オフライン、問題・用語カードからの移動）', 'node', ['tests/e2e_kmap.mjs']], ['出典の確認中の印・誤概念の検出と補強問題・確認の画面（v0.4）', 'node', ['tests/e2e_phase2.mjs']]);
+if (process.argv.includes('--e2e')) steps.push(['ブラウザでの通し操作', 'node', ['tests/e2e.mjs']], ['今日の学習・解答の形式・ブックマーク・バックアップ（v0.2）', 'node', ['tests/e2e_modes.mjs']], ['知識の地図（PC・スマートフォン、ライト・ダーク、オフライン、問題・用語カードからの移動）', 'node', ['tests/e2e_kmap.mjs']], ['出典の確認中の印・誤概念の検出と補強問題・確認の画面（v0.4）', 'node', ['tests/e2e_phase2.mjs']], ['配信用の dist/ が CSP つきで動く（ヘッダーつき・ヘッダーなし＝GitHub Pages の代わり・オフライン）', 'node', ['tests/e2e_dist.mjs']]);
 
 let failed = 0;
 for (const [name, cmd, args] of steps) {

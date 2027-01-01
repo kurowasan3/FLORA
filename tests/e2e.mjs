@@ -263,6 +263,28 @@ try {
     ok(page.errors.length === 0, `ページのエラーなし ${page.errors}`);
     await ctx.close();
   }
+  // 2'''. 作り直した問題（content/revisions.json の major）：作り直す前の記録は旧版として残し、「解いた」・復習に数えない。新しい記録には版の印
+  {
+    const now = Date.now(), D = 86400000, pid = 'ECO-CYC-029';
+    const seed = { schema: 5, log: [{ p: pid, t: now - 30 * D, g: 4 }, { p: pid, t: now - 20 * D, g: 1 }],
+      problems: { [pid]: { last: now - 20 * D, n: 2 } }, pstat: { [pid]: { S: 1, D: 5, due: now - 10 * D, last: now - 20 * D, reps: 2, lapses: 1 } },
+      bookmarks: { [pid]: { on: true, t: now - 20 * D } }, explains: {}, cstat: {}, misc: {} };
+    const page = await newPage({ state: seed });
+    await page.goto(U + '#today'); await page.waitForTimeout(1200);
+    await page.evaluate(`__flora.open(['${pid}'])`); await page.waitForTimeout(1500);
+    const note = page.locator('.archived-note');
+    ok(await note.count() === 1 && (await note.innerText()).includes('2回の記録は旧版の記録'), '作り直した問題：作り直す前の記録があると注記が出る');
+    await page.locator('#conf button').nth(0).click().catch(() => {});
+    if (await page.locator('#inputs input').count()) { await page.locator('#inputs input').first().fill('x'); await page.click('#judge'); await page.waitForTimeout(500); }
+    if (await page.locator('#giveup').count()) { await page.click('#giveup'); await page.waitForTimeout(500); }
+    if (await page.locator('#reveal').count()) { await page.click('#reveal'); await page.waitForTimeout(800); }
+    if (await page.locator('#self button[data-g="none"]').count()) { await page.click('#self button[data-g="none"]'); await page.waitForTimeout(500); }
+    const st = await LS(page);
+    const mine = st.log.filter(l => l.p === pid);
+    ok(mine.length === 3 && mine.slice(0, 2).every(l => !('v' in l)) && mine[2].v === 2, '作り直した問題：前の記録は消さず、新しい解答の記録に版の印 v:2');
+    ok(st.pstat[pid].v === 2 && st.pstat[pid].reps === 1 && st.problems[pid].v === 2 && st.problems[pid].n === 3 && st.bookmarks[pid].on, '作り直した問題：復習は初めから（版 2）・解いた回数は減らさない・ブックマークは残る');
+    ok(page.errors.length === 0, `ページのエラーなし ${page.errors}`);
+  }
   // 3. 自己採点を含む問題・法則・設定・定着度
   {
     const page = await newPage();
