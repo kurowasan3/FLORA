@@ -74,7 +74,21 @@ try {
     await page.goto(U + '#today'); await page.waitForTimeout(1200);
     const tabs = await page.locator('.tabbar a span').allInnerTexts();
     ok(tabs.join() === '今日,学ぶ,カード,定着度,設定', `タブが生物版の構成 ${tabs}`);
-    ok(await page.locator('#lv button').count() === 6, '難易度ボタンが6つ');
+    ok(await page.locator('#lvq .tog[data-l]').count() === 6 && await page.locator('#lvq #lvopen').count() === 1, '難易度ボタンが6つと「出題の設定」（Lemma と同じ7つ並び）');
+    // 単元のタイルは同じ形で2列（凸凹にならない）
+    const cells = await page.locator('.field-cell').evaluateAll(bs => bs.map(b => { const r = b.getBoundingClientRect(); return [Math.round(r.left), Math.round(r.width)]; }));
+    ok(cells.length >= 20 && new Set(cells.map(c => c[0])).size === 2 && new Set(cells.map(c => c[1])).size === 1, `単元のタイルは同じ幅で2列 ${cells.length}`);
+    // 難易度を1つ押すとその難易度だけ、もう一度押すとすべて
+    await page.locator('#lvq .tog[data-l="3"]').click(); await page.waitForTimeout(200);
+    ok((await page.locator('#lvq .tog.on').count()) === 1, '難易度を押すとその難易度だけ');
+    await page.locator('#lvq .tog[data-l="3"]').click(); await page.waitForTimeout(200);
+    ok((await page.locator('#lvq .tog.on').count()) === 6, 'もう一度押すとすべての難易度');
+    await page.locator('#lvopen').click(); await page.waitForTimeout(200);
+    ok(await page.locator('.c-sheet #lv .tog').count() === 6 && await page.locator('.c-sheet #tsize').count() === 1, '「出題の設定」のシートに難易度と問題数');
+    await page.keyboard.press('Escape'); await page.waitForTimeout(150);
+    ok(await page.locator('.c-sheet').count() === 0, 'Escape でシートが閉じる');
+    const dot = await page.evaluate(() => { const c = document.createElement('span'); c.className = 'chip lv3'; document.body.appendChild(c); const v = getComputedStyle(c, '::before').content; c.remove(); return v; });
+    ok(/●●●●○○/.test(dot), `難易度の札は●の数 ${dot}`);
     ok(await page.locator('.fmt-card').count() === 8 && await page.locator('.fmt-card:disabled').count() === 0, '「形式ごとに演習」に8つの形式があり、すべて問題がある');
     ok((await page.locator('#view h2').allInnerTexts()).filter(t => /ごとに演習|問題セット/.test(t)).join('→') === '単元ごとに演習→問題セット→形式ごとに演習', '今日：単元ごとに演習 → 問題セット → 形式ごとに演習 の順');
     ok(await page.locator('.banner').count() === 0, '起動時に警告が出ない');

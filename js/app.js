@@ -350,13 +350,44 @@ function planSummary(plan) {
   return [c.due ? `復習 ${c.due}問` : '', c.weak ? `苦手な単元 ${c.weak}問` : '', c.fresh ? `新しい問題 ${c.fresh}問` : ''].filter(Boolean).join('・')
     + (plan.short ? `（${plan.short.text}）` : '');
 }
+// 選んだ難易度の要約：続いていれば「基礎〜入試基礎」、全部なら「全難易度」（Lemma と同じ）
+const ALL_LEVELS = () => Object.keys(LEVELS).map(Number);
+function levelsLabel(levels) {
+  const ls = [...levels].sort((x, y) => x - y);
+  if (ls.length === Object.keys(LEVELS).length) return '全難易度';
+  if (ls.length === 1) return LEVELS[ls[0]];
+  const run = ls.every((v, i) => !i || v === ls[i - 1] + 1);
+  return run ? `${LEVELS[ls[0]]}〜${LEVELS[ls.at(-1)]}` : ls.map(k => LEVELS[k]).join('・');
+}
+// 出題の設定（難易度・問題数）を下から出すシートで変える（Lemma と同じ）。保存先は practice.levels・practice.size
+function openLevelSheet(onChange) {
+  const pr = state.practice;
+  const opener = document.activeElement;
+  const el = document.createElement('div');
+  el.className = 'c-sheet';
+  el.innerHTML = `<div class="c-sheet__box" role="dialog" aria-modal="true" aria-labelledby="lvsheet-t">
+    <div class="sheet-head"><b id="lvsheet-t">出題の設定</b><button class="c-btn c-btn--ghost" id="lvdone">閉じる</button></div>
+    <div class="sheet-body" id="lvsheet"></div></div>`;
+  document.body.appendChild(el);
+  const draw = () => {
+    const bar = levelToolbar(pr, () => { draw(); onChange(); });
+    $('#lvsheet').innerHTML = `<p class="sheet-label">難易度（複数選べます）</p>${bar.html}
+      <p class="sheet-note">今日の演習・全分野ランダム・単元ごとの演習に使います。いまの範囲：<b>${levelsLabel(pr.levels)}・${pr.size}問</b>（${pool({ levels: pr.levels }).length}問から）</p>`;
+    bar.bind();
+  };
+  draw();
+  const close = () => { el.remove(); document.removeEventListener('keydown', onKey); if (opener && document.contains(opener)) opener.focus(); else $('#lvopen')?.focus(); };
+  const onKey = (ev) => { if (ev.key === 'Escape') close(); };
+  document.addEventListener('keydown', onKey);
+  el.addEventListener('click', (ev) => { if (ev.target === el) close(); });
+  $('#lvdone', el).addEventListener('click', close);
+  $('#lv button', el)?.focus();
+}
 function renderToday() {
   const pr = state.practice;
   const solved = (list) => list.filter(e => cur().problems[e.id]).length;
-  const all = pool({ levels: pr.levels });
   const due = dueEntries(cur()).length;
   const marked = markedIds();
-  const bar = levelToolbar(pr, renderToday);
   const today = dayKey();
   const doneN = state.log.filter(l => dayKey(l.t) === today).length;
   const goal = pr.size;
@@ -367,66 +398,65 @@ function renderToday() {
   const plan = todayPlan(pr, weak);
   const firstRun = !state.log.length && !resume;   // 初めて：説明と「まず8問」だけを大きく出す
   const planText = planSummary(plan);
+  const row = (attrs, title, desc = '', count = '') => `<button class="c-row" ${attrs}><span class="c-row__body"><span class="c-row__title">${title}</span>${desc ? `<span class="c-row__desc">${desc}</span>` : ''}</span>${count ? `<span class="c-row__count">${count}</span>` : ''}<span class="c-row__chev" aria-hidden="true">›</span></button>`;
+  // 今日の演習のカードと、すぐ選べる6つの難易度＋出題の設定（Lemma v0.70.22 と同じ）
+  const todayCard = `
+      <section class="today-card${firstRun ? ' is-sub' : ''}" aria-label="今日の演習">
+        <button class="${firstRun ? 'hero alt' : 'hero'}" id="todaygo" ${plan.steps.length ? '' : 'disabled'}>
+          <b>今日の演習を始める</b>
+          <span>${planText || '今は出題できる問題がありません'}。単元を混ぜて出すので、どの知識を使うかを見抜く練習になります。</span>
+        </button>
+        <div class="lv-quick" id="lvq" role="group" aria-label="難易度をすぐ選ぶ（選んでいる難易度をもう一度押すとすべて）">${Object.entries(LEVELS).map(([k, v]) => { const on = pr.levels.includes(+k); return `<button class="tog lv${k} ${on ? 'on' : ''}" data-l="${k}" aria-pressed="${on}" aria-label="${v}">${v.length > 2 ? `${v.slice(0, 2)}<br>${v.slice(2)}` : v}</button>`; }).join('')}<button class="tog lv-more" id="lvopen" aria-haspopup="dialog" aria-label="出題の設定：${levelsLabel(pr.levels)}・${pr.size}問（細かく選ぶ）" title="出題の設定：${levelsLabel(pr.levels)}・${pr.size}問">${pr.size}問<br>›</button></div>
+      </section>`;
   view.innerHTML = `
-    <div class="fade-in">
+    <div class="fade-in home">
       <h1 class="home-h1">今日</h1>
+      ${firstRun ? '' : `<div class="goal" aria-label="今日の進み具合">
+        <span>今日 <b>${doneN}</b> / ${goal}問${doneN >= goal ? '　目標達成' : ''}${state.streak.count > 1 ? `　連続 ${state.streak.count}日` : ''}${due ? `<span class="goal-due">・復習待ち ${due}問</span>` : ''}</span>
+        <span class="bar"><div style="width:${Math.min(100, Math.round(doneN / Math.max(1, goal) * 100))}%"></div></span>
+      </div>`}
       ${firstRun ? `<div class="panel first-run">
         <p style="margin:0;line-height:1.8"><b>FLORA は、生物の問題を解きながら、生命現象の「しくみ」と用語を身につけるアプリです。</b>解いた結果から、問題ごとに解き直す時期を記録し、次に解く問題を選びます。</p>
         <button class="hero" id="firstgo" style="margin-top:12px"><b>まず8問解いてみる</b><span>基礎〜入試基礎の問題を、単元を混ぜて出します。</span></button>
-        <p class="muted small" style="margin:8px 0 0">慣れてきたら、下の難易度ボタンで範囲を変えられます。図・用語カード・アニメーションは「学ぶ」から。</p>
+        <p class="muted small" style="margin:8px 0 0">慣れてきたら、「出題の設定」で難易度と問題数を変えられます。図・用語カード・アニメーションは「学ぶ」から。</p>
       </div>` : ''}
-      ${firstRun ? '' : `<div class="goal" aria-label="今日の進み具合">
-        <span>今日 <b>${doneN}</b> / ${goal}問${doneN >= goal ? '　目標達成' : ''}${state.streak.count > 1 ? `　連続 ${state.streak.count}日` : ''}</span>
-        <span class="bar"><div style="width:${Math.min(100, Math.round(doneN / Math.max(1, goal) * 100))}%"></div></span>
-      </div>`}
+      ${firstRun ? '' : todayCard}
       ${resume ? `<div class="resume-row">
-        <button class="hero alt" id="resume"><b>前回の続き</b><span>全${resume.steps.length}問の ${resume.i + 1}問目から再開します。</span></button>
-        <button class="btn ghost small" id="dropresume">続きを破棄</button>
+        <button class="c-row resume" id="resume"><span class="c-row__body"><span class="c-row__title">前回の続き</span><span class="c-row__desc">全${resume.steps.length}問の ${resume.i + 1}問目から再開します</span></span><span class="c-row__chev" aria-hidden="true">›</span></button>
+        <button class="linkbtn" id="dropresume">続きを破棄</button>
       </div>` : ''}
-      <button class="${firstRun ? 'hero alt' : 'hero'}" id="todaygo" ${plan.steps.length ? '' : 'disabled'}>
-        <b>今日の演習を始める</b>
-        <span>${planText || '今は出題できる問題がありません'}。単元を混ぜて出すので、どの知識を使うかを見抜く練習になります。</span>
-      </button>
-      ${weak ? `<p class="weak-note">苦手な単元：<b>${esc(weak.f.name)}</b>（得意度 ${Math.round(weak.score * 100)}・${weak.n}問の結果${weak.n < 10 ? '・暫定' : ''}）<button class="linkbtn" id="weakgo">この単元だけ演習 ›</button></p>` : ''}
-      ${bar.html}
-      <div class="btn-row" style="margin-top:0">
-        <button class="btn" id="random">全分野ランダム</button>
-        ${due ? `<button class="btn" id="review">復習だけ ${due}問</button>` : ''}
-        ${marked.length ? `<button class="btn" id="bmset">★ ブックマーク ${marked.length}問</button>` : ''}
-        ${cardsDue ? `<a class="btn" href="#cards">用語カードの復習 ${cardsDue}枚</a>` : ''}
-      </div>
-      <p class="sub" style="margin:12px 2px 0">解いた問題 ${solved(all)} / ${all.length}（選んだ難易度）</p>
-      <form class="search" id="sform" role="search">
-        <input type="search" id="sq" placeholder="問題を探す（例：オペロン、組換え価、バソプレシン）" enterkeyhint="search" autocomplete="off">
+      ${firstRun ? '' : `<div class="c-list home-list">
+        ${due ? row('id="review"', `復習待ち ${due}問`, '解き直す時期が来た問題だけを解く') : `<div class="c-row is-empty"><span class="c-row__body"><span class="c-row__title">復習待ちはありません</span></span></div>`}
+        ${weak ? row('id="weakgo"', `苦手な単元：${esc(weak.f.name)}`, `得意度 ${Math.round(weak.score * 100)}・${weak.n}問の結果${weak.n < 10 ? '・暫定' : ''}。この単元だけ演習する`) : ''}
+      </div>`}
+      <form class="search home-search" id="sform" role="search">
+        <input type="search" id="sq" placeholder="問題を探す（例：オペロン、組換え価、バソプレシン）" enterkeyhint="search" autocomplete="off" aria-label="問題を探す">
         <button class="btn" type="submit">検索</button>
       </form>
-      <h2>単元ごとに演習</h2>
-      <div class="subj-grid">
+      ${firstRun ? todayCard : ''}
+      <div class="c-section"><h2 class="c-section__title">単元ごとに演習</h2><a class="c-section__more" href="#practice" id="pick">組み合わせて選ぶ ›</a></div>
       ${subjectsWithFields().map(sub => {
         const subAll = pool({ fields: sub.fields.map(f => f.key), levels: pr.levels });
-        return `<div class="subj-block">
-          <button class="subj-row" data-s="${esc(sub.name)}" ${subAll.length ? '' : 'disabled'}>
-            <b>${esc(sub.name)}</b><span>${solved(subAll)} / ${subAll.length}</span><i>まとめて ›</i>
-          </button>
-          ${sub.fields.map(f => {
-            const list = pool({ fields: [f.key], levels: pr.levels }), d = solved(list);
-            return `<button class="unit-row" data-f="${esc(f.key)}" ${list.length ? '' : 'disabled'}>
-              <span class="nm">${esc(f.name)}</span><span class="ct">${d} / ${list.length}</span>
-              <span class="bar"><div style="width:${list.length ? Math.round(d / list.length * 100) : 0}%"></div></span>
-            </button>`;
-          }).join('')}
-        </div>`;
+        return `<div class="field-subj"><span>${esc(sub.name)}<span class="ct">${solved(subAll)} / ${subAll.length}</span></span><button class="subj-all" data-s="${esc(sub.name)}" ${subAll.length ? '' : 'disabled'} aria-label="${esc(sub.name)}をまとめて演習">まとめて ›</button></div>
+      <div class="subj-grid">${sub.fields.map(f => {
+        const list = pool({ fields: [f.key], levels: pr.levels }), d = solved(list);
+        return `<button class="subj-cell field-cell" data-f="${esc(f.key)}" ${list.length ? '' : 'disabled'}>
+          <b>${esc(f.name)}</b><span class="ct">${d} / ${list.length}</span>
+          <span class="bar"><div style="width:${list.length ? Math.round(d / list.length * 100) : 0}%"></div></span></button>`;
+      }).join('')}</div>`;
       }).join('')}
-      </div>
-      <div class="btn-row">
-        <button class="btn ghost" id="pick">複数の単元を組み合わせて選ぶ</button>
-      </div>
       <div id="sets"></div>
-      <h2>形式ごとに演習</h2>
+      <div class="c-section"><h2 class="c-section__title">形式ごとに演習</h2></div>
       <div class="fmt-grid">${FORMATS.map(fm => {
         const list = pool({ formats: [fm.id], levels: pr.levels });
         return `<button class="fmt-card" data-fm="${fm.id}" ${list.length ? '' : 'disabled'}><b>${esc(fm.name)}</b><span>${esc(fm.desc)}</span><i>${solved(list)} / ${list.length}</i></button>`;
       }).join('')}</div>
+      <div class="c-section"><h2 class="c-section__title">その他</h2></div>
+      <div class="c-list home-list">
+        ${marked.length ? row('id="bmset"', `★ ブックマーク ${marked.length}問`) : ''}
+        ${cardsDue ? `<a class="c-row" href="#cards"><span class="c-row__body"><span class="c-row__title">用語カードの復習 ${cardsDue}枚</span></span><span class="c-row__chev" aria-hidden="true">›</span></a>` : ''}
+        ${row('id="random"', '全分野ランダム', `${levelsLabel(pr.levels)}から${pr.size}問`)}
+      </div>
       <details class="howto">
         <summary>このアプリの学び方</summary>
         <ol style="margin:0;padding-left:1.2em">
@@ -438,7 +468,6 @@ function renderToday() {
         </ol>
       </details>
     </div>`;
-  bar.bind();
   if (!greeted) { greeted = true; setTimeout(() => mascotSay(mascotMessage('greet'), { sound: false }), 700); }
   const go = (fields, formats = null) => {
     const cfg = { fields, formats, levels: pr.levels.slice(), size: pr.size };
@@ -457,9 +486,16 @@ function renderToday() {
   $('#dropresume')?.addEventListener('click', () => { if (confirm('中断した演習の続きを破棄しますか？（解いた記録は残ります）')) { clearSavedSession(); renderToday(); } });
   $('#weakgo')?.addEventListener('click', () => go([weak.f.key]));
   $$('.fmt-card').forEach(b => b.addEventListener('click', () => go(null, [b.dataset.fm])));
-  $$('.unit-row').forEach(b => b.addEventListener('click', () => go([b.dataset.f])));
-  $$('.subj-row').forEach(b => b.addEventListener('click', () => go(FIELDS.filter(f => f.subject === b.dataset.s).map(f => f.key))));
-  $('#pick').addEventListener('click', () => { location.hash = '#practice'; });
+  $$('.field-cell').forEach(b => b.addEventListener('click', () => go([b.dataset.f])));
+  $$('.subj-all').forEach(b => b.addEventListener('click', () => go(FIELDS.filter(f => f.subject === b.dataset.s).map(f => f.key))));
+  // ホームの難易度：1回押すとその難易度だけにする。その難易度だけのときにもう一度押すと、すべてに戻す（Lemma v0.70.22）
+  $$('#lvq .tog[data-l]').forEach(b => b.addEventListener('click', () => {
+    const k = +b.dataset.l;
+    pr.levels = pr.levels.length === 1 && pr.levels[0] === k ? ALL_LEVELS() : [k];
+    save(); renderToday();
+    $(`#lvq .tog[data-l="${k}"]`)?.focus();
+  }));
+  $('#lvopen')?.addEventListener('click', () => openLevelSheet(renderToday));
   $('#sform').addEventListener('submit', (ev) => { ev.preventDefault(); const q = $('#sq').value.trim(); if (q) location.hash = '#search=' + encodeURIComponent(q); });
   drawSets();
   $('#review')?.addEventListener('click', () => {
@@ -481,7 +517,7 @@ async function drawSets() {
   if (!box || !M_CAT.loadCollections) return;
   const cols = await M_CAT.loadCollections();
   if (!cols.length || !document.body.contains(box)) return;
-  box.innerHTML = `<h2>問題セット</h2>${cols.map(c => {
+  box.innerHTML = `<div class="c-section"><h2 class="c-section__title">問題セット</h2></div>${cols.map(c => {
     const done = M_CAT.collectionProgress(cur(), c), n = c.items.length;
     return `<div class="set-card">
       <button class="set-main" data-set="${esc(c.id)}">

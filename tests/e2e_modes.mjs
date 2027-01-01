@@ -36,7 +36,7 @@ const wait = (ms) => page.waitForTimeout(ms);
 // ---- 初めて開いたとき：説明と「まず8問」
 await page.goto(U + '#today'); await wait(1500);
 ok(await page.locator('.first-run #firstgo').count() === 1 && await page.locator('#todaygo').count() === 1, '初回：説明と「まず8問解いてみる」・今日の演習');
-ok((await page.locator('#lv .tog').allInnerTexts()).join() === '基礎,標準,入試基礎,入試標準,入試発展,生物探究', '難易度は Lemma と同じ6段階（数学探究 → 生物探究）');
+ok((await page.locator('#lvq .tog[data-l]').evaluateAll(bs => bs.map(b => b.getAttribute('aria-label')))).join() === '基礎,標準,入試基礎,入試標準,入試発展,生物探究', '難易度は Lemma と同じ6段階（数学探究 → 生物探究）');
 await shot(page, '1-first.png');
 
 // ---- 解答の形式：選択式（語の欄が4択になる）
